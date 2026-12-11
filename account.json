@@ -11,7 +11,8 @@
     "2890": {
       "shares": 100,
       "avg_cost": 35.8,
-      "tw": true
+      "tw": true,
+      "peak": 35.8
     }
   },
   "trades": [
