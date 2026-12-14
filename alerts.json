@@ -1,6 +1,5 @@
 {
   "fired": [
-    "BTC|buy|orderflow|2026-11-28",
     "2330|buy|orderflow|2026-11-30",
     "2454|buy|ma|2026-11-30",
     "6674|sell|smc|2026-11-30",
@@ -50,7 +49,8 @@
     "6674|sell|ma|2026-12-11",
     "2882|sell|orderflow|2026-12-11",
     "NVDA|sell|orderflow|2026-12-11",
-    "AAPL|sell|smc|2026-12-11"
+    "AAPL|sell|smc|2026-12-11",
+    "2454|below||2026-12-14"
   ],
   "history": [
     {
@@ -934,6 +934,12 @@
       "code": "AAPL",
       "kind": "sell",
       "message": "AAPL 賣出訊號【SMC 市場結構】SMC 結構轉空（跌破前波低點），現價 340.34"
+    },
+    {
+      "time": "2026-12-14 09:01:23",
+      "code": "2454",
+      "kind": "below",
+      "message": "2454 跌破下限 3800，現價 3580.00"
     }
   ]
 }
