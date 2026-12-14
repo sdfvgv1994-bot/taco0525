@@ -1,8 +1,5 @@
 {
   "fired": [
-    "2330|buy|orderflow|2026-11-30",
-    "2454|buy|ma|2026-11-30",
-    "6674|sell|smc|2026-11-30",
     "6674|sell|smc|2026-12-01",
     "2330|buy|ma|2026-12-01",
     "BTC|buy|orderflow|2026-12-01",
@@ -50,7 +47,8 @@
     "2882|sell|orderflow|2026-12-11",
     "NVDA|sell|orderflow|2026-12-11",
     "AAPL|sell|smc|2026-12-11",
-    "2454|below||2026-12-14"
+    "2454|below||2026-12-14",
+    "NVDA|sell|orderflow|2026-12-14"
   ],
   "history": [
     {
@@ -940,6 +938,12 @@
       "code": "2454",
       "kind": "below",
       "message": "2454 跌破下限 3800，現價 3580.00"
+    },
+    {
+      "time": "2026-12-15 00:45:47",
+      "code": "NVDA",
+      "kind": "sell",
+      "message": "NVDA 賣出訊號【訂單流】訂單流賣方力道轉強（累積量差快線下穿慢線），現價 126.79"
     }
   ]
 }
