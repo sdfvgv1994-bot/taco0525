@@ -7,6 +7,7 @@ python stock_backtest/backtest.py 2330                          # 均線交叉 M
 python stock_backtest/backtest.py 2330 -s macd                  # 換成 MACD
 python stock_backtest/backtest.py 2330 -s rsi -p low=25 -p high=75
 python stock_backtest/backtest.py 2330 --compare                # 8 種策略一起比，排名次
+python stock_backtest/backtest.py 2330 --compare --with-forecast  # 加上「預測區間」一起比（要先裝 sktime）
 python stock_backtest/backtest.py --list                        # 列出所有策略與預設參數
 python stock_backtest/backtest.py AAPL -s kd --stop-loss 8 --trailing 12
 python stock_backtest/backtest.py                               # 互動模式，一題一題問
@@ -32,6 +33,29 @@ python stock_backtest/backtest.py 2330 --demo                   # 示範資料�
   沒有成交量的代號（部分指數）不能用。
   反轉型策略遇到長期下跌容易被套，建議搭配停損。
 - KD 用台灣常見算法（RSV 9 日、1/3 平滑）。低高檔預設 30/70，想更嚴格可用 `-p low=20 -p high=80`。
+
+## 額外策略：預測區間 `forecast`（要另外安裝）
+
+用 sktime 的 AutoETS（指數平滑）每 `refit` 天重算一次，預估接下來幾天的價格區間；
+收盤**跌破區間下緣買**、**漲破上緣賣**。積木在 [`common/forecast.py`](../common/forecast.py)。
+
+```bash
+pip install -r requirements-forecast.txt                                  # 只要裝一次，約 500 MB
+python stock_backtest/backtest.py 2801 --compare --with-forecast --period 5y   # 和 8 種策略一起比
+python stock_backtest/backtest.py 2801 -s forecast -p level=90            # 單獨跑、區間改 90%
+```
+
+| 參數 | 預設 | 意思 |
+| --- | --- | --- |
+| `window` | 250 | 每次用最近幾天的收盤價來算（250 ≈ 一年） |
+| `refit` | 5 | 幾天重算一次（也就是一次預測幾天） |
+| `level` | 80 | 區間的機率 %，越大區間越寬、訊號越少 |
+
+- 前 `window` 天資料不夠算，不會交易，所以期間建議用 `--period 5y`。
+- **不保證賺錢**：股價很接近隨機漫步，預估價通常就跟「明天＝今天」差不多；有用的是區間（最近的正常波動範圍）。
+  這個策略本質上是「跌太多就買、漲太多就賣」的反轉型，跟布林通道類似，遇到長期下跌一樣容易被套。
+- 不在 `requirements.txt` 裡，自動更新不會自己安裝；沒裝時跑它會提示安裝指令，其他策略照常。
+- 只給回測用，雲端看盤和電腦看盤的策略清單不會出現它。
 
 ## 共同規則
 - 出現買進訊號時全部資金買進，出現賣出訊號時全部賣出（以收盤價成交）

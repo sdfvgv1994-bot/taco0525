@@ -197,11 +197,26 @@ STRATEGIES: dict[str, Strategy] = {s.key: s for s in [
 ]}
 
 
+# 額外的策略：要另外安裝套件、只給回測用，不放進 STRATEGIES（雲端看盤和電腦看盤的清單不會出現）
+OPTIONAL_KEYS = ("forecast",)
+
+
+def optional(key: str) -> Strategy:
+    """取額外的策略（目前只有 forecast 預測區間，在 common/forecast.py）。"""
+    if key.lower() == "forecast":
+        from . import forecast
+        return forecast.STRATEGY
+    raise ValueError(f"沒有「{key}」這個額外策略，可用：{', '.join(OPTIONAL_KEYS)}")
+
+
 def get(key: str) -> Strategy:
     try:
         return STRATEGIES[key.lower()]
     except KeyError:
-        raise ValueError(f"沒有「{key}」這個策略，可用：{', '.join(STRATEGIES)}") from None
+        if key.lower() in OPTIONAL_KEYS:
+            return optional(key)
+        raise ValueError(f"沒有「{key}」這個策略，可用：{', '.join(STRATEGIES)}"
+                         f"（回測另外可用：{', '.join(OPTIONAL_KEYS)}）") from None
 
 
 def parse_params(items) -> dict:
