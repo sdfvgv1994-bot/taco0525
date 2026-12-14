@@ -70,7 +70,7 @@ def _annualized(total_ret: float, days: int) -> float:
 def run_backtest(df: pd.DataFrame, strategy: str = "ma", params: dict | None = None,
                  capital: float = 1_000_000, stop_loss_pct: float = 0,
                  trailing_pct: float = 0, is_tw_stock: bool = True) -> Result:
-    st = strat.get(strategy)
+    st = strat.get_any(strategy)   # 回測可以用額外策略（forecast）
     params = params or {}
     out = st.run(df, **params)
     signal = out.signal
@@ -148,10 +148,14 @@ def run_backtest(df: pd.DataFrame, strategy: str = "ma", params: dict | None = N
 
 
 def compare(df: pd.DataFrame, capital: float = 1_000_000, stop_loss_pct: float = 0,
-            trailing_pct: float = 0, is_tw_stock: bool = True) -> list[Result]:
-    """用預設參數跑所有策略，依報酬率由高到低排序。資料不夠的策略會略過。"""
+            trailing_pct: float = 0, is_tw_stock: bool = True,
+            extra: tuple = ()) -> list[Result]:
+    """用預設參數跑所有策略，依報酬率由高到低排序。資料不夠的策略會略過。
+
+    extra：另外要一起比的額外策略代號（例如 ("forecast",)，見 strategies.OPTIONAL_KEYS）。
+    """
     results = []
-    for key in strat.STRATEGIES:
+    for key in [*strat.STRATEGIES, *extra]:
         try:
             results.append(run_backtest(df, key, None, capital, stop_loss_pct,
                                         trailing_pct, is_tw_stock))

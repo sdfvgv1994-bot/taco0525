@@ -7,6 +7,7 @@
     python stock_backtest/backtest.py 2330 --short 10 --long 60 --period 5y
     python stock_backtest/backtest.py AAPL -s kd --stop-loss 8 --trailing 12
     python stock_backtest/backtest.py 2330 --compare               # 所有策略一起比
+    python stock_backtest/backtest.py 2330 --compare --with-forecast  # 連「預測區間」一起比（要先裝 sktime）
     python stock_backtest/backtest.py --list                       # 列出所有策略
     python stock_backtest/backtest.py 2330 --demo                  # 示範資料，不連網
 不給代號會進入互動模式，一題一題問。
@@ -43,6 +44,12 @@ def pad(text: str, width: int) -> str:
 def list_strategies():
     print("可用策略（-s 代號，-p 參數=值 可調整）：\n")
     for s in strat.STRATEGIES.values():
+        params = "  ".join(f"{k}={v:g}" for k, v in s.defaults.items())
+        print(f"  {s.key:<9}{pad(s.name, 14)}{s.description}")
+        print(f"  {'':<9}預設參數：{params}\n")
+    print("額外策略（要另外安裝套件，--compare 時加 --with-forecast 才會一起比）：\n")
+    for key in strat.OPTIONAL_KEYS:
+        s = strat.optional(key)
         params = "  ".join(f"{k}={v:g}" for k, v in s.defaults.items())
         print(f"  {s.key:<9}{pad(s.name, 14)}{s.description}")
         print(f"  {'':<9}預設參數：{params}\n")
@@ -107,6 +114,10 @@ def print_compare(code, results, args):
     calm = max(results, key=lambda r: r.stats["策略最大回撤%"])
     if calm is not best:
         print(f"   回撤最小：{calm.strategy.name}（-s {calm.strategy.key}）")
+    fc = next((r for r in results if r.strategy.key == "forecast"), None)
+    if fc is not None:
+        w = int({**fc.strategy.defaults, **fc.params}["window"])
+        print(f"ℹ 預測區間要先累積 {w} 天資料才開始交易，前面那段都空手，期間短時排名會吃虧")
     print("⚠ 過去績效不代表未來，參數也可能只是剛好適合這段行情")
 
 
@@ -199,13 +210,20 @@ def interactive(ap):
     print("\n策略：")
     for i, s in enumerate(strat.STRATEGIES.values(), 1):
         print(f"  {i}. {s.name} — {s.description}")
-    print(f"  {len(keys) + 1}. 全部比較")
+    from common import forecast
+    has_fc = forecast.available()
+    if has_fc:
+        keys.append("forecast")
+        print(f"  {len(keys)}. {forecast.STRATEGY.name} — {forecast.STRATEGY.description}")
+    print(f"  {len(keys) + 1}. 全部比較" + ("（含預測區間）" if has_fc else ""))
     choice = input(f"選擇 1~{len(keys) + 1} [1]: ").strip()
     if choice == str(len(keys) + 1):
         argv.append("--compare")
+        if has_fc:
+            argv.append("--with-forecast")
     else:
         idx = int(choice) - 1 if choice.isdigit() and 1 <= int(choice) <= len(keys) else 0
-        st = strat.STRATEGIES[keys[idx]]
+        st = strat.get_any(keys[idx])
         argv += ["-s", st.key]
         for k, v in st.defaults.items():
             val = input(f"  {k} [{v:g}]: ").strip()
@@ -229,6 +247,8 @@ def build_parser():
     ap.add_argument("--short", type=int, help="均線策略的短均線天數（等於 -p short=N）")
     ap.add_argument("--long", type=int, help="均線策略的長均線天數（等於 -p long=N）")
     ap.add_argument("--compare", action="store_true", help="所有策略用預設參數一起比較")
+    ap.add_argument("--with-forecast", action="store_true",
+                    help="--compare 時把「預測區間」策略也加進來（要先 pip install -r requirements-forecast.txt）")
     ap.add_argument("--list", action="store_true", help="列出所有策略")
     ap.add_argument("--period", default="2y", help="資料期間，例 1y、2y、5y、10y（預設 2y）")
     ap.add_argument("--start", help="開始日期 YYYY-MM-DD（會蓋過 --period）")
@@ -254,13 +274,28 @@ def main(argv=None):
         args = interactive(ap)
         args.demo = args.demo or demo
 
+    if getattr(args, "with_forecast", False) and not args.compare:
+        print("ℹ --with-forecast 要搭配 --compare；單獨跑預測區間請用 -s forecast")
+    want_forecast = (args.compare and getattr(args, "with_forecast", False)) \
+        or (not args.compare and str(args.strategy).lower() == "forecast")
+    if want_forecast:
+        from common import forecast
+        if not forecast.available():
+            print("⚠", forecast.INSTALL_HINT)
+            return 1
+
     try:
         sym = parse_symbol(args.symbol)
         code, df = fetch_history(sym, period=args.period, start=args.start, end=args.end,
                                  demo=args.demo, source=args.source)
         safe = code.replace("^", "")
         if args.compare:
-            results = compare(df, args.capital, args.stop_loss, args.trailing, sym.is_tw_stock)
+            extra = ("forecast",) if getattr(args, "with_forecast", False) else ()
+            results = compare(df, args.capital, args.stop_loss, args.trailing, sym.is_tw_stock, extra)
+            if extra and "forecast" not in {r.strategy.key for r in results}:
+                need = strat.get_any("forecast").warmup(strat.get_any("forecast").defaults) + 2
+                print(f"⚠ 預測區間沒有列入比較：資料只有 {len(df)} 天，它至少需要 {need:g} 天，"
+                      "可以加 --period 5y")
             if not results:
                 raise ValueError("資料太少，沒有策略能跑")
         else:

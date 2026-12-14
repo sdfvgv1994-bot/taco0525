@@ -1,0 +1,5 @@
+# 預測區間積木（common/forecast.py）另外要裝的套件，約 500 MB。
+# 不在 requirements.txt 裡，所以自動更新不會自己裝；想用時執行一次：
+#   pip install -r requirements-forecast.txt
+sktime>=1.3,<2
+statsmodels>=0.14

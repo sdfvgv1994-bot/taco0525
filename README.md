@@ -33,6 +33,7 @@
 ### 策略回測 [`stock_backtest/`](stock_backtest/)
 8 種策略（均線、MACD、RSI、布林、SMC、訂單流…）拿歷史資料試跑，可以一次比較、加固定或移動停損。
 `python stock_backtest/backtest.py 2330 --compare` → [說明](stock_backtest/README.md)
+另有第 9 種「預測區間」策略（sktime，要另外 `pip install -r requirements-forecast.txt`），比較時加 `--with-forecast`。
 
 ### 台股總覽 [`tw_market/`](tw_market/)、全球看板 [`world_market/`](world_market/)
 網頁的產生程式，平常由雲端自動執行；也可以在自己電腦上跑。→ [台股總覽說明](tw_market/README.md)、[全球看板說明](world_market/README.md)
@@ -54,7 +55,7 @@
 
 | 積木 | 做什麼 |
 | --- | --- |
-| `common/` | 大家共用：代號辨識、資料下載（證交所、Yahoo）、證交所回應解析、交易成本、技術指標、交易策略、自動更新 |
+| `common/` | 大家共用：代號辨識、資料下載（證交所、Yahoo）、證交所回應解析、交易成本、技術指標、交易策略、預測區間（`forecast`，選用）、自動更新 |
 | `cloud_monitor/` | `config`（設定檔檢查）、`exchange`（交易所判斷）、`dividends`（配息配股）、`notify`（手機推播）、`run`（主流程） |
 | `stock_monitor/` | `engine`（看盤引擎）、`account`（模擬帳戶）、`live_*`（通知、雲端帳戶、畫面操作）、`dialogs`（設定視窗）、`web_api`（手機版網址） |
 | `tw_market/` | `sources`（資料來源）、`update`（排程抓資料）、`exright`（除權除息）、`store`（快取）、`build`（產生網頁） |
