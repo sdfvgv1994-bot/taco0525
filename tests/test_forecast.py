@@ -26,13 +26,7 @@ def test_eight_strategies_unchanged_and_forecast_is_extra():
     # 雲端看盤、電腦看盤用的清單不變，forecast 只在額外清單
     assert "forecast" not in strat.STRATEGIES
     assert strat.OPTIONAL_KEYS == ("forecast",)
-    assert strat.get("forecast") is forecast.STRATEGY
-    assert strat.get("FORECAST") is forecast.STRATEGY
-
-
-def test_unknown_strategy_message_mentions_extra():
-    with pytest.raises(ValueError, match="forecast"):
-        strat.get("nope")
+    assert strat.get_any("FORECAST") is forecast.STRATEGY
 
 
 def test_missing_sktime_gives_install_hint(monkeypatch):
@@ -134,3 +128,57 @@ def test_compare_with_forecast_adds_ninth(monkeypatch, capsys, tmp_path):
     monkeypatch.setattr(cli, "OUT_DIR", tmp_path)
     assert cli.main(["2330", "--demo", "--period", "2y", "--compare", "--with-forecast", "--no-plot"]) == 0
     assert "預測區間" in capsys.readouterr().out
+
+
+# ---------- 小修除錯補的測試 ----------
+
+def test_monitor_side_cannot_pick_forecast():
+    # 看盤（雲端、電腦）用 strat.get，選不到額外策略
+    with pytest.raises(ValueError):
+        strat.get("forecast")
+    assert strat.get_any("forecast") is forecast.STRATEGY
+    assert strat.get_any("ma") is strat.STRATEGIES["ma"]
+    with pytest.raises(ValueError, match="forecast"):
+        strat.get_any("nope")
+
+
+def test_cloud_config_rejects_forecast(tmp_path):
+    from cloud_monitor.config import load_config
+    p = tmp_path / "config.toml"
+    p.write_text('watchlist = ["2330"]\n[settings]\nstrategies = ["ma", "forecast"]\n'
+                 '[strategy_params]\nforecast = { window = 60 }\n', encoding="utf-8")
+    cfg, warnings = load_config(p)
+    assert cfg["settings"]["strategies"] == ["ma"]
+    assert any("forecast" in w for w in warnings)
+
+
+@pytest.mark.parametrize("kwargs, msg", [
+    ({"level": 0.8}, "不是 0.8"), ({"window": 60.5}, "整數"), ({"horizon": 2.5}, "整數"),
+])
+def test_fractional_or_ratio_arguments(kwargs, msg):
+    with pytest.raises(ValueError, match=msg):
+        forecast.forecast_range(walk(), **kwargs)
+
+
+def test_rolling_refit_must_be_integer():
+    with pytest.raises(ValueError, match="整數"):
+        forecast.rolling_bands(walk(), window=60, refit=2.7)
+
+
+@needs_sktime
+def test_flat_prices_do_not_crash_backtest():
+    df = demo_history("2454.TW", 300).copy()
+    df.loc[df.index[100:140], ["Open", "High", "Low", "Close"]] = 500.0
+    res = run_backtest(df, "forecast", {"window": 30, "refit": 5})
+    lower = res.output.overlays["Lower"]
+    assert lower.iloc[135:140].isna().all()          # 停牌那段沒有區間
+    assert lower.iloc[-20:].notna().all()            # 之後恢復
+    with pytest.raises(ValueError, match="沒變"):
+        forecast.forecast_range(pd.Series([10.0] * 60))
+
+
+@needs_sktime
+def test_compare_tells_when_forecast_dropped(monkeypatch, capsys, tmp_path):
+    monkeypatch.setattr(cli, "OUT_DIR", tmp_path)
+    assert cli.main(["2330", "--demo", "--period", "6mo", "--compare", "--with-forecast", "--no-plot"]) == 0
+    assert "預測區間沒有列入比較" in capsys.readouterr().out

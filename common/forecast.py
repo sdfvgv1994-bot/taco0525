@@ -43,13 +43,24 @@ def _model():
     return AutoETS(auto=True, additive_only=True, n_jobs=1)
 
 
+class FlatPriceError(ValueError):
+    """這段期間價格完全沒動（例如停牌），模型沒辦法估波動。"""
+
+
 def _fit_predict(values: pd.Series, horizon: int, level: float) -> pd.DataFrame:
     """用 values 這一段資料訓練，回傳未來 1～horizon 天的 pred / lower / upper（索引 1..horizon）。"""
     y = pd.Series(values.astype(float).to_numpy())   # sktime 用 0,1,2… 的整數索引最單純，不用管假日
+    if y.nunique() <= 1:
+        raise FlatPriceError("這段期間收盤價完全沒變（可能停牌），沒辦法估計波動範圍")
     f = _model()
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")              # statsmodels 收斂警告很吵，不影響結果
-        f.fit(y)
+        try:
+            f.fit(y)
+        except ValueError as e:
+            if "aic" not in str(e).lower():
+                raise
+            raise FlatPriceError("這段期間價格幾乎沒動，模型算不出波動範圍") from e
         fh = list(range(1, int(horizon) + 1))
         pred = f.predict(fh=fh)
         pi = f.predict_interval(fh=fh, coverage=level / 100)
@@ -62,8 +73,11 @@ def _fit_predict(values: pd.Series, horizon: int, level: float) -> pd.DataFrame:
 
 
 def _check(close: pd.Series, window: int, horizon: int, level: float) -> pd.Series:
-    if not 0 < level < 100:
-        raise ValueError("level 是區間的機率（%），要介於 0 和 100 之間，例如 80")
+    if not 1 <= level < 100:
+        raise ValueError("level 是區間的機率，用百分比寫，介於 1 和 100 之間，例如 80（不是 0.8）")
+    for name, v in (("horizon", horizon), ("window", window)):
+        if float(v) != int(v):
+            raise ValueError(f"{name} 是天數，要寫整數，收到 {v:g}")
     if int(horizon) < 1:
         raise ValueError("horizon（預測幾天）至少要 1")
     if int(window) < 30:
@@ -97,6 +111,8 @@ def rolling_bands(close: pd.Series, window: int = 250, refit: int = 5,
     前面資料還不夠 window 天的部分是空值（NaN）。
     回傳和 close 同索引的 DataFrame：pred / lower / upper。
     """
+    if float(refit) != int(refit):
+        raise ValueError(f"refit 是天數，要寫整數，收到 {refit:g}")
     window, refit = int(window), int(refit)
     if refit < 1:
         raise ValueError("refit（幾天重算一次）至少要 1")
@@ -104,7 +120,10 @@ def rolling_bands(close: pd.Series, window: int = 250, refit: int = 5,
     out = pd.DataFrame(index=c.index, columns=["pred", "lower", "upper"], dtype=float)
     # start = 用 [start-window, start) 這段資料，預測 start, start+1, … start+refit-1
     for start in range(window, len(c), refit):
-        fc = _fit_predict(c.iloc[start - window:start], refit, float(level))
+        try:
+            fc = _fit_predict(c.iloc[start - window:start], refit, float(level))
+        except FlatPriceError:
+            continue          # 這段價格沒動（停牌等）：這幾天沒有區間，不出訊號
         end = min(start + refit, len(c))
         out.iloc[start:end] = fc.iloc[: end - start].to_numpy()
     return out.reindex(close.index)

@@ -70,7 +70,7 @@ def _annualized(total_ret: float, days: int) -> float:
 def run_backtest(df: pd.DataFrame, strategy: str = "ma", params: dict | None = None,
                  capital: float = 1_000_000, stop_loss_pct: float = 0,
                  trailing_pct: float = 0, is_tw_stock: bool = True) -> Result:
-    st = strat.get(strategy)
+    st = strat.get_any(strategy)   # 回測可以用額外策略（forecast）
     params = params or {}
     out = st.run(df, **params)
     signal = out.signal

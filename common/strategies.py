@@ -210,11 +210,20 @@ def optional(key: str) -> Strategy:
 
 
 def get(key: str) -> Strategy:
+    """看盤（雲端、電腦）和回測共用的 8 種策略。額外策略不會從這裡拿到，看盤設定也就選不到它們。"""
     try:
         return STRATEGIES[key.lower()]
     except KeyError:
-        if key.lower() in OPTIONAL_KEYS:
-            return optional(key)
+        raise ValueError(f"沒有「{key}」這個策略，可用：{', '.join(STRATEGIES)}") from None
+
+
+def get_any(key: str) -> Strategy:
+    """回測用：8 種策略再加上額外策略（forecast）。"""
+    if key.lower() in OPTIONAL_KEYS:
+        return optional(key)
+    try:
+        return get(key)
+    except ValueError:
         raise ValueError(f"沒有「{key}」這個策略，可用：{', '.join(STRATEGIES)}"
                          f"（回測另外可用：{', '.join(OPTIONAL_KEYS)}）") from None
 
