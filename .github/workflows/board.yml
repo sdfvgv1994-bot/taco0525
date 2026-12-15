@@ -44,9 +44,21 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: world_market/requirements-board.txt
+          # 兩個檔案都列進來：預測套件下載過一次就存在 pip 快取，之後每次只要解壓，不用重新下載
+          cache-dependency-path: |
+            world_market/requirements-board.txt
+            requirements-forecast.txt
 
       - run: pip install -r world_market/requirements-board.txt
+
+      # 雲端看盤「未來 5 天範圍」要用的預測套件（sktime，裝好約 500 MB；有 pip 快取時大約多 20～30 秒）。
+      # 裝不起來也繼續：那一欄會顯示「—」，看板和看盤照常。
+      # 範圍每檔每個交易日只算一次（存在 monitor-data 分支的 forecast.json），平常的更新幾乎不多花時間。
+      - name: 裝預測套件（未來 5 天範圍用，失敗也繼續）
+        id: forecast_deps
+        continue-on-error: true
+        timeout-minutes: 6
+        run: pip install -r requirements-forecast.txt
 
       # 證交所的歷史資料存在快取：過去的月份不用再抓，也比較不會被證交所封鎖
       - uses: actions/cache@v4

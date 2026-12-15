@@ -415,6 +415,19 @@ function twCode(w) {
   return m ? m[1].toUpperCase() : null;
 }
 
+// 未來幾天可能範圍（只是參考，不是漲跌預測）。舊的 data.json 沒有 forecast 就不顯示這一行；算不出來顯示「—」
+function forecastLine(w) {
+  const f = data.forecast;
+  if (!f) return null;
+  const r = w.forecast_range;
+  const head = `未來 ${f.horizon} 天 ${f.level}% 範圍`;
+  if (!r) return el("div", { class: "meta", title: f.message || "這檔這次算不出範圍（資料太少、停牌或預測套件沒裝好）" }, `${head} —`);
+  const d = r.lower < 10 ? 4 : 2;
+  return el("div", { class: "meta", title: `依 ${r.base_date.slice(5).replace("-", "/")} 收盤和最近一年的波動估算：`
+    + `接下來 ${f.horizon} 個交易日，大約 ${f.level}% 的機率落在這個範圍。只是參考，不是漲跌預測。` },
+    `${head} ${fmt(r.lower, d)}～${fmt(r.upper, d)}`);
+}
+
 function watchCard(w) {
   const c = el("div", { class: "card" });
   const top = el("div", { class: "top" });
@@ -429,6 +442,8 @@ function watchCard(w) {
   c.append(el("div", { class: dirClass(w.change_pct) }, pct(w.change_pct)));
   const trend = w.trend === "多" ? "多頭" : w.trend === "空" ? "空頭" : "資料不足";
   c.append(el("div", { class: "meta" }, `MA${data.settings.short_ma} ${fmt(w.short_ma)}　MA${data.settings.long_ma} ${fmt(w.long_ma)}　RSI ${fmt(w.rsi, 0)}　${trend}`));
+  const fr = forecastLine(w);
+  if (fr) c.append(fr);
   if (w.stale && w.bar_date) c.append(el("div", { class: "meta" }, `⚠ 還沒有今天的資料，顯示 ${w.bar_date.slice(5).replace("-", "/")} 的收盤`));
   const chips = el("div", { class: "chips" });
   for (const sg of w.signals) chips.append(el("span", { class: "chip " + (sg.dir > 0 ? "buy" : "sell"), title: sg.reason }, `${sg.dir > 0 ? "買" : "賣"}・${sg.name}`));

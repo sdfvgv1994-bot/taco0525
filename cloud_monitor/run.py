@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 
-from cloud_monitor import dividends, notify  # noqa: E402
+from cloud_monitor import dividends, forecast_range, notify  # noqa: E402
 from cloud_monitor.exchange import SUFFIX_EXCHANGE, exchange_of  # noqa: E402,F401
 from cloud_monitor.config import (  # noqa: E402,F401  設定檔積木；舊名字照樣能用
     HISTORY_BARS, NOTIFY_DEFAULT, ConfigError, load_config,
@@ -202,7 +202,8 @@ def run(state_dir: Path, out_dir: Path, config_path: Path = CONFIG, now: datetim
         m.watchlist[c] = {"lower": None, "upper": None}
     if fetch_names:
         prefetch_names(m, now, log)
-    res = m.refresh(now)
+    fetched = m.fetch_all(now)   # 等於 m.refresh(now)，只是把抓到的歷史資料留下來給「未來 5 天範圍」用
+    res = m.apply(fetched)
     orders = process_orders(m, res, store, load_orders(orders_path or Path(config_path).parent / "orders.json"),
                             now, log)
     try:     # 配息配股：除權息日照持股入帳（出錯不影響看盤）
@@ -235,8 +236,13 @@ def run(state_dir: Path, out_dir: Path, config_path: Path = CONFIG, now: datetim
     notify_cfg = {**NOTIFY_DEFAULT, **cfg.get("notify", {})}
     notify_status = push_notifications(store, m, res, notify_cfg, now, log, extra=div["messages"])
 
+    # 未來 5 天可能範圍：只顯示，不影響訊號、交易、推播；出任何錯都只讓那一欄變「—」
+    ranges, range_info = forecast_range.for_watchlist(store, fetched, m.watchlist, now,
+                                                      is_active, session_date, log)
+
     data = page_data(m, res, now, updated_utc, total, equity, config_errors, held_only,
-                     prices, {c: v["time"] for c, v in known.items()})
+                     prices, {c: v["time"] for c, v in known.items()}, ranges=ranges)
+    data["forecast"] = range_info
     data["account"].update(receivable=div["receivable"],
                            return_pct=round((total / m.account.initial - 1) * 100, 3))
     data["dividends"] = [{**p, "name": m.names.get(p["code"], "")} for p in div["pending"]]
@@ -325,7 +331,7 @@ def push_notifications(store, m, res, cfg: dict, now: datetime, log=print, extra
 
 
 def page_data(m, res, now, updated_utc, total, equity, config_errors, held_only,
-              prices: dict, price_time: dict) -> dict:
+              prices: dict, price_time: dict, ranges: dict | None = None) -> dict:
     a = m.account
     positions = []
     for code, p in a.positions.items():
@@ -352,6 +358,7 @@ def page_data(m, res, now, updated_utc, total, equity, config_errors, held_only,
                        rsi=round(snap.rsi, 1), trend=trend, bar_date=snap.date,
                        stale=code in res.stale,
                        live=code in res.live, tw=uses_twse(parse_symbol(code)),
+                       forecast_range=(ranges or {}).get(code),
                        signals=[{"strategy": k, "name": strat.get(k).name, "dir": v,
                                  "reason": snap.reasons[k][0 if v == 1 else 1]}
                                 for k, v in snap.signals.items() if v])
