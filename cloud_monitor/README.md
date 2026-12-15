@@ -41,6 +41,16 @@ GitHub 的雲端機器每 15 分鐘幫你跑一次看盤：抓自選股報價、
   交易紀錄多「配股」「股利入帳」；手機推播「💰 除息」「💵 股利入帳」
 - 資料：台股用台股總覽抓好的證交所／櫃買中心除權除息表，美股用 Yahoo；程式在 `dividends.py`
 
+## 未來 5 天可能範圍（只是參考）
+
+每張自選股卡片多一行「未來 5 天 80% 範圍 下緣～上緣」：用到上一個收盤為止、最近一年的收盤價，
+以 AutoETS（common/forecast.py）估計接下來 5 個交易日，大約 80% 的機率會落在這個範圍。
+股價很接近隨機漫步，這不是漲跌預測，只是「最近的波動正常會晃多大」；不影響訊號、自動交易和推播。
+
+- 每檔每個交易日只算一次，結果存在 monitor-data 分支的 `forecast.json`
+- 雲端每次會另外裝 `requirements-forecast.txt`（有快取時大約多 20～30 秒）；裝不起來、資料太少、停牌，那一行就顯示「—」
+- 要改天數或機率：改 `cloud_monitor/forecast_range.py` 最上面的 `HORIZON`、`LEVEL`，並把 `VERSION` 加 1
+
 ## 修改設定（手機也可以）
 1. 打開 [cloud_monitor/config.toml](https://github.com/sdfvgv1994-bot/taco0525/edit/main/cloud_monitor/config.toml)
    （網頁上的「⚙️ 修改設定」按鈕也會帶你過去）
