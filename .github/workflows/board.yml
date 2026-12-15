@@ -53,12 +53,16 @@ jobs:
 
       # 雲端看盤「未來 5 天範圍」要用的預測套件（sktime，裝好約 500 MB；有 pip 快取時大約多 20～30 秒）。
       # 裝不起來也繼續：那一欄會顯示「—」，看板和看盤照常。
+      # -c 鎖住上一步已經裝好的版本：sktime 要求的 pandas／numpy 版本對不上時，寧可這一步失敗，
+      # 也不要偷偷換掉看板和自動交易在用的 pandas／numpy。
       # 範圍每檔每個交易日只算一次（存在 monitor-data 分支的 forecast.json），平常的更新幾乎不多花時間。
       - name: 裝預測套件（未來 5 天範圍用，失敗也繼續）
         id: forecast_deps
         continue-on-error: true
         timeout-minutes: 6
-        run: pip install -r requirements-forecast.txt
+        run: |
+          pip freeze > "$RUNNER_TEMP/board-installed.txt"
+          pip install -c "$RUNNER_TEMP/board-installed.txt" -r requirements-forecast.txt
 
       # 證交所的歷史資料存在快取：過去的月份不用再抓，也比較不會被證交所封鎖
       - uses: actions/cache@v4

@@ -7,6 +7,7 @@ import math
 import re
 import shutil
 import subprocess
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -42,13 +43,26 @@ class FakeModel:
 
 
 # ---------------------------------------------------------------- 只用已收盤的 K 棒
-def test_complete_closes_drops_todays_unfinished_bar_only_in_trading_hours():
+def test_complete_closes_drops_todays_bar_until_the_market_closes():
     c = closes(end="2026-10-08")
     df = pd.DataFrame({"Close": c})
-    assert len(fr.complete_closes(df, active=True, today="2026-10-08")) == len(c) - 1
-    assert len(fr.complete_closes(df, active=False, today="2026-10-08")) == len(c)    # 收盤後：今天那根算完整
+    assert len(fr.complete_closes(df, today="2026-10-08", finished=False)) == len(c) - 1
+    assert len(fr.complete_closes(df, today="2026-10-08", finished=True)) == len(c)   # 收盤後：今天那根算完整
     old = pd.DataFrame({"Close": closes(end="2026-10-07")})                          # 還沒有今天的 K 棒
-    assert len(fr.complete_closes(old, active=True, today="2026-10-08")) == len(old)
+    assert len(fr.complete_closes(old, today="2026-10-08", finished=False)) == len(old)
+
+
+@pytest.mark.parametrize("code,now,done", [
+    ("2330", datetime(2026, 10, 8, 8, 45), False),   # 開盤前試撮：已經有今天的報價，但還沒收盤
+    ("2330", datetime(2026, 10, 8, 10, 0), False),   # 盤中
+    ("2330", datetime(2026, 10, 8, 13, 30), True),   # 13:30 收盤
+    ("AAPL", datetime(2026, 10, 8, 10, 0), True),    # 台北 10:00＝紐約前一天 22:00，那天已經收盤
+    ("AAPL", datetime(2026, 10, 8, 23, 0), False),   # 紐約盤中
+    ("BTC", datetime(2026, 10, 8, 23, 0), False),    # 加密貨幣不收盤：今天那根永遠還沒完
+    ("7203.T", datetime(2026, 10, 8, 15, 0), True),  # 東京 16:00，已收盤
+])
+def test_day_finished(code, now, done):
+    assert fr.day_finished(code, now) is done
 
 
 def test_closes_from_fetched_handles_errors_per_stock():
@@ -56,7 +70,7 @@ def test_closes_from_fetched_handles_errors_per_stock():
     data = {"2330": ("2330", pd.DataFrame({"Close": c}), 1.0), "AAPL": RuntimeError("抓不到"),
             "BAD": ("BAD", "不是表格", 1.0)}
     out = fr.closes_from_fetched(data, ["2330", "AAPL", "BAD", "NEW"], TW_OPEN,
-                                 lambda code, now: code == "2330", lambda code, now: "2026-10-08")
+                                 lambda code, now: "2026-10-08", lambda code, now: False)
     assert len(out["2330"]) == len(c) - 1
     assert out["AAPL"] is None and out["BAD"] is None and out["NEW"] is None
 
@@ -125,6 +139,35 @@ def test_one_failing_stock_does_not_affect_others_and_is_not_retried_same_bar(tm
     assert len(model.calls) == 2                                 # 同一根 K 棒失敗過就不每 15 分鐘重試
 
 
+def test_environment_errors_are_retried_next_run(tmp_path):
+    """套件裝一半、import 失敗、模型超時：不記下來，下一次（環境好了）就會重算，不會整天都是「—」。"""
+    store = Store(tmp_path)
+
+    def broken(c):
+        raise ImportError("No module named 'sktime.forecasting.ets'")
+    out, info = fr.update(store, {"2330": closes()}, log=lambda *_: None, compute=broken)
+    assert out["2330"] is None and info["status"] == "partial" and "2330" in info["message"]
+    assert "2330" not in store.load(fr.CACHE_FILE, {})["codes"]
+    model = FakeModel()
+    out, info = fr.update(store, {"2330": closes()}, log=lambda *_: None, compute=model)
+    assert out["2330"] is not None and len(model.calls) == 1 and info["status"] == "ok"
+
+
+def test_a_stuck_fit_is_cut_off(tmp_path):
+    import signal
+    if not hasattr(signal, "setitimer"):
+        pytest.skip("這個系統沒有鬧鐘訊號（Windows）")
+
+    def stuck(c):
+        time.sleep(5)
+        return {"lower": 1.0, "upper": 2.0, "pred": 1.5}
+    t = time.monotonic()
+    out, info = fr.update(Store(tmp_path), {"X": closes(), "Y": closes(start=7)}, log=lambda *_: None,
+                          compute=lambda c: stuck(c) if c.iloc[-1] > 100 else FakeModel()(c), fit_timeout=0.2)
+    assert time.monotonic() - t < 2
+    assert out["X"] is None and out["Y"] is not None and info["status"] == "partial"
+
+
 @pytest.mark.parametrize("bad", [
     {"lower": float("nan"), "upper": 1.0, "pred": 1.0},
     {"lower": 5.0, "upper": 4.0, "pred": 4.5},
@@ -162,7 +205,7 @@ def test_time_budget_leaves_the_rest_for_next_run(tmp_path):
 
 def test_for_watchlist_never_raises(tmp_path):
     out, info = fr.for_watchlist(Store(tmp_path), {"data": None}, ["2330"], TW_OPEN,
-                                 lambda *a: True, lambda *a: "2026-10-08", log=lambda *_: None)
+                                 lambda *a: "2026-10-08", log=lambda *_: None)
     assert out == {} and info["status"] == "error"
 
 
@@ -235,6 +278,7 @@ def test_workflow_installs_forecast_packages_optionally():
     ids = [s.get("id") or s.get("name") or s.get("uses") for s in steps]
     dep = steps[ids.index("forecast_deps")]
     assert dep["continue-on-error"] is True and "requirements-forecast.txt" in dep["run"]
+    assert "pip freeze" in dep["run"] and " -c " in dep["run"]   # 不能偷換看板在用的 pandas／numpy
     assert dep.get("timeout-minutes")
     assert ids.index("forecast_deps") < ids.index("monitor")
     py = next(s for s in steps if str(s.get("uses", "")).startswith("actions/setup-python"))
@@ -259,8 +303,9 @@ const el = (tag, attrs, text) => ({ tag, attrs, text });
 """ + _page_fn("fmt") + "\n" + _page_fn("forecastLine") + """
 let data = { forecast: { horizon: 5, level: 80, status: "ok", message: "" } };
 const out = [
-  forecastLine({ forecast_range: { lower: 1712.5, upper: 1890, pred: 1800, base_date: "2026-12-14" } }),
-  forecastLine({ forecast_range: { lower: 2.3456, upper: 2.6, pred: 2.5, base_date: "2026-12-14" } }),
+  forecastLine({ forecast_range: { lower: 1712.5, upper: 1890, pred: 1800, base_date: "2026-12-14", base_close: 1800 } }),
+  forecastLine({ forecast_range: { lower: 2.3456, upper: 2.6, pred: 2.5, base_date: "2026-12-14", base_close: 2.5 } }),
+  forecastLine({ forecast_range: { lower: 9.5, upper: 11.1, pred: 10.3, base_close: 10.3 } }),
   forecastLine({ forecast_range: null }),
 ];
 data = { };
@@ -269,7 +314,8 @@ console.log(JSON.stringify(out));
 """, encoding="utf-8")
     r = subprocess.run([node, str(js)], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
-    big, small, dash, old = json.loads(r.stdout)
+    big, small, ten, dash, old = json.loads(r.stdout)
+    assert ten["text"] == "未來 5 天 80% 範圍 9.50～11.10"       # 小數位數看收盤價；沒有 base_date 也不會壞
     assert big["text"] == "未來 5 天 80% 範圍 1,712.50～1,890.00" and "12/14" in big["attrs"]["title"]
     assert small["text"] == "未來 5 天 80% 範圍 2.3456～2.6000"
     assert dash["text"] == "未來 5 天 80% 範圍 —"

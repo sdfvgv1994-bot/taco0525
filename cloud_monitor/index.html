@@ -422,8 +422,9 @@ function forecastLine(w) {
   const r = w.forecast_range;
   const head = `未來 ${f.horizon} 天 ${f.level}% 範圍`;
   if (!r) return el("div", { class: "meta", title: f.message || "這檔這次算不出範圍（資料太少、停牌或預測套件沒裝好）" }, `${head} —`);
-  const d = r.lower < 10 ? 4 : 2;
-  return el("div", { class: "meta", title: `依 ${r.base_date.slice(5).replace("-", "/")} 收盤和最近一年的波動估算：`
+  const d = r.base_close < 10 ? 4 : 2;     // 和 Python 存檔時的小數位數一樣
+  const day = String(r.base_date || "").slice(5).replace("-", "/");
+  return el("div", { class: "meta", title: `依 ${day || "最近"} 收盤和最近一年的波動估算：`
     + `接下來 ${f.horizon} 個交易日，大約 ${f.level}% 的機率落在這個範圍。只是參考，不是漲跌預測。` },
     `${head} ${fmt(r.lower, d)}～${fmt(r.upper, d)}`);
 }

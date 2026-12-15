@@ -238,7 +238,7 @@ def run(state_dir: Path, out_dir: Path, config_path: Path = CONFIG, now: datetim
 
     # 未來 5 天可能範圍：只顯示，不影響訊號、交易、推播；出任何錯都只讓那一欄變「—」
     ranges, range_info = forecast_range.for_watchlist(store, fetched, m.watchlist, now,
-                                                      is_active, session_date, log)
+                                                      session_date, log)
 
     data = page_data(m, res, now, updated_utc, total, equity, config_errors, held_only,
                      prices, {c: v["time"] for c, v in known.items()}, ranges=ranges)
