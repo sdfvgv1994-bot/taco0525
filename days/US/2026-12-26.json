@@ -489,7 +489,7 @@
   "title": "nor easter bomb cyclone",
   "traffic": 2000,
   "started": "2026-12-26T09:40:00Z",
-  "seen": "2026-12-26T10:46:57Z",
+  "seen": "2026-12-26T11:16:57Z",
   "news": [
    {
     "title": "Potential East Coast bomb cyclone to hit Northeast Monday",
@@ -502,7 +502,7 @@
   "title": "kate beckinsale",
   "traffic": 100,
   "started": "2026-12-26T09:30:00Z",
-  "seen": "2026-12-26T10:46:57Z",
+  "seen": "2026-12-26T11:16:57Z",
   "news": []
  },
  {
@@ -532,7 +532,7 @@
   "title": "philadelphia phillies",
   "traffic": 100,
   "started": "2026-12-26T10:30:00Z",
-  "seen": "2026-12-26T10:46:57Z",
+  "seen": "2026-12-26T11:16:57Z",
   "news": [
    {
     "title": "Vladimir Guerrero Jr. doubles for Licey",
@@ -545,7 +545,7 @@
   "title": "what time does walmart open today",
   "traffic": 200000,
   "started": "2026-12-26T10:20:00Z",
-  "seen": "2026-12-26T10:46:57Z",
+  "seen": "2026-12-26T11:16:57Z",
   "news": [
    {
     "title": "Stores open on Christmas 2026: Where to find last-minute groceries and gifts",
@@ -558,7 +558,7 @@
   "title": "nfl games yesterday",
   "traffic": 200,
   "started": "2026-12-26T10:10:00Z",
-  "seen": "2026-12-26T10:46:57Z",
+  "seen": "2026-12-26T11:16:57Z",
   "news": [
    {
     "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
@@ -574,6 +574,70 @@
     "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
     "url": "https://bleacherreport.com/articles/25548849-tony-gonzalez-rips-siriannis-eagles-over-ertzs-0-targets-chance-set-record-home-finale",
     "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "marilee burt",
+  "traffic": 100,
+  "started": "2026-12-26T11:00:00Z",
+  "seen": "2026-12-26T11:16:57Z",
+  "news": [
+   {
+    "title": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder",
+    "url": "https://www.cnn.com/2026/12/26/us/colorado-cold-case-murder-charges",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "illinois football",
+  "traffic": 500,
+  "started": "2026-12-26T11:00:00Z",
+  "seen": "2026-12-26T11:16:57Z",
+  "news": [
+   {
+    "title": "UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath",
+    "url": "https://www.espn.com/college-football/story/_/id/50868482/unc-star-vows-bill-belichick-outrun-post-win-mayo-bath",
+    "source": "ESPN"
+   },
+   {
+    "title": "The burning question at the Duke’s Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
+    "url": "https://apnews.com/article/dukes-mayo-bowl-preview-3b4bbc3e4bf4dc4578c0a59d414d1ab3",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "michigan wolverines football",
+  "traffic": 500,
+  "started": "2026-12-26T10:50:00Z",
+  "seen": "2026-12-26T11:16:57Z",
+  "news": [
+   {
+    "title": "Big 12 Program Makes Possible Illegal Contact With Michigan’s No. 1 Signed Recruit After Jake Dickert's Hiring Brings Worries",
+    "url": "https://sports.yahoo.com/college-football/articles/big-12-program-makes-possible-113000519.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "pointclickcare outage",
+  "traffic": 500,
+  "started": "2026-12-26T10:50:00Z",
+  "seen": "2026-12-26T11:16:57Z",
+  "news": []
+ },
+ {
+  "title": "milwaukee brewers",
+  "traffic": 100,
+  "started": "2026-12-26T10:30:00Z",
+  "seen": "2026-12-26T11:16:57Z",
+  "news": [
+   {
+    "title": "Which Trade Did Brewers Fans Want in 2026 That Looks Riskier Today?",
+    "url": "https://sports.yahoo.com/mlb/articles/trade-did-brewers-fans-want-214026416.html",
+    "source": "Yahoo"
    }
   ]
  }
