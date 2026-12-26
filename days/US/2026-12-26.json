@@ -309,14 +309,14 @@
   "title": "noah jupe",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": []
  },
  {
   "title": "the rookie",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
@@ -329,7 +329,7 @@
   "title": "seattle mariners",
   "traffic": 200,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
@@ -342,7 +342,7 @@
   "title": "x-men",
   "traffic": 100,
   "started": "2026-12-26T08:00:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "'Avengers: Doomsday' Star Opens Up About Emotional Experience Working Alongside X-Men Legends [Exclusive]",
@@ -353,9 +353,9 @@
  },
  {
   "title": "sa vs eng",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-26T07:40:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
@@ -373,7 +373,7 @@
   "title": "911",
   "traffic": 200,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
@@ -386,7 +386,7 @@
   "title": "kick",
   "traffic": 2000,
   "started": "2026-12-26T07:10:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
@@ -419,7 +419,7 @@
   "title": "clavicular",
   "traffic": 200,
   "started": "2026-12-26T08:30:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
@@ -430,6 +430,11 @@
     "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
     "url": "https://www.latimes.com/world-nation/story/2026-12-21/looksmaxxing-streamer-known-as-clavicular-pleads-not-guilty-to-rape-of-17-year-old",
     "source": "洛杉磯時報"
+   },
+   {
+    "title": "Clavicular, influencer known for \"Looksmaxxing,\" back in court on 2 rape charges",
+    "url": "https://www.cbsnews.com/boston/video/clavicular-influencer-known-for-looksmaxxing-back-in-court-on-2-rape-charges/",
+    "source": "CBS News"
    }
   ]
  },
@@ -437,14 +442,14 @@
   "title": "ascendia online codes",
   "traffic": 100,
   "started": "2026-12-26T08:10:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": []
  },
  {
   "title": "artificial intelligence",
   "traffic": 100,
   "started": "2026-12-26T08:10:00Z",
-  "seen": "2026-12-26T08:47:13Z",
+  "seen": "2026-12-26T09:17:15Z",
   "news": [
    {
     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
