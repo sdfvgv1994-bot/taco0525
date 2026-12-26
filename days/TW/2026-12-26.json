@@ -174,9 +174,9 @@
  },
  {
   "title": "孫德榮針對范姜彥豐與粿粿婚變事件說了什麼最新內幕?",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T05:30:00Z",
-  "seen": "2026-12-26T06:44:02Z",
+  "seen": "2026-12-26T07:17:04Z",
   "news": []
  },
  {
@@ -247,9 +247,9 @@
  },
  {
   "title": "苗博雅",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T05:50:00Z",
-  "seen": "2026-12-26T06:44:02Z",
+  "seen": "2026-12-26T07:17:04Z",
   "news": [
    {
     "title": "苗博雅發文遭「殺警案逃死」灌爆！賈永婕4字送暖網傻眼開嗆了",
@@ -277,21 +277,21 @@
   "title": "coach",
   "traffic": 500,
   "started": "2026-12-26T05:50:00Z",
-  "seen": "2026-12-26T06:44:02Z",
+  "seen": "2026-12-26T07:17:04Z",
   "news": []
  },
  {
   "title": "台指期夜盤",
   "traffic": 5000,
   "started": "2026-12-26T05:20:00Z",
-  "seen": "2026-12-26T06:44:02Z",
+  "seen": "2026-12-26T07:17:04Z",
   "news": []
  },
  {
   "title": "威剛科技",
   "traffic": 200,
   "started": "2026-12-26T05:20:00Z",
-  "seen": "2026-12-26T06:44:02Z",
+  "seen": "2026-12-26T07:17:04Z",
   "news": [
    {
     "title": "美晶片管制恐成「反向七傷拳」 威剛董座陳立白質疑加速大陸科技自主",
@@ -356,5 +356,73 @@
     "source": "PChome新聞"
    }
   ]
+ },
+ {
+  "title": "段體佩",
+  "traffic": 100,
+  "started": "2026-12-26T07:00:00Z",
+  "seen": "2026-12-26T07:17:04Z",
+  "news": [
+   {
+    "title": "背值星帶亮相！ 台中62歲素人議員段體佩「班長報到」成焦點",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683409",
+    "source": "自由時報"
+   },
+   {
+    "title": "段體佩談教召應降低衝擊基層 台中議長選舉投票動向曝",
+    "url": "https://news.pchome.com.tw/politics/cnews/20261218/index-79757170358248227001.html",
+    "source": "PChome新聞"
+   }
+  ]
+ },
+ {
+  "title": "康康",
+  "traffic": 100,
+  "started": "2026-12-26T07:00:00Z",
+  "seen": "2026-12-26T07:17:04Z",
+  "news": [
+   {
+    "title": "直擊/NONO入獄！朱海君迎新年消瘦露面 康康爆私下互動",
+    "url": "https://tw.news.yahoo.com/%E7%9B%B4%E6%93%8A-nono%E5%85%A5%E7%8D%84-%E6%9C%B1%E6%B5%B7%E5%90%9B%E8%BF%8E%E6%96%B0%E5%B9%B4%E6%B6%88%E7%98%A6%E9%9C%B2%E9%9D%A2-%E5%BA%B7%E5%BA%B7%E7%88%86%E7%A7%81%E4%B8%8B%E4%BA%92%E5%8B%95-100235307.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "朱海君消瘦現身除夕節目！康康曝私下暖心對話| NOW娛樂",
+    "url": "https://www.nownews.com/video/13992",
+    "source": "NOWnews"
+   },
+   {
+    "title": "NONO入獄服刑首度公開露面！朱海君雙頰凹陷快閃進貨梯避媒體",
+    "url": "https://stars.udn.com/star/story/10091/9958004",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "雄獅旅遊系統遭異常存取的最新處理進度與反詐騙提醒為何?",
+  "traffic": 500,
+  "started": "2026-12-26T06:40:00Z",
+  "seen": "2026-12-26T07:17:04Z",
+  "news": []
+ },
+ {
+  "title": "戰鬥機",
+  "traffic": 200,
+  "started": "2026-12-26T06:40:00Z",
+  "seen": "2026-12-26T07:17:04Z",
+  "news": [
+   {
+    "title": "土耳其「可汗」隱形戰機再突破 第二架原型機完成首次試飛",
+    "url": "https://def.ltn.com.tw/article/breakingnews/5683733",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "朱利安·斯特勞瑟",
+  "traffic": 200,
+  "started": "2026-12-26T06:10:00Z",
+  "seen": "2026-12-26T07:17:04Z",
+  "news": []
  }
 ]
