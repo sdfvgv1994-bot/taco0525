@@ -1359,7 +1359,7 @@
   "title": "名探偵コナン",
   "traffic": 500,
   "started": "2026-12-26T09:30:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "青山剛昌氏 「名探偵コナン」連載開始時は「3カ月で終わるかなって」「そんなに人気出ないだろって」（スポニチアネックス）",
@@ -1377,18 +1377,23 @@
   "title": "丸亀競艇",
   "traffic": 200,
   "started": "2026-12-26T09:30:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": []
  },
  {
   "title": "ジャンクスポーツ",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T09:30:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "『ジャンクSPORTS』プロ野球12球団・総勢24人の現役選手が参戦 逸材登場に浜田雅功「あんなの誰も勝たれへん（笑）」",
     "url": "https://news.yahoo.co.jp/articles/386b06d0a8c356c20b2f71db8525fb92b1c3874a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「ジャンクSPORTS」プロ野球12球団・現役24人がスタジオ集結！ 禁断の裏話が満載（TVガイドWeb）",
+    "url": "https://news.yahoo.co.jp/articles/b545235710c8b675273360d6fccc578dd6ddce36",
     "source": "Yahoo!ニュース"
    }
   ]
@@ -1397,7 +1402,7 @@
   "title": "なにわ男子?",
   "traffic": 1000,
   "started": "2026-12-26T09:20:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "『アリタチャンピオン²』なにわ男子・大橋和也が2週連続登場「女性芸人対決」にニコミハジメテ、パンツ万博、南天が参戦",
@@ -1447,5 +1452,76 @@
   "started": "2026-12-26T09:10:00Z",
   "seen": "2026-12-26T09:47:02Z",
   "news": []
+ },
+ {
+  "title": "tat",
+  "traffic": 100,
+  "started": "2026-12-26T10:00:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": []
+ },
+ {
+  "title": "オリコン年間ランキング",
+  "traffic": 100,
+  "started": "2026-12-26T09:50:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": [
+   {
+    "title": "【オリコン年間ランキング2026】「アーティスト別セールス 音楽ソフト」Snow Man、3年連続音楽ソフト年間1位 3ページ目",
+    "url": "https://www.oricon.co.jp/special/77131/3/",
+    "source": "ORICON"
+   },
+   {
+    "title": "Mrs. GREEN APPLE、初の年間トータル1位 大森元貴「皆さまがいないとやっている意味ない」（日テレNEWS NNN）",
+    "url": "https://topics.smt.docomo.ne.jp/article/ntv_news24/entertainment/ntv_news24-2026122507347279",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "磯野貴理子",
+  "traffic": 100,
+  "started": "2026-12-26T09:50:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": [
+   {
+    "title": "テレ東新ドラマ、新たな出演者が発表 来年1月4日スタート『60点の夫婦でいいのに』【コメント全文】（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/6a0a43ca2d92dd9ddac58404811a608eb14d82a8",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "アップデート",
+  "traffic": 200,
+  "started": "2026-12-26T09:50:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": [
+   {
+    "title": "『ウマ娘』が16日ぶりに再開、不正アクセスによる長期メンテナンスのお詫びにジュエル5000個 最大約2GBの再ダウンロードが必要（テクノエッジ）",
+    "url": "https://news.yahoo.co.jp/articles/9140bd9e980c5bd43cb3eab39d02a0d6cc50abca",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "除雪",
+  "traffic": 200,
+  "started": "2026-12-26T09:40:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": []
+ },
+ {
+  "title": "高校バスケ",
+  "traffic": 100,
+  "started": "2026-12-26T09:20:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": [
+   {
+    "title": "【ウインターカップ2026】東海大学付属福岡が守り切って3大会ぶりの4強、司令塔の豊田麻莉「やっぱり、守れば負けることはない」（BASKET COUNT）",
+    "url": "https://news.yahoo.co.jp/articles/0bb55fa68ba835aa177e2389c766fb79ae2b921b",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]

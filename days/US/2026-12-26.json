@@ -309,14 +309,14 @@
   "title": "noah jupe",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": []
  },
  {
   "title": "the rookie",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
@@ -334,7 +334,7 @@
   "title": "seattle mariners",
   "traffic": 200,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
@@ -347,7 +347,7 @@
   "title": "x-men",
   "traffic": 200,
   "started": "2026-12-26T08:00:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "'Avengers: Doomsday' Star Opens Up About Emotional Experience Working Alongside X-Men Legends [Exclusive]",
@@ -360,7 +360,7 @@
   "title": "sa vs eng",
   "traffic": 2000,
   "started": "2026-12-26T07:40:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
@@ -429,7 +429,7 @@
   "title": "clavicular",
   "traffic": 200,
   "started": "2026-12-26T08:30:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": [
    {
     "title": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
@@ -475,9 +475,46 @@
  },
  {
   "title": "j.t. realmuto phillies angels deal",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T07:00:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:17:13Z",
   "news": []
+ },
+ {
+  "title": "nor easter bomb cyclone",
+  "traffic": 2000,
+  "started": "2026-12-26T09:40:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": []
+ },
+ {
+  "title": "kate beckinsale",
+  "traffic": 100,
+  "started": "2026-12-26T09:30:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": []
+ },
+ {
+  "title": "stephen curry",
+  "traffic": 5000,
+  "started": "2026-12-26T05:50:00Z",
+  "seen": "2026-12-26T10:17:13Z",
+  "news": [
+   {
+    "title": "Warriors rest Stephen Curry, Draymond Green, Al Horford in loss to Mavericks",
+    "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks",
+    "source": "ESPN"
+   },
+   {
+    "title": "Steph Curry's 'Mysterious' Injury Addressed by Warriors Star, Steve Kerr After Loss vs. Clippers",
+    "url": "https://bleacherreport.com/articles/25546246-steph-currys-mysterious-injury-addressed-warriors-star-steve-kerr-after-loss-vs-clippers",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Warriors rule out Stephen Curry for Tuesday's game vs. Cooper Flagg, Mavericks due to 'injury management'",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-rule-out-stephen-curry-for-tuesdays-game-vs-cooper-flagg-mavericks-due-to-injury-management-221713486.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
