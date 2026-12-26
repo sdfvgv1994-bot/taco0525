@@ -2349,7 +2349,7 @@
   "title": "m lk 5 大 ドーム ツアー",
   "traffic": 2000,
   "started": "2026-12-26T13:30:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": [
    {
     "title": "Ｍ！ＬＫ悲願の５大ドーム決定！ ツアー大阪公演でサプライズ発表 結成当初からの夢かなえ佐野勇斗は涙「頑張って良かった」",
@@ -2360,6 +2360,16 @@
     "title": "M!LK、悲願の5大ドームツアー決定！佐野「無駄なことは一つもなかった」吉田「最高の時間を過ごしましょう!!」（コメントあり）",
     "url": "https://natalie.mu/music/news/705069",
     "source": "音樂娜塔莉"
+   },
+   {
+    "title": "M!LK佐野涙 5大ドームツアー決定",
+    "url": "https://news.yahoo.co.jp/pickup/6607726",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "Ｍ！ＬＫ悲願の５大ドーム決定！ ツアー大阪公演でサプライズ発表 結成当初からの夢かなえ佐野勇斗は涙「頑張って良かった」",
+    "url": "https://www.yomiuri.co.jp/culture/hochi/20261226064-OHT1T51255/",
+    "source": "讀賣新聞"
    }
   ]
  },
@@ -2367,7 +2377,7 @@
   "title": "有馬記念騎手",
   "traffic": 100,
   "started": "2026-12-26T13:30:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": [
    {
     "title": "【有馬記念・前日情報】ルメール騎手「それ以外は勝つ自信あります」唯一挙げた心配点は…",
@@ -2378,6 +2388,21 @@
     "title": "「けしからん隆起」肩&へそ出しピッタリ白！たっぷりボリューミー美体 三田悠貴、有馬の本命はゴリアット",
     "url": "https://news.yahoo.co.jp/articles/b486e252382c25da5b612f43f6c3240eeafe4a30",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【有馬記念・前日情報】ルメール騎手「それ以外は勝つ自信あります」唯一挙げた心配点は…（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/0bcb087aba080f9a60ace434d5b7f88350dcd401",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【有馬記念】マスカレードボール順調 天皇賞・秋、ジャパンＣと不発も大一番で真価発揮",
+    "url": "https://www.nikkansports.com/m/keiba/news/202612250001678_m.html?mode=all",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【記事全文】【有馬記念】“悠貴対決”Gカップグラドル三田悠貴 馬力たっぷり外国馬ゴリアットに一目ぼれ！",
+    "url": "https://www.sponichi.co.jp/gamble/news/2026/12/26/articles/20261226s00004048097000c.html",
+    "source": "體育日本"
    }
   ]
  },
@@ -2419,9 +2444,9 @@
  },
  {
   "title": "ヨハン・マンザンビ",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T13:10:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": [
    {
     "title": "育成年代のコーチも驚いた成長速度 鈴木彩艶所属アストン・ヴィラの21歳マンザンビ。プレミア初挑戦で早くもアシストランキング首位に（theWORLD（ザ・ワールドWeb））",
@@ -2489,5 +2514,109 @@
   "started": "2026-12-26T13:00:00Z",
   "seen": "2026-12-26T13:47:01Z",
   "news": []
+ },
+ {
+  "title": "tsmc 株価",
+  "traffic": 200,
+  "started": "2026-12-26T14:00:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": []
+ },
+ {
+  "title": "メイショウタバル",
+  "traffic": 500,
+  "started": "2026-12-26T14:00:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": [
+   {
+    "title": "【有馬記念・生情報】メイショウタバルは前走時より充実の調整「昨年とは違う姿を見せれたら」（東スポ競馬）",
+    "url": "https://news.yahoo.co.jp/articles/9eced811633ea57718be737bb397c69d2be8ebfd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【有馬記念・前日情報】メイショウタバルは大トリで中山到着「気持ちの面も途切れてないと思う」",
+    "url": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612260001396-1.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "ギズモード",
+  "traffic": 200,
+  "started": "2026-12-26T13:50:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": [
+   {
+    "title": "NVIDIAのCEOジェンスン・フアンそっくりさんコンテスト開かれる（ギズモード・ジャパン）",
+    "url": "https://news.yahoo.co.jp/articles/54ae6f5c229093d08e577dd8b6a8ff657c414bd2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "国家の企業出資が10年で11倍 民間介入に市場は懐疑、株高持続せず",
+    "url": "https://www.nikkei.com/article/DGXZQOUB214FN0R21C26A2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "米エヌビディアＣＥＯ、業務継続に「暫定執行チーム」 不倫問題で混乱受け",
+    "url": "https://www.jiji.com/jc/article?k=2026122300448&g=int&p=20261223ds64&rel=pv",
+    "source": "時事通信"
+   }
+  ]
+ },
+ {
+  "title": "岩田望",
+  "traffic": 200,
+  "started": "2026-12-26T13:50:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": [
+   {
+    "title": "【ホープフルS】ダノンカンタービレの岩田望騎手に戒告、４角で外側に斜行 - ２歳馬特集",
+    "url": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612260001885-1.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【ホープフルS 前日調整】ダノンカンタービレは角馬場で調整 福永調教師「すごくいい体をしています」（サンケイスポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/7cdd22524da4e0cab7246c1a1265883e50041620",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "有馬記念 ai",
+  "traffic": 1000,
+  "started": "2026-12-26T13:40:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": [
+   {
+    "title": "【AI予想・有馬記念】悲願の有馬記念制覇へ死角なし！ 大一番で人工知能が推す本命馬とは（netkeiba）",
+    "url": "https://news.yahoo.co.jp/articles/06fda329ce74afd2ca27d364fbbc8e52781d595f",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "povo",
+  "traffic": 200,
+  "started": "2026-12-26T13:40:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": []
+ },
+ {
+  "title": "上福ゆき",
+  "traffic": 500,
+  "started": "2026-12-26T13:30:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": [
+   {
+    "title": "上福ゆき プロレス引退試合で搬送",
+    "url": "https://news.yahoo.co.jp/pickup/6607725",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【東京女子】まさかのアクシデント…上福ゆきが引退試合中に右ヒジ脱臼で搬送、セレモニー中止に",
+    "url": "https://www.nikkansports.com/battle/prowrestling/news/202612260001884.html",
+    "source": "日刊體育"
+   }
+  ]
  }
 ]

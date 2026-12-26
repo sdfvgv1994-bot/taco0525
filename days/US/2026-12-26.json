@@ -1059,7 +1059,7 @@
   "title": "retirement",
   "traffic": 200,
   "started": "2026-12-26T13:30:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": [
    {
     "title": "California’s next retirement boom is coming to a backyard near you",
@@ -1075,9 +1075,9 @@
  },
  {
   "title": "world juniors 2027",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T13:30:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": [
    {
     "title": "World juniors hockey players to watch include projected No. 1 pick in NHL draft",
@@ -1090,28 +1090,28 @@
   "title": "club brugge",
   "traffic": 100,
   "started": "2026-12-26T13:30:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": []
  },
  {
   "title": "marisol vista apartments",
   "traffic": 200,
   "started": "2026-12-26T13:20:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": []
  },
  {
   "title": "penn state football",
   "traffic": 200,
   "started": "2026-12-26T13:20:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": []
  },
  {
   "title": "finebaum cignetti urban meyer feud",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T13:20:00Z",
-  "seen": "2026-12-26T13:47:01Z",
+  "seen": "2026-12-26T14:17:18Z",
   "news": [
    {
     "title": "Alabama Legend Hurls Accusations at Paul Finebaum Following Curt Cignetti Controversy",
@@ -1181,5 +1181,45 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "arch manning",
+  "traffic": 1000,
+  "started": "2026-12-26T14:00:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": [
+   {
+    "title": "Arch Manning Makes Heartfelt Admission After Graduating From Texas",
+    "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-heartfelt-admission-000000385.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "xbox game pass game removals",
+  "traffic": 200,
+  "started": "2026-12-26T14:00:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": []
+ },
+ {
+  "title": "johan manzambi",
+  "traffic": 100,
+  "started": "2026-12-26T13:50:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": [
+   {
+    "title": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star?; Liverpool, Arsenal to get active on Michael Olise?; and MORE!",
+    "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-news-fc-barcelona-050000145.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bengals game today",
+  "traffic": 200,
+  "started": "2026-12-26T13:40:00Z",
+  "seen": "2026-12-26T14:17:18Z",
+  "news": []
  }
 ]
