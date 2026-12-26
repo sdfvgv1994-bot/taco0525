@@ -2147,9 +2147,9 @@
  },
  {
   "title": "介護保険",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T12:30:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": [
    {
     "title": "65歳以上の「介護保険」 来年度から年金収入250万円以上で負担増へ 厚労省",
@@ -2165,9 +2165,9 @@
  },
  {
   "title": "いわき市",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T12:30:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": [
    {
     "title": "県道20号で車が横転 2人がけが＜福島県いわき市＞（福島テレビ）",
@@ -2183,14 +2183,24 @@
     "title": "県道20号で車が横転 2人がけが＜福島県いわき市＞",
     "url": "https://topics.smt.docomo.ne.jp/article/fukushimatv/region/fukushimatv-35102",
     "source": "d menu"
+   },
+   {
+    "title": "【続報】死因は胸部外傷 いわき市薬局駐車場で単独事故 83歳女性が死亡 福島（福島中央テレビ）",
+    "url": "https://news.yahoo.co.jp/articles/c761eac1c7826ea3598a8d8c177c4ee54bdd357a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "後退していた車が店舗に衝突、運転の83歳女性が死亡 いわき",
+    "url": "https://www.47news.jp/15430633.html",
+    "source": "共同通信"
    }
   ]
  },
  {
   "title": "ヘデントール",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T12:30:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": [
    {
     "title": "有馬記念＞「大事な大事な1枠を…」有馬記念を前に木村哲也調教師の発言が話題に。JRAがルール変更に動いた“昨年の騒動”とは（SPA!）",
@@ -2213,21 +2223,21 @@
   "title": "高木菜那",
   "traffic": 500,
   "started": "2026-12-26T12:20:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": []
  },
  {
   "title": "板垣瑞生",
   "traffic": 100,
   "started": "2026-12-26T12:20:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": []
  },
  {
   "title": "薬屋のひとりごと 実写",
   "traffic": 2000,
   "started": "2026-12-26T12:10:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": [
    {
     "title": "実写版『薬屋のひとりごと』“猫猫の父”キャストにファン注目「雰囲気ぴったり」「アニメ版ビジュに近い」（マグミクス）",
@@ -2240,12 +2250,17 @@
   "title": "個人向け国債",
   "traffic": 2000,
   "started": "2026-12-26T12:10:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": [
    {
     "title": "財務省、個人向け国債を拡充 変動10年の金利アップ 複利型も [予算・税制]",
     "url": "https://www.asahi.com/articles/ASVDS52FRVDSULFA025M.html",
     "source": "朝日新聞"
+   },
+   {
+    "title": "「個人向け国債」何が変わる？1000円から購入可能に、2029年には「複利型」も登場。片山財務相「幅広い購入者層」に意欲",
+    "url": "https://www.huffingtonpost.jp/entry/story_jp_6b2dd7c1e4b03813b7a6b437",
+    "source": "HuffPost 日本"
    }
   ]
  },
@@ -2284,6 +2299,49 @@
     "title": "ウォール街、2027年の相場見通し大きく割れる-波乱続きの1年を経て（TBS CROSS DIG with Bloomberg）",
     "url": "https://news.yahoo.co.jp/articles/0ff0b4dfcca5ca11d900ae85289adc24b6a8e5a0",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ロイヤルファミリー",
+  "traffic": 200,
+  "started": "2026-12-26T13:00:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": [
+   {
+    "title": "チキン丸焼き【妻夫木聡】日劇“ザ・ロイヤルファミリー”トレーナー＆エプロン姿でクリスマス料理披露",
+    "url": "https://news.yahoo.co.jp/articles/6c460c3ec11212d11f696bac766c988dbd364f97",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "妻夫木聡 手作りローストチキンが本格的！ ロイヤルファミリーのトレーナーで調理にファン喜びの声",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261226-0068",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "ハーゲンダッツ",
+  "traffic": 200,
+  "started": "2026-12-26T12:40:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": []
+ },
+ {
+  "title": "ジョッキー カメラ 武豊",
+  "traffic": 500,
+  "started": "2026-12-26T12:30:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": [
+   {
+    "title": "【ホープフルS】武豊騎手「おいっ！」勝負どころで響いた声…ジョッキーカメラに映った4角の攻防（競馬のおはなし）",
+    "url": "https://news.yahoo.co.jp/articles/6c01fc07555374e77302f4bd8721d8d11c3cbe6f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "武豊 ホープフルS勝負所で上げた声にファン驚く (2026年12月26日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33162296/",
+    "source": "livedoor"
    }
   ]
  }

@@ -823,7 +823,7 @@
   "title": "台塑企業",
   "traffic": 500,
   "started": "2026-12-26T12:00:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": []
  },
  {
@@ -867,7 +867,7 @@
   "title": "林曉培",
   "traffic": 200,
   "started": "2026-12-26T12:30:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": [
    {
     "title": "選擇苗栗演出有原因！林曉培謝粉絲陪她走出黑暗低谷",
@@ -890,14 +890,99 @@
   "title": "阿斯頓維拉對里茲聯",
   "traffic": 200,
   "started": "2026-12-26T12:20:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": []
  },
  {
   "title": "台北跨年交通管制爭議的最新進展以及藍綠議員的看法是什麼?",
   "traffic": 100,
   "started": "2026-12-26T12:20:00Z",
-  "seen": "2026-12-26T12:47:01Z",
+  "seen": "2026-12-26T13:17:08Z",
   "news": []
+ },
+ {
+  "title": "明天的天氣",
+  "traffic": 100000,
+  "started": "2026-12-26T13:00:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": [
+   {
+    "title": "體感溫度剩3度！寒流急凍19縣市「高雄也有感」 元旦再迎冷氣團",
+    "url": "https://tw.news.yahoo.com/%E9%AB%94%E6%84%9F%E6%BA%AB%E5%BA%A6%E5%89%A93%E5%BA%A6-%E5%AF%92%E6%B5%81%E6%80%A5%E5%87%8D19%E7%B8%A3%E5%B8%82-%E9%AB%98%E9%9B%84%E4%B9%9F%E6%9C%89%E6%84%9F-%E5%85%83%E6%97%A6%E5%86%8D%E8%BF%8E%E5%86%B7%E6%B0%A3%E5%9C%98-100600525.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "冷氣團襲連假低溫探10℃ 長者應加強頭頸與四肢保暖｜20261225 公視晚間新聞｜ 公視新聞PNN",
+    "url": "https://news.pts.org.tw/video/24338",
+    "source": "公視"
+   },
+   {
+    "title": "快訊／低溫特報19縣市入列！體感溫度「下探3度」",
+    "url": "https://news.ebc.net.tw/news/living/587672",
+    "source": "東森"
+   }
+  ]
+ },
+ {
+  "title": "weather tomorrow",
+  "traffic": 1000,
+  "started": "2026-12-26T12:50:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": []
+ },
+ {
+  "title": "thời tiết ngày mai",
+  "traffic": 2000,
+  "started": "2026-12-26T12:50:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": []
+ },
+ {
+  "title": "三星彩",
+  "traffic": 200,
+  "started": "2026-12-26T12:50:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": [
+   {
+    "title": "12/26今彩539開獎！最新中獎號碼查詢 3星彩、4星彩獎號一次看",
+    "url": "https://www.nownews.com/news/6903866",
+    "source": "NOWnews"
+   },
+   {
+    "title": "威力彩頭獎上看2.3億！3生肖橫財大發 大獎小獎不斷",
+    "url": "https://tw.news.yahoo.com/%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%A0%AD%E7%8D%8E%E4%B8%8A%E7%9C%8B2-3%E5%84%84-3%E7%94%9F%E8%82%96%E6%A9%AB%E8%B2%A1%E5%A4%A7%E7%99%BC-%E5%A4%A7%E7%8D%8E%E5%B0%8F%E7%8D%8E%E4%B8%8D%E6%96%B7-072707237.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "威力彩第115103期 頭獎槓龜",
+    "url": "https://udn.com/news/story/7266/9961257",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "cuaca besok",
+  "traffic": 2000,
+  "started": "2026-12-26T12:40:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": []
+ },
+ {
+  "title": "柴油",
+  "traffic": 1000,
+  "started": "2026-12-26T12:40:00Z",
+  "seen": "2026-12-26T13:17:08Z",
+  "news": [
+   {
+    "title": "快訊／連33度凍漲！中油宣布下週汽柴油價格維持不調整",
+    "url": "https://news.ebc.net.tw/news/living/587675",
+    "source": "東森"
+   },
+   {
+    "title": "國內油價33度凍漲 95汽油維持32.7元",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684507",
+    "source": "自由時報"
+   }
+  ]
  }
 ]
