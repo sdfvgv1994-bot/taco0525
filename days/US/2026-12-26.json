@@ -1224,16 +1224,16 @@
  },
  {
   "title": "anthropic",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T14:30:00Z",
-  "seen": "2026-12-26T14:46:50Z",
+  "seen": "2026-12-26T15:17:03Z",
   "news": []
  },
  {
   "title": "west ham vs norwich city",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T14:30:00Z",
-  "seen": "2026-12-26T14:46:50Z",
+  "seen": "2026-12-26T15:17:03Z",
   "news": [
    {
     "title": "West Ham United v Norwich City: Championship stats & head-to-head",
@@ -1335,6 +1335,108 @@
    {
     "title": "Fulham vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
     "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "ted danson",
+  "traffic": 200,
+  "started": "2026-12-26T14:50:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": []
+ },
+ {
+  "title": "bill parcells",
+  "traffic": 10000,
+  "started": "2026-12-26T14:50:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": [
+   {
+    "title": "The True Story Behind Mr. Irrelevant , and the Last NFL Draft Pick Who Became a Giant",
+    "url": "https://time.com/article/2026/12/25/mr-irrelevant-john-tuggle-true-story/",
+    "source": "TIME"
+   },
+   {
+    "title": "David Corenswet on playing football underdog John Tuggle in 'Mr. Irrelevant'",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-5853209/david-corenswet-on-playing-football-underdog-john-tuggle-in-mr-irrelevant",
+    "source": "NPR"
+   },
+   {
+    "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
+    "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "simple flying",
+  "traffic": 200,
+  "started": "2026-12-26T14:50:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": [
+   {
+    "title": "Alaska Airlines allegedly cancels flights from Seattle due to weather, then fliers learn there’s no rescheduling before Christmas",
+    "url": "https://travel.yahoo.com/flights/articles/alaska-airlines-allegedly-cancels-flights-063000067.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "leicester city vs afc wimbledon",
+  "traffic": 200,
+  "started": "2026-12-26T14:50:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": [
+   {
+    "title": "Leicester City v AFC Wimbledon: League One stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "is the stock market open today",
+  "traffic": 1000,
+  "started": "2026-12-26T14:40:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": []
+ },
+ {
+  "title": "celtic vs motherwell",
+  "traffic": 200,
+  "started": "2026-12-26T14:40:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": [
+   {
+    "title": "Team’s Up – Jota starts, Tounekti not even on bench – still no Hassan",
+    "url": "https://sports.yahoo.com/soccer/articles/team-jota-starts-tounekti-not-134900907.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "marshall football",
+  "traffic": 200,
+  "started": "2026-12-26T14:40:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": [
+   {
+    "title": "Marshall vs. Central Michigan odds, prediction, time: 68 Ventures Bowl picks from proven model",
+    "url": "https://www.cbssports.com/betting/news/marshall-central-michigan-odds-prediction-time-2026-68-ventures-bowl-picks/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "wolves vs swansea",
+  "traffic": 500,
+  "started": "2026-12-26T14:30:00Z",
+  "seen": "2026-12-26T15:17:03Z",
+  "news": [
+   {
+    "title": "Wolverhampton Wanderers v Swansea City: Championship stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
     "source": "BBC"
    }
   ]
