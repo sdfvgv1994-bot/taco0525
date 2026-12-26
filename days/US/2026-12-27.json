@@ -180,7 +180,7 @@
   "title": "chip kelly",
   "traffic": 1000,
   "started": "2026-12-26T17:20:00Z",
-  "seen": "2026-12-26T17:44:19Z",
+  "seen": "2026-12-26T18:17:08Z",
   "news": [
    {
     "title": "Oregon Ducks discuss coach Dan Lanning and offensive coordinator Chip Kelly's personal alignment",
@@ -191,9 +191,9 @@
  },
  {
   "title": "is anthony davis playing tonight",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T17:20:00Z",
-  "seen": "2026-12-26T17:44:19Z",
+  "seen": "2026-12-26T18:17:08Z",
   "news": [
    {
     "title": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
@@ -211,7 +211,7 @@
   "title": "virginia tech football",
   "traffic": 500,
   "started": "2026-12-26T17:20:00Z",
-  "seen": "2026-12-26T17:44:19Z",
+  "seen": "2026-12-26T18:17:08Z",
   "news": [
    {
     "title": "Three Virginia Tech Players to Watch in the Military Bowl",
@@ -232,5 +232,82 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "impuesto",
+  "traffic": 2000,
+  "started": "2026-12-26T18:00:00Z",
+  "seen": "2026-12-26T18:17:08Z",
+  "news": []
+ },
+ {
+  "title": "air france boeing 777",
+  "traffic": 200,
+  "started": "2026-12-26T18:00:00Z",
+  "seen": "2026-12-26T18:17:08Z",
+  "news": []
+ },
+ {
+  "title": "amazon action movie streaming success",
+  "traffic": 500,
+  "started": "2026-12-26T17:50:00Z",
+  "seen": "2026-12-26T18:17:08Z",
+  "news": []
+ },
+ {
+  "title": "jo frost",
+  "traffic": 200,
+  "started": "2026-12-26T17:50:00Z",
+  "seen": "2026-12-26T18:17:08Z",
+  "news": [
+   {
+    "title": "‘Supernanny’ Star Jo Frost Slams Nick Cannon’s Reality Show, Insists That ‘Fatherhood Requires Presence’",
+    "url": "https://people.com/supernanny-star-jo-frost-slams-nick-cannon-fatherhood-requires-presence-12407551",
+    "source": "People"
+   },
+   {
+    "title": "Nick Cannon’s Kids in Order: All About His 12 Children and Their 6 Moms",
+    "url": "https://www.today.com/parents/nick-cannon-kids-in-order-rcna616161",
+    "source": "TODAY"
+   }
+  ]
+ },
+ {
+  "title": "sophie cunningham omitted viral list",
+  "traffic": 200,
+  "started": "2026-12-26T17:50:00Z",
+  "seen": "2026-12-26T18:17:08Z",
+  "news": [
+   {
+    "title": "Women's sports outlet leaves Sophie Cunningham off its list of the year's most viral female athletes",
+    "url": "https://www.foxnews.com/outkick-sports/womens-sports-outlet-leaves-sophie-cunningham-off-list-years-most-viral-female-athletes",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "rio ngumoha",
+  "traffic": 200,
+  "started": "2026-12-26T17:40:00Z",
+  "seen": "2026-12-26T18:17:08Z",
+  "news": [
+   {
+    "title": "Rio Ngumoha could be worth £100m. Liverpool hope they won’t need to find out his true market value - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7880789/2026/12/22/rio-ngumoha-liverpool-bayern-munich/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+    "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "jason statham",
+  "traffic": 1000,
+  "started": "2026-12-26T17:40:00Z",
+  "seen": "2026-12-26T18:17:08Z",
+  "news": []
  }
 ]
