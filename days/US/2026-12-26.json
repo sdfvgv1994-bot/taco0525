@@ -309,14 +309,14 @@
   "title": "noah jupe",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T08:17:28Z",
+  "seen": "2026-12-26T08:47:13Z",
   "news": []
  },
  {
   "title": "the rookie",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T08:17:28Z",
+  "seen": "2026-12-26T08:47:13Z",
   "news": [
    {
     "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
@@ -327,9 +327,9 @@
  },
  {
   "title": "seattle mariners",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T08:17:28Z",
+  "seen": "2026-12-26T08:47:13Z",
   "news": [
    {
     "title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
@@ -342,14 +342,20 @@
   "title": "x-men",
   "traffic": 100,
   "started": "2026-12-26T08:00:00Z",
-  "seen": "2026-12-26T08:17:28Z",
-  "news": []
+  "seen": "2026-12-26T08:47:13Z",
+  "news": [
+   {
+    "title": "'Avengers: Doomsday' Star Opens Up About Emotional Experience Working Alongside X-Men Legends [Exclusive]",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-star-opens-emotional-170016427.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "sa vs eng",
   "traffic": 1000,
   "started": "2026-12-26T07:40:00Z",
-  "seen": "2026-12-26T08:17:28Z",
+  "seen": "2026-12-26T08:47:13Z",
   "news": [
    {
     "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
@@ -365,9 +371,9 @@
  },
  {
   "title": "911",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T08:17:28Z",
+  "seen": "2026-12-26T08:47:13Z",
   "news": [
    {
     "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
@@ -378,9 +384,9 @@
  },
  {
   "title": "kick",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-26T07:10:00Z",
-  "seen": "2026-12-26T08:17:28Z",
+  "seen": "2026-12-26T08:47:13Z",
   "news": [
    {
     "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
@@ -391,6 +397,64 @@
     "title": "Bears 21-19 Packers (Dec 25, 2026) Game Recap",
     "url": "https://www.espn.com/nfl/recap/_/gameId/401873141",
     "source": "ESPN"
+   },
+   {
+    "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+    "source": "衛報"
+   },
+   {
+    "title": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17 - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7873923/2026/12/25/premier-league-predictions-gw17/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Premier League Predictions: Liverpool to Come Unstuck at Hull; Man Utd Find a Way",
+    "url": "https://www.si.com/soccer/premier-league-predictions-gameweek-17-2026-27",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "clavicular",
+  "traffic": 200,
+  "started": "2026-12-26T08:30:00Z",
+  "seen": "2026-12-26T08:47:13Z",
+  "news": [
+   {
+    "title": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
+    "url": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+    "url": "https://www.latimes.com/world-nation/story/2026-12-21/looksmaxxing-streamer-known-as-clavicular-pleads-not-guilty-to-rape-of-17-year-old",
+    "source": "洛杉磯時報"
+   }
+  ]
+ },
+ {
+  "title": "ascendia online codes",
+  "traffic": 100,
+  "started": "2026-12-26T08:10:00Z",
+  "seen": "2026-12-26T08:47:13Z",
+  "news": []
+ },
+ {
+  "title": "artificial intelligence",
+  "traffic": 100,
+  "started": "2026-12-26T08:10:00Z",
+  "seen": "2026-12-26T08:47:13Z",
+  "news": [
+   {
+    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+    "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+    "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+    "source": "華爾街日報"
    }
   ]
  }
