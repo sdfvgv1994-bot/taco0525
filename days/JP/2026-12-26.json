@@ -2144,5 +2144,147 @@
     "source": "讀賣新聞"
    }
   ]
+ },
+ {
+  "title": "介護保険",
+  "traffic": 200,
+  "started": "2026-12-26T12:30:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": [
+   {
+    "title": "65歳以上の「介護保険」 来年度から年金収入250万円以上で負担増へ 厚労省",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000557571.html",
+    "source": "朝日電視台"
+   },
+   {
+    "title": "介護と他職種の賃金差、最大月7500円縮小 報酬改定で厚労省",
+    "url": "https://www.nikkei.com/article/DGXZQOUA251AH0V21C26A2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "いわき市",
+  "traffic": 200,
+  "started": "2026-12-26T12:30:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": [
+   {
+    "title": "県道20号で車が横転 2人がけが＜福島県いわき市＞（福島テレビ）",
+    "url": "https://news.yahoo.co.jp/articles/eca67b943b6ad65ea6ca8f87579135107280d25a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "国道6号で車が横転 2人がけが＜福島県いわき市＞",
+    "url": "http://www.excite.co.jp/news/article/fukushima_tv_1509385780892648223/",
+    "source": "Excite"
+   },
+   {
+    "title": "県道20号で車が横転 2人がけが＜福島県いわき市＞",
+    "url": "https://topics.smt.docomo.ne.jp/article/fukushimatv/region/fukushimatv-35102",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "ヘデントール",
+  "traffic": 100,
+  "started": "2026-12-26T12:30:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": [
+   {
+    "title": "有馬記念＞「大事な大事な1枠を…」有馬記念を前に木村哲也調教師の発言が話題に。JRAがルール変更に動いた“昨年の騒動”とは（SPA!）",
+    "url": "https://news.yahoo.co.jp/articles/9abbffae5709b66c48b1dea8d547925d88229c5f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【有馬記念】ヘデントール久々中山は２戦２勝、木村師「プーシャン騎手が不安なくいけるよう」",
+    "url": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612250001640-1.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "＜有馬記念＞「大事な大事な1枠を…」有馬記念を前に木村哲也調教師の発言が話題に。JRAがルール変更に動いた“昨年の騒動”とは",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkan_spa/trend/nikkan_spa-2203156?page=2",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "高木菜那",
+  "traffic": 500,
+  "started": "2026-12-26T12:20:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": []
+ },
+ {
+  "title": "板垣瑞生",
+  "traffic": 100,
+  "started": "2026-12-26T12:20:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": []
+ },
+ {
+  "title": "薬屋のひとりごと 実写",
+  "traffic": 2000,
+  "started": "2026-12-26T12:10:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": [
+   {
+    "title": "実写版『薬屋のひとりごと』“猫猫の父”キャストにファン注目「雰囲気ぴったり」「アニメ版ビジュに近い」（マグミクス）",
+    "url": "https://news.yahoo.co.jp/articles/d0c06be9ef87dab4766c0cdfae6fe4974aa5599d",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "個人向け国債",
+  "traffic": 2000,
+  "started": "2026-12-26T12:10:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": [
+   {
+    "title": "財務省、個人向け国債を拡充 変動10年の金利アップ 複利型も [予算・税制]",
+    "url": "https://www.asahi.com/articles/ASVDS52FRVDSULFA025M.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "aマッソ",
+  "traffic": 200,
+  "started": "2026-12-26T12:10:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": []
+ },
+ {
+  "title": "可児市",
+  "traffic": 100,
+  "started": "2026-12-26T12:10:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": [
+   {
+    "title": "「投資運用の委託料」メールに添付されたバーコードでコンビニから指定口座に現金振り込む 50代女性が現金40万円の騙し取られる詐欺被害=静岡中央署（静岡放送（SBS））",
+    "url": "https://news.yahoo.co.jp/articles/2cd0bb49287d888946a2d55415ba909d782b0738",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ニーサ",
+  "traffic": 100,
+  "started": "2026-12-26T12:10:00Z",
+  "seen": "2026-12-26T12:47:01Z",
+  "news": [
+   {
+    "title": "2027年の米国株､注目すべきセクターは？全11業種の収益ドライバーと投資戦略を探る",
+    "url": "https://toyokeizai.net/articles/-/967447",
+    "source": "東洋經濟"
+   },
+   {
+    "title": "ウォール街、2027年の相場見通し大きく割れる-波乱続きの1年を経て（TBS CROSS DIG with Bloomberg）",
+    "url": "https://news.yahoo.co.jp/articles/0ff0b4dfcca5ca11d900ae85289adc24b6a8e5a0",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]
