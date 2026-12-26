@@ -293,14 +293,14 @@
   "title": "食中毒",
   "traffic": 200,
   "started": "2026-12-26T20:50:00Z",
-  "seen": "2026-12-26T21:47:42Z",
+  "seen": "2026-12-26T22:17:00Z",
   "news": []
  },
  {
   "title": "気温",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T20:40:00Z",
-  "seen": "2026-12-26T21:47:42Z",
+  "seen": "2026-12-26T22:17:00Z",
   "news": [
    {
     "title": "クリスマスは気温急降下 あすから寒波襲来 JPCZ発生か",
@@ -334,9 +334,9 @@
  },
  {
   "title": "宮崎県知事選挙",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T21:20:00Z",
-  "seen": "2026-12-26T21:47:42Z",
+  "seen": "2026-12-26T22:17:00Z",
   "news": [
    {
     "title": "元職・現職・新人の3人による宮崎県知事選は終盤戦 27日投開票へ 各陣営が語る手ごたえとは",
@@ -359,9 +359,9 @@
  },
  {
   "title": "オルカン",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T20:30:00Z",
-  "seen": "2026-12-26T21:47:42Z",
+  "seen": "2026-12-26T22:17:00Z",
   "news": [
    {
     "title": "オリラジ中田 オルカン＋S＆P500持ちは「新旧iPhone2台持ちと一緒。わかってない」（東スポWEB）",
@@ -376,6 +376,87 @@
    {
     "title": "中田敦彦 オルカン併用派を新旧iPhone2台持ちに例える (2026年12月26日掲載)",
     "url": "https://news.livedoor.com/topics/detail/33163066/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "貴乃花光司",
+  "traffic": 100,
+  "started": "2026-12-26T22:00:00Z",
+  "seen": "2026-12-26T22:17:00Z",
+  "news": [
+   {
+    "title": "貴乃花光司氏 ストイック過ぎる若手時代の生活「寝る前に7～8キロ走った」 ささやかな2つの楽しみとは（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/79a681690a671c886259cab6beebe46d354d50fd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "貴乃花光司氏 これさえあれば何でもいい 子供時代から好きな食べ物とは？「俺、鶏だったのかなあ」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/26/kiji/20261226s00041000375000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "貴乃花光司氏 ストイック過ぎる若手時代の生活「寝る前に7～8キロ走った」 ささやかな2つの楽しみとは",
+    "url": "https://news.livedoor.com/article/detail/33163007/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "福岡空港",
+  "traffic": 100,
+  "started": "2026-12-26T21:50:00Z",
+  "seen": "2026-12-26T22:17:00Z",
+  "news": []
+ },
+ {
+  "title": "2027",
+  "traffic": 200,
+  "started": "2026-12-26T21:40:00Z",
+  "seen": "2026-12-26T22:17:00Z",
+  "news": []
+ },
+ {
+  "title": "火災",
+  "traffic": 200,
+  "started": "2026-12-26T21:40:00Z",
+  "seen": "2026-12-26T22:17:00Z",
+  "news": [
+   {
+    "title": "【速報】暴風雪の札幌でアパート火災 強風で火が燃え広がったか すべての部屋から炎（HTB北海道ニュース）",
+    "url": "https://news.yahoo.co.jp/articles/1d4e5912d4c13ca21635f34d29192367281fbcf7",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "apple 初売り 2027",
+  "traffic": 200,
+  "started": "2026-12-26T21:00:00Z",
+  "seen": "2026-12-26T22:17:00Z",
+  "news": [
+   {
+    "title": "1月2日から「Appleの初売り」 ダルマの新AirTagや6色のケース“ガチャ”（Impress Watch）",
+    "url": "https://news.yahoo.co.jp/articles/4280e8e080a914a2e9af806175670f0db5a987d2",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "シベリアン ハスキー",
+  "traffic": 1000,
+  "started": "2026-12-26T20:20:00Z",
+  "seen": "2026-12-26T22:17:00Z",
+  "news": [
+   {
+    "title": "「クマの背中に飛び乗った！」6歳児に迫るクマを愛犬ハスキーが撃退…防犯カメラが捉えた決定的瞬間（Pen Online）",
+    "url": "https://news.yahoo.co.jp/articles/665214c363a59258a3c71814e6134531060cfbb5",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "赤ちゃんがウトウトしていると、ハスキー犬が…… 6.6万いいねの“神対応”に「赤ちゃんってちゃんと分かってる」「優しいお兄ちゃん」",
+    "url": "https://news.livedoor.com/topics/detail/33147879/",
     "source": "livedoor"
    }
   ]
