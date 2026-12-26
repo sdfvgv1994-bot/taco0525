@@ -466,10 +466,16 @@
  },
  {
   "title": "wasabi fenway bowl",
-  "traffic": 500,
+  "traffic": 2000,
   "started": "2026-12-26T19:00:00Z",
-  "seen": "2026-12-26T19:17:02Z",
-  "news": []
+  "seen": "2026-12-26T20:17:27Z",
+  "news": [
+   {
+    "title": "Pitt Turns to Walk-On QB for Bowl Game",
+    "url": "https://sports.yahoo.com/college-football/articles/pitt-turns-walk-qb-bowl-190731395.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "chiquita canyon landfill state emergency",
@@ -512,13 +518,18 @@
  },
  {
   "title": "nascar",
-  "traffic": 1000,
+  "traffic": 5000,
   "started": "2026-12-26T19:30:00Z",
-  "seen": "2026-12-26T19:47:05Z",
+  "seen": "2026-12-26T20:17:27Z",
   "news": [
    {
     "title": "26-Year-Old O'Reilly Star Steps Up for Aggrieved Fan With Daytona 500 Surprise",
     "url": "https://sports.yahoo.com/nascar/articles/26-old-oreilly-star-steps-172059576.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Shane van Gisbergen Has a 2028 Option With Trackhouse and Says He Wants to Stay",
+    "url": "https://sports.yahoo.com/nascar/articles/shane-van-gisbergen-2028-option-181500176.html",
     "source": "Yahoo"
    }
   ]
@@ -538,9 +549,9 @@
  },
  {
   "title": "newcastle vs man city",
-  "traffic": 10000,
+  "traffic": 20000,
   "started": "2026-12-26T19:10:00Z",
-  "seen": "2026-12-26T19:47:05Z",
+  "seen": "2026-12-26T20:17:27Z",
   "news": [
    {
     "title": "Newcastle United v Manchester City: Premier League – live",
@@ -565,14 +576,14 @@
   "title": "trae young",
   "traffic": 500,
   "started": "2026-12-26T19:10:00Z",
-  "seen": "2026-12-26T19:47:05Z",
+  "seen": "2026-12-26T20:17:27Z",
   "news": []
  },
  {
   "title": "jevon kearse",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T18:50:00Z",
-  "seen": "2026-12-26T19:47:05Z",
+  "seen": "2026-12-26T20:17:27Z",
   "news": [
    {
     "title": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
@@ -601,6 +612,70 @@
     "title": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
     "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "billy napier",
+  "traffic": 500,
+  "started": "2026-12-26T19:50:00Z",
+  "seen": "2026-12-26T20:17:27Z",
+  "news": [
+   {
+    "title": "Billy Napier has opportunity to deliver remarkable first season following Florida departure",
+    "url": "https://sports.yahoo.com/college-football/articles/billy-napier-opportunity-deliver-remarkable-184205319.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "khory spruill",
+  "traffic": 200,
+  "started": "2026-12-26T19:50:00Z",
+  "seen": "2026-12-26T20:17:27Z",
+  "news": []
+ },
+ {
+  "title": "hornets vs hawks",
+  "traffic": 5000,
+  "started": "2026-12-26T19:40:00Z",
+  "seen": "2026-12-26T20:17:27Z",
+  "news": [
+   {
+    "title": "Charlotte Hornets vs. Atlanta Hawks: Full Game Preview, Score Predictions",
+    "url": "https://sports.yahoo.com/nba/articles/charlotte-hornets-vs-atlanta-hawks-150536030.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "rhamondre stevenson injury",
+  "traffic": 200,
+  "started": "2026-12-26T19:40:00Z",
+  "seen": "2026-12-26T20:17:27Z",
+  "news": [
+   {
+    "title": "Patriots Get Promising Rhamondre Stevenson Injury Update",
+    "url": "https://sports.yahoo.com/nfl/articles/patriots-promising-rhamondre-stevenson-injury-184838964.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "illinois vs unc",
+  "traffic": 20000,
+  "started": "2026-12-26T19:30:00Z",
+  "seen": "2026-12-26T20:17:27Z",
+  "news": [
+   {
+    "title": "UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath",
+    "url": "https://www.espn.com/college-football/story/_/id/50868482/unc-star-vows-bill-belichick-outrun-post-win-mayo-bath",
+    "source": "ESPN"
+   },
+   {
+    "title": "The burning question at the Duke’s Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
+    "url": "https://apnews.com/article/dukes-mayo-bowl-preview-3b4bbc3e4bf4dc4578c0a59d414d1ab3",
+    "source": "美聯社"
    }
   ]
  }
