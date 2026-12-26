@@ -62,9 +62,9 @@
  },
  {
   "title": "trail blazers vs wizards",
-  "traffic": 500,
+  "traffic": 10000,
   "started": "2026-12-26T17:00:00Z",
-  "seen": "2026-12-26T17:17:17Z",
+  "seen": "2026-12-26T17:44:19Z",
   "news": [
    {
     "title": "Portland Trail Blazers Injury Report vs. Washington Wizards (Dec. 26)",
@@ -75,30 +75,30 @@
  },
  {
   "title": "taylor sheridan tulsa king season 5",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-26T17:00:00Z",
-  "seen": "2026-12-26T17:17:17Z",
+  "seen": "2026-12-26T17:44:19Z",
   "news": []
  },
  {
   "title": "grupo bronco",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T17:00:00Z",
-  "seen": "2026-12-26T17:17:17Z",
+  "seen": "2026-12-26T17:44:19Z",
   "news": []
  },
  {
   "title": "the debut movie",
   "traffic": 1000,
   "started": "2026-12-26T17:00:00Z",
-  "seen": "2026-12-26T17:17:17Z",
+  "seen": "2026-12-26T17:44:19Z",
   "news": []
  },
  {
   "title": "sophie cunningham",
   "traffic": 5000,
   "started": "2026-12-26T16:50:00Z",
-  "seen": "2026-12-26T17:17:17Z",
+  "seen": "2026-12-26T17:44:19Z",
   "news": [
    {
     "title": "WNBA star Sophie Cunningham shows off shotgun skills on Christmas Day in latest pitch to cowboys",
@@ -116,7 +116,7 @@
   "title": "amanda seyfried",
   "traffic": 1000,
   "started": "2026-12-26T16:50:00Z",
-  "seen": "2026-12-26T17:17:17Z",
+  "seen": "2026-12-26T17:44:19Z",
   "news": [
    {
     "title": "Megan Fox's (Very) R-Rated 105-Minute Thriller Is a Free Streaming Smash",
@@ -175,5 +175,62 @@
   "started": "2026-12-26T16:30:00Z",
   "seen": "2026-12-26T17:17:17Z",
   "news": []
+ },
+ {
+  "title": "chip kelly",
+  "traffic": 1000,
+  "started": "2026-12-26T17:20:00Z",
+  "seen": "2026-12-26T17:44:19Z",
+  "news": [
+   {
+    "title": "Oregon Ducks discuss coach Dan Lanning and offensive coordinator Chip Kelly's personal alignment",
+    "url": "https://sports.yahoo.com/general/videos/oregon-ducks-discuss-coach-dan-061832030.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "is anthony davis playing tonight",
+  "traffic": 500,
+  "started": "2026-12-26T17:20:00Z",
+  "seen": "2026-12-26T17:44:19Z",
+  "news": [
+   {
+    "title": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+    "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days",
+    "source": "ESPN"
+   },
+   {
+    "title": "Are Anthony Davis, Kyshawn George playing today? Wizards vs. Trail Blazers injury report",
+    "url": "https://sports.yahoo.com/nba/articles/anthony-davis-kyshawn-george-playing-162523427.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "virginia tech football",
+  "traffic": 500,
+  "started": "2026-12-26T17:20:00Z",
+  "seen": "2026-12-26T17:44:19Z",
+  "news": [
+   {
+    "title": "Three Virginia Tech Players to Watch in the Military Bowl",
+    "url": "https://www.si.com/college/virginiatech/football/three-virginia-tech-players-to-watch-in-the-military-bowl-01mahnzyvep5",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "frank seravalli",
+  "traffic": 200,
+  "started": "2026-12-26T17:00:00Z",
+  "seen": "2026-12-26T17:44:19Z",
+  "news": [
+   {
+    "title": "NHL Trade Rumors: Insider names “stylistically better fit” for Wild after failed Dylan Larkin pursuit",
+    "url": "https://sports.yahoo.com/nhl/articles/nhl-trade-rumors-insider-names-124737091.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
