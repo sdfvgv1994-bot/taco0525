@@ -1197,9 +1197,9 @@
  },
  {
   "title": "streaming movies",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T22:30:00Z",
-  "seen": "2026-12-26T22:46:51Z",
+  "seen": "2026-12-26T23:17:29Z",
   "news": [
    {
     "title": "New movies to watch this weekend: See 'Jumanji: Open World' and 'Werwulf' in theaters, rent or buy 'Club Kid,' stream 'The Further Mis-Adventures of Cliff Booth' on Netflix",
@@ -1215,9 +1215,9 @@
  },
  {
   "title": "boye mafe",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T22:30:00Z",
-  "seen": "2026-12-26T22:46:51Z",
+  "seen": "2026-12-26T23:17:29Z",
   "news": [
    {
     "title": "Bengals in danger of losing key part of Duke Tobin’s operation?",
@@ -1228,6 +1228,21 @@
     "title": "Bengals Assistant Emerging as Top Candidate for NFL General Manager Jobs",
     "url": "https://www.si.com/nfl/bengals/onsi/bengals-assistant-emerging-as-top-candidate-for-nfl-general-manager-jobs-01majmftnxnm",
     "source": "運動畫刊"
+   },
+   {
+    "title": "Bengals' Boye Mafe: Good to go for Week 16",
+    "url": "https://www.cbssports.com/fantasy/football/news/bengals-boye-mafe-good-to-go-for-week-16/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Surprise Bengals DE Boye Mafe injury update clouds status for Colts game",
+    "url": "https://sports.yahoo.com/nfl/articles/surprise-bengals-boye-mafe-injury-091950375.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Bengals' Boye Mafe: Limited by heel injury Wednesday",
+    "url": "https://www.cbssports.com/fantasy/football/news/bengals-boye-mafe-limited-by-heel-injury-wednesday/",
+    "source": "CBS Sports"
    }
   ]
  },
@@ -1318,6 +1333,92 @@
   "traffic": 200,
   "started": "2026-12-26T22:10:00Z",
   "seen": "2026-12-26T22:46:51Z",
+  "news": []
+ },
+ {
+  "title": "hbo max sci-fi series",
+  "traffic": 200,
+  "started": "2026-12-26T23:00:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": []
+ },
+ {
+  "title": "raptors vs magic",
+  "traffic": 200,
+  "started": "2026-12-26T23:00:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "5 Burning Questions as Magic Face Raptors, Avoid Scottie Barnes",
+    "url": "https://sports.yahoo.com/nba/articles/5-burning-questions-magic-face-182350450.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "netflix new releases",
+  "traffic": 500,
+  "started": "2026-12-26T23:00:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": []
+ },
+ {
+  "title": "naz reid",
+  "traffic": 500,
+  "started": "2026-12-26T22:50:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "Hornets' Naz Reid: Returns Friday",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/hornets-naz-reid-returns-friday/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "zac taylor",
+  "traffic": 200,
+  "started": "2026-12-26T22:50:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+    "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "aaron nesmith",
+  "traffic": 200,
+  "started": "2026-12-26T22:50:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "Pacers 111-82 Suns (Dec 23, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910183",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "don coleman",
+  "traffic": 200,
+  "started": "2026-12-26T22:50:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "Don Coleman, pioneering advertising executive and GlobalHue founder, dies at 74",
+    "url": "https://www.yahoo.com/news/us/articles/don-coleman-pioneering-advertising-executive-163613076.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "evan mcpherson",
+  "traffic": 1000,
+  "started": "2026-12-26T22:40:00Z",
+  "seen": "2026-12-26T23:17:29Z",
   "news": []
  }
 ]

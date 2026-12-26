@@ -473,9 +473,9 @@
  },
  {
   "title": "西田有志",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T22:30:00Z",
-  "seen": "2026-12-26T22:46:51Z",
+  "seen": "2026-12-26T23:17:29Z",
   "news": []
  },
  {
@@ -586,6 +586,157 @@
     "title": "横須賀線で人身事故 運転見合わせ（レスキューナウニュース）",
     "url": "https://news.yahoo.co.jp/articles/e31f4ac59133ec6ac93df0bab9082222e7fa8b26",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ヤマダストアー",
+  "traffic": 200,
+  "started": "2026-12-26T23:00:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "スーパーのヤマダストアー、地域の小規模生産者と成長 梅田のデパ地下進出、「商品と出合う感動を」（神戸新聞NEXT）",
+    "url": "https://news.yahoo.co.jp/articles/d770114a3884f32e609b7e8c16d2d0aad65ef8bd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "スーパーのヤマダストアー、地域の小規模生産者と成長 梅田のデパ地下進出、「商品と出合う感動を」",
+    "url": "https://topics.smt.docomo.ne.jp/article/kobe/business/kobe-20261226001?page=2",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "高速道路通行止め 現在",
+  "traffic": 100,
+  "started": "2026-12-26T23:00:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "山陽道でトラックが池に転落 死亡",
+    "url": "https://news.yahoo.co.jp/pickup/6607676",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "日本国債",
+  "traffic": 1000,
+  "started": "2026-12-26T22:50:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "「個人向け国債」何が変わる？1000円から購入可能に、2029年には「複利型」も登場。片山財務相「幅広い購入者層」に意欲",
+    "url": "https://news.yahoo.co.jp/articles/6ba6b5d786be3a52fe52c99f3c0968c7808c90d2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "個人向け国債の新商品を発表 最低1000円からの購入も可能に 財務省（2026年12月25日掲載）｜日テレNEWS NNN",
+    "url": "https://news.ntv.co.jp/category/economy/b1c44ea3a916457ebab27f269e7e6bc3",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "熊崎晴香有馬記念",
+  "traffic": 100,
+  "started": "2026-12-26T22:50:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "SKE48・熊崎晴香が今月2度目のWIN5的中！ 払戻金は68万230円「こんなことってあるのでしょうか？」（東スポ競馬）",
+    "url": "https://news.yahoo.co.jp/articles/4ebc8cdcecbe0c184bfed8dc5bc16ca131fd7ab9",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "谷原章介",
+  "traffic": 2000,
+  "started": "2026-12-26T22:40:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": []
+ },
+ {
+  "title": "tbsテレビ",
+  "traffic": 2000,
+  "started": "2026-12-26T22:40:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "目黒蓮が「それスノフレンドパーク」に久々参戦！ 柳楽優弥率いる豪華俳優チームと三つどもえ対決（TVガイドWeb）",
+    "url": "https://news.yahoo.co.jp/articles/f3a99323a5ce49c94fad900b371eb61d9bfe4aa5",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "それＳｎｏｗ Ｍａｎにやらせて下さい★２日午後５時〜フレンドパーク４時間SP [字]",
+    "url": "https://www.tbs.co.jp/tv/20270102_CC49.html",
+    "source": "TBS"
+   },
+   {
+    "title": "『名探偵プリキュア!』プロポーズ回で指輪探しの依頼 第47話あらすじ&場面カット公開",
+    "url": "https://www.oricon.co.jp/news/2502209/photo/1/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "渡辺翔太",
+  "traffic": 500,
+  "started": "2026-12-26T22:40:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "指骨折の渡辺翔太 鎮痛剤飲み公演",
+    "url": "https://news.yahoo.co.jp/pickup/6607738",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "Snow Man渡辺翔太、包帯姿でけがの現状明かす「めちゃくちゃ痛いですよ！」 メンバーのフォローに感謝「この9人ならでは」",
+    "url": "https://mainichi.jp/articles/20261227/orc/00m/200/006000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "Snow Man・渡辺翔太 左手人さし指を骨折も「ケガで止まっていられない」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/27/kiji/20261227s00041000043000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "札幌競馬場",
+  "traffic": 100,
+  "started": "2026-12-26T22:40:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "狩野英孝「ダメだ…飛ばん」「心折れそう」から大逆転！大雪の足止め“6時間超”乗り越え北海道上陸！（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/78b408cea6cd4fd3993e6eee22438d6aa48e7ebf",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "狩野英孝が札幌に無事到着 大雪と欠航乗り越え有馬記念イベントへ",
+    "url": "https://topics.smt.docomo.ne.jp/article/zak2/entertainment/zak2-QSR47UZKNJGDXBDS6D6WYE33TE",
+    "source": "d menu"
+   },
+   {
+    "title": "狩野英孝 大雪欠航で羽田に6時間超足止め 札幌イベントは (2026年12月26日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33162966/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "紙幣",
+  "traffic": 200,
+  "started": "2026-12-26T22:30:00Z",
+  "seen": "2026-12-26T23:17:29Z",
+  "news": [
+   {
+    "title": "1万円札消える現金大国ニッポン 紙幣70年ぶり減、動いたタンス預金",
+    "url": "https://www.nikkei.com/article/DGXZQOUB253V80V20C26A9000000/",
+    "source": "日經"
    }
   ]
  }
