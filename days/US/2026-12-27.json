@@ -3,7 +3,61 @@
   "title": "shooting",
   "traffic": 200,
   "started": "2026-12-26T16:00:00Z",
-  "seen": "2026-12-26T16:17:35Z",
+  "seen": "2026-12-26T16:47:27Z",
   "news": []
+ },
+ {
+  "title": "jon gruden",
+  "traffic": 500,
+  "started": "2026-12-26T16:20:00Z",
+  "seen": "2026-12-26T16:47:27Z",
+  "news": [
+   {
+    "title": "Forever No. 1: Frankie Valli, ‘Grease’",
+    "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+    "source": "告示牌"
+   },
+   {
+    "title": "Frankie Valli’s Granddaughter, Who Played Her Own ‘Nana’ In ‘Jersey Boys,’ Shares Tribute After His Death at 92",
+    "url": "https://www.today.com/popculture/music/frankie-valli-granddaughter-olivia-tribute-musical-theater-legacy-rcna615860",
+    "source": "TODAY"
+   }
+  ]
+ },
+ {
+  "title": "kaley cuoco",
+  "traffic": 200,
+  "started": "2026-12-26T16:20:00Z",
+  "seen": "2026-12-26T16:47:27Z",
+  "news": [
+   {
+    "title": "Kaley Cuoco, Tom Pelphrey Celebrate Daughter Philomena’s First Christmas: Photos",
+    "url": "https://people.com/kaley-cuoco-tom-pelphrey-celebrate-daughter-philomena-first-christmas-matching-pajamas-photos-12416897",
+    "source": "People"
+   },
+   {
+    "title": "Kaley Cuoco Jokes 10-Week-Old Baby Philomena Isn’t ‘Feeling the Magic of Christmas Yet’",
+    "url": "https://people.com/kaley-cuoco-jokes-10-week-old-baby-philomena-isnt-feeling-magic-christmas-12415783",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "virginia vs northwestern",
+  "traffic": 10000,
+  "started": "2026-12-26T16:00:00Z",
+  "seen": "2026-12-26T16:47:27Z",
+  "news": [
+   {
+    "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Virginia-Northwestern",
+    "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-virginia-northwestern-024556733.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Northwestern vs. Virginia picks, odds, prediction, start time: 2026 Pinstripe Bowl betting preview for Dec. 26",
+    "url": "https://www.cbssports.com/betting/news/northwestern-vs-virginia-picks-odds-prediction-start-time-2026-pinstripe-bowl-betting-preview-dec-26/",
+    "source": "CBS Sports"
+   }
+  ]
  }
 ]
