@@ -1072,10 +1072,21 @@
  },
  {
   "title": "pelicans vs nets",
-  "traffic": 500,
+  "traffic": 5000,
   "started": "2026-12-26T22:00:00Z",
-  "seen": "2026-12-26T22:17:00Z",
-  "news": []
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "Pelicans vs Nets Prediction, Pick, NBA Odds for Saturday, December 26",
+    "url": "https://sports.yahoo.com/betting/articles/pelicans-vs-nets-prediction-pick-142350227.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Nets vs. Pelicans game preview: How to watch, injuries, lineups",
+    "url": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/26/nets-vs-pelicans-game-preview-how-to-watch-injuries-lineups/93381842007/",
+    "source": "USA Today"
+   }
+  ]
  },
  {
   "title": "game of thrones",
@@ -1183,5 +1194,130 @@
     "source": "紐約時報"
    }
   ]
+ },
+ {
+  "title": "streaming movies",
+  "traffic": 500,
+  "started": "2026-12-26T22:30:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "New movies to watch this weekend: See 'Jumanji: Open World' and 'Werwulf' in theaters, rent or buy 'Club Kid,' stream 'The Further Mis-Adventures of Cliff Booth' on Netflix",
+    "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-jumanji-open-world-and-werwulf-in-theaters-rent-or-buy-club-kid-stream-the-further-mis-adventures-of-cliff-booth-on-netflix-120000733.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Christmas Day brings action, inspiration, and horror to theaters",
+    "url": "https://www.cnn.com/2026/12/25/entertainment/video/entertainment-showbiz-hollywood-christmas-day-movies-jumanji-open-world-mr-irrelevant-werewulf",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "boye mafe",
+  "traffic": 200,
+  "started": "2026-12-26T22:30:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "Bengals in danger of losing key part of Duke Tobin’s operation?",
+    "url": "https://sports.yahoo.com/nfl/articles/bengals-danger-losing-key-part-190048856.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Bengals Assistant Emerging as Top Candidate for NFL General Manager Jobs",
+    "url": "https://www.si.com/nfl/bengals/onsi/bengals-assistant-emerging-as-top-candidate-for-nfl-general-manager-jobs-01majmftnxnm",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "al golden",
+  "traffic": 200,
+  "started": "2026-12-26T22:20:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "Bengals coaches say time is now for Shemar Stewart",
+    "url": "https://sports.yahoo.com/nfl/articles/bengals-coaches-time-now-shemar-103103181.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ginny and georgia season 4 release date",
+  "traffic": 200,
+  "started": "2026-12-26T22:20:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": []
+ },
+ {
+  "title": "jessica simpson",
+  "traffic": 200,
+  "started": "2026-12-26T22:20:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "Jessica Simpson & Estranged Husband Eric Johnson Reunite for Family Christmas",
+    "url": "https://www.tmz.com/2026/12/26/jessica-simpson-eric-johnson-reunite-family-christmas/",
+    "source": "TMZ"
+   },
+   {
+    "title": "Jessica Simpson Reunites with Ex Eric Johnson for Family Christmas Photo Shared by Dad Joe",
+    "url": "https://people.com/jessica-simpson-reunites-with-eric-johnson-family-christmas-photo-12418435",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "lightning vs panthers",
+  "traffic": 2000,
+  "started": "2026-12-26T22:10:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "Lightning vs Panthers Prediction, Pick, NHL Odds for Saturday, December 26",
+    "url": "https://sports.yahoo.com/betting/articles/lightning-vs-panthers-prediction-pick-165356087.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nick sirianni",
+  "traffic": 2000,
+  "started": "2026-12-26T22:10:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
+    "url": "https://www.nfl.com/news/no-targets-no-club-record-for-zach-ertz-nick-sirianni-takes-full-responsibility-for-all-time-eagle-s-snub",
+    "source": "NFL"
+   },
+   {
+    "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
+    "url": "https://bleacherreport.com/articles/25548849-tony-gonzalez-rips-siriannis-eagles-over-ertzs-0-targets-chance-set-record-home-finale",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "steelers lineup changes before panthers",
+  "traffic": 500,
+  "started": "2026-12-26T22:10:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": [
+   {
+    "title": "Steelers elevate veteran QB Cooper Rush to active roster",
+    "url": "https://sports.yahoo.com/nfl/articles/steelers-elevate-veteran-qb-cooper-213456985.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "southern georgia floods",
+  "traffic": 200,
+  "started": "2026-12-26T22:10:00Z",
+  "seen": "2026-12-26T22:46:51Z",
+  "news": []
  }
 ]
