@@ -1,9 +1,176 @@
 {
+ "daily_tries": {
+  "count": 1,
+  "day": "2026-12-27"
+ },
  "first_collect": "2026-12-26T05:02:41Z",
  "last_by_country": {
   "JP": "2026-12-26T23:17:29Z",
   "TW": "2026-12-26T23:17:29Z",
   "US": "2026-12-26T23:17:29Z"
  },
- "last_collect": "2026-12-26T23:17:29Z"
+ "last_collect": "2026-12-26T23:17:29Z",
+ "last_daily": "2026-12-27",
+ "shown": [
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "元中日・知野直人、うつ病だった「生きるか死ぬかの生死をさまよった」ＴＢＳ系「プロ野球戦力外通告」で明かす 移籍１年目は出場６試合…５・３０の２軍戦を最後に出場なし（スポーツ報知）",
+     "url": "https://news.yahoo.co.jp/articles/1d65cf7d4aff7500e6e47cd5b2a8b67cd30cc18e"
+    },
+    {
+     "title": "「プロ野球戦力外通告」昨年の3人は今 わずか1年で古巣のコーチに…元広島はチェコで3発",
+     "url": "https://topics.smt.docomo.ne.jp/article/fullcount/sports/fullcount-2064419"
+    },
+    {
+     "title": "12月26日(土)深夜0時30分放送『プロ野球戦力外通告』今回のナレーションは相葉雅紀が担当!23回目を迎える、夢を諦めきれない男たちとその家族の物語",
+     "url": "https://topics.tbs.co.jp/article/detail/?id=23352"
+    }
+   ],
+   "title": "知野直人"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "【有馬記念2026予想】昨年12番人気コスモキュランダの激走をズバリ見抜いた！ 今年の穴馬は？ ダノンデサイルは3着固定で勝負（スポーティングニュース日本版）",
+     "url": "https://news.yahoo.co.jp/articles/315c5fe56bd9d2bef9925f2f6302de58916e6324"
+    },
+    {
+     "title": "【阪神アーバン競馬プレーバック】転入初戦で好結果 ルーストカールが初勝利（スポニチアネックス）",
+     "url": "https://news.yahoo.co.jp/articles/f1883aed8a9766b88b555329463eb3aa03f059b1"
+    },
+    {
+     "title": "【阪神アーバン競馬プレーバック】転入初戦で好結果 ルーストカールが初勝利",
+     "url": "https://news.livedoor.com/article/detail/33160740/"
+    }
+   ],
+   "title": "競馬結果"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "吉岡秀隆×柴咲コウの名コンビが再び。映画『Dr.コトー診療所』本日フジテレビ系で放送（PHILE WEB）",
+     "url": "https://news.yahoo.co.jp/articles/fa5e63fedd996e276449bcaa4041230a2732964a"
+    }
+   ],
+   "title": "ドクターコトー診療所 コトー先生"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "ヒカキン、深刻な物忘れで脳神経外科を受診 精密検査の結果に「病院に行くって大事」（リアルサウンド）",
+     "url": "https://news.yahoo.co.jp/articles/310e4a3d37a3082c443ab14cc6f8456d4fd7b3c5"
+    },
+    {
+     "title": "配信で同じ話を繰り返し心配されたHIKAKIN、脳ドックで告げられたのは「思い出し力の低下」だった",
+     "url": "https://mdpr.jp/news/detail/4900782"
+    },
+    {
+     "title": "ヒカキン37歳 物忘れひどく…脳外科で検査 判定された血管年齢に衝撃「え、これ、え、え!?」",
+     "url": "https://news.infoseek.co.jp/article/sponichin_20261226_0186/"
+    }
+   ],
+   "title": "ヒカキン youtube"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "オープニング企画 『こえていこう、歌とともに。』SPメドレー",
+     "url": "https://www.nhk.or.jp/kouhaku/topics77/topics_20261223-1.html"
+    },
+    {
+     "title": "紅白曲順発表、ミセスが2年連続大トリ 紅組のトリはMISIA（vois ヴォイス）",
+     "url": "https://news.yahoo.co.jp/articles/7f0b5be7dad71fdff535c9a362917a3eed4e2c7b"
+    },
+    {
+     "title": "紅白の歌唱順を一覧にして数えてみると……大森元貴さんらミセスの出番は「3回」、稲葉浩志さんは終盤の「43番目」（LIMO）",
+     "url": "https://news.yahoo.co.jp/articles/45717b93ad53eb6d1fe52cd951fffe51be09e1a0"
+    }
+   ],
+   "title": "ミセスグリーンアップル"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "Sources: Fresno State to promote Nick Benedetto to head coach",
+     "url": "https://www.espn.com/college-football/story/_/id/50885305/sources-fresno-state-name-nick-benedetto-new-head-coach"
+    },
+    {
+     "title": "Fresno State promoting defensive coordinator Nick Benedetto to head coach",
+     "url": "https://sports.yahoo.com/college-football/breaking-news/article/fresno-state-promoting-defensive-coordinator-nick-benedetto-to-head-coach-174124765.html"
+    },
+    {
+     "title": "Fresno State promotes Nick Benedetto to head coach, filling final FBS opening",
+     "url": "https://www.nytimes.com/athletic/7889496/2026/12/26/fresno-state-nick-benedetto-hire-wake-forest/"
+    }
+   ],
+   "title": "nick benedetto"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath",
+     "url": "https://www.espn.com/college-football/story/_/id/50868482/unc-star-vows-bill-belichick-outrun-post-win-mayo-bath"
+    },
+    {
+     "title": "What channel is UNC vs Illinois on today? Duke's Mayo Bowl TV, start time, schedule",
+     "url": "https://sports.yahoo.com/college-football/articles/channel-unc-vs-illinois-today-110130562.html"
+    },
+    {
+     "title": "The burning question at the Duke’s Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
+     "url": "https://apnews.com/article/dukes-mayo-bowl-preview-3b4bbc3e4bf4dc4578c0a59d414d1ab3"
+    }
+   ],
+   "title": "illinois vs unc"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet",
+     "url": "https://ew.com/justin-timberlake-kids-uncomfortable-jessica-biel-red-carpet-12382871"
+    },
+    {
+     "title": "Justin Timberlake opens up about Palmer controversy, speculation he cheated with costar in docuseries",
+     "url": "https://ew.com/justin-timberlake-jessica-biel-alisha-wainwright-cheating-palmer-12393919"
+    },
+    {
+     "title": "Justin Timberlake says he’s had a ‘breakup’ with alcohol",
+     "url": "https://www.cnn.com/2026/12/22/entertainment/justin-timberlake-breakup-docuseries"
+    }
+   ],
+   "title": "jessica biel"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "Tornado warning issued for Half Moon Bay, El Granada",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/tornado-warning-issued-for-half-moon-bay-el-granada/"
+    },
+    {
+     "title": "Rare tornado warning issued for California coast as frightening storm sweeps in",
+     "url": "https://nypost.com/2026/12/26/us-news/tornado-warning-issued-for-bay-area-as-storm-settles-in/"
+    }
+   ],
+   "title": "tornado warning"
+  },
+  {
+   "day": "2026-12-27",
+   "news": [
+    {
+     "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+     "url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html"
+    }
+   ],
+   "title": "anthropic ai biology hypotheses criticism"
+  }
+ ]
 }
