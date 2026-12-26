@@ -11,7 +11,7 @@ import pytest
 from morning_news import config, run
 from morning_news.blocks.ai_block import AIBlock
 from morning_news.blocks.telegram_block import TelegramBlock
-from morning_news.core import clock, message, politics, topics
+from morning_news.core import clock, cost, message, politics, topics
 
 DATA = Path(__file__).parent / "data"
 CFG = config.load()
@@ -68,7 +68,8 @@ class FakeGemini:
         rows = json.loads(prompt[prompt.rindex("\n\n") + 2:])
         out = self.answer(rows) if self.answer else [
             {"id": r["id"], "zh_title": "中" + r["term"], "zh_headline": "中文標題" + str(r["id"]), "politics": False, "same_as": -1} for r in rows]
-        return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(out)}]}}]}).encode())
+        return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(out)}]}}],
+                                      "usageMetadata": {"promptTokenCount": 2000, "candidatesTokenCount": 900, "thoughtsTokenCount": 100}}).encode())
 
 
 def go(tmp_path, now, tg, *args, env=None, get=feed, ai=None, log=lambda *_: None):
@@ -503,12 +504,62 @@ def test_broken_files_are_kept_aside(tmp_path):
     assert (tmp_path / "state.json.broken").exists()
 
 
+# ---------- 翻譯用量 ----------
+def test_cost_uses_price_of_that_day():
+    use = {}
+    cost.add(use, "2026-12-31", "gemini-3.8-flash", calls=1, **{"in": 1_000_000, "out": 1_000_000})
+    cost.add(use, "2027-01-01", "gemini-3.8-flash", calls=1, **{"in": 1_000_000, "out": 1_000_000})
+    cost.add(use, "2027-01-02", "gemini-3.5-flash-lite", calls=2, **{"in": 1_000_000, "out": 1_000_000})
+    def usd(*days):
+        return round(cost.total(use, list(days), CFG.prices)["usd"], 6)
+    assert (usd("2026-12-31"), usd("2027-01-01"), usd("2027-01-02")) == (4.5, 9.0, 2.8)
+    assert usd("2026-12-31", "2027-01-01", "2027-01-02") == 16.3
+    assert cost.line(cost.total(use, ["2026-12-01"], CFG.prices)) == ""
+    assert "沒有設定價格" in cost.line(cost.total(use, ["2027-01-02"], {}))
+
+
+@pytest.mark.parametrize("meta,want", [
+    ({"promptTokenCount": 5, "candidatesTokenCount": 3, "thoughtsTokenCount": 2}, (5, 5)), ({"promptTokenCount": "x"}, (0, 0)), (None, (0, 0)), ([], (0, 0))])
+def test_tokens(meta, want):
+    assert cost.tokens(meta) == want
+
+
+def test_every_model_has_a_price():
+    assert set(CFG.models) <= set(CFG.prices)
+
+
+def test_weekly_shows_translation_cost(tmp_path):
+    tg = FakeTelegram()
+    overseas(tmp_path)
+    for d, hm in ((26, "07:35"), (27, "07:35"), (27, "09:10")):
+        go(tmp_path, tpe(d, hm), tg, env=KEY)
+    # 3 次、每次送出 2000 收回 1000 → 3 ×(2000×0.75 + 1000×3.75)÷100 萬 = 0.01575
+    assert "這週翻譯：3 次、9,000 token，照付費價估計約 0.016 美元。金鑰在免費版就是 0 元。" in tg.text() and "這週翻譯" not in tg.text(0)
+    assert json.loads((tmp_path / "usage.json").read_text(encoding="utf-8"))["2026-12-26"]["gemini-3.8-flash"] == {"calls": 1, "in": 2000, "out": 1000, "lost": 0}
+
+
+def test_lost_calls_are_mentioned(tmp_path):
+    tg = FakeTelegram()
+    overseas(tmp_path)
+    go(tmp_path, tpe(27, "09:10"), tg, env=KEY, ai=FakeGemini(boom=TimeoutError()))
+    assert "另有 4 次沒回應" in tg.text()        # 晨報和一週大事各試了兩個模型
+
+
+def test_unrelated_english_headline_goes_last():
+    now = tpe(26, "07:35")
+    ts = [topic("christian braun", 9000, now, ("Luka Doncic to miss Christmas clash", "https://e/1")),
+          topic("nikola jokic", 500, now, ("Jokic scores 40 in win", "https://e/2")),
+          topic("stephen curry", 400, now, ("柯瑞三分球破紀錄", "https://e/3"))]
+    assert [e["title"] for e in topics.candidates({"2026-12-26": ts}, now - timedelta(days=1))] == ["nikola jokic", "stephen curry", "christian braun"]
+
+
 # ---------- 設定 ----------
 def test_config_errors_are_clear():
     ok = {"country": {"TW": {"media": {"udn.com": "聯合"}}}, "count": {k: {"TW": 1} for k in config.KINDS}}
     assert config.parse(ok).daily == "07:30" and config.parse(ok).politics is False
     for bad in ({"time": {"daily": "7:30"}}, {"time": {"daily": "13:00"}}, {"count": {"weekday": {"TW": 0}}}, {"count": {}},
-                {"count": {**ok["count"], "weekend": {"KR": 3}}}, {"filter": {"skip": "大樂透"}}, {"filter": {"politics": "no"}}, {"country": {}}):
+                {"count": {**ok["count"], "weekend": {"KR": 3}}}, {"filter": {"skip": "大樂透"}}, {"filter": {"politics": "no"}}, {"country": {}},
+                {"ai": {"price": {"m": [{"from": "2026-01-01", "in": "x", "out": 1}]}}}, {"ai": {"price": {"m": []}}}):
         with pytest.raises(ValueError):
             config.parse({**ok, **bad})
 

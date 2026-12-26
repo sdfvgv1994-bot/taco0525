@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from datetime import timedelta
 
-from ..core import clock, message, topics
+from ..core import clock, cost, message, topics
 from ..core.kernel import BaseBlock
 from ..core.politics import is_politics
 
@@ -139,5 +139,6 @@ class WeeklyBlock(_Brief):
         days = clock.last_days(k.now, 8)[:-1]       # 送出那天不算，拿前面完整的 7 天
         since = clock.local(k.now).replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(days=7)
         parts = self.choose("weekly", days, since, add_up=True)
-        text = message.weekly_message(parts, days, k.now, since, state.get("first_collect"), state.get("last_collect"), self.late("weekly"))
+        text = message.weekly_message(parts, days, k.now, since, state.get("first_collect"), state.get("last_collect"), self.late("weekly"),
+                                      cost.line(cost.total(k.store.usage, clock.last_days(k.now, 7), k.config.prices)))
         return text, [e for _, es in parts for e in es]

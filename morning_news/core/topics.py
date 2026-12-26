@@ -195,6 +195,14 @@ def skipped(topic: dict, words) -> bool:
     return any(w.lower() in text for w in words)
 
 
+def _mentions(term: str, headline: str) -> int:
+    """標題有沒有提到熱搜字：0＝整個都有，1＝有提到其中一個英文字（姓或名），2＝沒有。"""
+    if term.lower() in headline.lower():
+        return 0
+    words = {w for w in re.findall(r"[a-z]{3,}", term.lower())} - {"the", "and", "for", "new", "with"}
+    return 1 if words & set(re.findall(r"[a-z]+", headline.lower())) else 2
+
+
 def _entry(g: list[dict]) -> dict | None:
     """一組話題 → 晨報上的一則。沒有任何名單上的新聞就不放（只有一個字，看不懂在紅什麼）。"""
     news, seen = [], set()
@@ -205,9 +213,11 @@ def _entry(g: list[dict]) -> dict | None:
     if not news:
         return None
     # 標題有提到熱搜字的優先，比較看得出在紅什麼
-    word = g[0]["title"].lower()
-    news.sort(key=lambda n: word not in n["title"].lower())
-    e = {"title": g[0]["title"], "traffic": g[0]["traffic"], "news": news}
+    word = g[0]["title"]
+    news.sort(key=lambda n: _mentions(word, n["title"]))
+    # 英文熱搜配到的英文新聞完全沒提到它（熱搜是 A 球員，新聞在講 B）：看不出 A 在紅什麼，排到後面
+    unclear = _mentions(word, news[0]["title"]) == 2 and not re.search(rf"[{_CJK}]", word + news[0]["title"])
+    e = {"title": word, "traffic": g[0]["traffic"], "news": news, "unclear": unclear}
     return {**e, "category": category(e)}
 
 
@@ -231,7 +241,7 @@ def candidates(days: dict[str, list[dict]], since: datetime, shown=(), skip=(), 
         for t in g:
             best[t["day"]] = max(best.get(t["day"], 0), t["traffic"])
         out.append({**e, "days": sorted(best), "score": sum(best.values()) if add_up else e["traffic"]})
-    out.sort(key=lambda e: (-e["score"], -len({n["source"] for n in e["news"]}), e["title"]))
+    out.sort(key=lambda e: (e["unclear"], -e["score"], -len({n["source"] for n in e["news"]}), e["title"]))
     return out
 
 

@@ -119,7 +119,8 @@ def daily_message(parts, now: datetime, since: datetime, first: str | None, last
                  _notes(parts, now, since, first, last, late))
 
 
-def weekly_message(parts, days: list[str], now: datetime, since: datetime, first: str | None, last: str | None, late=()) -> str:
+def weekly_message(parts, days: list[str], now: datetime, since: datetime, first: str | None, last: str | None, late=(),
+                   cost: str = "") -> str:
     head = f"<b>📅 一週大事</b>\n{_md(days[0])}～{_md(days[-1])}｜這週最紅的話題，找影片題材用"
     if not any(es for _, es in parts):
         return head + "\n\n這週還沒有收到資料。"
@@ -129,4 +130,4 @@ def weekly_message(parts, days: list[str], now: datetime, since: datetime, first
         tag = "" if e.get("foreign") else f"【{e['category']}】"
         return f"{tag}{_name(e)}（最高 {traffic_text(e['traffic'])}，{when}）\n{_headline(e)}｜{_links(e, 2)}"
 
-    return _body(head, parts, line, _notes(parts, now, since, first, last, late))
+    return _body(head, parts, line, _notes(parts, now, since, first, last, late) + ([_esc(cost)] if cost else []))

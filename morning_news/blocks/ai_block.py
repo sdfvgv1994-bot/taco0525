@@ -12,6 +12,7 @@ import re
 import urllib.error
 import urllib.request
 
+from ..core import clock, cost
 from ..core.kernel import BaseBlock
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -20,8 +21,9 @@ PROMPT = """你是台灣的新聞編輯。下面的 JSON 是網路熱門話題�
 
 每一筆都要回傳：
 - id：原本的 id
-- zh_title：熱搜字的台灣慣用說法。人名、作品名、公司名用台灣常見譯名；沒有常見譯名就音譯，或保留原文。TW 的照抄。
-- zh_headline：把 headline 翻成自然的台灣繁體中文，最多 45 個字。只翻標題有寫的，不要補充、不要猜。TW 的照抄。
+- zh_title：熱搜字的台灣慣用說法。先看 headline 判斷它是人、團體、作品還是一般的字。人名、團體名、作品名、球隊名用台灣媒體常見的譯名；
+  沒有常見譯名或沒把握就保留原文，不要照字面意思翻（例如搞笑團體「アンタッチャブル」保留原文）。TW 的照抄。
+- zh_headline：把 headline 翻成自然的台灣繁體中文，最多 45 個字，像台灣新聞標題那樣順。只翻標題有寫的，不要補充、不要猜。人名規則同上。TW 的照抄。
 - politics：主要在講政治嗎（政黨、選舉、政治人物、政府鬥爭、外交、戰爭決策）？天氣、津貼、稅務、社會案件、娛樂、運動都不算。
 - same_as：和前面某一筆講的是同一件事（不同國家也算）就填那筆的 id，沒有就填 -1。
 
@@ -55,16 +57,23 @@ class AIBlock(BaseBlock):
 
     def _ask(self, model: str, rows: list[dict]) -> list:
         body = {"contents": [{"role": "user", "parts": [{"text": PROMPT + "\n\n" + json.dumps(rows, ensure_ascii=False)}]}],
-                "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": SCHEMA}}
+                "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": SCHEMA,
+                                     "thinkingConfig": {"thinkingLevel": "low"}}}     # 翻標題不用想太久，想太久會等到逾時
         req = urllib.request.Request(API.format(model=model), data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
                                      headers={"Content-Type": "application/json", "x-goog-api-key": self.key}, method="POST")
         with self.opener(req, timeout=90) as r:
             data = json.loads(r.read().decode("utf-8"))
+        sent, got = cost.tokens(data.get("usageMetadata"))      # 先記用量：內容就算看不懂也一樣算錢
+        self._count(model, calls=1, **{"in": sent, "out": got})
+        self.kernel.log(f"Gemini（{model}）用量：送出 {sent}、收回 {got} token")
         parts = data["candidates"][0]["content"]["parts"]
         out = json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
         if not isinstance(out, list):
             raise ValueError("回來的不是清單")
         return out
+
+    def _count(self, model: str, **more) -> None:
+        cost.add(self.kernel.store.usage, clock.day_of(self.kernel.now), model, **more)
 
     def review(self, entries: list[dict]) -> bool:
         """直接在每一則上補 zh_title、zh_headline、ai_politics、ai_same（前面那則的位置）。做成了回傳 True。"""
@@ -84,6 +93,8 @@ class AIBlock(BaseBlock):
                 k.log(f"⚠ Gemini（{model}）回應 {e.code}，換下一個")
                 continue
             except Exception as e:      # noqa: BLE001  不印內容，只留種類
+                if isinstance(e, OSError):
+                    self._count(model, lost=1)      # 逾時或斷線：Google 可能已經算了，但我們不知道多少
                 k.log(f"⚠ Gemini（{model}）沒有成功：{type(e).__name__}，換下一個")
                 continue
             k.log(f"Gemini（{model}）處理了 {len(got)}/{len(entries)} 則")

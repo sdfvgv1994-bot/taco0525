@@ -22,6 +22,7 @@ class StoreBlock(BaseBlock):
         for d in ("days", "briefs", "weekly"):
             (self.folder / d).mkdir(parents=True, exist_ok=True)
         self.state = self._read(self.folder / "state.json", dict)
+        self.usage = self._read(self.folder / "usage.json", dict)       # 每天翻譯用了多少，格式在 core/cost.py
         kernel.store = self
 
     def _read(self, path: Path, kind):
@@ -45,6 +46,8 @@ class StoreBlock(BaseBlock):
 
     def save_state(self) -> None:
         self._write(self.folder / "state.json", json.dumps(self.state, ensure_ascii=False, indent=1, sort_keys=True))
+        if self.usage:
+            self._write(self.folder / "usage.json", json.dumps(self.usage, ensure_ascii=False, indent=1, sort_keys=True))
 
     def topics(self, country: str, day: str) -> list[dict]:
         keys = {"title", "traffic", "started", "seen", "news"}

@@ -29,6 +29,12 @@ skip = ["大樂透", "威力彩", "今彩539", "統一發票", "open on christma
 [ai]
 models = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 
+# 付費版的價格（每 100 萬 token 幾美元），只用來在一週大事估計「如果要付費會是多少」。
+# 2026-12-26 查 Google 官方價目表；gemini-3.8-flash 從 2027-01-01 起漲價。Google 改價時加一段新的 from 就好。
+[ai.price]
+"gemini-3.8-flash" = [{ from = "2026-01-01", in = 0.75, out = 3.75 }, { from = "2027-01-01", in = 1.5, out = 7.5 }]
+"gemini-3.5-flash-lite" = [{ from = "2026-01-01", in = 0.3, out = 2.5 }]
+
 # 只放這些媒體的連結。熱搜裡偶爾會混進假網站和垃圾連結，不在名單上的一律不放。
 # 左邊是網域（子網域也算），右邊是晨報上顯示的名稱。
 [country.TW]

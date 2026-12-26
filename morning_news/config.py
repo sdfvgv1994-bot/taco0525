@@ -36,6 +36,7 @@ class Config:
     politics: bool = False
     skip: tuple = ()
     models: tuple = field(default_factory=tuple)
+    prices: dict = field(default_factory=dict)
 
 
 def _clock(section: dict, key: str, default: str) -> str:
@@ -55,6 +56,18 @@ def _words(where: str, v) -> tuple:
     if not isinstance(v, list) or not all(isinstance(x, str) for x in v):
         raise ValueError(f'設定檔 {where} 要寫成 ["甲", "乙"] 這樣的清單')
     return tuple(x for x in v if x.strip())
+
+
+def _prices(v) -> dict:
+    where = "設定檔 [ai.price]"
+    if not isinstance(v, dict):
+        raise ValueError(f"{where} 要是一個模型一行")
+    for model, rows in v.items():
+        for p in rows if isinstance(rows, list) and rows else [None]:
+            if not (isinstance(p, dict) and re.fullmatch(r"\d{4}-\d\d-\d\d", str(p.get("from")))
+                    and all(isinstance(p.get(k), (int, float)) and not isinstance(p[k], bool) and p[k] >= 0 for k in ("in", "out"))):
+                raise ValueError(f'{where} {model} 要寫成 [{{ from = "2026-01-01", in = 0.3, out = 2.5 }}] 這樣')
+    return {m: list(rows) for m, rows in v.items()}
 
 
 def parse(data: dict) -> Config:
@@ -88,6 +101,7 @@ def parse(data: dict) -> Config:
         collect_minutes=_number("[time] collect_minutes", t.get("collect_minutes", 25), 10, 180),
         politics=politics, skip=_words("[filter] skip", f.get("skip", [])),
         models=_words("[ai] models", data.get("ai", {}).get("models", [])),
+        prices=_prices(data.get("ai", {}).get("price", {})),
     )
     if cfg.daily >= cfg.daily_until or cfg.weekly >= cfg.weekly_until:
         raise ValueError("設定檔 [time]：最晚時間（until）要比開始時間晚")

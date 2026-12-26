@@ -44,6 +44,7 @@ Chat ID 不用再設：一對一聊天時，同一個人對每個機器人的 Ch
 | `blocks/ai_block.py` | AI 幫手：翻譯海外標題，再檢查一次政治和重複。壞掉時晨報照送 |
 | `blocks/brief_blocks.py` | 每天晨報、一週大事兩塊，互不相干，可以只留一塊 |
 | `blocks/telegram_block.py` | 推播：用晨報自己的金鑰送出 |
+| `core/cost.py` | 規則：把翻譯用量換算成錢 |
 | `core/kernel.py` | 微核心：積木在這裡註冊、用事件溝通，一塊壞掉不影響別塊 |
 | `core/topics.py`、`politics.py`、`clock.py`、`message.py` | 規則（純函式）：去垃圾、合併同一件事、排名、政治判斷、時間、排版 |
 
@@ -51,7 +52,7 @@ Chat ID 不用再設：一對一聊天時，同一個人對每個機器人的 Ch
 
 ## 資料放哪裡
 
-`news-data` 分支：`days/` 是每天的話題，`briefs/` 和 `weekly/` 是送出過的內容，之後找題材可以翻。
+`news-data` 分支：`days/` 是每天的話題，`briefs/` 和 `weekly/` 是送出過的內容，之後找題材可以翻；`usage.json` 是翻譯用量。
 這個倉庫是公開的，所以裡面只放熱搜和新聞連結，不放金鑰和 Chat ID。
 
 ## 怎麼判斷政治
@@ -64,6 +65,16 @@ Chat ID 不用再設：一對一聊天時，同一個人對每個機器人的 Ch
 - **會誤刪的**：標題剛好有那些字的非政治話題（例如總統去探視災區的意外事故、影集《Mayor of Kingstown》）
 
 詞庫在 `core/politics.py`，看到漏的或誤刪的，加一個字就好。
+
+## 翻譯用了多少、要不要錢
+
+每次請 Gemini 翻譯，都會把 Google 回報的 token 數記在 `news-data` 分支的 `usage.json`。
+星期日的一週大事最後有一行：這週幾次、多少 token、照付費價估計多少美元。
+
+- **這是估計，不是帳單**。金鑰在免費版時就是 0 元；價格寫在 `config.toml` 的 `[ai.price]`，Google 改價要跟著改
+- **只算這個程式用的**，同一把金鑰在別的地方用掉的不在裡面
+- **怎麼看有沒有開付費**：到 Google AI Studio 的 API keys 頁，看那把金鑰的專案，Plan 寫 Paid 就是付費版，會真的收錢；
+  寫 Set up billing 就是還沒綁帳單，是免費版
 
 ## 要知道的事
 
