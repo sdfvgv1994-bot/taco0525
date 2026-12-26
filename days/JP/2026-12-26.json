@@ -3,7 +3,7 @@
   "title": "npbジュニアトーナメント",
   "traffic": 100,
   "started": "2026-12-26T04:50:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": [
    {
     "title": "DeNAの村田2軍監督のジュニアが好救援、背番号は父と同じ25に「荷が重い」と照れ笑い【NPBジュニアトーナメント】",
@@ -19,6 +19,11 @@
     "title": "DeNA村田修一Jr.瑛梧 ストッパーで1回無失点に抑え初戦勝利に貢献 父は「2軍戦より緊張した」",
     "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261226-0152",
     "source": "d menu"
+   },
+   {
+    "title": "DeNA村田修一Jr.瑛梧 ストッパーで1回無失点に抑え初戦勝利に貢献 父は「2軍戦より緊張した」",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261226-0152?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2",
+    "source": "d menu"
    }
   ]
  },
@@ -26,14 +31,14 @@
   "title": "イープラス",
   "traffic": 500,
   "started": "2026-12-26T04:40:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": []
  },
  {
   "title": "テレビ",
   "traffic": 200,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": [
    {
     "title": "パナソニックが18年ぶりに超大画面テレビを投入！反転攻勢の切り札「SQD Mini LED」とは？（＠ＤＩＭＥ）",
@@ -69,21 +74,21 @@
   "title": "アナタハン島",
   "traffic": 100,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": []
  },
  {
   "title": "石井大智",
   "traffic": 200,
   "started": "2026-12-26T04:20:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": []
  },
  {
   "title": "マツダ・rx-7",
   "traffic": 200,
   "started": "2026-12-26T04:20:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": [
    {
     "title": "「存在感はスーパーカー級！」3ローターNAを積んだ近未来型RX-7のすべて（MotorFan）",
@@ -133,6 +138,72 @@
     "title": "リールFW上田綺世がオシムヘン超えの驚異的な得点ペースを記録 加入後の決定力の高さに現地メディアも注目",
     "url": "https://news.yahoo.co.jp/articles/372489a5918912f0ba7d8e35ac39659a556734b5",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "村重杏奈",
+  "traffic": 5000,
+  "started": "2026-12-26T05:00:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": [
+   {
+    "title": "【実際の投稿】「まだ！まだ、、、、 若い（美貌）エルフ」八木亜希子アナ、2年ぶり『明石家サンタ』衣装を投稿、ファン反応「ファンです」",
+    "url": "https://www.chunichi.co.jp/article/1358641",
+    "source": "中日新聞"
+   },
+   {
+    "title": "【明石家サンタ】たった一言で合格勝ち取った“芸人” さんまがエール",
+    "url": "https://www.oricon.co.jp/news/2502301/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "木原龍一",
+  "traffic": 500,
+  "started": "2026-12-26T05:00:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": [
+   {
+    "title": "りくりゅう秘話》木原龍一から突然の連絡…トロントの“恩人”が明かす、カナダを離れる時にかかってきた電話「普段はメッセージで来るんですが…」（文春オンライン",
+    "url": "https://news.yahoo.co.jp/articles/aad6e1dc1af9d1a099188404d1f735cea9d41501",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「りくりゅう」の歩みが絵本に",
+    "url": "https://mainichi.jp/articles/20261226/ddm/013/200/011000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "顔面蒼白の木原龍一を浮上させた三浦璃来の言葉 ミラノ冬季五輪フィギュア、失敗SPからの24時間",
+    "url": "https://www.tokyo-np.co.jp/article/536589",
+    "source": "東京新聞"
+   }
+  ]
+ },
+ {
+  "title": "中丸雄一",
+  "traffic": 200,
+  "started": "2026-12-26T05:00:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": []
+ },
+ {
+  "title": "それsnow manにやらせて下さい",
+  "traffic": 500,
+  "started": "2026-12-26T05:00:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": [
+   {
+    "title": "【それSnow Manにやらせて下さい】フレンドパーク企画で柳楽優弥チーム＆芸人チームと対決 目黒蓮が久々参加＆名物アトラクションも復活（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/9750e93d75a7c57f527595496a0dc393fd22a93c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "それＳｎｏｗ Ｍａｎにやらせて下さい★２日午後５時〜フレンドパーク４時間SP [字]",
+    "url": "https://www.tbs.co.jp/tv/20270102_CC49.html",
+    "source": "TBS"
    }
   ]
  }

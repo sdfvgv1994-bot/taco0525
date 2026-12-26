@@ -3,7 +3,7 @@
   "title": "paddy pimblett",
   "traffic": 500,
   "started": "2026-12-26T04:40:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": [
    {
     "title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
@@ -16,7 +16,7 @@
   "title": "iren",
   "traffic": 200,
   "started": "2026-12-26T04:40:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": [
    {
     "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
@@ -27,10 +27,16 @@
  },
  {
   "title": "masked singer",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:02:41Z",
-  "news": []
+  "seen": "2026-12-26T05:12:06Z",
+  "news": [
+   {
+    "title": "Britney Spears, ‘Mean Girls,’ and Cocktail Shrimp: Here’s What to Know About ‘The Masked Singer’ Season 15",
+    "url": "https://sg.news.yahoo.com/britney-spears-mean-girls-cocktail-160634905.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "masked singer season 15",
@@ -62,7 +68,7 @@
   "title": "jenny mccarthy",
   "traffic": 500,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": [
    {
     "title": "Jenny McCarthy Refuses to Give Up This Tradition on Christmas",
@@ -80,7 +86,7 @@
   "title": "christian braun",
   "traffic": 500,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": [
    {
     "title": "Derrick Jones Jr. is already pushing Christian Braun for his Nuggets starting spot",
@@ -96,6 +102,11 @@
     "title": "Luka Dončić out for Christmas Day game against Sixers",
     "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
     "source": "NBA"
+   },
+   {
+    "title": "Christian Braun hits the trey vs. Los Angeles Lakers",
+    "url": "https://www.espn.com/video/clip/_/id/50834707/christian-braun-hits-trey-vs-los-angeles-lakers",
+    "source": "ESPN"
    }
   ]
  },
@@ -103,7 +114,7 @@
   "title": "marvin bagley",
   "traffic": 2000,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:02:41Z",
+  "seen": "2026-12-26T05:12:06Z",
   "news": []
  },
  {
@@ -138,6 +149,57 @@
    {
     "title": "Reports: Knicks, Karl-Anthony Towns agree to 4-year deal",
     "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "anderson cooper",
+  "traffic": 200,
+  "started": "2026-12-26T04:50:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": [
+   {
+    "title": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
+    "url": "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "stephen amell",
+  "traffic": 500,
+  "started": "2026-12-26T04:40:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": [
+   {
+    "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/baywatch-gets-early-premiere-following-200000452.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl standings seahawks",
+  "traffic": 20000,
+  "started": "2026-12-26T04:30:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": []
+ },
+ {
+  "title": "brandin podziemski",
+  "traffic": 500,
+  "started": "2026-12-26T04:30:00Z",
+  "seen": "2026-12-26T05:12:06Z",
+  "news": [
+   {
+    "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+    "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+    "source": "ESPN"
+   },
+   {
+    "title": "Game Recap: Clippers 114, Warriors 109 (Dec. 23)",
+    "url": "https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23",
     "source": "NBA"
    }
   ]
