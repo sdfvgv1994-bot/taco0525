@@ -33,9 +33,15 @@ SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["id", "zh_ti
                          "politics": {"type": "BOOLEAN"}, "same_as": {"type": "INTEGER"}}}}
 
 
-_HANGUL = re.compile(r"[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]")
+# 標題裡正常會出現的文字：英文（含重音字母）、希臘字母、中文、日文、注音、全形字
+_USUAL = re.compile(r"[\u0000-\u024f\u0370-\u03ff\u1e00-\u1eff\u3005-\u3007\u3040-\u312f\u3400-\u9fff\uf900-\ufaff\uff00-\uff9f\U00020000-\U0003ffff]")
 ENOUGH = 0.8        # 至少處理了八成才算成功，不然換下一個模型
 _LINK = re.compile(r"https?:|<|>|@\w{4,}|[a-z0-9-]+\.[a-z]{2,}\b", re.I | re.A)     # Telegram 會自動把這些變成可以點的
+
+
+def _odd_letters(s: str) -> bool:
+    """AI 偶爾會在中文裡冒出幾個韓文、喬治亞文之類的字母。"""
+    return any(c.isalpha() and not _USUAL.match(c) for c in s)
 
 
 def _plain(s, most: int) -> str:
@@ -122,7 +128,7 @@ class AIBlock(BaseBlock):
             if entries[i]["foreign"]:
                 for key, most in (("zh_title", 60), ("zh_headline", 120)):
                     s = _plain(r.get(key), most)
-                    new[key] = "" if _HANGUL.search(s) else s       # 偶爾會混進韓文字，那則就放原文
+                    new[key] = "" if _odd_letters(s) else s     # 那則就放原文
             if isinstance(same, int) and not isinstance(same, bool) and 0 <= same < i:
                 new["ai_same"] = same
             out[i] = new
