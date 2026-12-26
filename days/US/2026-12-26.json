@@ -3,7 +3,7 @@
   "title": "paddy pimblett",
   "traffic": 500,
   "started": "2026-12-26T04:40:00Z",
-  "seen": "2026-12-26T07:17:04Z",
+  "seen": "2026-12-26T07:47:02Z",
   "news": [
    {
     "title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
@@ -157,7 +157,7 @@
   "title": "anderson cooper",
   "traffic": 200,
   "started": "2026-12-26T04:50:00Z",
-  "seen": "2026-12-26T07:17:04Z",
+  "seen": "2026-12-26T07:47:02Z",
   "news": [
    {
     "title": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
@@ -213,7 +213,7 @@
   "title": "julian strawther",
   "traffic": 500,
   "started": "2026-12-26T05:30:00Z",
-  "seen": "2026-12-26T07:17:04Z",
+  "seen": "2026-12-26T07:47:02Z",
   "news": [
    {
     "title": "Nuggets 126-88 Clippers (Dec 21, 2026) Game Recap",
@@ -236,7 +236,7 @@
   "title": "martin short",
   "traffic": 200,
   "started": "2026-12-26T05:30:00Z",
-  "seen": "2026-12-26T07:17:04Z",
+  "seen": "2026-12-26T07:47:02Z",
   "news": []
  },
  {
@@ -256,14 +256,14 @@
   "title": "anya taylor-joy",
   "traffic": 2000,
   "started": "2026-12-26T05:00:00Z",
-  "seen": "2026-12-26T07:17:04Z",
+  "seen": "2026-12-26T07:47:02Z",
   "news": []
  },
  {
   "title": "seth meyers",
   "traffic": 200,
   "started": "2026-12-26T05:50:00Z",
-  "seen": "2026-12-26T07:17:04Z",
+  "seen": "2026-12-26T07:47:02Z",
   "news": [
    {
     "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’",
@@ -281,7 +281,7 @@
   "title": "warriors game today",
   "traffic": 500,
   "started": "2026-12-26T04:50:00Z",
-  "seen": "2026-12-26T07:17:04Z",
+  "seen": "2026-12-26T07:47:02Z",
   "news": [
    {
     "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
@@ -292,6 +292,39 @@
     "title": "Game Recap: Clippers 114, Warriors 109 (Dec. 23)",
     "url": "https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23",
     "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "noah jupe",
+  "traffic": 200,
+  "started": "2026-12-26T07:30:00Z",
+  "seen": "2026-12-26T07:47:02Z",
+  "news": []
+ },
+ {
+  "title": "the rookie",
+  "traffic": 200,
+  "started": "2026-12-26T07:30:00Z",
+  "seen": "2026-12-26T07:47:02Z",
+  "news": [
+   {
+    "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/rookie-officially-brings-back-fan-174714685.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "seattle mariners",
+  "traffic": 100,
+  "started": "2026-12-26T07:20:00Z",
+  "seen": "2026-12-26T07:47:02Z",
+  "news": [
+   {
+    "title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
+    "url": "https://sports.yahoo.com/mlb/articles/mariners-traded-harry-ford-nationals-233000410.html",
+    "source": "Yahoo"
    }
   ]
  }
