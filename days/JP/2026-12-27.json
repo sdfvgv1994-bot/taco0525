@@ -194,7 +194,7 @@
   "title": "hull vs liverpool",
   "traffic": 500,
   "started": "2026-12-26T17:50:00Z",
-  "seen": "2026-12-26T21:17:10Z",
+  "seen": "2026-12-26T21:47:42Z",
   "news": []
  },
  {
@@ -224,12 +224,17 @@
   "title": "じゃああんたが作ってみろよ",
   "traffic": 500,
   "started": "2026-12-26T18:00:00Z",
-  "seen": "2026-12-26T21:17:10Z",
+  "seen": "2026-12-26T21:47:42Z",
   "news": [
    {
     "title": "＜じゃあ、あんたが作ってみろよ＞夏帆＆竹内涼真の人気ラブコメが一挙放送 「そばもいいけど筑前煮もいいよSP」",
     "url": "https://news.yahoo.co.jp/articles/f144d2ee425180a614163cbc135aeca8a1ceda03",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP [字]",
+    "url": "https://www.tbs.co.jp/tv/20261227_CB5D.html",
+    "source": "TBS"
    }
   ]
  },
@@ -250,7 +255,7 @@
   "title": "ニューカッスル 対 マンc",
   "traffic": 2000,
   "started": "2026-12-26T19:30:00Z",
-  "seen": "2026-12-26T21:17:10Z",
+  "seen": "2026-12-26T21:47:42Z",
   "news": [
    {
     "title": "ハーランドの数少ない苦手な相手？ ニューカッスル指揮官が封じ込めに自信（サッカーキング）",
@@ -261,9 +266,9 @@
  },
  {
   "title": "newcastle vs man city",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T20:10:00Z",
-  "seen": "2026-12-26T21:17:10Z",
+  "seen": "2026-12-26T21:47:42Z",
   "news": []
  },
  {
@@ -286,16 +291,16 @@
  },
  {
   "title": "食中毒",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T20:50:00Z",
-  "seen": "2026-12-26T21:17:10Z",
+  "seen": "2026-12-26T21:47:42Z",
   "news": []
  },
  {
   "title": "気温",
   "traffic": 200,
   "started": "2026-12-26T20:40:00Z",
-  "seen": "2026-12-26T21:17:10Z",
+  "seen": "2026-12-26T21:47:42Z",
   "news": [
    {
     "title": "クリスマスは気温急降下 あすから寒波襲来 JPCZ発生か",
@@ -318,12 +323,60 @@
   "title": "カイル・タッカー",
   "traffic": 100,
   "started": "2026-12-26T19:40:00Z",
-  "seen": "2026-12-26T21:17:10Z",
+  "seen": "2026-12-26T21:47:42Z",
   "news": [
    {
     "title": "「10年契約を提示していたと…」ドジャース、年俸88億円男が早くも窮地に立たされた！？ 米メディアが言及「30歳で再びFA市場に」（ベースボールチャンネル）",
     "url": "https://news.yahoo.co.jp/articles/fc3446f3b405d74021b2b8f54f6efc20bd31a2ae",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "宮崎県知事選挙",
+  "traffic": 100,
+  "started": "2026-12-26T21:20:00Z",
+  "seen": "2026-12-26T21:47:42Z",
+  "news": [
+   {
+    "title": "元職・現職・新人の3人による宮崎県知事選は終盤戦 27日投開票へ 各陣営が語る手ごたえとは",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3185119",
+    "source": "TBS"
+   },
+   {
+    "title": "宮崎県知事選27日投開票 経済成長や所得増で論戦 元現新3人争う",
+    "url": "https://www.asahi.com/articles/ASVDT46FCVDTTIPE02DM.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "田口真彩",
+  "traffic": 1000,
+  "started": "2026-12-26T21:10:00Z",
+  "seen": "2026-12-26T21:47:42Z",
+  "news": []
+ },
+ {
+  "title": "オルカン",
+  "traffic": 100,
+  "started": "2026-12-26T20:30:00Z",
+  "seen": "2026-12-26T21:47:42Z",
+  "news": [
+   {
+    "title": "オリラジ中田 オルカン＋S＆P500持ちは「新旧iPhone2台持ちと一緒。わかってない」（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/db3b7380d24a409c0a2cb67e1d3993a3292dd7da",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "中田敦彦 自身の財産投資は「オルカン一択」と明かす「人類がたどり着いた最高の発明」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/27/kiji/20261227s00041000066000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "中田敦彦 オルカン併用派を新旧iPhone2台持ちに例える (2026年12月26日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33163066/",
+    "source": "livedoor"
    }
   ]
  }
