@@ -1420,5 +1420,142 @@
   "started": "2026-12-26T22:40:00Z",
   "seen": "2026-12-26T23:17:29Z",
   "news": []
+ },
+ {
+  "title": "storm",
+  "traffic": 10000,
+  "started": "2026-12-26T23:30:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": [
+   {
+    "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+    "url": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+    "source": "CNN"
+   },
+   {
+    "title": "A 'nasty nor'easter' may become a bomb cyclone as it batters holiday travelers on the I-95",
+    "url": "https://www.yahoo.com/news/weather-news/article/a-nasty-noreaster-may-become-a-bomb-cyclone-as-it-batters-holiday-travelers-on-the-i-95-223548639.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "East Coast nor'easter could be a bomb cyclone with high winds, flooding",
+    "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+    "source": "Weather Channel"
+   }
+  ]
+ },
+ {
+  "title": "landon dupont",
+  "traffic": 200,
+  "started": "2026-12-26T23:30:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": []
+ },
+ {
+  "title": "lioness netflix",
+  "traffic": 500,
+  "started": "2026-12-26T23:20:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": [
+   {
+    "title": "Jack Ryan Meets The Night Agent In Netflix's 7-Episode Thriller Series",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/jack-ryan-meets-night-agent-080018413.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "dexter lawrence",
+  "traffic": 1000,
+  "started": "2026-12-26T23:20:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": [
+   {
+    "title": "Giants' Top Storylines of 2026: Dexter Lawrence Wanted Out. The Giants Are in First Place Without Him",
+    "url": "https://www.si.com/nfl/giants/onsi/giants-dexter-lawrence-trade-dj-reader-john-harbaugh-01mamcymq52w",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "NY Giants’ top 10 stories of 2026: No. 6 — Dexter Lawrence forces way out of New York",
+    "url": "https://sports.yahoo.com/nfl/articles/ny-giants-top-10-stories-130000379.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "denny hamlin",
+  "traffic": 500,
+  "started": "2026-12-26T23:20:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": [
+   {
+    "title": "Denny Hamlin’s 2026 Season Proves Luck Is Not A Title",
+    "url": "https://sports.yahoo.com/nascar/articles/denny-hamlin-2026-season-proves-193730677.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bozoma saint john honeymoon fall",
+  "traffic": 200,
+  "started": "2026-12-26T23:20:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": [
+   {
+    "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+    "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "‘RHOBH’s Bozoma Saint John Shares Glimpse of Her Christmas Homecoming with Family After Honeymoon Injury",
+    "url": "https://people.com/rhobh-bozoma-saint-john-shares-glimpse-of-homecoming-after-honeymoon-fall-12417889",
+    "source": "People"
+   },
+   {
+    "title": "Andy Cohen gives update on ‘RHOBH’ star Bozoma Saint John’s recovery following ‘unthinkable’ 3-story fall",
+    "url": "https://pagesix.com/2026/12/21/celebrity-news/andy-cohen-gives-update-on-rhobh-star-bozoma-saint-johns-recovery-following-unthinkable-3-story-fall/",
+    "source": "Page Six"
+   }
+  ]
+ },
+ {
+  "title": "red wings vs predators",
+  "traffic": 2000,
+  "started": "2026-12-26T23:10:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": []
+ },
+ {
+  "title": "islanders vs bruins",
+  "traffic": 2000,
+  "started": "2026-12-26T23:10:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": [
+   {
+    "title": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
+    "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "penguins vs hurricanes",
+  "traffic": 2000,
+  "started": "2026-12-26T23:10:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": []
+ },
+ {
+  "title": "january weather forecast",
+  "traffic": 1000,
+  "started": "2026-12-26T23:10:00Z",
+  "seen": "2026-12-26T23:47:09Z",
+  "news": [
+   {
+    "title": "Old Farmer’s Almanac Predicts January Weather Across US",
+    "url": "https://www.newsweek.com/old-farmers-almanac-predicts-january-weather-across-us-12875371",
+    "source": "Newsweek"
+   }
+  ]
  }
 ]
