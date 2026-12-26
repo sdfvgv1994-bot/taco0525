@@ -217,6 +217,20 @@ def test_message_escapes_html():
     assert "12/25（五）" in text
 
 
+@pytest.mark.parametrize("kind", ["daily", "weekly"])
+@pytest.mark.parametrize("zh", [{}, {"zh_title": "克林<伊斯威特>", "zh_headline": "影壇傳奇 & 奧斯卡得主過世", "foreign": True}])
+def test_topic_and_headline_open_the_article(kind, zh):
+    e = entry(title="clint", news=[{"title": "Clint <dies> at 96", "url": "https://udn.com/a?x=1&y=2", "source": "聯合"},
+                                   {"title": "另一則", "url": "https://cna.com.tw/b", "source": "中央社"}], **zh)
+    now = tpe(26, "07:35")
+    text = (message.daily_message([("美國", [e])], now, now, None, None) if kind == "daily" else
+            message.weekly_message([("美國", [e])], ["2026-12-19", "2026-12-25"], now, now, None, None))
+    opens = '<a href="https://udn.com/a?x=1&amp;y=2">'
+    title, head = ("克林&lt;伊斯威特&gt;", "影壇傳奇 &amp; 奧斯卡得主過世") if zh else ("clint", "Clint &lt;dies&gt; at 96")
+    assert f"<b>{opens}{title}</a></b>" in text and f"{opens}{head}</a>｜{opens}聯合</a>" in text
+    assert ('<a href="https://cna.com.tw/b">中央社</a>' in text) is (kind == "weekly")
+
+
 def test_message_never_too_long():
     e = entry(title="字" * 200, zh_title="中" * 200, foreign=True,
               news=[{"title": "題" * 500, "url": "https://udn.com/" + "a" * 900, "source": "🎬" * 100}])
