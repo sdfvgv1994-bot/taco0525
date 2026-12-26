@@ -3,7 +3,7 @@
   "title": "アーセナルfc",
   "traffic": 200,
   "started": "2026-12-26T16:20:00Z",
-  "seen": "2026-12-26T16:47:27Z",
+  "seen": "2026-12-26T17:17:17Z",
   "news": []
  },
  {
@@ -51,7 +51,7 @@
   "title": "角田夏実",
   "traffic": 100,
   "started": "2026-12-26T16:10:00Z",
-  "seen": "2026-12-26T16:47:27Z",
+  "seen": "2026-12-26T17:17:17Z",
   "news": [
    {
     "title": "柔道金メダル美女が泥水でズブ濡れ「分かってたのに。悔しい！」 またも鬼門突破ならず 両拳を水面にたたきつける",
@@ -80,6 +80,60 @@
     "title": "レッズ、メジャー通算643試合登板の元ドラ１ベテラン左腕とマイナー契約 左殺しも大谷には…",
     "url": "https://www.nikkansports.com/baseball/mlb/photonews/photonews_nsInc_202612250000497-0.html",
     "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "ハル 対 リヴァプール",
+  "traffic": 1000,
+  "started": "2026-12-26T16:50:00Z",
+  "seen": "2026-12-26T17:17:17Z",
+  "news": [
+   {
+    "title": "サッカー＝リバプール、ハル戦でのファンダイク復帰は不透明（ロイター）",
+    "url": "https://news.yahoo.co.jp/articles/9e35e6da698232c670d5cc417a79c9c8b1c1253a",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "トライアウト",
+  "traffic": 1000,
+  "started": "2026-12-26T16:50:00Z",
+  "seen": "2026-12-26T17:17:17Z",
+  "news": [
+   {
+    "title": "トライアウト参加19選手の去就が未定…年末特番｢プロ野球戦力外通告」で3選手の進路判明へ（高校野球ドットコム）",
+    "url": "https://news.yahoo.co.jp/articles/dcba2e2915f21bb9642e4fe6b38698bd6aabadb0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【オイシックス新潟】前中日・宇佐見真吾が選手兼任バッテリーコーチとして入団「プレーする機会をいただけたことに心から感謝」",
+    "url": "https://news.ntv.co.jp/category/sports/bc0038f4a2b1482ba1e9f88b5f0f4a2c",
+    "source": "日本電視台"
+   },
+   {
+    "title": "レッズ、メジャー通算643試合登板の元ドラ１ベテラン左腕とマイナー契約 左殺しも大谷には…",
+    "url": "https://www.nikkansports.com/baseball/mlb/photonews/photonews_nsInc_202612250000497-0.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "チャンピオンシップ",
+  "traffic": 100,
+  "started": "2026-12-26T16:50:00Z",
+  "seen": "2026-12-26T17:17:17Z",
+  "news": [
+   {
+    "title": "岩田智輝フル出場のバーミンガム、大橋祐紀フル出場のブラックバーンを2発撃破！ リーグ戦11勝目をマーク ｜ EFLチャンピオンシップ（DAZN News）",
+    "url": "https://news.yahoo.co.jp/articles/d45fc2bfae40c96184144e1fa33b849872590ff6",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "過去のブラックバーン戦を振り返る｜バーミンガム・シティFC",
+    "url": "https://sports.yahoo.co.jp/video/player/29207142",
+    "source": "スポーツナビ"
    }
   ]
  }
