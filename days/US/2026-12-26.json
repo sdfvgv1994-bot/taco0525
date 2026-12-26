@@ -579,9 +579,9 @@
  },
  {
   "title": "marilee burt",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T11:00:00Z",
-  "seen": "2026-12-26T11:45:48Z",
+  "seen": "2026-12-26T12:17:27Z",
   "news": [
    {
     "title": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder",
@@ -599,7 +599,7 @@
   "title": "illinois football",
   "traffic": 500,
   "started": "2026-12-26T11:00:00Z",
-  "seen": "2026-12-26T11:45:48Z",
+  "seen": "2026-12-26T12:17:27Z",
   "news": [
    {
     "title": "UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath",
@@ -655,7 +655,7 @@
   "title": "west virginia state police",
   "traffic": 100,
   "started": "2026-12-26T11:30:00Z",
-  "seen": "2026-12-26T11:45:48Z",
+  "seen": "2026-12-26T12:17:27Z",
   "news": [
    {
     "title": "West Virginia State Police issues Silver Alert for couple seen in Tucker County",
@@ -666,16 +666,22 @@
  },
  {
   "title": "lawsuit",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T11:20:00Z",
-  "seen": "2026-12-26T11:45:48Z",
-  "news": []
+  "seen": "2026-12-26T12:17:27Z",
+  "news": [
+   {
+    "title": "Jodie Turner-Smith Says Drug And Nonconsensual Sex Lawsuit Are Legally Defective",
+    "url": "https://www.tmz.com/2026/12/25/jodie-turner-smith-says-drug-nonconsensual-sex-lawsuit-has-nothing-to-do-with-her/",
+    "source": "TMZ"
+   }
+  ]
  },
  {
   "title": "rob manfred",
   "traffic": 2000,
   "started": "2026-12-26T11:10:00Z",
-  "seen": "2026-12-26T11:45:48Z",
+  "seen": "2026-12-26T12:17:27Z",
   "news": [
    {
     "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
@@ -686,6 +692,75 @@
     "title": "MLB’s Letter to Congress: What it says and what it means for MLB’s lockout",
     "url": "https://www.nbcsports.com/mlb/news/mlbs-letter-to-congress-what-it-says-and-what-it-means-for-mlbs-lockout",
     "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "chase brown",
+  "traffic": 500,
+  "started": "2026-12-26T12:00:00Z",
+  "seen": "2026-12-26T12:17:27Z",
+  "news": [
+   {
+    "title": "Chase Brown (ankle) upgrades to full, questionable",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/chase-brown-ankle-upgrades-to-full-questionable",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+    "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "football scores",
+  "traffic": 100,
+  "started": "2026-12-26T12:00:00Z",
+  "seen": "2026-12-26T12:17:27Z",
+  "news": [
+   {
+    "title": "Schottenheimer -- Cowboys' scout team cards found, not game plan",
+    "url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+    "source": "ESPN"
+   },
+   {
+    "title": "Was Cowboys' game plan discovered before Jaguars game?",
+    "url": "https://sports.yahoo.com/nfl/articles/cowboys-game-plan-discovered-jaguars-111254782.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "aston villa vs leeds",
+  "traffic": 2000,
+  "started": "2026-12-26T11:40:00Z",
+  "seen": "2026-12-26T12:17:27Z",
+  "news": [
+   {
+    "title": "Aston Villa v Leeds United: Premier League – live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "guy ritchie",
+  "traffic": 100,
+  "started": "2026-12-26T11:40:00Z",
+  "seen": "2026-12-26T12:17:27Z",
+  "news": []
+ },
+ {
+  "title": "as",
+  "traffic": 100,
+  "started": "2026-12-26T11:40:00Z",
+  "seen": "2026-12-26T12:17:27Z",
+  "news": [
+   {
+    "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+    "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+    "source": "紐約時報"
    }
   ]
  }
