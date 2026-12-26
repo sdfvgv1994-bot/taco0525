@@ -46,13 +46,15 @@ class StoreBlock(BaseBlock):
     def save_state(self) -> None:
         self._write(self.folder / "state.json", json.dumps(self.state, ensure_ascii=False, indent=1, sort_keys=True))
 
-    def topics(self, day: str) -> list[dict]:
+    def topics(self, country: str, day: str) -> list[dict]:
         keys = {"title", "traffic", "started", "seen", "news"}
-        return [t for t in self._read(self.folder / "days" / f"{day}.json", list)
+        return [t for t in self._read(self.folder / "days" / country / f"{day}.json", list)
                 if isinstance(t, dict) and keys <= t.keys()]
 
-    def save_topics(self, day: str, topics: list[dict]) -> None:
-        self._write(self.folder / "days" / f"{day}.json", json.dumps(topics, ensure_ascii=False, indent=1))
+    def save_topics(self, country: str, day: str, topics: list[dict]) -> None:
+        path = self.folder / "days" / country / f"{day}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self._write(path, json.dumps(topics, ensure_ascii=False, indent=1))
 
     def save_message(self, kind: str, day: str, text: str) -> None:
         """送出過的內容留一份，之後找影片題材可以直接翻。"""

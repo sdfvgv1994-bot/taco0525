@@ -14,7 +14,7 @@ import urllib.request
 from ..core.kernel import BaseBlock
 
 WHY = {401: "金鑰錯了或已經作廢", 404: "金鑰格式不對",
-       403: "機器人不能主動傳給你：先在 Telegram 點開它按 Start", 400: "Chat ID 不對，或還沒按過 Start"}
+       403: "機器人不能主動傳給你：先在 Telegram 點開它按 Start", 400: "Chat ID 不對、還沒按過 Start，或訊息格式有問題"}
 
 
 class TelegramBlock(BaseBlock):
@@ -31,7 +31,8 @@ class TelegramBlock(BaseBlock):
     def ready(self) -> bool:
         return bool(self.token and self.chat)
 
-    def send(self, text: str) -> None:
+    def send(self, text: str) -> bool:
+        """送出去了回傳 True；Telegram 沒回應、不知道有沒有收到回傳 False；確定沒送出就丟錯誤。"""
         body = json.dumps({"chat_id": self.chat, "text": text, "parse_mode": "HTML",
                            "disable_web_page_preview": True}, ensure_ascii=False).encode("utf-8")
         try:
@@ -41,7 +42,10 @@ class TelegramBlock(BaseBlock):
                 ok = json.loads(r.read().decode("utf-8")).get("ok")
         except urllib.error.HTTPError as e:
             raise RuntimeError(f"Telegram 回應 {e.code}（{WHY.get(e.code, '晚點會再試')}）") from None
+        except TimeoutError:
+            return False
         except Exception as e:      # noqa: BLE001  原本的錯誤訊息可能帶著網址（裡面有金鑰），只留種類
             raise RuntimeError(f"連不上 Telegram：{type(e).__name__}") from None
         if ok is not True:
             raise RuntimeError("Telegram 沒有收下這則訊息")
+        return True

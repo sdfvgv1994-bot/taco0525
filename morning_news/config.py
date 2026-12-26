@@ -7,23 +7,35 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 DEFAULT_PATH = Path(__file__).with_name("config.toml")
+FEED = "https://trends.google.com/trending/rss?geo="     # Google 熱搜「匯出 → RSS 動態消息」給的網址
+KINDS = ("weekday", "weekend", "weekly")
+
+
+@dataclass(frozen=True)
+class Country:
+    code: str
+    name: str
+    media: dict
+
+    @property
+    def url(self) -> str:
+        return FEED + self.code
 
 
 @dataclass(frozen=True)
 class Config:
+    countries: dict
+    count: dict
+    sports_max: dict
     daily: str = "07:30"
     daily_until: str = "12:00"
     weekly_day: int = 7
     weekly: str = "09:00"
     weekly_until: str = "21:00"
     collect_minutes: int = 25
-    daily_count: int = 8
-    weekly_count: int = 10
-    sports_daily: int = 2
-    sports_weekly: int = 3
+    politics: bool = False
     skip: tuple = ()
-    url: str = "https://trends.google.com/trending/rss?geo=TW"
-    media: dict = field(default_factory=dict)
+    models: tuple = field(default_factory=tuple)
 
 
 def _clock(section: dict, key: str, default: str) -> str:
@@ -33,32 +45,52 @@ def _clock(section: dict, key: str, default: str) -> str:
     return v
 
 
-def _number(section: dict, key: str, default: int, low: int, high: int) -> int:
-    v = section.get(key, default)
+def _number(where: str, v, low: int, high: int) -> int:
     if isinstance(v, bool) or not isinstance(v, int) or not low <= v <= high:
-        raise ValueError(f"設定檔 {key} 要是 {low}～{high} 的整數，現在是「{v}」")
+        raise ValueError(f"設定檔 {where} 要是 {low}～{high} 的整數，現在是「{v}」")
     return v
 
 
+def _words(where: str, v) -> tuple:
+    if not isinstance(v, list) or not all(isinstance(x, str) for x in v):
+        raise ValueError(f'設定檔 {where} 要寫成 ["甲", "乙"] 這樣的清單')
+    return tuple(x for x in v if x.strip())
+
+
 def parse(data: dict) -> Config:
-    t, p, s = data.get("time", {}), data.get("pick", {}), data.get("source", {})
+    t, f = data.get("time", {}), data.get("filter", {})
+    countries = {}
+    for code, c in data.get("country", {}).items():
+        if not re.fullmatch(r"[A-Z]{2}", code):
+            raise ValueError(f"設定檔 [country.{code}] 要用兩個大寫字母的國碼，像 TW")
+        if not c.get("media"):
+            raise ValueError(f"設定檔 [country.{code}.media] 是空的，會沒有任何連結可以放")
+        countries[code] = Country(code, str(c.get("name", code)), {str(k).lower(): str(v) for k, v in c["media"].items()})
+    count = {}
+    for kind in KINDS:
+        plan = data.get("count", {}).get(kind, {})
+        if not isinstance(plan, dict) or not plan:
+            raise ValueError(f"設定檔 [count] {kind} 要寫成 {{ TW = 10 }} 這樣")
+        for code, n in plan.items():
+            if code not in countries:
+                raise ValueError(f"設定檔 [count] {kind} 的 {code} 沒有對應的 [country.{code}]")
+            _number(f"[count] {kind} {code}", n, 1, 20)
+        count[kind] = dict(plan)
+    politics = f.get("politics", False)
+    if not isinstance(politics, bool):
+        raise ValueError("設定檔 [filter] politics 只能是 true 或 false")
     cfg = Config(
+        countries=countries, count=count,
+        sports_max={k: _number(f"[sports_max] {k}", data.get("sports_max", {}).get(k, 2), 0, 20) for k in KINDS},
         daily=_clock(t, "daily", "07:30"), daily_until=_clock(t, "daily_until", "12:00"),
-        weekly_day=_number(t, "weekly_day", 7, 1, 7),
+        weekly_day=_number("[time] weekly_day", t.get("weekly_day", 7), 1, 7),
         weekly=_clock(t, "weekly", "09:00"), weekly_until=_clock(t, "weekly_until", "21:00"),
-        collect_minutes=_number(t, "collect_minutes", 25, 10, 180),
-        daily_count=_number(p, "daily_count", 8, 1, 20), weekly_count=_number(p, "weekly_count", 10, 1, 20),
-        sports_daily=_number(p, "sports_daily", 2, 0, 20), sports_weekly=_number(p, "sports_weekly", 3, 0, 20),
-        skip=tuple(str(x) for x in p.get("skip", []) if str(x).strip()),
-        url=str(s.get("url", Config.url)),
-        media={str(k).lower(): str(v) for k, v in data.get("media", {}).items()},
+        collect_minutes=_number("[time] collect_minutes", t.get("collect_minutes", 25), 10, 180),
+        politics=politics, skip=_words("[filter] skip", f.get("skip", [])),
+        models=_words("[ai] models", data.get("ai", {}).get("models", [])),
     )
     if cfg.daily >= cfg.daily_until or cfg.weekly >= cfg.weekly_until:
         raise ValueError("設定檔 [time]：最晚時間（until）要比開始時間晚")
-    if not cfg.url.startswith("https://"):
-        raise ValueError("設定檔 [source] url 要用 https:// 開頭")
-    if not cfg.media:
-        raise ValueError("設定檔 [media] 是空的，晨報會沒有任何連結可以放")
     return cfg
 
 

@@ -1,8 +1,10 @@
-# 每天晨報：網路大事。定時收 Google 熱搜，早上推到「晨報專用」的 Telegram 機器人，星期日多送一則一週大事。
+# 每天晨報：網路大事。定時收台灣、日本、美國的 Google 熱搜，早上推到「晨報專用」的 Telegram 機器人：
+# 星期一到五放台灣、六日放海外，星期日多送一則一週大事。
 # 設定（幾點送、放幾則）在 morning_news/config.toml；收到的資料存在 news-data 分支。
 #
 # 要在這個 repo 的 Settings → Secrets and variables → Actions 設定：
 #   NEWS_TELEGRAM_TOKEN    晨報機器人的金鑰（BotFather 給的）。沒設之前只收資料、不送訊息
+#   GEMINI_API_KEY         Google AI Studio 的金鑰（免費額度），把海外標題翻成中文。沒設就放原文標題
 #   NEWS_TELEGRAM_CHAT_ID  可以不設，會用原本的 TELEGRAM_CHAT_ID
 #
 # 為什麼跟著「更新雲端看板」跑：GitHub 自己的排程在這個 repo 常常隔 3～8 小時才跑一次，早上會遲到；
@@ -26,7 +28,7 @@ on:
     paths:
       - "morning_news/**"
       - "tests/test_morning_news.py"
-      - "tests/data/trends_tw.xml"
+      - "tests/data/**"
       - ".github/workflows/morning-news.yml"
 
 permissions: {}
@@ -46,10 +48,15 @@ jobs:
           python-version: "3.12"
       - run: pip install pytest
       - run: python -m pytest -q --noconftest tests/test_morning_news.py
-      - name: 試做一份晨報（只印出來）
+      # 從別人的 fork 來的 PR 拿不到金鑰，標題會放原文，這是正常的
+      - name: 試做一份晨報（只印出來，不送）
+        shell: bash
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python -m morning_news.run --state "$RUNNER_TEMP/news" --preview | tee "$RUNNER_TEMP/preview.txt"
-          echo "::notice title=從 GitHub 連 Google 熱搜::$(grep -m1 '收到' "$RUNNER_TEMP/preview.txt" || echo '抓不到')"
+          got=$(grep -E '^(收到|沒有設定|Gemini|⚠)' "$RUNNER_TEMP/preview.txt" | tr '\n' ';' || true)
+          echo "::notice title=從 GitHub 試做晨報::${got:-抓不到}"
 
   run:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -85,6 +92,7 @@ jobs:
         env:
           NEWS_TELEGRAM_TOKEN: ${{ secrets.NEWS_TELEGRAM_TOKEN }}
           NEWS_TELEGRAM_CHAT_ID: ${{ secrets.NEWS_TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SEND: ${{ inputs.send }}
         run: |
@@ -105,5 +113,10 @@ jobs:
           git add -A
           git diff --cached --quiet && exit 0
           git commit -q -m "晨報資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do git push -q origin news-data && exit 0; sleep $((i * 5)); done
+          for i in 1 2 3; do
+            git push -q origin news-data && exit 0
+            sleep $((i * 5))
+            # 有人剛好在網頁上改了這個分支：把我們這次的疊在它後面，同一行以這次的為準
+            git fetch -q origin news-data && { git rebase -q -X theirs FETCH_HEAD || git rebase --abort; }
+          done
           exit 1
