@@ -213,7 +213,7 @@
   "title": "julian strawther",
   "traffic": 500,
   "started": "2026-12-26T05:30:00Z",
-  "seen": "2026-12-26T07:47:02Z",
+  "seen": "2026-12-26T08:17:28Z",
   "news": [
    {
     "title": "Nuggets 126-88 Clippers (Dec 21, 2026) Game Recap",
@@ -229,6 +229,16 @@
     "title": "Julian Strawther drops in 19 points vs. Warriors",
     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/julian-strawther-drops-in-19-points-vs-warriors",
     "source": "NBC Sports"
+   },
+   {
+    "title": "Nuggets 116-108 Warriors (Dec 25, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909101",
+    "source": "ESPN"
+   },
+   {
+    "title": "Game Recap: Nuggets 116, Warriors 108 (Dec. 25)",
+    "url": "https://www.nba.com/watch/video/game-recap-nuggets-116-warriors-108-dec-25",
+    "source": "NBA"
    }
   ]
  },
@@ -236,7 +246,7 @@
   "title": "martin short",
   "traffic": 200,
   "started": "2026-12-26T05:30:00Z",
-  "seen": "2026-12-26T07:47:02Z",
+  "seen": "2026-12-26T08:17:28Z",
   "news": []
  },
  {
@@ -263,7 +273,7 @@
   "title": "seth meyers",
   "traffic": 200,
   "started": "2026-12-26T05:50:00Z",
-  "seen": "2026-12-26T07:47:02Z",
+  "seen": "2026-12-26T08:17:28Z",
   "news": [
    {
     "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’",
@@ -299,14 +309,14 @@
   "title": "noah jupe",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T07:47:02Z",
+  "seen": "2026-12-26T08:17:28Z",
   "news": []
  },
  {
   "title": "the rookie",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T07:47:02Z",
+  "seen": "2026-12-26T08:17:28Z",
   "news": [
    {
     "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
@@ -319,12 +329,68 @@
   "title": "seattle mariners",
   "traffic": 100,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T07:47:02Z",
+  "seen": "2026-12-26T08:17:28Z",
   "news": [
    {
     "title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
     "url": "https://sports.yahoo.com/mlb/articles/mariners-traded-harry-ford-nationals-233000410.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "x-men",
+  "traffic": 100,
+  "started": "2026-12-26T08:00:00Z",
+  "seen": "2026-12-26T08:17:28Z",
+  "news": []
+ },
+ {
+  "title": "sa vs eng",
+  "traffic": 1000,
+  "started": "2026-12-26T07:40:00Z",
+  "seen": "2026-12-26T08:17:28Z",
+  "news": [
+   {
+    "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
+    "url": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
+    "source": "BBC"
+   },
+   {
+    "title": "SA vs ENG 2nd Test 2026 live scorecard, toss winner, winning probability, result and highlights from Centurion",
+    "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-2nd-test-071537902.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "911",
+  "traffic": 100,
+  "started": "2026-12-26T07:20:00Z",
+  "seen": "2026-12-26T08:17:28Z",
+  "news": [
+   {
+    "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
+    "url": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "kick",
+  "traffic": 1000,
+  "started": "2026-12-26T07:10:00Z",
+  "seen": "2026-12-26T08:17:28Z",
+  "news": [
+   {
+    "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
+    "url": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks",
+    "source": "NFL"
+   },
+   {
+    "title": "Bears 21-19 Packers (Dec 25, 2026) Game Recap",
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873141",
+    "source": "ESPN"
    }
   ]
  }
