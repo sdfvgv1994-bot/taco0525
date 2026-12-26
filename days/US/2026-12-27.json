@@ -617,9 +617,9 @@
  },
  {
   "title": "billy napier",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T19:50:00Z",
-  "seen": "2026-12-26T20:17:27Z",
+  "seen": "2026-12-26T20:46:58Z",
   "news": [
    {
     "title": "Billy Napier has opportunity to deliver remarkable first season following Florida departure",
@@ -630,9 +630,9 @@
  },
  {
   "title": "khory spruill",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T19:50:00Z",
-  "seen": "2026-12-26T20:17:27Z",
+  "seen": "2026-12-26T20:46:58Z",
   "news": []
  },
  {
@@ -676,6 +676,119 @@
     "title": "The burning question at the Duke’s Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
     "url": "https://apnews.com/article/dukes-mayo-bowl-preview-3b4bbc3e4bf4dc4578c0a59d414d1ab3",
     "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "bengals schedule",
+  "traffic": 10000,
+  "started": "2026-12-26T20:30:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": [
+   {
+    "title": "It’s Become Obvious How This Movie Will End for Kirk Cousins and the Vikings",
+    "url": "https://www.si.com/nfl/how-movie-ends-for-kirk-cousins-and-vikings",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "david braun",
+  "traffic": 500,
+  "started": "2026-12-26T20:20:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": [
+   {
+    "title": "Watch out for Northwestern after $80 million bonanza",
+    "url": "https://sports.yahoo.com/college-football/articles/watch-northwestern-80-million-bonanza-181939394.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "enzo fernández",
+  "traffic": 200,
+  "started": "2026-12-26T20:20:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": []
+ },
+ {
+  "title": "tornado warning",
+  "traffic": 2000,
+  "started": "2026-12-26T20:10:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": [
+   {
+    "title": "Tornado warning issued for Half Moon Bay, El Granada",
+    "url": "https://www.cbsnews.com/sanfrancisco/news/tornado-warning-issued-for-half-moon-bay-el-granada/",
+    "source": "CBS News"
+   },
+   {
+    "title": "Rare tornado warning issued for California coast as frightening storm sweeps in",
+    "url": "https://nypost.com/2026/12/26/us-news/tornado-warning-issued-for-bay-area-as-storm-settles-in/",
+    "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "samaje perine",
+  "traffic": 1000,
+  "started": "2026-12-26T20:10:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": [
+   {
+    "title": "Colts release Week 16 inactives vs. Bengals",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-26/colts-release-week-16-inactives-vs-bengals",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "erling haaland",
+  "traffic": 500,
+  "started": "2026-12-26T20:10:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": [
+   {
+    "title": "Erling Haaland may be rested by Manchester City over Christmas period, says Enzo Maresca",
+    "url": "https://www.nytimes.com/athletic/7885561/2026/12/23/erling-haaland-manchester-city-team-news/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Erling Haaland service is Man City 'duty' - Enzo Maresca",
+    "url": "https://www.espn.com/soccer/story/_/id/50837543/erling-haaland-man-city-enzo-maresca",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "haaland",
+  "traffic": 500,
+  "started": "2026-12-26T20:10:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": [
+   {
+    "title": "Transfer Rumors: Real Madrid Make Haaland Decision; Man Utd, Liverpool Battle for White",
+    "url": "https://www.si.com/soccer/transfer-rumors-real-madrid-haaland-decision-man-utd-liverpool-white",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "will riley",
+  "traffic": 200,
+  "started": "2026-12-26T20:00:00Z",
+  "seen": "2026-12-26T20:46:58Z",
+  "news": [
+   {
+    "title": "WAS starts Young, Riley, Dybantsa, Coulibaly, Sarr",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/was-starts-young-riley-dybantsa-coulibaly-sarr",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Wizards' Will Riley: Back to bench Sunday",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/wizards-will-riley-back-to-bench-sunday/",
+    "source": "CBS Sports"
    }
   ]
  }
