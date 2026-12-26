@@ -1,9 +1,9 @@
 [
  {
   "title": "光通訊",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "聯發科小金雞達發迎轉機！營收連兩月年增逾5成 光通訊、寬頻雙引擎助攻",
@@ -42,9 +42,9 @@
  },
  {
   "title": "蔣萬安",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T04:20:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "藍2028誰戰賴清德？醫大膽預言這人將出馬 曝「贏5到7%」驚人結局",
@@ -77,21 +77,21 @@
   "title": "以賽亞·哈爾特斯泰",
   "traffic": 100,
   "started": "2026-12-26T04:20:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": []
  },
  {
   "title": "股票市場",
   "traffic": 1000,
   "started": "2026-12-26T04:10:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": []
  },
  {
   "title": "warriors vs nuggets",
   "traffic": 500,
   "started": "2026-12-26T03:40:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": []
  },
  {
@@ -116,14 +116,14 @@
   "title": "傑登·麥克丹尼爾斯",
   "traffic": 100,
   "started": "2026-12-26T03:30:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": []
  },
  {
   "title": "肯里奇·威廉斯",
   "traffic": 100,
   "started": "2026-12-26T03:30:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": []
  },
  {
@@ -169,6 +169,59 @@
     "title": "松機直擊／搖滾天團Mr.Children抵台！ 歌迷見偶像「當場放聲大哭」",
     "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4070114",
     "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "孫德榮針對范姜彥豐與粿粿婚變事件說了什麼最新內幕?",
+  "traffic": 200,
+  "started": "2026-12-26T05:30:00Z",
+  "seen": "2026-12-26T05:47:09Z",
+  "news": []
+ },
+ {
+  "title": "賴瑞隆",
+  "traffic": 100,
+  "started": "2026-12-26T05:10:00Z",
+  "seen": "2026-12-26T05:47:09Z",
+  "news": [
+   {
+    "title": "賴瑞隆首簽公文拍板六大津貼加碼 敬老卡改名為至尊卡",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684231",
+    "source": "自由時報"
+   },
+   {
+    "title": "賴瑞隆上任首份公文加碼社福津貼 敬老卡更名「至尊卡」",
+    "url": "https://udn.com/news/story/7327/9963447",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "陳亭妃、賴瑞隆就職 台南拚有感施政、高雄打造世界級產業聚落",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1059632",
+    "source": "央廣"
+   }
+  ]
+ },
+ {
+  "title": "台大住院醫師",
+  "traffic": 1000,
+  "started": "2026-12-26T04:20:00Z",
+  "seen": "2026-12-26T05:47:09Z",
+  "news": [
+   {
+    "title": "台大住院醫師意外事故傳宣告不治 院方有最新回應！",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%A4%A7%E4%BD%8F%E9%99%A2%E9%86%AB%E5%B8%AB%E6%84%8F%E5%A4%96%E4%BA%8B%E6%95%85%E5%82%B3%E5%AE%A3%E5%91%8A%E4%B8%8D%E6%B2%BB-%E9%99%A2%E6%96%B9%E6%9C%89%E6%9C%80%E6%96%B0%E5%9B%9E%E6%87%89-041602377.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "台大住院醫師傳搶救3天不治 院方回應了",
+    "url": "https://udn.com/news/story/7266/9963349",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "台大醫院年輕醫師搶救3天亡 院方回應了",
+    "url": "https://news.ebc.net.tw/news/society/587611",
+    "source": "東森"
    }
   ]
  }

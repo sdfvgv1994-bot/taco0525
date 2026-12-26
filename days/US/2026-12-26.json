@@ -3,7 +3,7 @@
   "title": "paddy pimblett",
   "traffic": 500,
   "started": "2026-12-26T04:40:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
@@ -16,7 +16,7 @@
   "title": "iren",
   "traffic": 200,
   "started": "2026-12-26T04:40:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
@@ -29,7 +29,7 @@
   "title": "masked singer",
   "traffic": 1000,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "Britney Spears, ‘Mean Girls,’ and Cocktail Shrimp: Here’s What to Know About ‘The Masked Singer’ Season 15",
@@ -157,7 +157,7 @@
   "title": "anderson cooper",
   "traffic": 200,
   "started": "2026-12-26T04:50:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
@@ -170,12 +170,17 @@
   "title": "stephen amell",
   "traffic": 500,
   "started": "2026-12-26T04:40:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
     "url": "https://www.yahoo.com/entertainment/tv/articles/baywatch-gets-early-premiere-following-200000452.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’",
+    "url": "https://ew.com/baywatch-brooks-nader-teases-rivalry-with-stephen-amell-character-12391436",
+    "source": "Entertainment Weekly"
    }
   ]
  },
@@ -188,9 +193,9 @@
  },
  {
   "title": "brandin podziemski",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-26T04:30:00Z",
-  "seen": "2026-12-26T05:12:06Z",
+  "seen": "2026-12-26T05:47:09Z",
   "news": [
    {
     "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
@@ -203,5 +208,50 @@
     "source": "NBA"
    }
   ]
+ },
+ {
+  "title": "julian strawther",
+  "traffic": 200,
+  "started": "2026-12-26T05:30:00Z",
+  "seen": "2026-12-26T05:47:09Z",
+  "news": [
+   {
+    "title": "Nuggets 126-88 Clippers (Dec 21, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910168",
+    "source": "ESPN"
+   },
+   {
+    "title": "Game Recap: Nuggets 126, Clippers 88 (Dec. 21)",
+    "url": "https://www.nba.com/watch/video/game-recap-nuggets-126-clippers-88-dec-21",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "martin short",
+  "traffic": 200,
+  "started": "2026-12-26T05:30:00Z",
+  "seen": "2026-12-26T05:47:09Z",
+  "news": []
+ },
+ {
+  "title": "charles bassey",
+  "traffic": 200,
+  "started": "2026-12-26T05:10:00Z",
+  "seen": "2026-12-26T05:47:09Z",
+  "news": [
+   {
+    "title": "Al Horford’s stat line in Warriors vs. Clippers highlights unfortunate washed status that necessitates trade",
+    "url": "https://sports.yahoo.com/nba/articles/al-horford-stat-line-warriors-174948223.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "anya taylor-joy",
+  "traffic": 2000,
+  "started": "2026-12-26T05:00:00Z",
+  "seen": "2026-12-26T05:47:09Z",
+  "news": []
  }
 ]
