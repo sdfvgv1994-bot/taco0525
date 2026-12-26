@@ -1221,5 +1221,122 @@
   "started": "2026-12-26T13:40:00Z",
   "seen": "2026-12-26T14:17:18Z",
   "news": []
+ },
+ {
+  "title": "anthropic",
+  "traffic": 500,
+  "started": "2026-12-26T14:30:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "west ham vs norwich city",
+  "traffic": 200,
+  "started": "2026-12-26T14:30:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "West Ham United v Norwich City: Championship stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cmgeeyd4jnpjt",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "is stock market open today",
+  "traffic": 200,
+  "started": "2026-12-26T14:30:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "stoke city vs wrexham",
+  "traffic": 500,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "Stoke City v Wrexham: Championship stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cmlyy6w4v5gxt",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "ipswich town vs brentford",
+  "traffic": 500,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "Ipswich Town vs Brentford: Premier League preview, team news, stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "rasean dinkins",
+  "traffic": 200,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "Georgia football starting safety Rasean Dinkins arrested for speeding",
+    "url": "https://sports.yahoo.com/college-football/articles/georgia-football-starting-safety-rasean-140117356.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "clemson football",
+  "traffic": 200,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
+    "url": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
+    "source": "ESPN"
+   },
+   {
+    "title": "What Clemson HC Dabo Swinney said about Oklahoma State’s new quarterback before Pop-Tarts Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/clemson-hc-dabo-swinney-said-130447324.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "spurs vs bournemouth",
+  "traffic": 2000,
+  "started": "2026-12-26T14:10:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "everton vs sunderland",
+  "traffic": 1000,
+  "started": "2026-12-26T14:10:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "fulham vs brighton",
+  "traffic": 1000,
+  "started": "2026-12-26T14:10:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "Fulham vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
+    "source": "BBC"
+   }
+  ]
  }
 ]

@@ -2618,5 +2618,130 @@
     "source": "日刊體育"
    }
   ]
+ },
+ {
+  "title": "エヴァートン 対 サンダーランド",
+  "traffic": 200,
+  "started": "2026-12-26T14:30:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "ヒコロヒー",
+  "traffic": 200,
+  "started": "2026-12-26T14:30:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "人の目を気にして周囲の顔色をうかがってしまう…そんな自分が嫌になるという男性リスナーにヒコロヒーが伝えた言葉「わしは偉いなと思う」 (2026年12月26日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33162954/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "ファミリータイム",
+  "traffic": 100,
+  "started": "2026-12-26T14:30:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "【有馬記念・前日情報】ファミリータイムは勝負仕上げ「いつも以上に負荷を掛けて仕上げました」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/3f55040c24c32445a45f224a8327c60327a8005d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "有馬記念に「思いも寄らぬ」選出 遅咲きのファミリータイムに大舞台",
+    "url": "https://www.asahi.com/articles/ASVDV1G59VDVUTQP001M.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "【有馬記念・前日情報】ファミリータイムは勝負仕上げ「いつも以上に負荷を掛けて仕上げました」",
+    "url": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612260001370-0.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "再放送",
+  "traffic": 2000,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "トッテナム 対 ボーンマス",
+  "traffic": 500,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "アナザースカイ",
+  "traffic": 500,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "＜森香澄＞「覚悟が見えないと意味がない」写真集の大胆カットに込めた思い 「アナザースカイ」でサンフランシスコを訪問",
+    "url": "https://news.yahoo.co.jp/articles/e270dc069938c6888c8ddb6622ff99ced931f5ef",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "12/26「アナザースカイ」今夜放送！ゲスト情報",
+    "url": "https://topics.smt.docomo.ne.jp/article/ggtnews/entertainment/ggtnews-6KRQQ",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "算数",
+  "traffic": 200,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "イーロンマスク",
+  "traffic": 200,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "マスク氏「日本は死につつある」再警告、死亡数は出生数の約2.2倍（ビジネス＋IT）",
+    "url": "https://news.yahoo.co.jp/articles/a396b0ce302457eb74f1f6eb96423e800b4088ac",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "鈴木亮平",
+  "traffic": 200,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": []
+ },
+ {
+  "title": "アドマイヤテラ",
+  "traffic": 200,
+  "started": "2026-12-26T14:20:00Z",
+  "seen": "2026-12-26T14:46:50Z",
+  "news": [
+   {
+    "title": "【有馬記念・前日情報】アドマイヤテラ陣営は内枠を近藤オーナーに感謝「岩田康さんに任せます」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/4b80babde7dfbb0556d330884a8f0f8a2d4ac20c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【岩田康誠の熱血!!競馬道】アドマイヤテラの理想形はオグリキャップの有終V インは突かずに「ジワッと位置を押し上げつつ…」",
+    "url": "https://news.netkeiba.com/?pid=news_view&no=353331",
+    "source": "netkeiba"
+   },
+   {
+    "title": "【有馬記念】（4）アドマイヤテラ 状態フレッシュ 20キロ増も大江助手「重さは感じない」",
+    "url": "https://keiba.sponichi.co.jp/news/20261226s00004048060000c",
+    "source": "體育日本"
+   }
+  ]
  }
 ]
