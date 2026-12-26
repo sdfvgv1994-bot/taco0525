@@ -309,7 +309,7 @@
   "title": "noah jupe",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T10:17:13Z",
+  "seen": "2026-12-26T10:46:57Z",
   "news": []
  },
  {
@@ -347,7 +347,7 @@
   "title": "x-men",
   "traffic": 200,
   "started": "2026-12-26T08:00:00Z",
-  "seen": "2026-12-26T10:17:13Z",
+  "seen": "2026-12-26T10:46:57Z",
   "news": [
    {
     "title": "'Avengers: Doomsday' Star Opens Up About Emotional Experience Working Alongside X-Men Legends [Exclusive]",
@@ -360,7 +360,7 @@
   "title": "sa vs eng",
   "traffic": 2000,
   "started": "2026-12-26T07:40:00Z",
-  "seen": "2026-12-26T10:17:13Z",
+  "seen": "2026-12-26T10:46:57Z",
   "news": [
    {
     "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
@@ -429,7 +429,7 @@
   "title": "clavicular",
   "traffic": 200,
   "started": "2026-12-26T08:30:00Z",
-  "seen": "2026-12-26T10:17:13Z",
+  "seen": "2026-12-26T10:46:57Z",
   "news": [
    {
     "title": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
@@ -459,7 +459,7 @@
   "title": "artificial intelligence",
   "traffic": 100,
   "started": "2026-12-26T08:10:00Z",
-  "seen": "2026-12-26T09:47:02Z",
+  "seen": "2026-12-26T10:46:57Z",
   "news": [
    {
     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -470,6 +470,11 @@
     "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
     "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
     "source": "華爾街日報"
+   },
+   {
+    "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+    "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+    "source": "衛報"
    }
   ]
  },
@@ -484,14 +489,20 @@
   "title": "nor easter bomb cyclone",
   "traffic": 2000,
   "started": "2026-12-26T09:40:00Z",
-  "seen": "2026-12-26T10:17:13Z",
-  "news": []
+  "seen": "2026-12-26T10:46:57Z",
+  "news": [
+   {
+    "title": "Potential East Coast bomb cyclone to hit Northeast Monday",
+    "url": "https://weather.com/2026/12/25/sports-recreation/ski/east-coast-bomb-cyclone-winds-flooding-northeast",
+    "source": "Weather Channel"
+   }
+  ]
  },
  {
   "title": "kate beckinsale",
   "traffic": 100,
   "started": "2026-12-26T09:30:00Z",
-  "seen": "2026-12-26T10:17:13Z",
+  "seen": "2026-12-26T10:46:57Z",
   "news": []
  },
  {
@@ -514,6 +525,55 @@
     "title": "Warriors rule out Stephen Curry for Tuesday's game vs. Cooper Flagg, Mavericks due to 'injury management'",
     "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-rule-out-stephen-curry-for-tuesdays-game-vs-cooper-flagg-mavericks-due-to-injury-management-221713486.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "philadelphia phillies",
+  "traffic": 100,
+  "started": "2026-12-26T10:30:00Z",
+  "seen": "2026-12-26T10:46:57Z",
+  "news": [
+   {
+    "title": "Vladimir Guerrero Jr. doubles for Licey",
+    "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-23/vladimir-guerrero-jr-doubles-for-licey",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "what time does walmart open today",
+  "traffic": 200000,
+  "started": "2026-12-26T10:20:00Z",
+  "seen": "2026-12-26T10:46:57Z",
+  "news": [
+   {
+    "title": "Stores open on Christmas 2026: Where to find last-minute groceries and gifts",
+    "url": "https://finance.yahoo.com/personal-finance/banking/article/stores-open-on-christmas-110000205.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl games yesterday",
+  "traffic": 200,
+  "started": "2026-12-26T10:10:00Z",
+  "seen": "2026-12-26T10:46:57Z",
+  "news": [
+   {
+    "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+    "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+    "source": "ESPN"
+   },
+   {
+    "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
+    "url": "https://www.nfl.com/news/no-targets-no-club-record-for-zach-ertz-nick-sirianni-takes-full-responsibility-for-all-time-eagle-s-snub",
+    "source": "NFL"
+   },
+   {
+    "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
+    "url": "https://bleacherreport.com/articles/25548849-tony-gonzalez-rips-siriannis-eagles-over-ertzs-0-targets-chance-set-record-home-finale",
+    "source": "Bleacher Report"
    }
   ]
  }
