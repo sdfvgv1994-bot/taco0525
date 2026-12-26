@@ -29,8 +29,8 @@ def _short(s: str, n: int) -> str:
     return s if len(s) <= n else s[:n - 1] + "…"
 
 
-def _link(n: dict) -> str:
-    return f'<a href="{html.escape(n["url"], quote=True)}">{_esc(n["source"])}</a>'
+def _link(n: dict, text: str) -> str:
+    return f'<a href="{html.escape(n["url"], quote=True)}">{_esc(text)}</a>'
 
 
 def visible_length(text: str) -> int:
@@ -43,15 +43,18 @@ def _md(day: str) -> str:
 
 
 def _name(e: dict) -> str:
-    """「タモリ（塔摩利）」：有中文名就放前面，原文放括號，之後找影片題材好搜尋。"""
+    """「塔摩利 タモリ」：有中文名就放前面，原文放後面，之後找影片題材好搜尋。粗體的字點下去開第一則新聞。"""
+    n = e["news"][0]
     zh = e.get("zh_title")
     if zh and zh.lower() != e["title"].lower():
-        return f"<b>{_esc(_short(zh, 30))}</b> {_esc(_short(e['title'], 40))}"
-    return f"<b>{_esc(_short(e['title'], 40))}</b>"
+        return f"<b>{_link(n, _short(zh, 30))}</b> {_esc(_short(e['title'], 40))}"
+    return f"<b>{_link(n, _short(e['title'], 40))}</b>"
 
 
 def _headline(e: dict) -> str:
-    return _esc(_short(e.get("zh_headline") or e["news"][0]["title"], 90))
+    """標題整句都可以點，開的就是這句標題的那則新聞。"""
+    n = e["news"][0]
+    return _link(n, _short(e.get("zh_headline") or n["title"], 90))
 
 
 def _links(e: dict, most: int) -> str:
@@ -60,7 +63,7 @@ def _links(e: dict, most: int) -> str:
     for n in e["news"]:
         if n["source"] not in seen:
             seen.add(n["source"])
-            out.append(_link(n))
+            out.append(_link(n, n["source"]))
     return "、".join(out[:most])
 
 
