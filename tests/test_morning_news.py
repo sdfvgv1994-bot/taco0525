@@ -546,6 +546,13 @@ def test_hangul_falls_back_to_original(tmp_path):
     assert "헨" not in tg.text() and "のニュース" in tg.text() and tg.text().count("譯文") == 9
 
 
+@pytest.mark.parametrize("text,odd", [
+    ("八木亞希子曬出明石家 სანტა 服裝", True), ("奧辛헨", True), ("Привет", True), ("Beyoncé 演唱會 🎤 〜々ー ㄅ ＡＢＣ β版", False), ("Panasonic時隔18年推出！", False), ("", False)])
+def test_odd_letters(text, odd):
+    from morning_news.blocks.ai_block import _odd_letters
+    assert _odd_letters(text) is odd
+
+
 def test_every_model_has_a_price():
     assert set(CFG.models) <= set(CFG.prices)
 
