@@ -1,0 +1,78 @@
+# 每天晨報：網路大事 的設定。改完合併到 main 就生效。
+
+[time]
+daily = "07:30"          # 每天幾點送（台灣時間）；實際會在這個時間之後約 5～20 分鐘內送到
+daily_until = "12:00"    # 超過這個時間就不補送當天的晨報
+weekly_day = 7           # 一週大事星期幾送：1＝星期一 … 7＝星期日
+weekly = "09:00"
+weekly_until = "21:00"
+collect_minutes = 25     # 每隔幾分鐘收一次熱搜（Google 每次只給最新 10 個，要一直收才湊得齊一整天）
+
+[pick]
+daily_count = 8          # 每天最多幾則
+weekly_count = 10        # 一週大事最多幾則
+sports_daily = 2         # 運動最多幾則（NBA 比賽日會洗版）
+sports_weekly = 3
+skip = ["大樂透", "威力彩", "今彩539", "統一發票"]   # 熱搜或標題有這些字就不放
+
+[source]
+url = "https://trends.google.com/trending/rss?geo=TW"   # Google 熱搜「匯出 → RSS 動態消息」給的網址
+
+# 只放這些媒體的連結。熱搜裡偶爾會混進假網站和垃圾連結，不在名單上的一律不放。
+# 左邊是網域（子網域也算），右邊是晨報上顯示的名稱。
+[media]
+"cna.com.tw" = "中央社"
+"pts.org.tw" = "公視"
+"twreporter.org" = "報導者"
+"udn.com" = "聯合新聞網"
+"ltn.com.tw" = "自由時報"
+"chinatimes.com" = "中時"
+"ctee.com.tw" = "工商時報"
+"ettoday.net" = "ETtoday"
+"setn.com" = "三立"
+"tvbs.com.tw" = "TVBS"
+"ebc.net.tw" = "東森"
+"ftvnews.com.tw" = "民視"
+"cts.com.tw" = "華視"
+"ttv.com.tw" = "台視"
+"ctv.com.tw" = "中視"
+"ctinews.com" = "中天"
+"mnews.tw" = "鏡新聞"
+"mirrormedia.mg" = "鏡週刊"
+"nextapple.com" = "壹蘋"
+"nownews.com" = "NOWnews"
+"newtalk.tw" = "新頭殼"
+"storm.mg" = "風傳媒"
+"upmedia.mg" = "上報"
+"thenewslens.com" = "關鍵評論網"
+"rti.org.tw" = "央廣"
+"tw.news.yahoo.com" = "Yahoo新聞"
+"tw.sports.yahoo.com" = "Yahoo運動"
+"tw.stock.yahoo.com" = "Yahoo股市"
+"tw.yahoo.com" = "Yahoo"
+"today.line.me" = "LINE TODAY"
+"news.pchome.com.tw" = "PChome新聞"
+"cnyes.com" = "鉅亨網"
+"moneydj.com" = "MoneyDJ"
+"businessweekly.com.tw" = "商周"
+"businesstoday.com.tw" = "今周刊"
+"cw.com.tw" = "天下"
+"gvm.com.tw" = "遠見"
+"wealth.com.tw" = "財訊"
+"technews.tw" = "科技新報"
+"ithome.com.tw" = "iThome"
+"bnext.com.tw" = "數位時代"
+"inside.com.tw" = "INSIDE"
+"sogi.com.tw" = "SOGI"
+"eprice.com.tw" = "ePrice"
+"gamer.com.tw" = "巴哈姆特"
+"4gamers.com.tw" = "4Gamers"
+"sportsv.net" = "運動視界"
+"tsna.com.tw" = "TSNA"
+"ttshow.tw" = "台灣達人秀"
+"juksy.com" = "JUKSY"
+"niusnews.com" = "妞新聞"
+"vogue.com.tw" = "VOGUE"
+"elle.com" = "ELLE"
+"merit-times.com" = "人間福報"
+"cwa.gov.tw" = "氣象署"
