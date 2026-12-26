@@ -57,6 +57,9 @@ jobs:
           python -m morning_news.run --state "$RUNNER_TEMP/news" --preview | tee "$RUNNER_TEMP/preview.txt"
           got=$(grep -E '^(收到|沒有設定|Gemini|⚠)' "$RUNNER_TEMP/preview.txt" | tr '\n' ';' || true)
           echo "::notice title=從 GitHub 試做晨報::${got:-抓不到}"
+          # 整份內容也放到 PR 的檢查結果，不用翻紀錄就看得到翻譯好不好；換行和 % 要改寫成一行，外面來的字才不會變成指令
+          text=$(grep '^│' "$RUNNER_TEMP/preview.txt" | tr -d '\r' | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g' || true)
+          echo "::notice title=試做的晨報內容::${text:-沒有內容}"
 
   run:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
