@@ -1,0 +1,224 @@
+# 每天晨報：網路大事 的設定。改完合併到 main 就生效。
+
+[time]
+daily = "07:30"          # 每天幾點送（台灣時間）；實際會在這個時間之後約 5～20 分鐘內送到
+daily_until = "12:00"    # 超過這個時間就不補送當天的晨報
+weekly_day = 7           # 一週大事星期幾送：1＝星期一 … 7＝星期日
+weekly = "09:00"
+weekly_until = "21:00"
+collect_minutes = 25     # 每隔幾分鐘收一次熱搜（Google 每次只給最新 10 個，要一直收才湊得齊）
+
+# 每天放哪些地方、各幾則：TW＝台灣、JP＝日本、US＝美國
+[count]
+weekday = { TW = 10 }              # 星期一到五
+weekend = { JP = 5, US = 5 }       # 星期六、日：從最近 7 天裡挑，星期日不會重複星期六放過的
+weekly = { TW = 6, JP = 2, US = 2 }
+
+# 運動每個地方最多幾則（比賽日會洗版）
+[sports_max]
+weekday = 3
+weekend = 2
+weekly = 2
+
+[filter]
+politics = false         # false＝不放政治話題，空位由下一個話題遞補；改成 true 就會放
+skip = ["大樂透", "威力彩", "今彩539", "統一發票", "open on christmas", "football games today"]   # 熱搜或標題有這些字就不放
+
+# 翻譯海外標題用 Google Gemini 的免費額度，金鑰放在 GitHub Secrets 的 GEMINI_API_KEY。
+# 前面的模型用不了才換下一個；都不行就放原文標題，晨報照樣會送。
+[ai]
+# 2026-12-26 實測：gemini-3.8-flash 兩次都等超過 90 秒沒回應，所以放後面當備用。
+models = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+
+# 付費版的價格（每 100 萬 token 幾美元），只用來在一週大事估計「如果要付費會是多少」。
+# 2026-12-26 查 Google 官方價目表；gemini-3.8-flash 從 2027-01-01 起漲價。Google 改價時加一段新的 from 就好。
+[ai.price]
+"gemini-3.8-flash" = [{ from = "2026-01-01", in = 0.75, out = 3.75 }, { from = "2027-01-01", in = 1.5, out = 7.5 }]
+"gemini-3.5-flash-lite" = [{ from = "2026-01-01", in = 0.3, out = 2.5 }]
+
+# 只放這些媒體的連結。熱搜裡偶爾會混進假網站和垃圾連結，不在名單上的一律不放。
+# 左邊是網域（子網域也算），右邊是晨報上顯示的名稱。
+[country.TW]
+name = "🇹🇼 台灣"
+[country.TW.media]
+"cna.com.tw" = "中央社"
+"pts.org.tw" = "公視"
+"twreporter.org" = "報導者"
+"udn.com" = "聯合新聞網"
+"ltn.com.tw" = "自由時報"
+"chinatimes.com" = "中時"
+"ctee.com.tw" = "工商時報"
+"ettoday.net" = "ETtoday"
+"setn.com" = "三立"
+"tvbs.com.tw" = "TVBS"
+"ebc.net.tw" = "東森"
+"ftvnews.com.tw" = "民視"
+"cts.com.tw" = "華視"
+"ttv.com.tw" = "台視"
+"ctv.com.tw" = "中視"
+"ctinews.com" = "中天"
+"mnews.tw" = "鏡新聞"
+"mirrormedia.mg" = "鏡週刊"
+"nextapple.com" = "壹蘋"
+"nownews.com" = "NOWnews"
+"newtalk.tw" = "新頭殼"
+"storm.mg" = "風傳媒"
+"upmedia.mg" = "上報"
+"thenewslens.com" = "關鍵評論網"
+"rti.org.tw" = "央廣"
+"tw.news.yahoo.com" = "Yahoo新聞"
+"tw.sports.yahoo.com" = "Yahoo運動"
+"tw.stock.yahoo.com" = "Yahoo股市"
+"tw.yahoo.com" = "Yahoo"
+"today.line.me" = "LINE TODAY"
+"news.pchome.com.tw" = "PChome新聞"
+"cnyes.com" = "鉅亨網"
+"moneydj.com" = "MoneyDJ"
+"businessweekly.com.tw" = "商周"
+"businesstoday.com.tw" = "今周刊"
+"cw.com.tw" = "天下"
+"gvm.com.tw" = "遠見"
+"wealth.com.tw" = "財訊"
+"technews.tw" = "科技新報"
+"ithome.com.tw" = "iThome"
+"bnext.com.tw" = "數位時代"
+"inside.com.tw" = "INSIDE"
+"sogi.com.tw" = "SOGI"
+"eprice.com.tw" = "ePrice"
+"gamer.com.tw" = "巴哈姆特"
+"4gamers.com.tw" = "4Gamers"
+"sportsv.net" = "運動視界"
+"tsna.com.tw" = "TSNA"
+"ttshow.tw" = "台灣達人秀"
+"juksy.com" = "JUKSY"
+"niusnews.com" = "妞新聞"
+"vogue.com.tw" = "VOGUE"
+"elle.com" = "ELLE"
+"merit-times.com" = "人間福報"
+"cwa.gov.tw" = "氣象署"
+
+[country.JP]
+name = "🇯🇵 日本"
+[country.JP.media]
+"news.yahoo.co.jp" = "Yahoo!ニュース"
+"sportsnavi.yahoo.co.jp" = "スポーツナビ"
+"sports.yahoo.co.jp" = "スポーツナビ"
+"nhk.or.jp" = "NHK"
+"nhk.jp" = "NHK"
+"asahi.com" = "朝日新聞"
+"yomiuri.co.jp" = "讀賣新聞"
+"mainichi.jp" = "每日新聞"
+"nikkei.com" = "日經"
+"sankei.com" = "產經新聞"
+"jiji.com" = "時事通信"
+"47news.jp" = "共同通信"
+"tokyo-np.co.jp" = "東京新聞"
+"chunichi.co.jp" = "中日新聞"
+"fnn.jp" = "FNN"
+"tbs.co.jp" = "TBS"
+"ntv.co.jp" = "日本電視台"
+"tv-asahi.co.jp" = "朝日電視台"
+"abema.tv" = "ABEMA"
+"oricon.co.jp" = "ORICON"
+"mdpr.jp" = "Modelpress"
+"natalie.mu" = "音樂娜塔莉"
+"thetv.jp" = "WEB The Television"
+"crank-in.net" = "Crank-in!"
+"eiga.com" = "映画.com"
+"cinematoday.jp" = "Cinema Today"
+"realsound.jp" = "Real Sound"
+"sponichi.co.jp" = "體育日本"
+"hochi.news" = "體育報知"
+"nikkansports.com" = "日刊體育"
+"daily.co.jp" = "Daily Sports"
+"sanspo.com" = "產經體育"
+"tokyo-sports.co.jp" = "東京體育"
+"full-count.jp" = "Full-Count"
+"soccer-king.jp" = "Soccer King"
+"livedoor.com" = "livedoor"
+"infoseek.co.jp" = "Infoseek"
+"smt.docomo.ne.jp" = "d menu"
+"excite.co.jp" = "Excite"
+"itmedia.co.jp" = "ITmedia"
+"impress.co.jp" = "Impress Watch"
+"gizmodo.jp" = "Gizmodo 日本"
+"famitsu.com" = "Famitsu"
+"4gamer.net" = "4Gamer"
+"dengekionline.com" = "電擊"
+"trafficnews.jp" = "乘物新聞"
+"weathernews.jp" = "Weathernews"
+"tenki.jp" = "tenki.jp"
+"toyokeizai.net" = "東洋經濟"
+"diamond.jp" = "Diamond"
+"bunshun.jp" = "文春"
+"j-cast.com" = "J-CAST"
+"huffingtonpost.jp" = "HuffPost 日本"
+"prtimes.jp" = "PR TIMES"
+"netkeiba.com" = "netkeiba"
+
+[country.US]
+name = "🇺🇸 美國"
+[country.US.media]
+"apnews.com" = "美聯社"
+"reuters.com" = "路透"
+"nytimes.com" = "紐約時報"
+"washingtonpost.com" = "華盛頓郵報"
+"wsj.com" = "華爾街日報"
+"latimes.com" = "洛杉磯時報"
+"usatoday.com" = "USA Today"
+"nypost.com" = "紐約郵報"
+"cnn.com" = "CNN"
+"cbsnews.com" = "CBS News"
+"nbcnews.com" = "NBC News"
+"today.com" = "TODAY"
+"abcnews.go.com" = "ABC News"
+"abc7.com" = "ABC7"
+"abc7ny.com" = "ABC7 紐約"
+"foxnews.com" = "Fox News"
+"npr.org" = "NPR"
+"pbs.org" = "PBS"
+"bbc.com" = "BBC"
+"bbc.co.uk" = "BBC"
+"theguardian.com" = "衛報"
+"time.com" = "TIME"
+"newsweek.com" = "Newsweek"
+"axios.com" = "Axios"
+"yahoo.com" = "Yahoo"
+"espn.com" = "ESPN"
+"cbssports.com" = "CBS Sports"
+"foxsports.com" = "FOX Sports"
+"nbcsports.com" = "NBC Sports"
+"si.com" = "運動畫刊"
+"bleacherreport.com" = "Bleacher Report"
+"nba.com" = "NBA"
+"nfl.com" = "NFL"
+"mlb.com" = "MLB"
+"people.com" = "People"
+"ew.com" = "Entertainment Weekly"
+"usmagazine.com" = "Us Weekly"
+"eonline.com" = "E! News"
+"tmz.com" = "TMZ"
+"pagesix.com" = "Page Six"
+"variety.com" = "Variety"
+"deadline.com" = "Deadline"
+"hollywoodreporter.com" = "好萊塢報導者"
+"rollingstone.com" = "滾石"
+"billboard.com" = "告示牌"
+"vulture.com" = "Vulture"
+"ign.com" = "IGN"
+"gamespot.com" = "GameSpot"
+"polygon.com" = "Polygon"
+"theverge.com" = "The Verge"
+"techcrunch.com" = "TechCrunch"
+"wired.com" = "WIRED"
+"cnet.com" = "CNET"
+"techradar.com" = "TechRadar"
+"bloomberg.com" = "彭博"
+"cnbc.com" = "CNBC"
+"marketwatch.com" = "MarketWatch"
+"forbes.com" = "富比士"
+"businessinsider.com" = "Business Insider"
+"weather.com" = "Weather Channel"
+"space.com" = "Space.com"
+"nasa.gov" = "NASA"
+"nationalgeographic.com" = "國家地理"

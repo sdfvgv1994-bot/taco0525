@@ -1,0 +1,130 @@
+# 每天晨報：網路大事。定時收台灣、日本、美國的 Google 熱搜，早上推到「晨報專用」的 Telegram 機器人：
+# 星期一到五放台灣、六日放海外，星期日多送一則一週大事。
+# 設定（幾點送、放幾則）在 morning_news/config.toml；收到的資料存在 news-data 分支。
+#
+# 要在這個 repo 的 Settings → Secrets and variables → Actions 設定：
+#   NEWS_TELEGRAM_TOKEN    晨報機器人的金鑰（BotFather 給的）。沒設之前只收資料、不送訊息
+#   GEMINI_API_KEY         Google AI Studio 的金鑰（免費額度），把海外標題翻成中文。沒設就放原文標題
+#   NEWS_TELEGRAM_CHAT_ID  可以不設，會用原本的 TELEGRAM_CHAT_ID
+#
+# 為什麼跟著「更新雲端看板」跑：GitHub 自己的排程在這個 repo 常常隔 3～8 小時才跑一次，早上會遲到；
+# 雲端看板由 cron-job.org 準時每 15 分鐘叫醒，跟著它就準時，也不用再多設一個。
+name: 每天晨報
+
+on:
+  workflow_run:
+    workflows: ["更新雲端看板"]
+    types: [completed]
+  schedule:
+    - cron: "23 * * * *"        # 備用：雲端看板停掉時至少還會跑，只是可能晚到
+  workflow_dispatch:
+    inputs:
+      send:
+        description: "auto＝照時間；daily＝現在送一則晨報；weekly＝現在送一則一週大事"
+        type: choice
+        options: [auto, daily, weekly]
+        default: auto
+  pull_request:
+    paths:
+      - "morning_news/**"
+      - "tests/test_morning_news.py"
+      - "tests/data/**"
+      - ".github/workflows/morning-news.yml"
+
+permissions: {}
+
+jobs:
+  # 改晨報程式的 PR：跑測試，再真的連一次 Google 試做一份（不送、不存）
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest -q --noconftest tests/test_morning_news.py
+      # 從別人的 fork 來的 PR 拿不到金鑰，標題會放原文，這是正常的
+      - name: 試做一份晨報（只印出來，不送）
+        shell: bash
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python -m morning_news.run --state "$RUNNER_TEMP/news" --preview | tee "$RUNNER_TEMP/preview.txt"
+          got=$(grep -E '^(收到|沒有設定|Gemini|⚠)' "$RUNNER_TEMP/preview.txt" | tr '\n' ';' || true)
+          echo "::notice title=從 GitHub 試做晨報::${got:-抓不到}"
+          # 整份內容也放到 PR 的檢查結果，不用翻紀錄就看得到翻譯好不好；換行和 % 要改寫成一行，外面來的字才不會變成指令
+          text=$(grep '^│' "$RUNNER_TEMP/preview.txt" | tr -d '\r' | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g' || true)
+          echo "::notice title=試做的晨報內容::${text:-沒有內容}"
+
+  run:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write     # 把收到的話題存回 news-data 分支
+    concurrency:
+      group: morning-news
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 分支不存在（第一次執行）才建新的；網路等其他錯誤就停下來，不要從空的重來
+      - name: 取出 news-data 分支
+        run: |
+          rc=0
+          git ls-remote --exit-code origin refs/heads/news-data > /dev/null || rc=$?
+          if [ "$rc" = 0 ]; then
+            git fetch --depth=1 origin news-data:news-data
+            git worktree add _news news-data
+          elif [ "$rc" = 2 ]; then
+            git worktree add --orphan -b news-data _news
+          else
+            echo "::error::查詢 news-data 分支失敗（代碼 $rc）"
+            exit 1
+          fi
+
+      - name: 收熱搜、到時間就送
+        env:
+          NEWS_TELEGRAM_TOKEN: ${{ secrets.NEWS_TELEGRAM_TOKEN }}
+          NEWS_TELEGRAM_CHAT_ID: ${{ secrets.NEWS_TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEND: ${{ inputs.send }}
+        run: |
+          if [ "$SEND" = daily ] || [ "$SEND" = weekly ]; then
+            python -m morning_news.run --state _news --send "$SEND"
+          else
+            python -m morning_news.run --state _news
+          fi
+
+      # 上一步出錯也要存：可能已經送出去了，沒存的話下一次會再送一次
+      - name: 存回 news-data 分支
+        if: always()
+        run: |
+          [ -d _news ] || exit 0
+          cd _news
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "晨報資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git push -q origin news-data && exit 0
+            sleep $((i * 5))
+            # 有人剛好在網頁上改了這個分支：把我們這次的疊在它後面，同一行以這次的為準
+            git fetch -q origin news-data || continue
+            git rebase -q -X theirs FETCH_HEAD && continue
+            # 對方把同一個檔案刪掉之類的，疊不上去：整份以這次的為準，紀錄沒存到的話下次會重複送
+            git rebase --abort
+            git reset -q --soft FETCH_HEAD
+            git commit -q --allow-empty -m "晨報資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          done
+          exit 1

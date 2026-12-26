@@ -38,6 +38,11 @@
 ### 台股總覽 [`tw_market/`](tw_market/)、全球看板 [`world_market/`](world_market/)
 網頁的產生程式，平常由雲端自動執行；也可以在自己電腦上跑。→ [台股總覽說明](tw_market/README.md)、[全球看板說明](world_market/README.md)
 
+### 每天晨報：網路大事 [`morning_news/`](morning_news/)
+每天早上把網路熱門話題（Google 熱搜＋新聞連結）推到晨報專用的 Telegram 機器人：平日放台灣、週末放日本和美國（標題翻成中文），
+星期日多一則「一週大事」找影片題材用。
+由雲端自動執行，免費。→ [說明](morning_news/README.md)
+
 小遊戲（貪食蛇、萬花筒、俄羅斯方塊、網頁版方塊對戰）在另一個專案 [taco-game](https://github.com/sdfvgv1994-bot/taco-game)。
 
 ## 🚀 第一次在電腦上用
