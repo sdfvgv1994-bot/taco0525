@@ -524,6 +524,14 @@ def test_tokens(meta, want):
     assert cost.tokens(meta) == want
 
 
+def test_hangul_falls_back_to_original(tmp_path):
+    overseas(tmp_path)
+    tg = FakeTelegram()
+    go(tmp_path, tpe(26, "07:35"), tg, env=KEY, get=down, ai=FakeGemini(
+        lambda rows: [{"id": r["id"], "zh_title": "中", "zh_headline": "奧辛헨" if r["id"] == 0 else "譯文", "politics": False, "same_as": -1} for r in rows]))
+    assert "헨" not in tg.text() and "のニュース" in tg.text() and tg.text().count("譯文") == 9
+
+
 def test_every_model_has_a_price():
     assert set(CFG.models) <= set(CFG.prices)
 
@@ -533,9 +541,9 @@ def test_weekly_shows_translation_cost(tmp_path):
     overseas(tmp_path)
     for d, hm in ((26, "07:35"), (27, "07:35"), (27, "09:10")):
         go(tmp_path, tpe(d, hm), tg, env=KEY)
-    # 3 次、每次送出 2000 收回 1000 → 3 ×(2000×0.75 + 1000×3.75)÷100 萬 = 0.01575
-    assert "這週翻譯：3 次、9,000 token，照付費價估計約 0.016 美元。金鑰在免費版就是 0 元。" in tg.text() and "這週翻譯" not in tg.text(0)
-    assert json.loads((tmp_path / "usage.json").read_text(encoding="utf-8"))["2026-12-26"]["gemini-3.8-flash"] == {"calls": 1, "in": 2000, "out": 1000, "lost": 0}
+    # 3 次、每次送出 2000 收回 1000 → 3 ×(2000×0.3 + 1000×2.5)÷100 萬 = 0.0093
+    assert "這週翻譯：3 次、9,000 token，照付費價估計約 0.009 美元。金鑰在免費版就是 0 元。" in tg.text() and "這週翻譯" not in tg.text(0)
+    assert json.loads((tmp_path / "usage.json").read_text(encoding="utf-8"))["2026-12-26"][CFG.models[0]] == {"calls": 1, "in": 2000, "out": 1000, "lost": 0}
 
 
 def test_lost_calls_are_mentioned(tmp_path):

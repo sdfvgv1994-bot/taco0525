@@ -22,7 +22,7 @@ PROMPT = """你是台灣的新聞編輯。下面的 JSON 是網路熱門話題�
 每一筆都要回傳：
 - id：原本的 id
 - zh_title：熱搜字的台灣慣用說法。先看 headline 判斷它是人、團體、作品還是一般的字。人名、團體名、作品名、球隊名用台灣媒體常見的譯名；
-  沒有常見譯名或沒把握就保留原文，不要照字面意思翻（例如搞笑團體「アンタッチャブル」保留原文）。TW 的照抄。
+  沒有常見譯名或沒把握就保留原文，不要照字面意思翻（例如搞笑團體「アンタッチャブル」保留原文）。一般的字和問句要翻成中文。TW 的照抄。
 - zh_headline：把 headline 翻成自然的台灣繁體中文，最多 45 個字，像台灣新聞標題那樣順。只翻標題有寫的，不要補充、不要猜。人名規則同上。TW 的照抄。
 - politics：主要在講政治嗎（政黨、選舉、政治人物、政府鬥爭、外交、戰爭決策）？天氣、津貼、稅務、社會案件、娛樂、運動都不算。
 - same_as：和前面某一筆講的是同一件事（不同國家也算）就填那筆的 id，沒有就填 -1。
@@ -33,6 +33,7 @@ SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["id", "zh_ti
                          "politics": {"type": "BOOLEAN"}, "same_as": {"type": "INTEGER"}}}}
 
 
+_HANGUL = re.compile(r"[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]")
 ENOUGH = 0.8        # 至少處理了八成才算成功，不然換下一個模型
 _LINK = re.compile(r"https?:|<|>|@\w{4,}|[a-z0-9-]+\.[a-z]{2,}\b", re.I | re.A)     # Telegram 會自動把這些變成可以點的
 
@@ -58,7 +59,7 @@ class AIBlock(BaseBlock):
     def _ask(self, model: str, rows: list[dict]) -> list:
         body = {"contents": [{"role": "user", "parts": [{"text": PROMPT + "\n\n" + json.dumps(rows, ensure_ascii=False)}]}],
                 "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": SCHEMA,
-                                     "thinkingConfig": {"thinkingLevel": "low"}}}     # 翻標題不用想太久，想太久會等到逾時
+                                     "thinkingConfig": {"thinkingLevel": "medium"}}}
         req = urllib.request.Request(API.format(model=model), data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
                                      headers={"Content-Type": "application/json", "x-goog-api-key": self.key}, method="POST")
         with self.opener(req, timeout=90) as r:
@@ -119,7 +120,9 @@ class AIBlock(BaseBlock):
                 continue
             new, same = {"ai_politics": r.get("politics") is True}, r.get("same_as")
             if entries[i]["foreign"]:
-                new["zh_title"], new["zh_headline"] = _plain(r.get("zh_title"), 60), _plain(r.get("zh_headline"), 120)
+                for key, most in (("zh_title", 60), ("zh_headline", 120)):
+                    s = _plain(r.get(key), most)
+                    new[key] = "" if _HANGUL.search(s) else s       # 偶爾會混進韓文字，那則就放原文
             if isinstance(same, int) and not isinstance(same, bool) and 0 <= same < i:
                 new["ai_same"] = same
             out[i] = new
