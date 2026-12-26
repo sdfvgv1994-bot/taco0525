@@ -273,7 +273,7 @@
   "title": "seth meyers",
   "traffic": 200,
   "started": "2026-12-26T05:50:00Z",
-  "seen": "2026-12-26T08:17:28Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’",
@@ -309,19 +309,24 @@
   "title": "noah jupe",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": []
  },
  {
   "title": "the rookie",
   "traffic": 200,
   "started": "2026-12-26T07:30:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
     "url": "https://www.yahoo.com/entertainment/tv/articles/rookie-officially-brings-back-fan-174714685.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Is Eric Winter Leaving The Rookie ? Cast Switch-Up Revealed for Season 9",
+    "url": "https://www.eonline.com/news/1439035/the-rookies-eric-winters-character-tim-to-survive-kidnapping-for-wedding",
+    "source": "E! News"
    }
   ]
  },
@@ -329,7 +334,7 @@
   "title": "seattle mariners",
   "traffic": 200,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
@@ -340,9 +345,9 @@
  },
  {
   "title": "x-men",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T08:00:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "'Avengers: Doomsday' Star Opens Up About Emotional Experience Working Alongside X-Men Legends [Exclusive]",
@@ -355,7 +360,7 @@
   "title": "sa vs eng",
   "traffic": 2000,
   "started": "2026-12-26T07:40:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
@@ -366,6 +371,11 @@
     "title": "SA vs ENG 2nd Test 2026 live scorecard, toss winner, winning probability, result and highlights from Centurion",
     "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-2nd-test-071537902.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "South Africa v England: second men’s cricket Test, day one – live",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
+    "source": "衛報"
    }
   ]
  },
@@ -373,7 +383,7 @@
   "title": "911",
   "traffic": 200,
   "started": "2026-12-26T07:20:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
@@ -419,7 +429,7 @@
   "title": "clavicular",
   "traffic": 200,
   "started": "2026-12-26T08:30:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
@@ -449,7 +459,7 @@
   "title": "artificial intelligence",
   "traffic": 100,
   "started": "2026-12-26T08:10:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -462,5 +472,12 @@
     "source": "華爾街日報"
    }
   ]
+ },
+ {
+  "title": "j.t. realmuto phillies angels deal",
+  "traffic": 200,
+  "started": "2026-12-26T07:00:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": []
  }
 ]

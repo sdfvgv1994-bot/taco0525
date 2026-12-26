@@ -1196,7 +1196,7 @@
   "title": "高嶋 ちさ子",
   "traffic": 1000,
   "started": "2026-12-26T09:00:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "高嶋ちさ子、銀行口座の残高を告白 長男はスイス進学「親をナメてもらっちゃ困るんですよ」（オリコン）",
@@ -1214,7 +1214,7 @@
   "title": "なかよし",
   "traffic": 500,
   "started": "2026-12-26T09:00:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "子ども向け漫画雑誌「なかよし」の付録に講談社編集者が「デモ参加時などで掲げて欲しい」呼びかけ物議",
@@ -1250,7 +1250,7 @@
   "title": "コナン 三十一島の殺人",
   "traffic": 200,
   "started": "2026-12-26T09:00:00Z",
-  "seen": "2026-12-26T09:17:15Z",
+  "seen": "2026-12-26T09:47:02Z",
   "news": [
    {
     "title": "「コナン」放送前に一時配信 謝罪",
@@ -1354,5 +1354,98 @@
     "source": "朝日電視台"
    }
   ]
+ },
+ {
+  "title": "名探偵コナン",
+  "traffic": 500,
+  "started": "2026-12-26T09:30:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": [
+   {
+    "title": "青山剛昌氏 「名探偵コナン」連載開始時は「3カ月で終わるかなって」「そんなに人気出ないだろって」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/fd09edbe8c7d8515768293ea72dc8197757ed6f3",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "青山剛昌氏 「『VIVANT』面白かったね」 高山みなみらコナン声優の出演に「笑っちゃった」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/26/kiji/20261226s00041000198000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "丸亀競艇",
+  "traffic": 200,
+  "started": "2026-12-26T09:30:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": []
+ },
+ {
+  "title": "ジャンクスポーツ",
+  "traffic": 100,
+  "started": "2026-12-26T09:30:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": [
+   {
+    "title": "『ジャンクSPORTS』プロ野球12球団・総勢24人の現役選手が参戦 逸材登場に浜田雅功「あんなの誰も勝たれへん（笑）」",
+    "url": "https://news.yahoo.co.jp/articles/386b06d0a8c356c20b2f71db8525fb92b1c3874a",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "なにわ男子?",
+  "traffic": 1000,
+  "started": "2026-12-26T09:20:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": [
+   {
+    "title": "『アリタチャンピオン²』なにわ男子・大橋和也が2週連続登場「女性芸人対決」にニコミハジメテ、パンツ万博、南天が参戦",
+    "url": "https://news.yahoo.co.jp/articles/ef8c3712af72dbe6081d7779e770a3444d0c840e",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "『アリタチャンピオン2』より（C）TBS",
+    "url": "https://www.sankei.com/article/20261225-OO4GQ2OQHZJ2VMNHS4FRAPXQ4Y/photo/CENJNT7W2NIZLBONW7TLUNVDT4/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "池上彰",
+  "traffic": 200,
+  "started": "2026-12-26T09:10:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": []
+ },
+ {
+  "title": "全日本 フィギュアスケート 選手権結果",
+  "traffic": 10000,
+  "started": "2026-12-26T09:10:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": [
+   {
+    "title": "【フィギュア】島田麻央、SP４位から史上最大逆転Ｖなるか 過去の全日本の逆転例は？（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/c05b97b8b54f9175e9f3b3f219e321fd0c4bb100",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "〈全日本フィギュアスケート選手権2026 きょう放送〉フィギュア中井亜美「スケートがない人生は考えられない」 五輪メダリストの新章「誰かの希望に繋がれたらいいな」",
+    "url": "https://dot.asahi.com/articles/-/300874",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "【フィギュア】女子フリー主な滑走順／一覧",
+    "url": "https://www.nikkansports.com/sports/figure/news/202612260000139.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "bali united vs persebaya",
+  "traffic": 100,
+  "started": "2026-12-26T09:10:00Z",
+  "seen": "2026-12-26T09:47:02Z",
+  "news": []
  }
 ]
