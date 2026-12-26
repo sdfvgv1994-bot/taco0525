@@ -1,4 +1,5 @@
 """每天晨報：網路大事（morning_news/）"""
+import http.client
 import io
 import json
 import urllib.error
@@ -160,9 +161,17 @@ def test_same_story(a, b, same):
 @pytest.mark.parametrize("text,want", [
     ("台北 Taiwan Main Street", "其他"), ("新 AI 模型上線", "科技"), ("湖人輸球", "運動"), ("IU 演唱會搶票", "影視娛樂"),
     ("台股重挫", "財經"), ("高中職免學費", "其他"), ("三星搶先發表新機", "科技"), ("停班停課率先發布 颱風", "天氣"),
-    ("今日職場新聞", "其他"), ("bills vs broncos", "運動")])
+    ("今日職場新聞", "其他"), ("bills vs broncos", "運動"), ("NFL playoffs", "運動"), ("inflation report", "其他"), ("influenza cases", "其他")])
 def test_category(text, want):
     assert topics.category({"title": text, "news": []}) == want
+
+
+@pytest.mark.parametrize("url,want", [
+    ("https://www.cbssports.com/1", "運動"), ("https://www.nfl.com/1", "運動"), ("https://www.espn.com/1", "運動"),
+    ("https://tw.sports.yahoo.com/1", "運動"), ("https://sportsnavi.yahoo.co.jp/1", "運動"), ("https://www.nikkansports.com/1", "其他"),
+    ("https://www.cnn.com/sports.html", "其他")])
+def test_sports_sites(url, want):
+    assert topics.category({"title": "x", "news": [{"title": "y wins", "url": url}]}) == want
 
 
 @pytest.mark.parametrize("row", json.loads((DATA / "politics_tw_20261226.json").read_text(encoding="utf-8")), ids=lambda r: r["term"])
@@ -173,7 +182,10 @@ def test_politics_on_real_topics(row):
 
 @pytest.mark.parametrize("title,want", [
     ("政院宣布颱風停班停課", False), ("市長批中央卡預算", True), ("選手村開幕", False), ("首相が会見", True),
-    ("Senate passes bill", True), ("House of the Dragon season 4 trailer", False), ("Mayor of Kingstown", True)])
+    ("Senate passes bill", True), ("House of the Dragon season 4 trailer", False),
+    ("衆議院解散へ", True), ("野党が不信任案を提出", True), ("大阪府知事が会見", True), ("House passes spending bill", True),
+    ("President signs executive order", True), ("lawmakers vote to avert shutdown", True), ("Barcelona president sees new stadium", False),
+    ("藍白拖熱賣", False), ("藍綠藻保健品", False), ("集中共享資源", False), ("藍白合破局", True), ("Mayor of Kingstown", True)])
 def test_politics_words(title, want):       # 最後一個是已知的誤判：影集名稱裡有 Mayor
     assert politics.headline({"title": title, "url": "https://x.com/a"}) is want
 
@@ -292,6 +304,71 @@ def test_bad_ai_falls_back_to_original(tmp_path, gemini):
     assert "gem-secret" not in "\n".join(map(str, logs))
 
 
+# ---------- AI 的「同一件事」 ----------
+WORDS = "alpha bravo charlie delta echo foxtrot golf hotel india juliet kilo lima mike november".split()
+
+
+def overseas(tmp_path, n=13):
+    """日本、美國各 n 則互不相干的話題，排名照順序。"""
+    put(tmp_path, "JP", "2026-12-22", *[topic(f"{c}{c}話題", 9000 - i * 10, tpe(22, "12:00"), (f"{c * 5}のニュース", f"https://www.nikkei.com/{i}"))
+                                        for i, c in enumerate("櫻梅桃李松竹菊蘭柳楓桂杉檜"[:n])])
+    put(tmp_path, "US", "2026-12-22", *[topic(w, 9000 - i * 10, tpe(22, "12:00"), (f"{w} headline {w}land", f"https://www.cnn.com/{w}"))
+                                        for i, w in enumerate(WORDS[:n])])
+
+
+def says(**same):
+    """假 AI：只有指定的熱搜字有特別的回答，其他都正常。值是數字＝和第幾則一樣，"politics"＝政治。"""
+    return FakeGemini(lambda rows: [{"id": r["id"], "zh_title": r["term"], "zh_headline": "譯：" + r["term"], "politics": same.get(r["term"]) == "politics",
+                                     "same_as": same[r["term"]] if isinstance(same.get(r["term"]), int) else -1} for r in rows])
+
+
+def test_merged_story_does_not_come_back_on_sunday(tmp_path):
+    overseas(tmp_path)
+    tg = FakeTelegram()
+    for d in (26, 27):
+        go(tmp_path, tpe(d, "07:35"), tg, env=KEY, ai=says(alpha=0) if d == 26 else says(), get=down)
+    assert "櫻櫻話題" in tg.text(0) and "alpha" not in tg.text(0) and "alpha" not in tg.text(1)
+    assert "foxtrot" in tg.text(0) and tg.text(1).count("譯：") == 10
+
+
+def test_story_stays_when_its_twin_is_only_a_spare(tmp_path):
+    overseas(tmp_path)
+    tg = FakeTelegram()
+    go(tmp_path, tpe(26, "07:35"), tg, env=KEY, ai=says(alpha=12), get=down)     # 日本第 13 名只是備用，沒有放
+    assert "檜檜話題" not in tg.text() and "alpha" in tg.text()
+
+
+@pytest.mark.parametrize("answer", [{"bravo": 13, "charlie": 14}, {"alpha": "politics", "bravo": 13, "charlie": 13}])
+def test_same_story_chain_keeps_one(tmp_path, answer):
+    overseas(tmp_path)
+    tg = FakeTelegram()
+    go(tmp_path, tpe(26, "07:35"), tg, env=KEY, ai=says(**answer), get=down)
+    assert sum(f"譯：{w}" in tg.text() for w in ("alpha", "bravo", "charlie")) == 1 and tg.text().count("譯：") == 10
+
+
+@pytest.mark.parametrize("field", [{"politics": True}, {"same_as": 0}])
+def test_ai_deleting_everything_is_ignored(tmp_path, field):
+    overseas(tmp_path)
+    tg = FakeTelegram()
+    go(tmp_path, tpe(26, "07:35"), tg, env=KEY, get=down,
+       ai=FakeGemini(lambda rows: [{"id": r["id"], "zh_title": "中", "zh_headline": "譯文", "politics": False, "same_as": -1, **field} for r in rows]))
+    assert tg.text().count("譯文") == 10
+
+
+def test_ai_half_done_tries_next_model(tmp_path):
+    overseas(tmp_path)
+    g = FakeGemini(lambda rows: [{"id": 0, "zh_title": "中", "zh_headline": "譯文", "politics": False, "same_as": -1}])
+    tg = FakeTelegram()
+    go(tmp_path, tpe(26, "07:35"), tg, env=KEY, ai=g, get=down)
+    assert len(g.calls) == len(CFG.models) and tg.text().count("譯文") == 1 and "先放原文" in tg.text()
+
+
+@pytest.mark.parametrize("bad,want", [("中\ud83d文", "中文"), ("看 evil.com/x", ""), ("加 @scam_bot", ""), ("evil.com", ""), ("勝率 3.5 成\x00", "勝率 3.5 成"), (None, "")])
+def test_ai_text_cleaned(bad, want):
+    from morning_news.blocks.ai_block import _plain
+    assert _plain(bad, 60) == want
+
+
 def test_no_gemini_key_no_call(tmp_path):
     g, tg = FakeGemini(), FakeTelegram()
     go(tmp_path, tpe(26, "07:35"), tg, ai=g)
@@ -315,6 +392,16 @@ def test_same_topic_not_two_days_in_a_row(tmp_path):
     assert "第二波寒流" in tg.text() and "週末最冷" not in tg.text()       # 隔幾天新的一波可以放，舊的那則不行
 
 
+def test_monday_does_not_repeat_friday_word(tmp_path):
+    tg = FakeTelegram()
+    put(tmp_path, "TW", "2026-12-24", topic("寒流", 9000, tpe(24, "20:00"), ("寒流來襲 週末最冷", "https://udn.com/1")))
+    go(tmp_path, tpe(25, "07:33"), tg, get=down)
+    put(tmp_path, "TW", "2026-12-26", topic("寒流", 9000, tpe(26, "12:00"), ("合歡山下雪了", "https://udn.com/2")),
+        topic("跨年", 100, tpe(26, "12:00"), ("跨年煙火懶人包", "https://udn.com/3")))
+    go(tmp_path, tpe(28, "07:33"), tg, get=down)
+    assert "寒流" in tg.text(0) and "寒流" not in tg.text(1) and "跨年" in tg.text(1)
+
+
 def test_collect_interval(tmp_path):
     calls = []
     def get(url):
@@ -330,6 +417,9 @@ def test_one_country_down_others_still_collected(tmp_path):
         return down(url) if url.endswith("JP") else feed(url)
     assert go(tmp_path, tpe(25, "13:00"), FakeTelegram(), get=get) == 0
     assert (tmp_path / "days" / "US").exists() and not (tmp_path / "days" / "JP").exists()
+    tg = FakeTelegram()
+    go(tmp_path, tpe(26, "07:35"), tg, get=get)
+    assert "🇯🇵 日本抓不到，還沒有資料" in tg.text() and "美國抓不到" not in tg.text()
 
 
 def test_no_token_collects_only(tmp_path):
@@ -364,8 +454,9 @@ def test_telegram_errors_hide_token_and_stop_after_three(tmp_path):
     assert go(tmp_path, tpe(27, "07:30"), tg) == 0 and len(tg.sent) == 4     # 隔天重新開始
 
 
-def test_telegram_timeout_is_not_sent_twice(tmp_path):
-    tg = FakeTelegram(TimeoutError())
+@pytest.mark.parametrize("boom", [TimeoutError(), http.client.RemoteDisconnected("closed")])
+def test_telegram_timeout_is_not_sent_twice(tmp_path, boom):
+    tg = FakeTelegram(boom)
     go(tmp_path, tpe(26, "07:30"), tg)
     go(tmp_path, tpe(26, "07:45"), tg)
     assert len(tg.sent) == 1

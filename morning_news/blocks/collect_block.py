@@ -34,6 +34,7 @@ class CollectBlock(BaseBlock):
         for c in k.config.countries.values():       # 平日也收海外的，週末才能從整個星期裡挑
             try:
                 total += self._one(c)
+                state.setdefault("last_by_country", {})[c.code] = topics.iso(k.now)
             except Exception as e:      # noqa: BLE001  一個地方抓不到，其他照收
                 failed.append(f"{c.code}（{type(e).__name__}）")
         if total:

@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import http.client
 import json
 import urllib.error
 import urllib.request
@@ -42,7 +43,7 @@ class TelegramBlock(BaseBlock):
                 ok = json.loads(r.read().decode("utf-8")).get("ok")
         except urllib.error.HTTPError as e:
             raise RuntimeError(f"Telegram 回應 {e.code}（{WHY.get(e.code, '晚點會再試')}）") from None
-        except TimeoutError:
+        except (TimeoutError, ConnectionResetError, http.client.IncompleteRead):      # 送過去之後才斷的，可能已經收到
             return False
         except Exception as e:      # noqa: BLE001  原本的錯誤訊息可能帶著網址（裡面有金鑰），只留種類
             raise RuntimeError(f"連不上 Telegram：{type(e).__name__}") from None

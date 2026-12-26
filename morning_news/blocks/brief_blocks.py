@@ -40,13 +40,27 @@ class _Brief(BaseBlock):
             for e in topics.pick(found, n + SPARE, c.sports_max[plan] + 2):
                 pool.append({**e, "country": code, "foreign": code != "TW"})
         k.bus.emit("review", pool)
-        ok = [c.politics or not e.get("ai_politics") for e in pool]
+        story: list[int] = []           # 每一則屬於哪件事；AI 說「和前面某則一樣」就跟著那一則
         for i, e in enumerate(pool):
-            if "ai_same" in e and ok[e["ai_same"]]:
-                ok[i] = False
-        return [(c.countries[code].name,
-                 topics.pick([e for e, keep in zip(pool, ok) if keep and e["country"] == code], n, c.sports_max[plan]))
-                for code, n in c.count[plan].items()]
+            story.append(story[e["ai_same"]] if "ai_same" in e else i)
+            e["story"] = story[i]
+        ok = [e for e in pool if c.politics or not e.get("ai_politics")]
+        parts, used = [], set()
+        for code, n in c.count[plan].items():
+            # 真的放上去的才佔位子：對方只是備用、最後沒放的話，這則就不能跟著消失
+            es = topics.pick([e for e in ok if e["country"] == code], n, c.sports_max[plan], used)
+            parts.append((c.countries[code].name, es))
+        for _, es in parts:
+            for e in es:
+                e["also"] = [x for x in pool if x["story"] == e["story"] and x is not e]
+        return parts
+
+    def late(self, plan: str) -> list[tuple[str, str | None]]:
+        """超過 3 小時沒收到資料的地方：（名稱, 最後收到的時間）。"""
+        k = self.kernel
+        got = k.store.state.get("last_by_country") or {}
+        return [(k.config.countries[c].name, got.get(c)) for c in k.config.count[plan]
+                if not got.get(c) or (k.now - topics.from_iso(got[c])).total_seconds() > 3 * 3600]
 
     def send_due(self, force: str | None = None) -> bool:
         """force 是這塊的代號時不管時間直接送（手動測試用），而且不算今天的份。"""
@@ -92,17 +106,21 @@ class DailyBlock(_Brief):
     def build(self) -> tuple[str, list[dict]]:
         k, state = self.kernel, self.kernel.store.state
         since = clock.daily_since(k.now, state.get("weekday_sent_at"))
+        plan = clock.plan_of(k.now)
         recent = clock.last_days(k.now, SAME_WORD)[0]
+        if plan == "weekday":           # 星期一的「上一份」是星期五
+            recent = min(recent, clock.day_of(since))
         shown = [s if s["day"] >= recent else {**s, "title": ""} for s in state.get("shown", [])]
-        parts = self.choose(clock.plan_of(k.now), clock.last_days(k.now, 9), since, shown)
-        text = message.daily_message(parts, k.now, since, state.get("first_collect"), state.get("last_collect"))
+        parts = self.choose(plan, clock.last_days(k.now, 9), since, shown)
+        text = message.daily_message(parts, k.now, since, state.get("first_collect"), state.get("last_collect"), self.late(plan))
         return text, [e for _, es in parts for e in es]
 
     def after(self, used: list[dict]) -> None:
         k, state = self.kernel, self.kernel.store.state
         today, keep = clock.day_of(k.now), clock.last_days(k.now, REMEMBER)[0]
         state["shown"] = [s for s in state.get("shown", []) if s.get("day", "") >= keep] + [
-            {"day": today, "title": e["title"], "news": [{"title": n["title"], "url": n["url"]} for n in e["news"][:3]]} for e in used]
+            {"day": today, "title": e["title"], "news": [{"title": n["title"], "url": n["url"]} for n in e["news"][:3]]}
+            for u in used for e in [u, *u.get("also", [])]]      # 被合併掉的那幾則也算放過，隔天才不會換個名字又出現
         if clock.plan_of(k.now) == "weekday":
             state["weekday_sent_at"] = topics.iso(k.now)
 
@@ -121,5 +139,5 @@ class WeeklyBlock(_Brief):
         days = clock.last_days(k.now, 8)[:-1]       # 送出那天不算，拿前面完整的 7 天
         since = clock.local(k.now).replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(days=7)
         parts = self.choose("weekly", days, since, add_up=True)
-        text = message.weekly_message(parts, days, k.now, since, state.get("first_collect"), state.get("last_collect"))
+        text = message.weekly_message(parts, days, k.now, since, state.get("first_collect"), state.get("last_collect"), self.late("weekly"))
         return text, [e for _, es in parts for e in es]

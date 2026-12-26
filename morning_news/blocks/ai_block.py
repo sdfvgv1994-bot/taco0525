@@ -31,10 +31,15 @@ SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["id", "zh_ti
                          "politics": {"type": "BOOLEAN"}, "same_as": {"type": "INTEGER"}}}}
 
 
+ENOUGH = 0.8        # 至少處理了八成才算成功，不然換下一個模型
+_LINK = re.compile(r"https?:|<|>|@\w{4,}|[a-z0-9-]+\.[a-z]{2,}\b", re.I | re.A)     # Telegram 會自動把這些變成可以點的
+
+
 def _plain(s, most: int) -> str:
     """AI 回來的字：拿掉換行和看起來像網址的東西，太長就不用。"""
-    s = re.sub(r"\s+", " ", s).strip() if isinstance(s, str) else ""
-    return "" if len(s) > most or re.search(r"https?:|www\.|t\.me/|<|>", s, re.I) else s
+    s = s.encode("utf-8", "ignore").decode("utf-8") if isinstance(s, str) else ""      # 切一半的表情符號會讓整則送不出去
+    s = re.sub(r"\s+", " ", re.sub(r"[\x00-\x08\x0e-\x1f\x7f]", "", s)).strip()
+    return "" if len(s) > most or _LINK.search(s) else s
 
 
 class AIBlock(BaseBlock):
@@ -71,28 +76,40 @@ class AIBlock(BaseBlock):
             return False
         rows = [{"id": i, "country": e["country"], "term": e["title"], "headline": e["news"][0]["title"]}
                 for i, e in enumerate(entries)]
+        best: dict[int, dict] = {}
         for model in k.config.models:
             try:
-                got = self._ask(model, rows)
+                got = self._read(self._ask(model, rows), entries)
             except urllib.error.HTTPError as e:
                 k.log(f"⚠ Gemini（{model}）回應 {e.code}，換下一個")
                 continue
             except Exception as e:      # noqa: BLE001  不印內容，只留種類
                 k.log(f"⚠ Gemini（{model}）沒有成功：{type(e).__name__}，換下一個")
                 continue
-            done = 0
-            for r in got:
-                i = r.get("id") if isinstance(r, dict) else None
-                if isinstance(i, bool) or not isinstance(i, int) or not 0 <= i < len(entries):
-                    continue
-                e, same = entries[i], r.get("same_as")
-                if e["foreign"]:
-                    e["zh_title"], e["zh_headline"] = _plain(r.get("zh_title"), 60), _plain(r.get("zh_headline"), 120)
-                e["ai_politics"] = r.get("politics") is True
-                if isinstance(same, int) and not isinstance(same, bool) and 0 <= same < i:
-                    e["ai_same"] = same
-                done += 1
-            k.log(f"Gemini（{model}）處理了 {done}/{len(entries)} 則")
-            if done:
-                return True
-        return False
+            k.log(f"Gemini（{model}）處理了 {len(got)}/{len(entries)} 則")
+            best = max(best, got, key=len)
+            if len(got) >= len(entries) * ENOUGH:
+                break
+        # 關鍵字已經先擋過一次政治，AI 還要再刪掉一大半，多半是它出錯：只用翻譯，不用它的判斷
+        if sum(bool(r.get("ai_politics") or "ai_same" in r) for r in best.values()) * 2 > len(entries):
+            k.log("⚠ Gemini 刪掉太多則，這次不採用它對政治和重複的判斷")
+            best = {i: {a: b for a, b in r.items() if a.startswith("zh_")} for i, r in best.items()}
+        for i, r in best.items():
+            entries[i].update(r)
+        return bool(best)
+
+    @staticmethod
+    def _read(got: list, entries: list[dict]) -> dict[int, dict]:
+        """AI 回來的清單 → {第幾則: 要補上的欄位}；看不懂的單筆跳過。"""
+        out: dict[int, dict] = {}
+        for r in got:
+            i = r.get("id") if isinstance(r, dict) else None
+            if isinstance(i, bool) or not isinstance(i, int) or not 0 <= i < len(entries):
+                continue
+            new, same = {"ai_politics": r.get("politics") is True}, r.get("same_as")
+            if entries[i]["foreign"]:
+                new["zh_title"], new["zh_headline"] = _plain(r.get("zh_title"), 60), _plain(r.get("zh_headline"), 120)
+            if isinstance(same, int) and not isinstance(same, bool) and 0 <= same < i:
+                new["ai_same"] = same
+            out[i] = new
+        return out

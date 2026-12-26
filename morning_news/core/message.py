@@ -85,7 +85,7 @@ def _body(head: str, parts, line, notes: list[str]) -> str:
         parts = [p for p in parts if p[1]]
 
 
-def _notes(parts, now: datetime, since: datetime, first: str | None, last: str | None) -> list[str]:
+def _notes(parts, now: datetime, since: datetime, first: str | None, last: str | None, late=()) -> list[str]:
     notes = []
     foreign = [e for _, es in parts for e in es if e.get("foreign")]
     if foreign and not all(e.get("zh_headline") for e in foreign):
@@ -96,10 +96,14 @@ def _notes(parts, now: datetime, since: datetime, first: str | None, last: str |
     if last and (now - from_iso(last)).total_seconds() > 3 * 3600:
         at = from_iso(last).astimezone(TAIPEI)
         notes.append(f"Google 後來抓不到，資料只到 {at.month}/{at.day} {at:%H:%M}。")
+    elif last:
+        for name, when in late:         # 其他地方正常，只有這裡抓不到
+            at = local(from_iso(when)) if when else None
+            notes.append(f"{name}抓不到，" + (f"資料只到 {at.month}/{at.day} {at:%H:%M}。" if at else "還沒有資料。"))
     return notes
 
 
-def daily_message(parts, now: datetime, since: datetime, first: str | None, last: str | None) -> str:
+def daily_message(parts, now: datetime, since: datetime, first: str | None, last: str | None, late=()) -> str:
     d = local(now)
     date = f"{d.month}/{d.day}（{WEEK[d.weekday()]}）"
     if plan_of(now) == "weekend":
@@ -112,10 +116,10 @@ def daily_message(parts, now: datetime, since: datetime, first: str | None, last
         why = "Google 熱搜一直抓不到。" if not last or (now - from_iso(last)).total_seconds() > 3 * 3600 else "這段時間沒有適合放的話題。"
         return f"{head}\n\n今天沒有內容：{why}"
     return _body(head, parts, lambda e: f"{_name(e)}（{traffic_text(e['traffic'])}）\n{_headline(e)}｜{_links(e, 1)}",
-                 _notes(parts, now, since, first, last))
+                 _notes(parts, now, since, first, last, late))
 
 
-def weekly_message(parts, days: list[str], now: datetime, since: datetime, first: str | None, last: str | None) -> str:
+def weekly_message(parts, days: list[str], now: datetime, since: datetime, first: str | None, last: str | None, late=()) -> str:
     head = f"<b>📅 一週大事</b>\n{_md(days[0])}～{_md(days[-1])}｜這週最紅的話題，找影片題材用"
     if not any(es for _, es in parts):
         return head + "\n\n這週還沒有收到資料。"
@@ -125,4 +129,4 @@ def weekly_message(parts, days: list[str], now: datetime, since: datetime, first
         tag = "" if e.get("foreign") else f"【{e['category']}】"
         return f"{tag}{_name(e)}（最高 {traffic_text(e['traffic'])}，{when}）\n{_headline(e)}｜{_links(e, 2)}"
 
-    return _body(head, parts, line, _notes(parts, now, since, first, last))
+    return _body(head, parts, line, _notes(parts, now, since, first, last, late))

@@ -77,7 +77,7 @@ jobs:
       - name: 取出 news-data 分支
         run: |
           rc=0
-          git ls-remote --exit-code --heads origin news-data > /dev/null || rc=$?
+          git ls-remote --exit-code origin refs/heads/news-data > /dev/null || rc=$?
           if [ "$rc" = 0 ]; then
             git fetch --depth=1 origin news-data:news-data
             git worktree add _news news-data
@@ -117,6 +117,11 @@ jobs:
             git push -q origin news-data && exit 0
             sleep $((i * 5))
             # 有人剛好在網頁上改了這個分支：把我們這次的疊在它後面，同一行以這次的為準
-            git fetch -q origin news-data && { git rebase -q -X theirs FETCH_HEAD || git rebase --abort; }
+            git fetch -q origin news-data || continue
+            git rebase -q -X theirs FETCH_HEAD && continue
+            # 對方把同一個檔案刪掉之類的，疊不上去：整份以這次的為準，紀錄沒存到的話下次會重複送
+            git rebase --abort
+            git reset -q --soft FETCH_HEAD
+            git commit -q --allow-empty -m "晨報資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
           done
           exit 1

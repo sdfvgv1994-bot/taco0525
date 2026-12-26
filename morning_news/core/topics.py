@@ -21,7 +21,7 @@ SPORTS = "運動"
 
 # 由上往下比，先中的算。只看熱搜字和新聞標題，粗分就好（拿來限制運動則數、幫一週大事標類別）
 CATEGORIES = [
-    (SPORTS, r"NBA|MLB|WBC|PLG|TPBL|NFL|NHL|UFC|NCAA|(?<!高)中職|(?<![今假])日職|棒球|籃球|足球|網球|羽球|桌球|英超|世界盃|"
+    (SPORTS, r"(?<![A-Za-z])(?:NBA|MLB|WBC|PLG|TPBL|NFL|NHL|UFC|NCAA)(?![A-Za-z])|(?<!高)中職|(?<![今假])日職|棒球|籃球|足球|網球|羽球|桌球|英超|世界盃|"
              r"奧運|亞運|球員|球團|球隊|先發(?=投手|陣容|球員|名單)|三分球|湖人|塞爾提克|金州勇士|富邦勇士|大谷翔平|道奇|洋基|馬拉松|"
              r"野球|サッカー|バスケ|競馬|競輪|フィギュア|ボクシング|駅伝|Jリーグ|選手権|記念.*枠順|"
              r"\b(?:touchdown|quarterback|playoffs?|bowl game|boxing (?:event|bout)|knock(?:s|ed) out)\b"),
@@ -35,6 +35,8 @@ CATEGORIES = [
     ("社會", r"警方|警察|殺警|法院|判刑|車禍|火警|火災|命案|詐騙|死刑|無期|身亡|起訴|逮捕|失蹤|墜落"),
 ]
 _CATEGORIES = [(name, re.compile(p, re.I)) for name, p in CATEGORIES]
+# 整個網站都是運動的。日本的體育報（日刊、Sponichi…）也登很多娛樂新聞，不能算進來
+_SPORTS_SITE = re.compile(r"(?:^|\.)(?:sports?|sportsnavi|espn|(?:cbs|fox|nbc)sports|nfl|nba|mlb|nhl|bleacherreport)\.")
 _VERSUS = re.compile(r"\bvs\b", re.I)       # 美國熱搜的「A vs B」幾乎都是比賽
 _CITY = re.compile(r"台北|臺北|新北|基隆|桃園|新竹|苗栗|台中|臺中|彰化|南投|雲林|嘉義|台南|臺南|高雄|屏東|宜蘭|花蓮|台東|臺東|澎湖|金門|馬祖")
 
@@ -139,7 +141,7 @@ def upsert(old: list[dict], new: list[dict]) -> list[dict]:
 
 def category(topic: dict) -> str:
     hosts = [(urlsplit(n["url"]).hostname or "") for n in topic["news"]]
-    if any(re.match(r"(?:tw\.)?sports?\.|(?:www\.)?espn\.", h) for h in hosts):
+    if any(_SPORTS_SITE.search(h) for h in hosts):
         return SPORTS
     text = topic["title"] + " " + " ".join(n["title"] for n in topic["news"])
     for name, pattern in _CATEGORIES:
@@ -233,15 +235,19 @@ def candidates(days: dict[str, list[dict]], since: datetime, shown=(), skip=(), 
     return out
 
 
-def pick(entries: list[dict], count: int, sports: int) -> list[dict]:
-    """照順序挑，運動最多 sports 則。"""
+def pick(entries: list[dict], count: int, sports: int, used: set | None = None) -> list[dict]:
+    """照順序挑，運動最多 sports 則。給了 used 就同一件事（story）只放一則，放過的記在 used。"""
     out, n_sports = [], 0
     for e in entries:
+        if used is not None and e["story"] in used:
+            continue
         if e["category"] == SPORTS:
             if n_sports >= sports:
                 continue
             n_sports += 1
         out.append(e)
+        if used is not None:
+            used.add(e["story"])
         if len(out) == count:
             break
     return out
