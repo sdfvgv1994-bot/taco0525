@@ -3924,16 +3924,16 @@
  },
  {
   "title": "手越祐也",
-  "traffic": 1000,
+  "traffic": 5000,
   "started": "2026-12-27T10:00:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": []
  },
  {
   "title": "退職",
   "traffic": 200,
   "started": "2026-12-27T10:00:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "「あけおめ退職」3割が経験 残った社員の4割超が転職検討か 休み明けの「連鎖退職」をどう防ぐ？ #エキスパートトピ",
@@ -4007,5 +4007,158 @@
   "started": "2026-12-27T09:30:00Z",
   "seen": "2026-12-27T10:17:23Z",
   "news": []
+ },
+ {
+  "title": "島田麻央",
+  "traffic": 10000,
+  "started": "2026-12-27T10:20:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "中井亜美が全日本フィギュア初優勝「絶対に叶えたい夢だった」 笑顔あふれる演技で会場を魅了",
+    "url": "https://news.yahoo.co.jp/articles/8d7184937cb41b3454914f7d32bc682ac3b0d4c6",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "中井亜美選手ノーミスの圧巻演技で全日本フィギュア初制覇「本当に最高」（新潟ニュースNST）",
+    "url": "https://news.yahoo.co.jp/articles/0c408d77a37775f951b7640c41683165abd298d4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "島田麻央「今までの中で一番悔しい」公式戦”不敗神話”45で途切れる3位に無念「絶対に晴らせるようまた来年戻ってきたい」【フィギュア】",
+    "url": "https://www.chunichi.co.jp/article/1358828",
+    "source": "中日新聞"
+   }
+  ]
+ },
+ {
+  "title": "名探偵津田太蔵",
+  "traffic": 2000,
+  "started": "2026-12-27T10:20:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "「名探偵津田」出演の「別班」カミカミ＆エンスト俳優、反響大で公式サイトが約14倍もの閲覧数",
+    "url": "https://www.nikkansports.com/entertainment/news/202612270000679.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "「名探偵津田」、“犯人役”の正体にネット驚き「美しい」「過去の出演作調べたら凄かった」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/65544f944adcab3f0da7e9ca3ea4ae79afc290a8",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "紅白歌合戦出場歌手",
+  "traffic": 500,
+  "started": "2026-12-27T10:20:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "今だからこそ見たい！ 紅白出場歌手たちの素顔と名場面がよみがえる！",
+    "url": "https://www.nhk.or.jp/kouhaku/kanren77/topics_261225-3.html",
+    "source": "NHK"
+   },
+   {
+    "title": "『第77回NHK紅白歌合戦』出場アーティストの過去の出演番組を厳選して一挙再放送！『SONGSスペシャル 「Mrs. GREEN APPLE」』の拡大版も（THE FIRST TIMES）",
+    "url": "https://news.yahoo.co.jp/articles/53afc49f6f69c0f48a0cf4fa4165fac3a712f70f",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "三権分立",
+  "traffic": 100,
+  "started": "2026-12-27T10:20:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "画像・写真：演説する高校生：時事ドットコム",
+    "url": "https://www.jiji.com/jc/p?id=20261227191743-0094802829",
+    "source": "時事通信"
+   },
+   {
+    "title": "「司法の独立守れ」 韓国の大法院長弾劾で中高生が大規模デモ（毎日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/8cf3c4580013eab01d625befd592e18022103234",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "岩田剛典",
+  "traffic": 5000,
+  "started": "2026-12-27T10:20:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "岩田剛典、中学受験を回顧「洗脳状態…教育ママだったんで」塾２軒かけ持ち名門大付属中に合格（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/260dcbd02f746950ce2c9b49dfb31fd88c5dfef9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "岩田剛典「新宿のストリートでいきなりダンスバトルを仕掛けてきた」人生を変えた人物との出会いを語る",
+    "url": "https://www.yomiuri.co.jp/culture/hochi/20261227064-OHT1T51251/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "人生最高レストラン",
+    "url": "https://www.tbs.co.jp/saikourestaurant/archive/202612261/",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "宇野昌磨",
+  "traffic": 10000,
+  "started": "2026-12-27T10:10:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "初全日本４位の“しょまりん” 演技直後のシーンに言及 宇野の頬を包み込んだ真凜「やりきってくれてありがとう」涙の宇野は「自分１人だったらそんなに感動しないけど」",
+    "url": "https://www.daily.co.jp/general/2026/12/27/0021178434.shtml",
+    "source": "Daily Sports"
+   },
+   {
+    "title": "「今日までの日々を思い出した」宇野昌磨がキスクラで涙…ランビエル・コーチ、本田真凜と抱き合う「1人だったら、そんなに感動はない」【全日本フィギュア】（中日スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/bd6a82a015cc13c9457bb765928779a0035ae25b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【フィギュア】りかしん全日本初Ｖ「すごくハッピー」紀平は女子初のシングル＆アイスダンス２冠",
+    "url": "https://www.nikkansports.com/sports/figure/news/202612270000584.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "宮川大輔",
+  "traffic": 1000,
+  "started": "2026-12-27T10:10:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": []
+ },
+ {
+  "title": "cocomi",
+  "traffic": 200,
+  "started": "2026-12-27T10:10:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "Cocomi、自身が撮影した妹・Koki,＆母・工藤静香の写真公開「魅力を最大限に引き出してる」「2人ともスタイル抜群」の声",
+    "url": "https://news.yahoo.co.jp/articles/f2b579f680d024351685821c90198d66eec4e2ed",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "(画像3/29) Cocomi、自身が撮影した妹・Koki,＆母・工藤静香の写真公開「魅力を最大限に引き出してる」「2人ともスタイル抜群」の声",
+    "url": "https://mdpr.jp/photo/detail/20851954",
+    "source": "Modelpress"
+   },
+   {
+    "title": "Cocomi、自身が撮影した妹・Koki,＆母・工藤静香の写真公開「魅力を最大限に引き出してる」「2人ともスタイル抜群」の声",
+    "url": "https://news.livedoor.com/article/detail/33166225/",
+    "source": "livedoor"
+   }
+  ]
  }
 ]

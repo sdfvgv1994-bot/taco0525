@@ -1034,16 +1034,16 @@
  },
  {
   "title": "大阪心齋橋不明噴霧攻擊事件的最新調查進展與傷者狀況為何?",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T08:10:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": []
  },
  {
   "title": "郭忠祐",
   "traffic": 500,
   "started": "2026-12-27T08:10:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "郭忠祐當眾摟抱黃露瑤超閃！台下狂喊求婚 甜曝喜訊「地點選在韓國」",
@@ -1092,9 +1092,9 @@
  },
  {
   "title": "狄鶯近期在廈門與楊躍宗合唱歌仔戲及計畫自組戲團的最新消息",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "獨家／狄鶯西進唱歌仔戲！合作當紅小生「小楊懷民」 驚人背景曝光",
@@ -1115,6 +1115,11 @@
     "title": "狄鶯自爆浙江人！讚溫州餛飩好吃 眼睛一亮：跟台灣不一樣",
     "url": "https://tw.news.yahoo.com/%E7%8B%84%E9%B6%AF%E8%87%AA%E7%88%86%E6%B5%99%E6%B1%9F%E4%BA%BA-%E8%AE%9A%E6%BA%AB%E5%B7%9E%E9%A4%9B%E9%A3%A9%E5%A5%BD%E5%90%83-%E7%9C%BC%E7%9D%9B-%E4%BA%AE-%E8%B7%9F%E5%8F%B0%E7%81%A3%E4%B8%8D-090400495.html",
     "source": "Yahoo新聞"
+   },
+   {
+    "title": "獨家／狄鶯西進唱歌仔戲！合作當紅小生「小楊懷民」 驚人背景曝光",
+    "url": "https://star.setn.com/news/1962239",
+    "source": "三立"
    }
   ]
  },
@@ -1127,9 +1132,9 @@
  },
  {
   "title": "概念股",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T09:20:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "EPS上看13.7元！「AI液冷概念股」今年獲利預期大增6成 非車用營收破50%毛利率走強",
@@ -1160,9 +1165,9 @@
  },
  {
   "title": "游詩璟",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T08:10:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "台女星轟中國「狂吃台灣豆腐」！質疑陶晶瑩：不賺紅錢不會餓死",
@@ -1190,14 +1195,14 @@
   "title": "六合彩",
   "traffic": 200,
   "started": "2026-12-27T10:00:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": []
  },
  {
   "title": "密爾瓦基公鹿",
   "traffic": 1000,
   "started": "2026-12-27T10:00:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "NBA／底薪合約重返拓荒者 崔蘭特首戰掛零",
@@ -1212,6 +1217,75 @@
    {
     "title": "NBA》原本21億約涉違規遭重罰！射手特倫特離開公鹿 底薪轉戰拓荒者",
     "url": "https://sports.ltn.com.tw/news/breakingnews/5684131",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "全家福袋 2027",
+  "traffic": 100,
+  "started": "2026-12-27T10:10:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "2027全家福袋開賣！三麗鷗、寶可夢等99款登場，最大獎抽100萬現金",
+    "url": "https://www.elle.com/tw/life/hot-news/g74797146/2027-familymart-giftbag-newyear/",
+    "source": "ELLE"
+   },
+   {
+    "title": "「7-11新春福袋」140款開箱！KITTY、大耳狗、牡蠣寶寶13大IP，499元起、抽ETF",
+    "url": "https://supertaste.tvbs.com.tw/accessories/363120",
+    "source": "TVBS"
+   },
+   {
+    "title": "不只超商福袋！百貨春節福袋年年瘋搶 500份抽汽車、中獎率更高",
+    "url": "https://www.nownews.com/news/6903871",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "請告訴我台鐵新自強號在柳營站出軌事故的最新調查進度,以及運安會針對異物痕跡與緊急通話鈕失靈的說明",
+  "traffic": 2000,
+  "started": "2026-12-27T09:40:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "台鐵新自強號出軌第9車轉向架嚴重損壞 運安會初步調查曝光",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E5%87%BA%E8%BB%8C%E7%AC%AC9%E8%BB%8A%E8%BD%89%E5%90%91%E6%9E%B6%E5%9A%B4%E9%87%8D%E6%90%8D%E5%A3%9E-%E9%81%8B%E5%AE%89%E6%9C%83%E5%88%9D%E6%AD%A5%E8%AA%BF%E6%9F%A5%E6%9B%9D%E5%85%89-053238024.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "台鐵又出軌了！",
+    "url": "https://news.ebc.net.tw/news/society/587763",
+    "source": "東森"
+   },
+   {
+    "title": "台鐵新自強號柳營站出軌受影響旅客1年內退票免手續費｜20261227 公視早安新聞｜ 公視新聞PNN",
+    "url": "https://news.pts.org.tw/video/24364",
+    "source": "公視"
+   }
+  ]
+ },
+ {
+  "title": "三星galaxy系列",
+  "traffic": 200,
+  "started": "2026-12-27T09:30:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "三星S27系列海洋模式傳新增錄影功能！配件商搶先曝光新機保護殼",
+    "url": "https://www.sogi.com.tw/articles/samsung-galaxy-s27/6270416",
+    "source": "SOGI"
+   },
+   {
+    "title": "三星 Galaxy S27 Ultra 五款配色曝光，發表時間也有消息",
+    "url": "https://m.eprice.com.tw/mobile/talk/4523/5827867/1",
+    "source": "ePrice"
+   },
+   {
+    "title": "三星Galaxy S27陣容傳迎來重大變革！有望擴增至四款 追加新Pro機型",
+    "url": "https://3c.ltn.com.tw/news/68809",
     "source": "自由時報"
    }
   ]

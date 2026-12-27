@@ -3495,7 +3495,7 @@
   "title": "khloe kardashian new kittens",
   "traffic": 200,
   "started": "2026-12-27T09:00:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "Khloe Kardashian Introduces 2 New Family Members in Adorable Announcement",
@@ -3508,14 +3508,14 @@
   "title": "nicki minaj",
   "traffic": 100,
   "started": "2026-12-27T08:50:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": []
  },
  {
   "title": "pluto tv",
   "traffic": 200,
   "started": "2026-12-27T08:40:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": []
  },
  {
@@ -3535,7 +3535,7 @@
   "title": "prison break",
   "traffic": 100,
   "started": "2026-12-27T09:10:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "‘Prison Break’ returns in first look at ‘much darker’ new Hulu series ‘Black Creek’ (exclusive)",
@@ -3548,7 +3548,7 @@
   "title": "browns vs ravens",
   "traffic": 100,
   "started": "2026-12-27T10:00:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "What channel is Browns vs. Ravens on today? Time/schedule for Week 16",
@@ -3561,11 +3561,16 @@
   "title": "nvidia stocks",
   "traffic": 500,
   "started": "2026-12-27T09:50:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-price-nvidia-stock-becomes-122002609.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+    "url": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html",
     "source": "Yahoo"
    }
   ]
@@ -3574,7 +3579,7 @@
   "title": "invincible",
   "traffic": 100,
   "started": "2026-12-27T09:50:00Z",
-  "seen": "2026-12-27T10:17:23Z",
+  "seen": "2026-12-27T10:47:14Z",
   "news": [
    {
     "title": "Best Animated Shows and Movies of 2026",
@@ -3585,6 +3590,44 @@
     "title": "Best Animated Films Of 2026 -- Deadline Hollywood",
     "url": "https://deadline.com/lists/top-10-animated-films-2026/",
     "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "frank ocean",
+  "traffic": 500,
+  "started": "2026-12-27T10:10:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": []
+ },
+ {
+  "title": "elizabeth holmes attorneys drop case",
+  "traffic": 200,
+  "started": "2026-12-27T09:20:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+    "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
+    "url": "https://www.cnn.com/2026/12/17/us/elizabeth-holmes-prosecutors-evidence-motion",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "space exploration technologies corp",
+  "traffic": 100,
+  "started": "2026-12-27T09:10:00Z",
+  "seen": "2026-12-27T10:47:14Z",
+  "news": [
+   {
+    "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-where-spacex-shares-trade-093901286.html",
+    "source": "Yahoo"
    }
   ]
  }
