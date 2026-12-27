@@ -3318,12 +3318,17 @@
   "title": "israeli military",
   "traffic": 500,
   "started": "2026-12-27T07:30:00Z",
-  "seen": "2026-12-27T08:17:07Z",
+  "seen": "2026-12-27T08:47:24Z",
   "news": [
    {
     "title": "Hezbollah's top military commander killed in Israeli air strike",
     "url": "https://www.bbc.com/news/articles/cw5yy4l24873o",
     "source": "BBC"
+   },
+   {
+    "title": "Israeli military kills Hezbollah commander, group says",
+    "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+    "source": "CNBC"
    }
   ]
  },
@@ -3331,14 +3336,14 @@
   "title": "criminal minds",
   "traffic": 100,
   "started": "2026-12-27T07:30:00Z",
-  "seen": "2026-12-27T08:17:07Z",
+  "seen": "2026-12-27T08:47:24Z",
   "news": []
  },
  {
   "title": "kirsten dunst",
   "traffic": 100,
   "started": "2026-12-27T07:20:00Z",
-  "seen": "2026-12-27T08:17:07Z",
+  "seen": "2026-12-27T08:47:24Z",
   "news": []
  },
  {
@@ -3391,7 +3396,7 @@
   "title": "snl tonight",
   "traffic": 1000,
   "started": "2026-12-27T08:00:00Z",
-  "seen": "2026-12-27T08:17:07Z",
+  "seen": "2026-12-27T08:47:24Z",
   "news": [
    {
     "title": "Is 'SNL' new tonight? See show's schedule for rest of 2026",
@@ -3404,7 +3409,7 @@
   "title": "zac efron",
   "traffic": 100,
   "started": "2026-12-27T08:00:00Z",
-  "seen": "2026-12-27T08:17:07Z",
+  "seen": "2026-12-27T08:47:24Z",
   "news": [
    {
     "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
@@ -3422,14 +3427,57 @@
   "title": "ai mathematics",
   "traffic": 200,
   "started": "2026-12-27T07:50:00Z",
-  "seen": "2026-12-27T08:17:07Z",
+  "seen": "2026-12-27T08:47:24Z",
   "news": []
  },
  {
   "title": "noah jupe",
   "traffic": 100,
   "started": "2026-12-27T07:50:00Z",
-  "seen": "2026-12-27T08:17:07Z",
+  "seen": "2026-12-27T08:47:24Z",
   "news": []
+ },
+ {
+  "title": "the rookie",
+  "traffic": 2000,
+  "started": "2026-12-27T08:20:00Z",
+  "seen": "2026-12-27T08:47:24Z",
+  "news": []
+ },
+ {
+  "title": "kanye west",
+  "traffic": 100,
+  "started": "2026-12-27T08:20:00Z",
+  "seen": "2026-12-27T08:47:24Z",
+  "news": [
+   {
+    "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+    "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
+    "source": "告示牌"
+   },
+   {
+    "title": "North West Proves She’s Feeling Icy and Blue With Holiday Twist on Her Signature Style",
+    "url": "https://www.eonline.com/news/1439017/north-west-shows-off-new-style-for-christmas-2026",
+    "source": "E! News"
+   },
+   {
+    "title": "Kanye West & Bianca Censori: Inside Lavish Vow Renewal Ceremony",
+    "url": "https://www.tmz.com/2026/12/21/kanye-west-and-bianca-censori-inside-vow-renewal-ceremony/",
+    "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "khloe kardashian",
+  "traffic": 100,
+  "started": "2026-12-27T08:10:00Z",
+  "seen": "2026-12-27T08:47:24Z",
+  "news": [
+   {
+    "title": "Khloe Kardashian Introduces 2 New Family Members in Adorable Announcement",
+    "url": "https://www.eonline.com/news/1439107/khloe-kardashian-introduces-2-new-family-members-cats-coco-bean-cutie-pie",
+    "source": "E! News"
+   }
+  ]
  }
 ]
