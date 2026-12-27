@@ -5040,14 +5040,14 @@
   "title": "coventry city vs chelsea",
   "traffic": 100,
   "started": "2026-12-27T14:30:00Z",
-  "seen": "2026-12-27T14:46:59Z",
+  "seen": "2026-12-27T15:17:14Z",
   "news": []
  },
  {
   "title": "有馬記念 ジュウリョクピエロ",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T14:20:00Z",
-  "seen": "2026-12-27T14:46:59Z",
+  "seen": "2026-12-27T15:17:14Z",
   "news": [
    {
     "title": "【有馬記念】今村聖奈騎手「来年以降はもっと自分自身が…」女性初ＧＰ制覇ならず ジュウリョクピエロは１５着大敗（馬トク報知）",
@@ -5063,6 +5063,11 @@
     "title": "【有馬記念】15着ジュウリョクピエロの寺島師は今村思いやる「この経験を生かして」",
     "url": "https://www.nikkansports.com/keiba/news/202612270001234.html",
     "source": "日刊體育"
+   },
+   {
+    "title": "【記事全文】【有馬記念】ミスターX 休み明けを叩いたオークス馬ジュウリョクピエロがガラッと変わる",
+    "url": "https://www.sponichi.co.jp/gamble/news/2026/12/27/articles/20261226s00004048343000c.html",
+    "source": "體育日本"
    }
   ]
  },
@@ -5070,7 +5075,7 @@
   "title": "綾野剛",
   "traffic": 200,
   "started": "2026-12-27T14:20:00Z",
-  "seen": "2026-12-27T14:46:59Z",
+  "seen": "2026-12-27T15:17:14Z",
   "news": [
    {
     "title": "【映画大賞】横浜流星が主演男優賞「すべてを注ぎ込んだ20代最後の作品」で“三度目の正直”",
@@ -5086,14 +5091,19 @@
     "title": "横浜流星、岡本多緒、綾野剛を独占インタビュー 文化放送が日刊スポーツ映画大賞を７時間特集",
     "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp1-261227-202612260001660",
     "source": "d menu"
+   },
+   {
+    "title": "【映画大賞】綾野剛が助演男優賞「mentor」で主演２人を引っ張る怪演「大変光栄」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/809a040bd89c0489c4ddf79662147c65860a1734",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "ファミチキ",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T14:10:00Z",
-  "seen": "2026-12-27T14:46:59Z",
+  "seen": "2026-12-27T15:17:14Z",
   "news": [
    {
     "title": "ファミマが価格改定を12月28日より実施 人気商品「ファミチキ」が値上げ（進撃のグルメ） - エキスパート",
@@ -5130,6 +5140,107 @@
   "traffic": 200,
   "started": "2026-12-27T13:40:00Z",
   "seen": "2026-12-27T14:46:59Z",
+  "news": []
+ },
+ {
+  "title": "上川隆也",
+  "traffic": 200,
+  "started": "2026-12-27T15:00:00Z",
+  "seen": "2026-12-27T15:17:14Z",
+  "news": []
+ },
+ {
+  "title": "ダウンタウン",
+  "traffic": 100,
+  "started": "2026-12-27T15:00:00Z",
+  "seen": "2026-12-27T15:17:14Z",
+  "news": [
+   {
+    "title": "松本人志 サプライズ参戦で「浜ちゃん見てる～？」 ロコディ堂前透が企画のライブ盛り上げた（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/afb3d6bab07a7a9e26a639ce4a508e3da7287e46",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "松本人志、サプライズ出演ライブで後輩からツッコミ「まだ一番おもしろいと思っているんですか？」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612270002456.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "ローラ",
+  "traffic": 100,
+  "started": "2026-12-27T14:50:00Z",
+  "seen": "2026-12-27T15:17:14Z",
+  "news": [
+   {
+    "title": "ローラ「ほんっとうに美味しかった」手作りの縄文漬けに反響「どんな味か気になる」「丁寧な生活憧れる」（モデルプレス）",
+    "url": "https://news.yahoo.co.jp/articles/bbfb3410b191d9579f27af9937d8e7aefd73cc66",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "(画像7/15) ローラ「ほんっとうに美味しかった」手作りの縄文漬けに反響「どんな味か気になる」「丁寧な生活憧れる」",
+    "url": "https://mdpr.jp/photo/detail/20850975",
+    "source": "Modelpress"
+   },
+   {
+    "title": "ローラ 「今年もクリぼっち」ささやかなクリスマス報告も「素敵すぎる」「豊かですね」「憧れる」の声（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/68eac221682ccb2f6c7cf1a383e9e0a590ad8387",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "バーチャル高校野球",
+  "traffic": 10000,
+  "started": "2026-12-27T14:40:00Z",
+  "seen": "2026-12-27T15:17:14Z",
+  "news": [
+   {
+    "title": "初全日本４位の“しょまりん” 演技直後のシーンに言及 宇野の頬を包み込んだ真凜「やりきってくれてありがとう」涙の宇野は「自分１人だったらそんなに感動しないけど」",
+    "url": "https://www.daily.co.jp/general/2026/12/27/0021178434.shtml",
+    "source": "Daily Sports"
+   },
+   {
+    "title": "アイスダンスで紀平・西山組が初優勝、それぞれの経験値生かし結成２季目で悲願達成「感無量です」（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/0c5b59a670c5dc663b212a4e09bfd00875fec687",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【フィギュア】昌磨は涙、真凜は頬を両手で…あの場面で思っていたこと しょまりん万感の全日本",
+    "url": "https://www.nikkansports.com/sports/figure/news/202612270001214.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "中田翔",
+  "traffic": 200,
+  "started": "2026-12-27T14:40:00Z",
+  "seen": "2026-12-27T15:17:14Z",
+  "news": [
+   {
+    "title": "「家宝だぁ！！」中田翔のサイン入りユニホームに大興奮！ TAGRIGHT前田大輔、憧れの人と「奇跡の2ショット」",
+    "url": "https://www.47news.jp/15442988.html",
+    "source": "共同通信"
+   },
+   {
+    "title": "中田翔さんがギャル曽根、TAGRIGHT・前田大輔らと大食い対決「やば、中田翔さんかっこよすぎる」「大輔くんが憧れの中田翔さんと共演！！泣」（中日スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/8f7f2422adc8faf41182c3777a227414d7e31f1f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「家宝だぁ！！」中田翔のサイン入りユニホームに大興奮！ TAGRIGHT前田大輔、憧れの人と「奇跡の2ショット」",
+    "url": "https://news.livedoor.com/article/detail/33168216/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "西村博之",
+  "traffic": 200,
+  "started": "2026-12-27T14:40:00Z",
+  "seen": "2026-12-27T15:17:14Z",
   "news": []
  }
 ]
