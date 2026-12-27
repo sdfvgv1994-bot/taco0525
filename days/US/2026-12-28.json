@@ -1050,7 +1050,7 @@
   "title": "josiah trotter",
   "traffic": 200,
   "started": "2026-12-27T20:00:00Z",
-  "seen": "2026-12-27T20:17:06Z",
+  "seen": "2026-12-27T20:47:08Z",
   "news": [
    {
     "title": "Buccaneers' Josiah Trotter: Won't return Sunday",
@@ -1061,6 +1061,11 @@
     "title": "Buccaneers breakout rookie Josiah Trotter carted off after non-contact injury",
     "url": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-breakout-rookie-josiah-trotter-carted-off-after-non-contact-injury-200145707.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Buccaneers Get Concerning Injury Scare With Rookie Josiah Trotter",
+    "url": "https://www.si.com/nfl/buccaneers/onsi/buccaneers-get-concerning-injury-scare-with-rookie-josiah-trotter-01mawgjme3j7",
+    "source": "運動畫刊"
    }
   ]
  },
@@ -1068,14 +1073,14 @@
   "title": "elijah sarratt",
   "traffic": 2000,
   "started": "2026-12-27T19:50:00Z",
-  "seen": "2026-12-27T20:17:06Z",
+  "seen": "2026-12-27T20:47:08Z",
   "news": []
  },
  {
   "title": "adonai mitchell",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T19:50:00Z",
-  "seen": "2026-12-27T20:17:06Z",
+  "seen": "2026-12-27T20:47:08Z",
   "news": [
    {
     "title": "Jets Rookie & Sophomore Power Rankings See Plenty of Movement Before Week 16 vs. Patriots",
@@ -1139,5 +1144,105 @@
   "started": "2026-12-27T19:40:00Z",
   "seen": "2026-12-27T20:17:06Z",
   "news": []
+ },
+ {
+  "title": "behren morton",
+  "traffic": 2000,
+  "started": "2026-12-27T20:30:00Z",
+  "seen": "2026-12-27T20:47:08Z",
+  "news": [
+   {
+    "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+    "url": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes",
+    "source": "ESPN"
+   },
+   {
+    "title": "Patriots' Behren Morton: Operating as No. 2 QB for MNF",
+    "url": "https://www.cbssports.com/fantasy/football/news/patriots-behren-morton-operating-as-no-2-qb-for-mnf/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "asante samuel",
+  "traffic": 500,
+  "started": "2026-12-27T20:30:00Z",
+  "seen": "2026-12-27T20:47:08Z",
+  "news": [
+   {
+    "title": "’Dude Is Legit Just Copying Pat (McAfee)‘s Bit,’ ‘One of the Most Disingenuous Dudes’ — NFL Fans Accuse Netflix’s Ryan Clark of Ripping Off ESPN Star",
+    "url": "https://sports.yahoo.com/nfl/articles/dude-legit-just-copying-pat-003413253.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Did Josh Allen Snub Ryan Clark? Postgame Clip of Bills QB, Netflix Analyst Goes Viral",
+    "url": "https://www.si.com/nfl/bills/onsi/did-josh-allen-snub-ryan-clark-postgame-clip-of-bills-qb-netflix-analyst-goes-viral-week-16",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "charles barkley",
+  "traffic": 500,
+  "started": "2026-12-27T20:20:00Z",
+  "seen": "2026-12-27T20:47:08Z",
+  "news": [
+   {
+    "title": "“I’m So Mad at Y’all”: Charles Barkley Blasts NFL’s “Greedy Pigs” Over Christmas Day Competition With NBA",
+    "url": "https://sports.yahoo.com/nba/articles/m-mad-y-charles-barkley-113800242.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "patriots playoff chances",
+  "traffic": 1000,
+  "started": "2026-12-27T20:10:00Z",
+  "seen": "2026-12-27T20:47:08Z",
+  "news": [
+   {
+    "title": "Patriots fans expect this record to close out regular season",
+    "url": "https://sports.yahoo.com/nfl/articles/patriots-fans-expect-record-close-173000737.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "In NFL Week 16, it wouldn't shock me if ... Patriots move up in AFC playoff standings, Carson Beck stands tall",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-wouldnt-shock-me-if-patriots-move-up-carson-beck-stands-tall/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "alcorn vs lsu",
+  "traffic": 500,
+  "started": "2026-12-27T20:10:00Z",
+  "seen": "2026-12-27T20:47:08Z",
+  "news": [
+   {
+    "title": "How to watch Alcorn State vs. LSU women’s basketball: TV channel and streaming options for December 27",
+    "url": "https://www.nytimes.com/athletic/7890868/2026/12/27/alcorn-state-vs-lsu-stream-how-to-watch-dec-27/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "tyreek hill",
+  "traffic": 500,
+  "started": "2026-12-27T20:10:00Z",
+  "seen": "2026-12-27T20:47:08Z",
+  "news": []
+ },
+ {
+  "title": "kyle hamilton",
+  "traffic": 1000,
+  "started": "2026-12-27T20:10:00Z",
+  "seen": "2026-12-27T20:47:08Z",
+  "news": [
+   {
+    "title": "Ravens defensive back Kyle Hamilton injured vs Browns in NFL Week 16",
+    "url": "https://sports.yahoo.com/nfl/articles/ravens-defensive-back-kyle-hamilton-201804115.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
