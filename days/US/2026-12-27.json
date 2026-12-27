@@ -3252,14 +3252,14 @@
   "title": "seahawks no 6 seed chances",
   "traffic": 1000,
   "started": "2026-12-27T06:30:00Z",
-  "seen": "2026-12-27T07:17:12Z",
+  "seen": "2026-12-27T07:47:19Z",
   "news": []
  },
  {
   "title": "sicario",
   "traffic": 200,
   "started": "2026-12-27T06:30:00Z",
-  "seen": "2026-12-27T07:17:12Z",
+  "seen": "2026-12-27T07:47:19Z",
   "news": []
  },
  {
@@ -3286,19 +3286,24 @@
   "title": "mason thames",
   "traffic": 100,
   "started": "2026-12-27T07:00:00Z",
-  "seen": "2026-12-27T07:17:12Z",
+  "seen": "2026-12-27T07:47:19Z",
   "news": []
  },
  {
   "title": "snl tonight host",
   "traffic": 200,
   "started": "2026-12-27T06:40:00Z",
-  "seen": "2026-12-27T07:17:12Z",
+  "seen": "2026-12-27T07:47:19Z",
   "news": [
    {
     "title": "Is ‘SNL’ New Tonight, Dec. 26? What to Know About the Next Episode of Season 52",
     "url": "https://people.com/is-snl-new-tonight-dec-26-what-to-know-about-the-next-episode-of-season-52-12413849",
     "source": "People"
+   },
+   {
+    "title": "Is 'SNL' new tonight? See show's schedule for rest of 2026",
+    "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/26/snl-host-musical-guest-december-26/93364881007/",
+    "source": "USA Today"
    }
   ]
  },
@@ -3306,7 +3311,75 @@
   "title": "california lottery",
   "traffic": 100,
   "started": "2026-12-27T06:40:00Z",
-  "seen": "2026-12-27T07:17:12Z",
+  "seen": "2026-12-27T07:47:19Z",
   "news": []
+ },
+ {
+  "title": "israeli military",
+  "traffic": 200,
+  "started": "2026-12-27T07:30:00Z",
+  "seen": "2026-12-27T07:47:19Z",
+  "news": [
+   {
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "url": "https://www.bbc.com/news/articles/cw5yy4l24873o",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "criminal minds",
+  "traffic": 100,
+  "started": "2026-12-27T07:30:00Z",
+  "seen": "2026-12-27T07:47:19Z",
+  "news": []
+ },
+ {
+  "title": "kirsten dunst",
+  "traffic": 100,
+  "started": "2026-12-27T07:20:00Z",
+  "seen": "2026-12-27T07:47:19Z",
+  "news": []
+ },
+ {
+  "title": "ubisoft",
+  "traffic": 100,
+  "started": "2026-12-27T07:10:00Z",
+  "seen": "2026-12-27T07:47:19Z",
+  "news": [
+   {
+    "title": "Ubisoft Just Gave Gamers the Best Christmas Present: No Internet Required",
+    "url": "https://tech.yahoo.com/gaming/articles/ubisoft-just-gave-gamers-best-110117841.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Visa (V) Expanded Its Gaming Partnership Into Asia Pacific",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-expanded-gaming-partnership-170657619.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl football playoff picture",
+  "traffic": 20000,
+  "started": "2026-12-27T06:50:00Z",
+  "seen": "2026-12-27T07:47:19Z",
+  "news": [
+   {
+    "title": "Live tracking the NFL playoff picture: Updated chances to make the postseason, win divisions",
+    "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+    "source": "ESPN"
+   },
+   {
+    "title": "Week 16 NFL playoff scenarios: Bills approaching No. 1 seed; Rams, Commanders stay alive",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-bills-approaching-no-1-seed-rams-commanders-stay-alive-041634113.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+    "source": "NBC Sports"
+   }
+  ]
  }
 ]
