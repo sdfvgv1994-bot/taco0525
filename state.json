@@ -1,7 +1,7 @@
 {
  "daily_tries": {
   "count": 1,
-  "day": "2026-12-27"
+  "day": "2026-12-28"
  },
  "first_collect": "2026-12-26T05:02:41Z",
  "last_by_country": {
@@ -10,7 +10,7 @@
   "US": "2026-12-27T23:17:00Z"
  },
  "last_collect": "2026-12-27T23:17:00Z",
- "last_daily": "2026-12-27",
+ "last_daily": "2026-12-28",
  "last_weekly": "2026-12-27",
  "shown": [
   {
@@ -172,8 +172,185 @@
     }
    ],
    "title": "anthropic ai biology hypotheses criticism"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "明天天氣18縣市防低溫 新竹、金門探6℃以下 元旦又一波冷氣團",
+     "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A318%E7%B8%A3%E5%B8%82%E9%98%B2%E4%BD%8E%E6%BA%AB-%E6%96%B0%E7%AB%B9%E3%80%81%E9%87%91%E9%96%80%E6%8E%A26%E2%84%83%E4%BB%A5%E4%B8%8B-%E5%85%83%E6%97%A6%E5%8F%88%E4%B8%80%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98-095307986.html"
+    },
+    {
+     "title": "快訊／記得把自己包緊緊！18縣市「急凍」發低溫特報",
+     "url": "https://news.ebc.net.tw/news/living/587790"
+    },
+    {
+     "title": "20261227 公視午間新聞 完整版（無網路版權內容除外）｜新北富貴角最低溫僅7 8℃ 元旦再有新一波大陸冷氣團南下",
+     "url": "https://news.pts.org.tw/video/24360"
+    }
+   ],
+   "title": "明天的天氣"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "寒流4天228人到院前心肺功能停止！ 醫揭致命關鍵：溫差比低溫更可怕",
+     "url": "https://udn.com/news/story/7266/9964462"
+    },
+    {
+     "title": "寒流「冷到發藍」！全台157測站不到10度、跨年又迎冷空氣恐降雨",
+     "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81-%E5%86%B7%E5%88%B0%E7%99%BC%E8%97%8D-%E5%85%A8%E5%8F%B0157%E6%B8%AC%E7%AB%99%E4%B8%8D%E5%88%B010%E5%BA%A6-%E8%B7%A8%E5%B9%B4%E5%8F%88%E8%BF%8E%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%81%90%E9%99%8D%E9%9B%A8-030600423.html"
+    },
+    {
+     "title": "別被太陽騙了！今晚「輻射冷卻」發威 下波冷空氣跨年夜報到",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5684821"
+    }
+   ],
+   "title": "寒流"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "20縣市低溫特報！太平山現「樹冰奇景」跨年天氣出爐",
+     "url": "https://news.ebc.net.tw/news/living/587719"
+    },
+    {
+     "title": "太平山現況曝光了！1333人搶上山追雪 車流「一度回堵至家源橋」",
+     "url": "https://tw.news.yahoo.com/%E5%A4%AA%E5%B9%B3%E5%B1%B1%E7%8F%BE%E6%B3%81%E6%9B%9D%E5%85%89%E4%BA%86-1333%E4%BA%BA%E6%90%B6%E4%B8%8A%E5%B1%B1%E8%BF%BD%E9%9B%AA-%E8%BB%8A%E6%B5%81-%E5%BA%A6%E5%9B%9E%E5%A0%B5%E8%87%B3%E5%AE%B6%E6%BA%90%E6%A9%8B-011400663.html"
+    },
+    {
+     "title": "陽明山湧追雪人潮！寒流冷到週一清晨 跨年夜降雨降溫再報到",
+     "url": "https://news.tvbs.com.tw/life/4071024"
+    }
+   ],
+   "title": "太平山與拉拉山最新下雪狀況與交通管制措施為何"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "獨家／2027丁未羊年！3生肖大旺、4生肖犯太歲 命理師曝輕鬆改運5招",
+     "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-2027%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4-3%E7%94%9F%E8%82%96%E5%A4%A7%E6%97%BA-4%E7%94%9F%E8%82%96%E7%8A%AF%E5%A4%AA%E6%AD%B2-%E5%91%BD%E7%90%86%E5%B8%AB%E6%9B%9D%E8%BC%95%E9%AC%86%E6%94%B9%E9%81%8B5%E6%8B%9B-121500993.html"
+    },
+    {
+     "title": "迎向2027！專家點名3生肖最旺 屬蛇愛情財運大豐收",
+     "url": "https://news.ebc.net.tw/news/living/587699"
+    },
+    {
+     "title": "4生肖年底前財氣爆棚屬鼠人脈助攻正偏財齊發- 好運到",
+     "url": "https://truemii.chinatimes.com/content/20261226002386-265005"
+    }
+   ],
+   "title": "生肖"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "劉涵竹裸辭主播收入飆逾4倍！驚收「酒店小姐」邀約 一聽大咖名字怕了",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5684965"
+    },
+    {
+     "title": "劉涵竹放棄15年主播資歷！轉戰演藝圈收入翻4倍 首接戲劇邀約演「酒店小姐」打退堂鼓",
+     "url": "https://www.mirrormedia.mg/external/mirrordaily_106375"
+    },
+    {
+     "title": "前美女主播轉行！收入暴漲4倍真相曝光 婉拒「當酒店小姐」",
+     "url": "https://tw.news.yahoo.com/%E5%89%8D%E7%BE%8E%E5%A5%B3%E4%B8%BB%E6%92%AD%E8%BD%89%E8%A1%8C-%E6%94%B6%E5%85%A5%E6%9A%B4%E6%BC%B24%E5%80%8D%E7%9C%9F%E7%9B%B8%E6%9B%9D%E5%85%89-%E5%A9%89%E6%8B%92-%E7%95%B6%E9%85%92%E5%BA%97%E5%B0%8F%E5%A7%90-040348547.html"
+    }
+   ],
+   "title": "劉涵竹"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "許美華頻道》預言台積電獨霸優勢剩2年 管爺敢賭嗎？",
+     "url": "https://talk.ltn.com.tw/article/breakingnews/5684999"
+    },
+    {
+     "title": "管中閔喊2028台積電獨霸優勢恐不再 科技專家：我一秒笑出來",
+     "url": "https://tw.news.yahoo.com/%E7%AE%A1%E4%B8%AD%E9%96%94%E5%96%8A2028%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%8D%A8%E9%9C%B8%E5%84%AA%E5%8B%A2%E6%81%90%E4%B8%8D%E5%86%8D-%E7%A7%91%E6%8A%80%E5%B0%88%E5%AE%B6-%E6%88%91-%E7%A7%92%E7%AC%91%E5%87%BA%E4%BE%86-031300555.html"
+    },
+    {
+     "title": "下班國際線》袁世凱一封電報！管中閔揭台灣對美「談判3招」：不敢對川普說NO，也別隔天就打包| 林庭瑤",
+     "url": "https://www.storm.mg/article/11194586"
+    }
+   ],
+   "title": "管中閔預言台積電2028失優勢,專家引述美銀報告反駁並發起對賭的最新消息"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "台鐵新自強號出軌第9車轉向架嚴重損壞 運安會初步調查曝光",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E5%87%BA%E8%BB%8C%E7%AC%AC9%E8%BB%8A%E8%BD%89%E5%90%91%E6%9E%B6%E5%9A%B4%E9%87%8D%E6%90%8D%E5%A3%9E-%E9%81%8B%E5%AE%89%E6%9C%83%E5%88%9D%E6%AD%A5%E8%AA%BF%E6%9F%A5%E6%9B%9D%E5%85%89-053238024.html"
+    },
+    {
+     "title": "台鐵又出軌了！",
+     "url": "https://news.ebc.net.tw/news/society/587763"
+    },
+    {
+     "title": "台鐵新自強號柳營站出軌受影響旅客1年內退票免手續費｜20261227 公視早安新聞｜ 公視新聞PNN",
+     "url": "https://news.pts.org.tw/video/24364"
+    }
+   ],
+   "title": "請告訴我台鐵新自強號在柳營站出軌事故的最新調查進度,以及運安會針對異物痕跡與緊急通話鈕失靈的說明"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "好市多會員不知道虧大了！「17大免費隱藏福利」很多人沒用過， 一次就把年費賺回來",
+     "url": "https://www.storm.mg/lifestyle/11194660"
+    },
+    {
+     "title": "好市多年末送「免費小禮物」！會員登記卡號送 網實測5分鐘拿到",
+     "url": "https://www.nownews.com/news/6903404"
+    }
+   ],
+   "title": "好市多"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "獨家／狄鶯西進唱歌仔戲！合作當紅小生「小楊懷民」 驚人背景曝光",
+     "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E7%8B%84%E9%B6%AF%E8%A5%BF%E9%80%B2%E5%94%B1%E6%AD%8C%E4%BB%94%E6%88%B2-%E5%90%88%E4%BD%9C%E7%95%B6%E7%B4%85%E5%B0%8F%E7%94%9F-%E5%B0%8F%E6%A5%8A%E6%87%B7%E6%B0%91-%E9%A9%9A%E4%BA%BA%E8%83%8C%E6%99%AF%E6%9B%9D%E5%85%89-024800245.html"
+    },
+    {
+     "title": "葉青才斷開狄鶯！郭美珠再揭歌仔戲圈黑幕 嘆：情誼都變了調",
+     "url": "https://star.setn.com/news/1962363"
+    },
+    {
+     "title": "狄鶯才遭恩師切割！全身紅露面笑喊「我是溫州人」 赴陸回爺奶家鄉",
+     "url": "https://news.tvbs.com.tw/entertainment/drama/4070753"
+    }
+   ],
+   "title": "狄鶯近期在廈門與楊躍宗合唱歌仔戲及計畫自組戲團的最新消息"
+  },
+  {
+   "day": "2026-12-28",
+   "news": [
+    {
+     "title": "NBA／連亞歷山大都倒下！悲情雷霆明戰火箭9人高掛免戰牌",
+     "url": "https://udn.com/news/story/7002/9964368"
+    },
+    {
+     "title": "雷霆SGA右腳踝扒傷確定缺戰火箭！聖誕大戰才剛轟下38分助雷霆勝！",
+     "url": "https://www.juksy.com/article/161288"
+    },
+    {
+     "title": "NBA》9人明缺陣！火媒調侃：火箭要用50分差距擊潰雷霆G聯賽球隊",
+     "url": "https://www.chinatimes.com/realtimenews/20261227002073-260403"
+    }
+   ],
+   "title": "火箭對雷霆"
   }
  ],
+ "weekday_sent_at": "2026-12-27T23:32:18Z",
  "weekly_tries": {
   "count": 1,
   "day": "2026-12-27"
