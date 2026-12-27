@@ -3286,7 +3286,7 @@
   "title": "mason thames",
   "traffic": 100,
   "started": "2026-12-27T07:00:00Z",
-  "seen": "2026-12-27T07:47:19Z",
+  "seen": "2026-12-27T08:17:07Z",
   "news": []
  },
  {
@@ -3316,9 +3316,9 @@
  },
  {
   "title": "israeli military",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T07:30:00Z",
-  "seen": "2026-12-27T07:47:19Z",
+  "seen": "2026-12-27T08:17:07Z",
   "news": [
    {
     "title": "Hezbollah's top military commander killed in Israeli air strike",
@@ -3331,21 +3331,21 @@
   "title": "criminal minds",
   "traffic": 100,
   "started": "2026-12-27T07:30:00Z",
-  "seen": "2026-12-27T07:47:19Z",
+  "seen": "2026-12-27T08:17:07Z",
   "news": []
  },
  {
   "title": "kirsten dunst",
   "traffic": 100,
   "started": "2026-12-27T07:20:00Z",
-  "seen": "2026-12-27T07:47:19Z",
+  "seen": "2026-12-27T08:17:07Z",
   "news": []
  },
  {
   "title": "ubisoft",
   "traffic": 100,
   "started": "2026-12-27T07:10:00Z",
-  "seen": "2026-12-27T07:47:19Z",
+  "seen": "2026-12-27T08:17:07Z",
   "news": [
    {
     "title": "Ubisoft Just Gave Gamers the Best Christmas Present: No Internet Required",
@@ -3363,7 +3363,7 @@
   "title": "nfl football playoff picture",
   "traffic": 20000,
   "started": "2026-12-27T06:50:00Z",
-  "seen": "2026-12-27T07:47:19Z",
+  "seen": "2026-12-27T08:17:07Z",
   "news": [
    {
     "title": "Live tracking the NFL playoff picture: Updated chances to make the postseason, win divisions",
@@ -3379,7 +3379,57 @@
     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
     "source": "NBC Sports"
+   },
+   {
+    "title": "Examining NFC playoff picture after Saturday's games in Week 16 | 'NFL GameDay Final'",
+    "url": "https://www.nfl.com/videos/examining-nfc-playoff-picture-after-saturday-s-games-in-week-16-nfl-gameday-final",
+    "source": "NFL"
    }
   ]
+ },
+ {
+  "title": "snl tonight",
+  "traffic": 1000,
+  "started": "2026-12-27T08:00:00Z",
+  "seen": "2026-12-27T08:17:07Z",
+  "news": [
+   {
+    "title": "Is 'SNL' new tonight? See show's schedule for rest of 2026",
+    "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/26/snl-host-musical-guest-december-26/93364881007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "zac efron",
+  "traffic": 100,
+  "started": "2026-12-27T08:00:00Z",
+  "seen": "2026-12-27T08:17:07Z",
+  "news": [
+   {
+    "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
+    "url": "https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/",
+    "source": "Deadline"
+   },
+   {
+    "title": "Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)",
+    "url": "https://ew.com/will-ferrell-zac-efron-judgment-day-first-look-12328053",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "ai mathematics",
+  "traffic": 200,
+  "started": "2026-12-27T07:50:00Z",
+  "seen": "2026-12-27T08:17:07Z",
+  "news": []
+ },
+ {
+  "title": "noah jupe",
+  "traffic": 100,
+  "started": "2026-12-27T07:50:00Z",
+  "seen": "2026-12-27T08:17:07Z",
+  "news": []
  }
 ]
