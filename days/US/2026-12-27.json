@@ -4199,9 +4199,9 @@
  },
  {
   "title": "joni ernst",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T14:00:00Z",
-  "seen": "2026-12-27T14:17:23Z",
+  "seen": "2026-12-27T14:46:59Z",
   "news": [
    {
     "title": "Opinion | These Two Haunted Republicans Are a Warning to Their Colleagues",
@@ -4214,7 +4214,7 @@
   "title": "chris long",
   "traffic": 200,
   "started": "2026-12-27T14:00:00Z",
-  "seen": "2026-12-27T14:17:23Z",
+  "seen": "2026-12-27T14:46:59Z",
   "news": [
    {
     "title": "Josh Allen walking away from Ryan Clark on Netflix ignites race debate and anti-Trump tirade from Chris Long",
@@ -4318,5 +4318,95 @@
   "started": "2026-12-27T13:40:00Z",
   "seen": "2026-12-27T14:17:23Z",
   "news": []
+ },
+ {
+  "title": "gretchen whitmer",
+  "traffic": 500,
+  "started": "2026-12-27T14:30:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": []
+ },
+ {
+  "title": "bimbo ademoye",
+  "traffic": 200,
+  "started": "2026-12-27T14:30:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": []
+ },
+ {
+  "title": "high wind gusts snow storm",
+  "traffic": 10000,
+  "started": "2026-12-27T14:20:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": [
+   {
+    "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+    "url": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+    "source": "CNN"
+   },
+   {
+    "title": "Wind and flood watches in effect in Philadelphia area before a Monday nor'easter. Here's the weather forecast.",
+    "url": "https://www.cbsnews.com/philadelphia/news/noreaster-storm-rain-wind-forecast-philadelphia-dec-27-2026/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "serie b",
+  "traffic": 200,
+  "started": "2026-12-27T14:20:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": []
+ },
+ {
+  "title": "joão pedro",
+  "traffic": 200,
+  "started": "2026-12-27T14:10:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": []
+ },
+ {
+  "title": "jack nicklaus",
+  "traffic": 500,
+  "started": "2026-12-27T14:10:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": [
+   {
+    "title": "Fred Ridley Joins Nicklaus And Palmer With Historic Old Tom Morris Award",
+    "url": "https://sports.yahoo.com/golf/articles/fred-ridley-joins-nicklaus-palmer-170408505.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jeff bezos",
+  "traffic": 200,
+  "started": "2026-12-27T14:10:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": [
+   {
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+    "source": "TechCrunch"
+   }
+  ]
+ },
+ {
+  "title": "steeler game today",
+  "traffic": 1000,
+  "started": "2026-12-27T14:10:00Z",
+  "seen": "2026-12-27T14:46:59Z",
+  "news": [
+   {
+    "title": "Sources shed light on embattled Mike McCarthy's clock management sequence",
+    "url": "https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
+    "source": "ESPN"
+   },
+   {
+    "title": "Buyout complicates potential coaching change in Pittsburgh",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buyout-complicates-potential-coaching-change-in-pittsburgh",
+    "source": "NBC Sports"
+   }
+  ]
  }
 ]
