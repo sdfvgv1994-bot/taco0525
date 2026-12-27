@@ -3094,16 +3094,16 @@
  },
  {
   "title": "mariana echeverría",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T05:30:00Z",
-  "seen": "2026-12-27T06:17:11Z",
+  "seen": "2026-12-27T06:47:25Z",
   "news": []
  },
  {
   "title": "prince harry and meghan markle",
   "traffic": 1000,
   "started": "2026-12-27T05:20:00Z",
-  "seen": "2026-12-27T06:17:11Z",
+  "seen": "2026-12-27T06:47:25Z",
   "news": [
    {
     "title": "Prince Harry And Meghan’s Early Fight Reportedly Saw Her Draw ‘Line In The Sand’ That Made Their Bond ‘Unbreakable’",
@@ -3190,7 +3190,7 @@
   "title": "landman season 3",
   "traffic": 200,
   "started": "2026-12-27T06:00:00Z",
-  "seen": "2026-12-27T06:17:11Z",
+  "seen": "2026-12-27T06:47:25Z",
   "news": [
    {
     "title": "Taylor Sheridan’s Landman Season 3 Release Month Reportedly Confirmed",
@@ -3203,7 +3203,7 @@
   "title": "ben stiller",
   "traffic": 500,
   "started": "2026-12-27T06:00:00Z",
-  "seen": "2026-12-27T06:17:11Z",
+  "seen": "2026-12-27T06:47:25Z",
   "news": [
    {
     "title": "‘Parks and Rec’ costars Amy Poehler and Aubrey Plaza reunite at Knicks game on Christmas Day",
@@ -3226,7 +3226,7 @@
   "title": "kendall jenner",
   "traffic": 200,
   "started": "2026-12-27T05:50:00Z",
-  "seen": "2026-12-27T06:17:11Z",
+  "seen": "2026-12-27T06:47:25Z",
   "news": [
    {
     "title": "Kendall Jenner Invokes One of Winter 2026's Biggest Holiday Trends in a Schiaparelli Matching Set",
@@ -3239,7 +3239,7 @@
   "title": "will smith",
   "traffic": 200,
   "started": "2026-12-27T05:40:00Z",
-  "seen": "2026-12-27T06:17:11Z",
+  "seen": "2026-12-27T06:47:25Z",
   "news": [
    {
     "title": "Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix",
@@ -3247,5 +3247,39 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "seahawks no 6 seed chances",
+  "traffic": 1000,
+  "started": "2026-12-27T06:30:00Z",
+  "seen": "2026-12-27T06:47:25Z",
+  "news": []
+ },
+ {
+  "title": "sicario",
+  "traffic": 200,
+  "started": "2026-12-27T06:30:00Z",
+  "seen": "2026-12-27T06:47:25Z",
+  "news": []
+ },
+ {
+  "title": "shah rukh khan",
+  "traffic": 100,
+  "started": "2026-12-27T06:30:00Z",
+  "seen": "2026-12-27T06:47:25Z",
+  "news": [
+   {
+    "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+    "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+    "source": "Variety"
+   }
+  ]
+ },
+ {
+  "title": "chadwick boseman",
+  "traffic": 200,
+  "started": "2026-12-27T06:10:00Z",
+  "seen": "2026-12-27T06:47:25Z",
+  "news": []
  }
 ]
