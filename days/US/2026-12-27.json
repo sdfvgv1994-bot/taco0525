@@ -3414,7 +3414,7 @@
   "title": "zac efron",
   "traffic": 100,
   "started": "2026-12-27T08:00:00Z",
-  "seen": "2026-12-27T09:47:25Z",
+  "seen": "2026-12-27T10:17:23Z",
   "news": [
    {
     "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
@@ -3446,7 +3446,7 @@
   "title": "the rookie",
   "traffic": 2000,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T09:47:25Z",
+  "seen": "2026-12-27T10:17:23Z",
   "news": [
    {
     "title": "Is Eric Winter Leaving The Rookie ? Cast Switch-Up Revealed for Season 9",
@@ -3459,7 +3459,7 @@
   "title": "kanye west",
   "traffic": 100,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T09:47:25Z",
+  "seen": "2026-12-27T10:17:23Z",
   "news": [
    {
     "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
@@ -3495,7 +3495,7 @@
   "title": "khloe kardashian new kittens",
   "traffic": 200,
   "started": "2026-12-27T09:00:00Z",
-  "seen": "2026-12-27T09:47:25Z",
+  "seen": "2026-12-27T10:17:23Z",
   "news": [
    {
     "title": "Khloe Kardashian Introduces 2 New Family Members in Adorable Announcement",
@@ -3508,14 +3508,14 @@
   "title": "nicki minaj",
   "traffic": 100,
   "started": "2026-12-27T08:50:00Z",
-  "seen": "2026-12-27T09:47:25Z",
+  "seen": "2026-12-27T10:17:23Z",
   "news": []
  },
  {
   "title": "pluto tv",
   "traffic": 200,
   "started": "2026-12-27T08:40:00Z",
-  "seen": "2026-12-27T09:47:25Z",
+  "seen": "2026-12-27T10:17:23Z",
   "news": []
  },
  {
@@ -3535,12 +3535,56 @@
   "title": "prison break",
   "traffic": 100,
   "started": "2026-12-27T09:10:00Z",
-  "seen": "2026-12-27T09:47:25Z",
+  "seen": "2026-12-27T10:17:23Z",
   "news": [
    {
     "title": "‘Prison Break’ returns in first look at ‘much darker’ new Hulu series ‘Black Creek’ (exclusive)",
     "url": "https://ew.com/prison-break-reboot-black-creek-first-look-exclusive-photos-12265923",
     "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "browns vs ravens",
+  "traffic": 100,
+  "started": "2026-12-27T10:00:00Z",
+  "seen": "2026-12-27T10:17:23Z",
+  "news": [
+   {
+    "title": "What channel is Browns vs. Ravens on today? Time/schedule for Week 16",
+    "url": "https://sports.yahoo.com/nfl/articles/channel-browns-vs-ravens-today-100553143.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nvidia stocks",
+  "traffic": 500,
+  "started": "2026-12-27T09:50:00Z",
+  "seen": "2026-12-27T10:17:23Z",
+  "news": [
+   {
+    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-price-nvidia-stock-becomes-122002609.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "invincible",
+  "traffic": 100,
+  "started": "2026-12-27T09:50:00Z",
+  "seen": "2026-12-27T10:17:23Z",
+  "news": [
+   {
+    "title": "Best Animated Shows and Movies of 2026",
+    "url": "https://www.nytimes.com/2026/12/23/arts/best-animated-shows-and-movies-of-2026.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Best Animated Films Of 2026 -- Deadline Hollywood",
+    "url": "https://deadline.com/lists/top-10-animated-films-2026/",
+    "source": "Deadline"
    }
   ]
  }
