@@ -2271,14 +2271,19 @@
  },
  {
   "title": "grizzlies vs clippers",
-  "traffic": 500,
+  "traffic": 5000,
   "started": "2026-12-27T02:30:00Z",
-  "seen": "2026-12-27T02:47:02Z",
+  "seen": "2026-12-27T03:17:19Z",
   "news": [
    {
     "title": "Grizzlies vs Clippers score updates, Cam Boozer highlights, TV channel",
     "url": "https://sports.yahoo.com/nba/articles/grizzlies-vs-clippers-score-updates-003040709.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Boozer, Grizzlies open big weekend in L.A. vs. Clippers: Preview, Starters, Injuries, How to Watch",
+    "url": "https://www.si.com/nba/grizzlies/onsi/boozer-grizzlies-open-big-weekend-in-l-a-vs-clippers-preview-starters-injuries-how-to-watch-01matn1zjdd8",
+    "source": "運動畫刊"
    }
   ]
  },
@@ -2392,6 +2397,152 @@
     "title": "Ridley Scott’s & Hugh Jackman’s New Adaptation Of 143-Year-Old Adventure Classic Casts 3 New Stars",
     "url": "https://www.yahoo.com/entertainment/movies/articles/ridley-scott-hugh-jackman-adaptation-185529757.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "debbie dingell",
+  "traffic": 200,
+  "started": "2026-12-27T03:00:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "Gavin Newsom and Ro Khanna fight over who’s achieved less",
+    "url": "https://nypost.com/2026/12/19/opinion/gavin-newsom-and-ro-khanna-are-fighting/",
+    "source": "紐約郵報"
+   },
+   {
+    "title": "Michigan Democrat says Gavin Newsom hasn't 'overly impressed' people",
+    "url": "https://www.foxnews.com/video/6409964817112",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "terry crews",
+  "traffic": 500,
+  "started": "2026-12-27T02:50:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "Terry Crews Reveals the Nutrition Change That Transformed His Fitness Routine",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/terry-crews-reveals-nutrition-change-034915525.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jonathan majors comments on doomsday",
+  "traffic": 200,
+  "started": "2026-12-27T02:50:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "Jonathan Majors Plans to See 'Avengers: Doomsday' Despite Marvel Firing",
+    "url": "https://www.tmz.com/2026/12/23/jonathan-majors-supports-avengers-doomsday/",
+    "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "kate hudson",
+  "traffic": 500,
+  "started": "2026-12-27T02:40:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "Inside Kate Hudson’s Family Christmas Traditions: ‘We Always Get a Little Naked’ (Exclusive)",
+    "url": "https://people.com/inside-kate-hudson-family-christmas-traditions-exclusive-12403250",
+    "source": "People"
+   },
+   {
+    "title": "Kate Hudson shares the surprisingly risqué way her family celebrates Christmas",
+    "url": "https://pagesix.com/2026/12/25/celebrity-news/kate-hudson-shares-the-surprisingly-risque-way-her-family-celebrates-christmas/",
+    "source": "Page Six"
+   },
+   {
+    "title": "Kate Hudson explains why family will ‘always get a little naked’ on Christmas",
+    "url": "https://ew.com/kate-hudson-explains-why-family-will-always-get-little-naked-christmas-12415601",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "david blough",
+  "traffic": 500,
+  "started": "2026-12-27T02:40:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "As frustration mounts for Jayden Daniels, the Commanders face difficult offensive questions - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7887670/2026/12/26/jayden-daniels-commanders-offense-fit-david-blough/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Jayden Daniels' interesting comments on David Blough, offense",
+    "url": "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/26/commanders-jayden-daniels-interesting-david-blough/93381138007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Washington Commanders quarterback Jayden Daniels talks about the importance of Week 16",
+    "url": "https://www.nfl.com/videos/jayden-daniels-talks-about-the-importance-of-week-16",
+    "source": "NFL"
+   }
+  ]
+ },
+ {
+  "title": "devin booker",
+  "traffic": 500,
+  "started": "2026-12-27T02:40:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "My perception of the Suns 30 games into the season",
+    "url": "https://sports.yahoo.com/nba/articles/perception-suns-30-games-season-230000180.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "canucks vs flames",
+  "traffic": 500,
+  "started": "2026-12-27T02:40:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "How to watch Canucks vs. Flames: TV channel and streaming options for December 26",
+    "url": "https://www.nytimes.com/athletic/7889830/2026/12/26/canucks-vs-flames-stream-how-to-watch-dec-26/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "الولايات المتحدة",
+  "traffic": 200,
+  "started": "2026-12-27T02:40:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": []
+ },
+ {
+  "title": "daniel rigby",
+  "traffic": 500,
+  "started": "2026-12-27T02:40:00Z",
+  "seen": "2026-12-27T03:17:19Z",
+  "news": [
+   {
+    "title": "‘Harry Potter’ Star Bel Powley Says the Letter Scene in Episode 1 Was All Real: ‘I Thought It’d Be CG’ (Exclusive)",
+    "url": "https://people.com/harry-potter-star-bel-powley-letter-scene-exclusive-12403851",
+    "source": "People"
+   },
+   {
+    "title": "Who Plays Aunt Petunia In HBO’s ‘Harry Potter’? Where You’ve Seen Bel Powley Before",
+    "url": "https://www.forbes.com/sites/monicamercuri/2026/12/25/who-plays-aunt-petunia-in-hbos-harry-potter-where-youve-seen-bel-powley-before/",
+    "source": "富比士"
+   },
+   {
+    "title": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
+    "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/",
+    "source": "好萊塢報導者"
    }
   ]
  }
