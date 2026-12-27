@@ -1425,7 +1425,7 @@
   "title": "storm",
   "traffic": 10000,
   "started": "2026-12-26T23:30:00Z",
-  "seen": "2026-12-26T23:47:09Z",
+  "seen": "2026-12-27T00:17:10Z",
   "news": [
    {
     "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
@@ -1441,6 +1441,11 @@
     "title": "East Coast nor'easter could be a bomb cyclone with high winds, flooding",
     "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
     "source": "Weather Channel"
+   },
+   {
+    "title": "Nor’easter could disrupt travel as millions head home after Christmas",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "source": "NPR"
    }
   ]
  },
@@ -1555,6 +1560,142 @@
     "title": "Old Farmer’s Almanac Predicts January Weather Across US",
     "url": "https://www.newsweek.com/old-farmers-almanac-predicts-january-weather-across-us-12875371",
     "source": "Newsweek"
+   }
+  ]
+ },
+ {
+  "title": "pistons vs bulls",
+  "traffic": 500,
+  "started": "2026-12-27T00:00:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "Bulls vs. Pistons Preview: How to Watch, Injury Report & Odds",
+    "url": "https://sports.yahoo.com/nba/articles/bulls-vs-pistons-preview-watch-220030749.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Bulls vs. Pistons (7:00 PM CT): 3 Keys to Victory, Stats, Starting Lineups, More",
+    "url": "https://www.si.com/nba/bulls/onsi/bulls-vs-pistons-7-00-pm-ct-3-keys-to-victory-stats-starting-lineups-more-26",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "suns vs mavericks",
+  "traffic": 500,
+  "started": "2026-12-27T00:00:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "MMBets: Dallas looks to keep things rolling against Phoenix at home",
+    "url": "https://sports.yahoo.com/betting/articles/mmbets-dallas-looks-keep-things-185231009.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "michael burry",
+  "traffic": 200,
+  "started": "2026-12-27T00:00:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sold-nvidia-stake-205002164.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading",
+    "url": "https://www.businessinsider.com/michael-burry-chip-stocks-broadcom-nvidia-ai-avgo-2026-12",
+    "source": "Business Insider"
+   }
+  ]
+ },
+ {
+  "title": "deontay wilder",
+  "traffic": 1000,
+  "started": "2026-12-26T23:50:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": []
+ },
+ {
+  "title": "best movies to stream right now",
+  "traffic": 2000,
+  "started": "2026-12-26T23:50:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+    "url": "https://www.forbes.com/sites/erikkain/2026/12/26/what-to-watch-christmas-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "dax hill",
+  "traffic": 500,
+  "started": "2026-12-26T23:50:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "Bengals defensive back Dax Hill injured vs Colts in NFL Week 16",
+    "url": "https://sports.yahoo.com/nfl/articles/bengals-defensive-back-dax-hill-234858507.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Dax Hill was benched against the Panthers. The Bengals are still going to need him",
+    "url": "https://www.nytimes.com/athletic/7886689/2026/12/24/dax-hill-bengals-benched/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "zaire franklin kyle monangai",
+  "traffic": 2000,
+  "started": "2026-12-26T23:50:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+    "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+    "source": "ESPN"
+   },
+   {
+    "title": "Bears Get Hopeful Update on Kyle Monangai’s Injury, Return Timeline",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-hopeful-kyle-monangai-injury-232410342.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Bears call out Packers LB Zaire Franklin for 'dirty' play that injured RB Kyle Monangai",
+    "url": "https://www.nfl.com/news/bears-call-out-packers-lb-zaire-franklin-for-dirty-play-that-injured-rb-kyle-monangai",
+    "source": "NFL"
+   }
+  ]
+ },
+ {
+  "title": "minnesota vs ucf",
+  "traffic": 20000,
+  "started": "2026-12-26T23:40:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "Minnesota puts nine-game bowl unbeaten run on line in Cactus Bowl",
+    "url": "https://www.espn.com/college-football/story/_/id/50874666/minnesota-bowl-win-streak-cactus-bowl",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "colts backup qb",
+  "traffic": 1000,
+  "started": "2026-12-26T23:40:00Z",
+  "seen": "2026-12-27T00:17:10Z",
+  "news": [
+   {
+    "title": "Colts' Tanor Bortolini: Exits Week 16 game with injury",
+    "url": "https://www.cbssports.com/fantasy/football/news/colts-tanor-bortolini-exits-week-16-game-with-injury/",
+    "source": "CBS Sports"
    }
   ]
  }
