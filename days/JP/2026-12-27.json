@@ -5257,21 +5257,21 @@
   "title": "al-nassr vs al wasl",
   "traffic": 200,
   "started": "2026-12-27T15:30:00Z",
-  "seen": "2026-12-27T15:47:23Z",
+  "seen": "2026-12-27T16:17:22Z",
   "news": []
  },
  {
   "title": "大野智",
   "traffic": 200,
   "started": "2026-12-27T15:20:00Z",
-  "seen": "2026-12-27T15:47:23Z",
+  "seen": "2026-12-27T16:17:22Z",
   "news": []
  },
  {
   "title": "弘中綾香",
   "traffic": 200,
   "started": "2026-12-27T15:10:00Z",
-  "seen": "2026-12-27T15:47:23Z",
+  "seen": "2026-12-27T16:17:22Z",
   "news": [
    {
     "title": "広陵・中井元監督 指導方法を模索",
@@ -5287,6 +5287,11 @@
     "title": "【画像まとめ】タモリさんが『ミュージックステーション』司会を卒業",
     "url": "https://news.tv-asahi.co.jp/news_geinou/articles/photos/900207505.html",
     "source": "朝日電視台"
+   },
+   {
+    "title": "新聞販売店火事 4人目の遺体発見",
+    "url": "https://news.yahoo.co.jp/pickup/6607828",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -5294,7 +5299,7 @@
   "title": "パンサー向井",
   "traffic": 100,
   "started": "2026-12-27T15:10:00Z",
-  "seen": "2026-12-27T15:47:23Z",
+  "seen": "2026-12-27T16:17:22Z",
   "news": [
    {
     "title": "#361:さらば森田が大量リーク!芸人×女子アナカップル!?【後編】",
@@ -5312,12 +5317,22 @@
   "title": "富永啓生",
   "traffic": 200,
   "started": "2026-12-27T15:10:00Z",
-  "seen": "2026-12-27T15:47:23Z",
+  "seen": "2026-12-27T16:17:22Z",
   "news": [
    {
     "title": "Bプレミア最多 富永が3P10本成功",
     "url": "https://news.yahoo.co.jp/pickup/6607838",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【Bプレミア】富永啓生が史上初の3ポイント10本成功！ 自己最多42得点も記録（スポーティングニュース日本版）",
+    "url": "https://news.yahoo.co.jp/articles/d43eec963e9b700756c36b6d46c24940de42a432",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【バスケ】止まらない富永啓生...驚異の“1試合10本の3Pシュートを成功” Bプレミア史上最多記録を更新 北海道は群馬との上位対決に屈する",
+    "url": "https://news.ntv.co.jp/category/sports/50b85ddc43e9441c857fdad5185cb954",
+    "source": "日本電視台"
    }
   ]
  },
@@ -5333,5 +5348,55 @@
     "source": "livedoor"
    }
   ]
+ },
+ {
+  "title": "マンu 対 ノッティンガム・フォレスト",
+  "traffic": 1000,
+  "started": "2026-12-27T15:50:00Z",
+  "seen": "2026-12-27T16:17:22Z",
+  "news": [
+   {
+    "title": "「オールド・トラッフォードを守れ！」 ユナイテッドサポーターが2万枚のプラカードで抗議へ、新スタジアム支持は24％に急落",
+    "url": "https://news.yahoo.co.jp/articles/64c0d75702be452947002af3aafe16b0230ef818",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "天気予報雪",
+  "traffic": 2000,
+  "started": "2026-12-27T15:50:00Z",
+  "seen": "2026-12-27T16:17:22Z",
+  "news": [
+   {
+    "title": "明日は北日本で湿った雪 北陸〜山陰は雨で路面悪化注意",
+    "url": "https://weathernews.jp/news/202612/270221/",
+    "source": "Weathernews"
+   },
+   {
+    "title": "岐阜・高山でも積雪、気象台は引き続き大雪・路面凍結などに注意呼びかけ（TBS NEWS DIG Powered by JNN）",
+    "url": "https://news.yahoo.co.jp/articles/bf2fd5596e0f38beabb0b75eda38ce4fbdf84d1c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【九州の雪】正月に再び寒波か 元日朝は福岡市付近や佐賀・長崎・熊本で雪の予測 2日（土）は大分・鹿児島も雪の可能性【1月1日までの雪・雨シミュレーションと16日間天気予報】気象庁",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3187148",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "三浦翔平",
+  "traffic": 100,
+  "started": "2026-12-27T15:50:00Z",
+  "seen": "2026-12-27T16:17:22Z",
+  "news": []
+ },
+ {
+  "title": "anthropic",
+  "traffic": 200,
+  "started": "2026-12-27T15:40:00Z",
+  "seen": "2026-12-27T16:17:22Z",
+  "news": []
  }
 ]
