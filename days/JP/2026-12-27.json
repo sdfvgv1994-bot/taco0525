@@ -4313,16 +4313,16 @@
  },
  {
   "title": "persib bandung vs psim",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T11:30:00Z",
-  "seen": "2026-12-27T11:47:18Z",
+  "seen": "2026-12-27T12:17:32Z",
   "news": []
  },
  {
   "title": "fc東京u-18",
   "traffic": 200,
   "started": "2026-12-27T11:30:00Z",
-  "seen": "2026-12-27T11:47:18Z",
+  "seen": "2026-12-27T12:17:32Z",
   "news": [
    {
     "title": "「ボランチでも取れることを証明したい」FC東京U-18 MF梶山蓮翔が待望の今大会初ゴール!!早期プロ契約にも意欲（ゲキサカ）",
@@ -4340,7 +4340,7 @@
   "title": "アナザースカイ",
   "traffic": 1000,
   "started": "2026-12-27T11:20:00Z",
-  "seen": "2026-12-27T11:47:18Z",
+  "seen": "2026-12-27T12:17:32Z",
   "news": [
    {
     "title": "森香澄、テレ東退社後に水着ショットに挑戦「覚悟が見えないと意味ない」（日刊スポーツ）",
@@ -4356,6 +4356,11 @@
     "title": "森香澄、4年でフリー転身の理由を激白 「27歳って遅くない？」→即会社に報告「退社を考えてます」",
     "url": "https://topics.smt.docomo.ne.jp/article/encount/entertainment/encount-1124139",
     "source": "d menu"
+   },
+   {
+    "title": "森香澄、テレ東入社早々に挫折味わわされた同期の人気アナの実名激白「『田中』って呼ばれたり…。悔しかったですね」",
+    "url": "https://news.yahoo.co.jp/articles/451172cc3ad0aeca7ddf3047f687018b87d9583e",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -4363,7 +4368,7 @@
   "title": "有馬記念競馬場",
   "traffic": 20000,
   "started": "2026-12-27T11:20:00Z",
-  "seen": "2026-12-27T11:47:18Z",
+  "seen": "2026-12-27T12:17:32Z",
   "news": [
    {
     "title": "【有馬記念】「他の海外陣営も興味を持ってくれれば」４着ゴリアット馬主が世界へ呼びかける",
@@ -4376,7 +4381,7 @@
   "title": "山本草太",
   "traffic": 1000,
   "started": "2026-12-27T11:20:00Z",
-  "seen": "2026-12-27T11:47:18Z",
+  "seen": "2026-12-27T12:17:32Z",
   "news": []
  },
  {
@@ -4453,6 +4458,101 @@
     "title": "阪神・梅野隆太郎「やれるところまで、とことんやる」ランチトークショーで決意",
     "url": "https://www.sanspo.com/article/20261227-DGJOOQ5ZHVKWHD4JBAFCUAPHKQ/?outputType=theme_tigers",
     "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "デヴィ夫人",
+  "traffic": 5000,
+  "started": "2026-12-27T11:50:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "「超かぐや姫！」グルメスピンオフ「超かぐやメシ！」アニメ化記念で1～3話を無料公開（コミックナタリー）",
+    "url": "https://news.yahoo.co.jp/articles/abd9e766130027f1278f6707abffbdad6bf06c62",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "江田島市長選挙",
+  "traffic": 200,
+  "started": "2026-12-27T11:50:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "江田島市長選挙投票進む 元市議の新人2人が立候補（27日午後5時半現在）（HOME広島ホームテレビ）",
+    "url": "https://news.yahoo.co.jp/articles/96dea0b4221e57ae68fdaa9d06370d02d743470c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "江田島市長選で最後のお願い 12月27日投開票",
+    "url": "https://www.47news.jp/15438390.html",
+    "source": "共同通信"
+   }
+  ]
+ },
+ {
+  "title": "三浦佳生",
+  "traffic": 5000,
+  "started": "2026-12-27T11:40:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "【フィギュア】ＳＰ３位の佐藤駿は１７２・８５点、合計２６７・６４点 表彰台確定 大歓声に迎えられ４回転ルッツ成功…１０回目の全日本選手権（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/14f4ab07014a8ce7b7ec12d66c2726224e47d048",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "全日本フィギュア・男子シングルは三浦佳生が初優勝 2位は中田璃士 [写真特集1/17]",
+    "url": "https://mainichi.jp/graphs/20261227/mpj/00m/050/202000f",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "峯岸みなみ",
+  "traffic": 1000,
+  "started": "2026-12-27T11:40:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "何があった 峯岸みなみが27日、自身のXで第2子妊娠を発表",
+    "url": "https://news.yahoo.co.jp/pickup/6607830",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "峯岸みなみ 第2子妊娠",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/27/kiji/20261227s00041000343000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "元AKB48メンバー、ベビーラッシュ！ 峯岸みなみが第2子妊娠 小嶋陽菜は結婚&出産、横山由依も",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261227-0375",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "コストコおすすめ商品",
+  "traffic": 200,
+  "started": "2026-12-27T11:40:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "2026年コストコ美味しいものランキングベスト20【後編】（Life log） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/bafd05427a1c6b0a4a9c53f1f63c402684a1df6d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "2026年コストコ美味しいものランキングベスト20【前編】（Life log） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/ba54b1320099a8677be0da97bbc79d1ac7fc717d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【コストコ】買わなきゃ損！年末年始の「特別クーポン」が激アツ！今買うべきおすすめ3選（舞） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/b11e771049f0bf02997feeffeef001164122d103",
+    "source": "Yahoo!ニュース"
    }
   ]
  }

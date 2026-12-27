@@ -3704,7 +3704,7 @@
   "title": "las vegas weather",
   "traffic": 100,
   "started": "2026-12-27T11:20:00Z",
-  "seen": "2026-12-27T11:47:18Z",
+  "seen": "2026-12-27T12:17:32Z",
   "news": []
  },
  {
@@ -3724,7 +3724,7 @@
   "title": "kylie jenner",
   "traffic": 100,
   "started": "2026-12-27T11:10:00Z",
-  "seen": "2026-12-27T11:47:18Z",
+  "seen": "2026-12-27T12:17:32Z",
   "news": [
    {
     "title": "‘I made a promise to myself at 25’: Kylie Jenner has made a decision on kids with Timothée Chalamet",
@@ -3766,6 +3766,109 @@
     "title": "Patriots vs. Jets weather forecast: AFC East rivals get lucky",
     "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-jets-weather-forecast-100000705.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "the queen's gambit",
+  "traffic": 100,
+  "started": "2026-12-27T12:00:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": []
+ },
+ {
+  "title": "south africa vs england",
+  "traffic": 100,
+  "started": "2026-12-27T12:00:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "South Africa vs England: Temba Bavuma holds up tourists in Boxing Day Test",
+    "url": "https://www.bbc.com/sport/cricket/articles/cqkgg1wm9ry3o",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "boston weather",
+  "traffic": 100,
+  "started": "2026-12-27T12:00:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "Who got the most rain? See Massachusetts rainfall totals from Christmas Eve storm.",
+    "url": "https://www.cbsnews.com/boston/news/most-rain-massachusetts-christmas-storm-totals/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "covid symptoms",
+  "traffic": 500,
+  "started": "2026-12-27T12:00:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?",
+    "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
+    "source": "TODAY"
+   },
+   {
+    "title": "Maps Show 3 States Where COVID Perijove Will Bring Misery for Christmas",
+    "url": "https://www.newsweek.com/maps-show-3-states-where-covid-perijove-will-bring-misery-for-christmas-12856243",
+    "source": "Newsweek"
+   }
+  ]
+ },
+ {
+  "title": "katie timmerman shooting",
+  "traffic": 500,
+  "started": "2026-12-27T12:00:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "Family seeks answers after Oregon police officer fatally shoots a young woman",
+    "url": "https://www.cnn.com/2026/12/25/us/oregon-police-shooting",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "marco rubio",
+  "traffic": 200,
+  "started": "2026-12-27T11:40:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+    "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "detroit tigers",
+  "traffic": 100,
+  "started": "2026-12-27T11:40:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "Detroit Tigers Re-Sign Familiar Face",
+    "url": "https://sports.yahoo.com/mlb/articles/detroit-tigers-sign-familiar-face-201458878.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl scores yesterday",
+  "traffic": 20000,
+  "started": "2026-12-27T11:00:00Z",
+  "seen": "2026-12-27T12:17:32Z",
+  "news": [
+   {
+    "title": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+    "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+    "source": "ESPN"
    }
   ]
  }
