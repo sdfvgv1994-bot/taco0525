@@ -3546,22 +3546,27 @@
  },
  {
   "title": "browns vs ravens",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T10:00:00Z",
-  "seen": "2026-12-27T10:47:14Z",
+  "seen": "2026-12-27T11:17:03Z",
   "news": [
    {
     "title": "What channel is Browns vs. Ravens on today? Time/schedule for Week 16",
     "url": "https://sports.yahoo.com/nfl/articles/channel-browns-vs-ravens-today-100553143.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "How to watch Browns vs. Ravens: TV channel and streaming options for December 27",
+    "url": "https://www.nytimes.com/athletic/7890581/2026/12/27/browns-vs-ravens-stream-how-to-watch-dec-27/",
+    "source": "紐約時報"
    }
   ]
  },
  {
   "title": "nvidia stocks",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T09:50:00Z",
-  "seen": "2026-12-27T10:47:14Z",
+  "seen": "2026-12-27T11:17:03Z",
   "news": [
    {
     "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
@@ -3572,6 +3577,11 @@
     "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
     "url": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-history-big-january-092602060.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3579,7 +3589,7 @@
   "title": "invincible",
   "traffic": 100,
   "started": "2026-12-27T09:50:00Z",
-  "seen": "2026-12-27T10:47:14Z",
+  "seen": "2026-12-27T11:17:03Z",
   "news": [
    {
     "title": "Best Animated Shows and Movies of 2026",
@@ -3595,9 +3605,9 @@
  },
  {
   "title": "frank ocean",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T10:10:00Z",
-  "seen": "2026-12-27T10:47:14Z",
+  "seen": "2026-12-27T11:17:03Z",
   "news": []
  },
  {
@@ -3630,5 +3640,64 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "sam elliott",
+  "traffic": 100,
+  "started": "2026-12-27T10:50:00Z",
+  "seen": "2026-12-27T11:17:03Z",
+  "news": []
+ },
+ {
+  "title": "elizabeth hurley christmas photo",
+  "traffic": 1000,
+  "started": "2026-12-27T10:50:00Z",
+  "seen": "2026-12-27T11:17:03Z",
+  "news": [
+   {
+    "title": "Elizabeth Hurley's naked Christmas Instagram has big smile, bigger stocking",
+    "url": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/25/elizabeth-hurley-ellen-degeneres-brooke-shields-post-christmas-shots-instagram/93379847007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Elizabeth Hurley Shares Cheeky Christmas Photo Posing Nude in Front of the Tree",
+    "url": "https://people.com/elizabeth-hurley-shares-christmas-photo-nude-12415857",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "truck",
+  "traffic": 100,
+  "started": "2026-12-27T10:40:00Z",
+  "seen": "2026-12-27T11:17:03Z",
+  "news": [
+   {
+    "title": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
+    "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+    "source": "NBC News"
+   }
+  ]
+ },
+ {
+  "title": "megan fox",
+  "traffic": 100,
+  "started": "2026-12-27T10:40:00Z",
+  "seen": "2026-12-27T11:17:03Z",
+  "news": []
+ },
+ {
+  "title": "石油",
+  "traffic": 100,
+  "started": "2026-12-27T09:50:00Z",
+  "seen": "2026-12-27T11:17:03Z",
+  "news": []
+ },
+ {
+  "title": "music city bowl",
+  "traffic": 100,
+  "started": "2026-12-27T09:40:00Z",
+  "seen": "2026-12-27T11:17:03Z",
+  "news": []
  }
 ]
