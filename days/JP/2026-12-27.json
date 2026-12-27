@@ -1339,7 +1339,7 @@
   "title": "報道の日",
   "traffic": 200,
   "started": "2026-12-27T01:30:00Z",
-  "seen": "2026-12-27T01:47:13Z",
+  "seen": "2026-12-27T02:17:21Z",
   "news": [
    {
     "title": "膳場貴子アナ、午前８時から午後４時半までＴＢＳ「８時間半」生出演…「サンモニ」から「報道の日」（スポーツ報知）",
@@ -1355,21 +1355,26 @@
     "title": "M!LK曽野舜太＆純烈・酒井一圭がTBS系「報道の日2026」に生出演、極端気象や今年のニュースに切り込む（コメントあり）",
     "url": "https://natalie.mu/music/news/703819",
     "source": "音樂娜塔莉"
+   },
+   {
+    "title": "膳場貴子アナ、午前８時から午後４時半までＴＢＳ「８時間半」生出演…「サンモニ」から「報道の日」",
+    "url": "https://www.yomiuri.co.jp/culture/hochi/20261227064-OHT1T51030/",
+    "source": "讀賣新聞"
    }
   ]
  },
  {
   "title": "ブルズ 対 ピストンズ",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T01:30:00Z",
-  "seen": "2026-12-27T01:47:13Z",
+  "seen": "2026-12-27T02:17:21Z",
   "news": []
  },
  {
   "title": "宮島競艇",
   "traffic": 100,
   "started": "2026-12-27T01:30:00Z",
-  "seen": "2026-12-27T01:47:13Z",
+  "seen": "2026-12-27T02:17:21Z",
   "news": [
    {
     "title": "地元・小宮涼雅がエース候補のエンジンに好感触/ボートレース宮島（マクール）",
@@ -1410,7 +1415,7 @@
   "title": "マイケル バーリ",
   "traffic": 500,
   "started": "2026-12-27T01:20:00Z",
-  "seen": "2026-12-27T01:47:13Z",
+  "seen": "2026-12-27T02:17:21Z",
   "news": [
    {
     "title": "エヌビディア支配の終焉を見据え、マイケル・バーリが賭けるトップ“半導体”銘柄とは？（海外）（BUSINESS INSIDER JAPAN）",
@@ -1521,6 +1526,108 @@
     "title": "【交通情報】北陸自動車道上下線 金津IC～加賀IC間 事故のため通行止め（2026年12月26日掲載）｜FBC NEWS NNN",
     "url": "https://news.ntv.co.jp/category/society/fb7e17f7801a9743808064ef97bcb3d31c",
     "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "ウィンターカップ 2026 速報",
+  "traffic": 2000,
+  "started": "2026-12-27T02:00:00Z",
+  "seen": "2026-12-27T02:17:21Z",
+  "news": [
+   {
+    "title": "聖カタリナ、女子4強届かず 全国高校バスケ（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/76d5648374733130bc8305cd32f6ad7d8e0897e3",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "女子の京都精華学園が4強、男子の東山も8強入り 全国高校バスケ（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/e2546cad5b90de51533c8997950487155338aa7b",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "為替",
+  "traffic": 200,
+  "started": "2026-12-27T01:50:00Z",
+  "seen": "2026-12-27T02:17:21Z",
+  "news": []
+ },
+ {
+  "title": "片山さつき",
+  "traffic": 1000,
+  "started": "2026-12-27T01:40:00Z",
+  "seen": "2026-12-27T02:17:21Z",
+  "news": [
+   {
+    "title": "膳場貴子「私なんか震え上がってしまう」高市政権が閣議決定した151兆円超の27年度当初予算（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/dfe8681d3d571882aae7c9072b785a53d8ee3e89",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "財務省「低すぎる税収見積もり」カラクリ暴いた高市財政、政府予算案151兆円 高橋洋一 日本の解き方",
+    "url": "https://www.sankei.com/article/20261226-Q2JI2UQQUVNJNP2SOZY2QVELAQ/?outputType=theme_weekly-fuji",
+    "source": "產經新聞"
+   },
+   {
+    "title": "高市政権、「脱補正依存」も予算大型化止まらず ガソリンや外食支援",
+    "url": "https://www.nikkei.com/article/DGXZQOUA23ATH0T21C26A2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "岩内町",
+  "traffic": 500,
+  "started": "2026-12-27T01:40:00Z",
+  "seen": "2026-12-27T02:17:21Z",
+  "news": [
+   {
+    "title": "新聞店で火事 逃げ遅れ6人と通報",
+    "url": "https://news.yahoo.co.jp/pickup/6607750",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "円安",
+  "traffic": 100,
+  "started": "2026-12-27T01:40:00Z",
+  "seen": "2026-12-27T02:17:21Z",
+  "news": [
+   {
+    "title": "1ドル160円は250円時代より危機的…米大学教授が明かす､高市首相が2027年も円安を止められない｢米国の都合｣",
+    "url": "https://news.yahoo.co.jp/articles/5f1df2808f3146897ad1d42649fbc950f8a0e4cc",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "円安の警告、真摯に受け止めよ 門間一夫氏",
+    "url": "https://www.nikkei.com/article/DGXZQOCD184X60Y6A211C2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "辻希美",
+  "traffic": 100,
+  "started": "2026-12-27T01:40:00Z",
+  "seen": "2026-12-27T02:17:21Z",
+  "news": [
+   {
+    "title": "夫婦でプレゼント交換も【 杉浦太陽 】家族でクリスマスパーティー開催 「美味しいご飯を囲んで、笑顔いっぱい」 クリスマスの翌日は「セイアの誕生日だ」",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3185077",
+    "source": "TBS"
+   },
+   {
+    "title": "辻希美「本当に…幸せや。。」サンタ服の赤ちゃん＆イチゴのケーキ公開",
+    "url": "https://www.nikkansports.com/entertainment/news/202612250001297.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "5児の母・辻希美、豪華クリスマスディナー公開「品数が多くて圧巻」「お店のパーティーメニューみたい」と反響（モデルプレス）",
+    "url": "https://news.yahoo.co.jp/articles/83d6319bd02bf52e1798aff96b03e55edbbba7ec",
+    "source": "Yahoo!ニュース"
    }
   ]
  }
