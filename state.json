@@ -11,6 +11,7 @@
  },
  "last_collect": "2026-12-27T00:47:15Z",
  "last_daily": "2026-12-27",
+ "last_weekly": "2026-12-27",
  "shown": [
   {
    "day": "2026-12-27",
@@ -172,5 +173,9 @@
    ],
    "title": "anthropic ai biology hypotheses criticism"
   }
- ]
+ ],
+ "weekly_tries": {
+  "count": 1,
+  "day": "2026-12-27"
+ }
 }
