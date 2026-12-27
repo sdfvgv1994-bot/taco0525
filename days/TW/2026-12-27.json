@@ -538,16 +538,16 @@
  },
  {
   "title": "元旦前夕",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T03:30:00Z",
-  "seen": "2026-12-27T05:17:40Z",
+  "seen": "2026-12-27T05:47:20Z",
   "news": []
  },
  {
   "title": "庫珀·弗拉格",
   "traffic": 500,
   "started": "2026-12-27T03:30:00Z",
-  "seen": "2026-12-27T05:17:40Z",
+  "seen": "2026-12-27T05:47:20Z",
   "news": []
  },
  {
@@ -568,7 +568,7 @@
   "title": "太妍演唱會搶票",
   "traffic": 200,
   "started": "2026-12-27T03:40:00Z",
-  "seen": "2026-12-27T05:17:40Z",
+  "seen": "2026-12-27T05:47:20Z",
   "news": [
    {
     "title": "IU演唱會12/26今天正式開賣！高雄台北售票時間/票價座位圖/會員優先購/台哥大保留席/ 實名制規範一次看",
@@ -584,6 +584,16 @@
     "title": "IU演唱會秒殺！拓元卡死轉圈15分鐘 粉絲崩潰：不如給個痛快",
     "url": "https://www.nownews.com/news/6903813",
     "source": "NOWnews"
+   },
+   {
+    "title": "連兩天搶票戰！太妍大巨蛋近4萬張票秒殺 粉哀嚎：比IU還難搶",
+    "url": "https://www.nownews.com/news/6903997",
+    "source": "NOWnews"
+   },
+   {
+    "title": "太妍演唱會台北2027｜12/27全面開賣！拓元售票搶票攻略、大巨蛋票價座位圖",
+    "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4068840",
+    "source": "TVBS"
    }
   ]
  },
@@ -591,21 +601,21 @@
   "title": "殲-20",
   "traffic": 200,
   "started": "2026-12-27T04:20:00Z",
-  "seen": "2026-12-27T05:17:40Z",
+  "seen": "2026-12-27T05:47:20Z",
   "news": []
  },
  {
   "title": "布魯克·羅培茲",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T04:20:00Z",
-  "seen": "2026-12-27T05:17:40Z",
+  "seen": "2026-12-27T05:47:20Z",
   "news": []
  },
  {
   "title": "花莲县政府",
   "traffic": 100,
   "started": "2026-12-27T03:30:00Z",
-  "seen": "2026-12-27T05:17:40Z",
+  "seen": "2026-12-27T05:47:20Z",
   "news": [
    {
     "title": "花蓮縣長游淑貞上任首日宣布新任7名小內閣| 地方",
@@ -646,7 +656,7 @@
   "title": "寒流",
   "traffic": 50000,
   "started": "2026-12-27T04:30:00Z",
-  "seen": "2026-12-27T05:17:40Z",
+  "seen": "2026-12-27T05:47:20Z",
   "news": [
    {
     "title": "寒流4天228人到院前心肺功能停止！ 醫揭致命關鍵：溫差比低溫更可怕",
@@ -662,6 +672,16 @@
     "title": "新北富貴角最低溫僅7.8℃ 元旦再有新一波大陸冷氣團南下",
     "url": "https://news.pts.org.tw/article/841831",
     "source": "公視"
+   },
+   {
+    "title": "寒流「冷到發藍」！全台157測站不到10度、跨年又迎冷空氣恐降雨",
+    "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81-%E5%86%B7%E5%88%B0%E7%99%BC%E8%97%8D-%E5%85%A8%E5%8F%B0157%E6%B8%AC%E7%AB%99%E4%B8%8D%E5%88%B010%E5%BA%A6-%E8%B7%A8%E5%B9%B4%E5%8F%88%E8%BF%8E%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%81%90%E9%99%8D%E9%9B%A8-030600423.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "24小時內 82人沒生命跡象",
+    "url": "https://news.ebc.net.tw/news/society/587749",
+    "source": "東森"
    }
   ]
  },
@@ -685,6 +705,59 @@
     "title": "吳尊、周杰倫兩家人「現蹤宜蘭過聖誕節」 放閃老婆全被拍",
     "url": "https://star.ettoday.net/news/3295170",
     "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
+  "traffic": 200,
+  "started": "2026-12-27T05:20:00Z",
+  "seen": "2026-12-27T05:47:20Z",
+  "news": []
+ },
+ {
+  "title": "蔣得勇",
+  "traffic": 100,
+  "started": "2026-12-27T05:10:00Z",
+  "seen": "2026-12-27T05:47:20Z",
+  "news": [
+   {
+    "title": "蔣友柏21歲兒子練超壯！父子「猛男同框」他脫口：人都是犯賤",
+    "url": "https://www.ftvnews.com.tw/news/detail/2026C26W0451",
+    "source": "民視"
+   },
+   {
+    "title": "蔣友柏突脫口「人都是犯賤的」！帥兒罕見露面 21歲練得跟老爸一樣壯",
+    "url": "https://tw.news.yahoo.com/%E8%94%A3%E5%8F%8B%E6%9F%8F%E7%AA%81%E8%84%AB%E5%8F%A3-%E4%BA%BA%E9%83%BD%E6%98%AF%E7%8A%AF%E8%B3%A4%E7%9A%84-%E5%B8%A5%E5%85%92%E7%BD%95%E8%A6%8B%E9%9C%B2%E9%9D%A2-21%E6%AD%B2%E7%B7%B4%E5%BE%97%E8%B7%9F%E8%80%81%E7%88%B8-%E6%A8%A3%E5%A3%AF-130744141.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "蔣友柏21歲兒子罕露面！身材魁梧超搶鏡 吐金句：「人都是犯賤的」",
+    "url": "https://stars.udn.com/star/story/120661/9964126",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "东森新闻",
+  "traffic": 100,
+  "started": "2026-12-27T05:00:00Z",
+  "seen": "2026-12-27T05:47:20Z",
+  "news": [
+   {
+    "title": "菲律賓外海規模5.5地震！震源深度僅10公里",
+    "url": "https://news.tvbs.com.tw/world/4071159",
+    "source": "TVBS"
+   },
+   {
+    "title": "菲律賓南部外海規模5.5地震 深度僅10公里",
+    "url": "https://tw.news.yahoo.com/%E8%8F%B2%E5%BE%8B%E8%B3%93%E5%8D%97%E9%83%A8%E5%A4%96%E6%B5%B7%E8%A6%8F%E6%A8%A15-5%E5%9C%B0%E9%9C%87-%E6%B7%B1%E5%BA%A6%E5%83%8510%E5%85%AC%E9%87%8C-044200137.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "台灣鄰國爆發極淺層地震",
+    "url": "https://news.ebc.net.tw/news/world/587756",
+    "source": "東森"
    }
   ]
  }
