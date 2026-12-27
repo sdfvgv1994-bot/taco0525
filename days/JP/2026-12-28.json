@@ -481,14 +481,14 @@
   "title": "crystal palace f.c. vs arsenal f.c. standings",
   "traffic": 500,
   "started": "2026-12-27T22:00:00Z",
-  "seen": "2026-12-27T22:17:11Z",
+  "seen": "2026-12-27T22:47:24Z",
   "news": []
  },
  {
   "title": "チーフス 対 49ers",
   "traffic": 200,
   "started": "2026-12-27T21:50:00Z",
-  "seen": "2026-12-27T22:17:11Z",
+  "seen": "2026-12-27T22:47:24Z",
   "news": []
  },
  {
@@ -506,6 +506,129 @@
     "title": "ランサムウェア対策だけで安心？ 金融庁の最新レポートに学ぶ製造業の守り方",
     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news015.html",
     "source": "ITmedia"
+   }
+  ]
+ },
+ {
+  "title": "テレビドラマ",
+  "traffic": 200,
+  "started": "2026-12-27T22:30:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": [
+   {
+    "title": "2026年版》「つまらなかったドラマ」ランキング！3位『VIVANT』、2位『102回目のプロポーズ』を抑えた1位は？（女性自身",
+    "url": "https://news.yahoo.co.jp/articles/23efe54ad2e00d786e8caac2f8942c600adc075f",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "スキー",
+  "traffic": 200,
+  "started": "2026-12-27T22:30:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": [
+   {
+    "title": "やっとオープン！ 各地のスキー場にぎわう 長野県松本・木曽地域（市民タイムスWEB）",
+    "url": "https://news.yahoo.co.jp/articles/cd16ebac3a51d55caf8a1dfeec27c9ee5c78fdc8",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ジャンプフェスタ",
+  "traffic": 200,
+  "started": "2026-12-27T22:20:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": [
+   {
+    "title": "『VIVANT』乃木と薫の公式まとめ動画に反響「映画の後では、切な過ぎるんじゃ」「どれかなーってなるよね」",
+    "url": "https://www.oricon.co.jp/news/2501058/photo/5/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "曽我ひとみ",
+  "traffic": 100,
+  "started": "2026-12-27T22:20:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": [
+   {
+    "title": "曽我ひとみさん、ともに拉致された母のミヨシさんへ「帰ってくるまで諦めずに待つ」「健康が一番心配だ」（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/a96d4ae96ed69b94ac412624f5b860d72434ebfa",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【拉致問題】蓮池薫さん「拉致問題を周りに伝えて」拉致被害者の地元小学生がオンラインで意見交換【新潟】",
+    "url": "https://topics.smt.docomo.ne.jp/article/uxtv/region/uxtv-3346448",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "日刊スポーツ映画大賞石原裕次郎賞",
+  "traffic": 500,
+  "started": "2026-12-27T22:20:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": [
+   {
+    "title": "【映画大賞】横浜流星が主演男優賞「すべてを注ぎ込んだ20代最後の作品」で“三度目の正直”（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/2b69afe8d4d12943afcf32f33005869476e915b9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "日刊スポーツ映画大賞は27日午後7時にニッカンスポーツコムで各賞を発表…今年の栄冠は？",
+    "url": "https://www.nikkansports.com/entertainment/news/202612260001061.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "「子どもが見られる戦争映画を」 生々しさ避け…監督が秘話紹介",
+    "url": "https://mainichi.jp/articles/20261227/k00/00m/310/011000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "江本孟紀",
+  "traffic": 500,
+  "started": "2026-12-27T22:10:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": [
+   {
+    "title": "江本孟紀氏 TV収録中に飛び込んできた突然の悲報に目を閉じ、がっくり「これはちょっと…」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/e1521e0662d551df00a6c6cca571715eddba0416",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "江本孟紀氏 TV収録中に飛び込んできた突然の悲報に目を閉じ、がっくり「これはちょっと…」",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261227-0408?page=2",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "klasemen crystal palace vs arsenal",
+  "traffic": 200,
+  "started": "2026-12-27T22:10:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": []
+ },
+ {
+  "title": "芸備線",
+  "traffic": 100,
+  "started": "2026-12-27T22:10:00Z",
+  "seen": "2026-12-27T22:47:24Z",
+  "news": [
+   {
+    "title": "「列車と倒木が接触した」快速が倒木と接触 運転台付近の窓ガラス割れる けが人なし JR芸備線三次〜志和口の上下線で一時運転見合わせ 広島（RCC中国放送）",
+    "url": "https://news.yahoo.co.jp/articles/2139b5c2d57dfa33a3b999f25fd076b9ed2911f0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "広島・三次市 芸備線の列車が倒木に接触し一時停車 けが人なし（2026年12月27日掲載）｜広テレ！NEWS NNN",
+    "url": "https://news.ntv.co.jp/n/htv/category/society/ht86ce4d8673d54ede8d042c5172f3bb47",
+    "source": "日本電視台"
    }
   ]
  }
