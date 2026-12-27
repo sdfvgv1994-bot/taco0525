@@ -3414,7 +3414,7 @@
   "title": "zac efron",
   "traffic": 100,
   "started": "2026-12-27T08:00:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": [
    {
     "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
@@ -3432,28 +3432,34 @@
   "title": "ai mathematics",
   "traffic": 200,
   "started": "2026-12-27T07:50:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": []
  },
  {
   "title": "noah jupe",
   "traffic": 200,
   "started": "2026-12-27T07:50:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": []
  },
  {
   "title": "the rookie",
   "traffic": 2000,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T08:47:24Z",
-  "news": []
+  "seen": "2026-12-27T09:47:25Z",
+  "news": [
+   {
+    "title": "Is Eric Winter Leaving The Rookie ? Cast Switch-Up Revealed for Season 9",
+    "url": "https://www.eonline.com/news/1439035/the-rookies-eric-winters-character-tim-to-survive-kidnapping-for-wedding",
+    "source": "E! News"
+   }
+  ]
  },
  {
   "title": "kanye west",
   "traffic": 100,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": [
    {
     "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
@@ -3489,7 +3495,7 @@
   "title": "khloe kardashian new kittens",
   "traffic": 200,
   "started": "2026-12-27T09:00:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": [
    {
     "title": "Khloe Kardashian Introduces 2 New Family Members in Adorable Announcement",
@@ -3502,26 +3508,39 @@
   "title": "nicki minaj",
   "traffic": 100,
   "started": "2026-12-27T08:50:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": []
  },
  {
   "title": "pluto tv",
   "traffic": 200,
   "started": "2026-12-27T08:40:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": []
  },
  {
   "title": "countries",
   "traffic": 200,
   "started": "2026-12-27T07:40:00Z",
-  "seen": "2026-12-27T09:17:21Z",
+  "seen": "2026-12-27T09:47:25Z",
   "news": [
    {
     "title": "Ranked: The Countries That Order the Most Takeout Online",
     "url": "https://www.yahoo.com/lifestyle/food-drink/articles/ranked-countries-order-most-takeout-110424930.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "prison break",
+  "traffic": 100,
+  "started": "2026-12-27T09:10:00Z",
+  "seen": "2026-12-27T09:47:25Z",
+  "news": [
+   {
+    "title": "‘Prison Break’ returns in first look at ‘much darker’ new Hulu series ‘Black Creek’ (exclusive)",
+    "url": "https://ew.com/prison-break-reboot-black-creek-first-look-exclusive-photos-12265923",
+    "source": "Entertainment Weekly"
    }
   ]
  }
