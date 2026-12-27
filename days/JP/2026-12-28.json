@@ -38,7 +38,7 @@
   "title": "テミスの不確かな法廷 キャスト",
   "traffic": 200,
   "started": "2026-12-27T16:50:00Z",
-  "seen": "2026-12-27T18:47:22Z",
+  "seen": "2026-12-27T19:17:04Z",
   "news": [
    {
     "title": "松山ケンイチ主演ドラマ「テミスの不確かな法廷」明日深夜にNHKで再放送",
@@ -51,14 +51,14 @@
   "title": "roblox",
   "traffic": 200,
   "started": "2026-12-27T16:20:00Z",
-  "seen": "2026-12-27T18:47:22Z",
+  "seen": "2026-12-27T19:17:04Z",
   "news": []
  },
  {
   "title": "man utd đấu với nottm forest",
   "traffic": 200,
   "started": "2026-12-27T16:50:00Z",
-  "seen": "2026-12-27T18:47:22Z",
+  "seen": "2026-12-27T19:17:04Z",
   "news": []
  },
  {
@@ -91,28 +91,76 @@
   "title": "iphone18pro",
   "traffic": 100,
   "started": "2026-12-27T17:30:00Z",
-  "seen": "2026-12-27T18:47:22Z",
+  "seen": "2026-12-27T19:17:04Z",
   "news": []
  },
  {
   "title": "クリスタル・パレス 対 アーセナル",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T18:20:00Z",
-  "seen": "2026-12-27T18:47:22Z",
+  "seen": "2026-12-27T19:17:04Z",
   "news": []
  },
  {
   "title": "mu",
   "traffic": 100,
   "started": "2026-12-27T18:20:00Z",
-  "seen": "2026-12-27T18:47:22Z",
+  "seen": "2026-12-27T19:17:04Z",
   "news": []
  },
  {
   "title": "ユナイテッド",
   "traffic": 100,
   "started": "2026-12-27T18:20:00Z",
-  "seen": "2026-12-27T18:47:22Z",
+  "seen": "2026-12-27T19:17:04Z",
+  "news": []
+ },
+ {
+  "title": "ニケ ドロシー",
+  "traffic": 100,
+  "started": "2026-12-27T19:00:00Z",
+  "seen": "2026-12-27T19:17:04Z",
+  "news": [
+   {
+    "title": "『勝利の女神：NIKKE』「ドロシー：ゴッデス」が、新コスチュームで美しいドレス姿に！「ドレイク：グレイトヴィラン」「シラツル」にも新たな装いが（インサイド）",
+    "url": "https://news.yahoo.co.jp/articles/b87f7fb6c15e177705bbd1979f1915de4bca61ef",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "『NIKKE』新ニケ発表。ドロシー：ゴッデスが実装。新コスチューム“ドロシー：ゴッデス - 勝利の女神”もまもなく登場",
+    "url": "https://www.famitsu.com/article/202612/98737",
+    "source": "Famitsu"
+   }
+  ]
+ },
+ {
+  "title": "ローカル路線バス乗り継ぎの旅",
+  "traffic": 2000,
+  "started": "2026-12-27T19:00:00Z",
+  "seen": "2026-12-27T19:17:04Z",
+  "news": [
+   {
+    "title": "「ひとりの不祥事で全て吹っ飛んだ」視聴者嘆き…河合郁人の契約解除で『バス旅』差し替え、冒頭テロップ22文字が物議",
+    "url": "https://topics.smt.docomo.ne.jp/article/smartflash/entertainment/smartflash-444378",
+    "source": "d menu"
+   },
+   {
+    "title": "立川志らく 河合郁人のコンプラ違反の詳細報道に持論「本人の言い分も聞かないとフェアではない」（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/7f2cb6410f7d1afaa93ad639f7e1b482e7654a6a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "テレ東『バス旅』傑作選放送 河合郁人が出演の年末特番予定も差し替えで冒頭にテロップ流れる",
+    "url": "https://www.oricon.co.jp/news/2502715/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "manchester united",
+  "traffic": 100,
+  "started": "2026-12-27T18:20:00Z",
+  "seen": "2026-12-27T19:17:04Z",
   "news": []
  }
 ]
