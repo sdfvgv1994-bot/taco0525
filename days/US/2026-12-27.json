@@ -3020,9 +3020,9 @@
  },
  {
   "title": "baba miller",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T04:50:00Z",
-  "seen": "2026-12-27T05:47:20Z",
+  "seen": "2026-12-27T06:17:11Z",
   "news": [
    {
     "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
@@ -3033,14 +3033,19 @@
     "title": "Game Recap: Clippers 114, Warriors 109 (Dec. 23)",
     "url": "https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23",
     "source": "NBA"
+   },
+   {
+    "title": "Nuggets 126-88 Clippers (Dec 21, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910168",
+    "source": "ESPN"
    }
   ]
  },
  {
   "title": "sj sharks",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T04:50:00Z",
-  "seen": "2026-12-27T05:47:20Z",
+  "seen": "2026-12-27T06:17:11Z",
   "news": [
    {
     "title": "Preview/Lines #41: Stenberg Playing, Misa & Askarov Injury Updates, Hertl on Getting Booed in San Jose",
@@ -3091,14 +3096,14 @@
   "title": "mariana echeverría",
   "traffic": 200,
   "started": "2026-12-27T05:30:00Z",
-  "seen": "2026-12-27T05:47:20Z",
+  "seen": "2026-12-27T06:17:11Z",
   "news": []
  },
  {
   "title": "prince harry and meghan markle",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T05:20:00Z",
-  "seen": "2026-12-27T05:47:20Z",
+  "seen": "2026-12-27T06:17:11Z",
   "news": [
    {
     "title": "Prince Harry And Meghan’s Early Fight Reportedly Saw Her Draw ‘Line In The Sand’ That Made Their Bond ‘Unbreakable’",
@@ -3111,7 +3116,7 @@
   "title": "powerball winning numbers",
   "traffic": 5000,
   "started": "2026-12-27T05:20:00Z",
-  "seen": "2026-12-27T05:47:20Z",
+  "seen": "2026-12-27T06:17:11Z",
   "news": [
    {
     "title": "Powerball: See the winning numbers in Saturday’s $113 million drawing",
@@ -3124,7 +3129,7 @@
   "title": "hogwarts legacy 2 major change",
   "traffic": 500,
   "started": "2026-12-27T05:20:00Z",
-  "seen": "2026-12-27T05:47:20Z",
+  "seen": "2026-12-27T06:17:11Z",
   "news": [
    {
     "title": "Hogwarts Legacy 2 Missed a Major Opportunity With HBO's Harry Potter",
@@ -3135,6 +3140,11 @@
     "title": "Hogwarts Legacy 2 Officially Reveals Its Most Major Change Yet",
     "url": "https://www.polygon.com/hogwarts-legacy-2-harry-potter-show-major-change/",
     "source": "Polygon"
+   },
+   {
+    "title": "Hogwarts Legacy 2 Officially Reveals Its Most Major Change Yet",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/hogwarts-legacy-2-officially-reveals-171843762.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3173,6 +3183,68 @@
     "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
     "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "landman season 3",
+  "traffic": 200,
+  "started": "2026-12-27T06:00:00Z",
+  "seen": "2026-12-27T06:17:11Z",
+  "news": [
+   {
+    "title": "Taylor Sheridan’s Landman Season 3 Release Month Reportedly Confirmed",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/taylor-sheridan-landman-season-3-181740970.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ben stiller",
+  "traffic": 500,
+  "started": "2026-12-27T06:00:00Z",
+  "seen": "2026-12-27T06:17:11Z",
+  "news": [
+   {
+    "title": "‘Parks and Rec’ costars Amy Poehler and Aubrey Plaza reunite at Knicks game on Christmas Day",
+    "url": "https://ew.com/parks-and-rec-costars-amy-poehler-aubrey-plaza-reunite-12415980",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Celebrities show their Christmas spirit at the Knicks game: Ben Stiller, Meg Ryan, Amy Poehler and more",
+    "url": "https://pagesix.com/2026/12/25/photos/all-the-celebrities-at-the-knicks-christmas-game-at-madison-square-garden/",
+    "source": "Page Six"
+   },
+   {
+    "title": "Every Celebrity Spotted at the NBA’s 2026 Christmas Day Games",
+    "url": "https://www.si.com/nba/every-celebrity-spotted-at-nba-2026-christmas-day-games",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "kendall jenner",
+  "traffic": 200,
+  "started": "2026-12-27T05:50:00Z",
+  "seen": "2026-12-27T06:17:11Z",
+  "news": [
+   {
+    "title": "Kendall Jenner Invokes One of Winter 2026's Biggest Holiday Trends in a Schiaparelli Matching Set",
+    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-jenner-invokes-one-winter-171942958.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "will smith",
+  "traffic": 200,
+  "started": "2026-12-27T05:40:00Z",
+  "seen": "2026-12-27T06:17:11Z",
+  "news": [
+   {
+    "title": "Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/nearly-30-years-later-smith-104512172.html",
+    "source": "Yahoo"
    }
   ]
  }
