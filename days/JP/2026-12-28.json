@@ -189,7 +189,7 @@
   "title": "めざましテレビ",
   "traffic": 200,
   "started": "2026-12-27T20:30:00Z",
-  "seen": "2026-12-27T21:16:47Z",
+  "seen": "2026-12-27T21:47:25Z",
   "news": [
    {
     "title": "「めざましテレビ」お天気キャスター林佑香、へそ出し「今日のコーデ」かわいすぎてドキっ ディズニーに降臨",
@@ -285,14 +285,14 @@
   "title": "thứ hạng của man utd gặp nottingham forest",
   "traffic": 500,
   "started": "2026-12-27T21:00:00Z",
-  "seen": "2026-12-27T21:16:47Z",
+  "seen": "2026-12-27T21:47:25Z",
   "news": []
  },
  {
   "title": "年末年始天気",
   "traffic": 2000,
   "started": "2026-12-27T20:50:00Z",
-  "seen": "2026-12-27T21:16:47Z",
+  "seen": "2026-12-27T21:47:25Z",
   "news": [
    {
     "title": "年末の道路影響予測 30日にかけて広い範囲で影響大 帰省や旅行は注意（日本気象協会tenki.jp）",
@@ -308,14 +308,24 @@
     "title": "大みそか～元日は全国的に荒天 その後、強い寒気が南下 Uターンラッシュに影響か(気象予報士 堂本 幸代)",
     "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/27/41796.html",
     "source": "tenki.jp"
+   },
+   {
+    "title": "【正月寒波？】元日は冬型の気圧配置強まる 年始は日本海側で荒れた天気・大雪のおそれも Uターンラッシュに影響か【年末年始・全国各地の天気予報】",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3187222",
+    "source": "TBS"
+   },
+   {
+    "title": "年末年始は気温が激変 東京は元日に17℃の予想",
+    "url": "https://weathernews.jp/news/202612/270261/",
+    "source": "Weathernews"
    }
   ]
  },
  {
   "title": "韓国ドラマ",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T20:40:00Z",
-  "seen": "2026-12-27T21:16:47Z",
+  "seen": "2026-12-27T21:47:25Z",
   "news": [
    {
     "title": "「国宝級ドラマ」 “見ないと人生損する韓国ドラマ”ランキング上位に「今まで見た韓ドラの中でも1、2を争う」「人生を取り戻す物語」「ベストオブベストです」の声（ねとらぼ）",
@@ -326,6 +336,16 @@
     "title": "【2026年総まとめ】Prime Video韓ドラ、年末年始はこれを見ればいい イチオシ『9時から6時』から最新作『神の宝珠』まで一挙ガイド",
     "url": "https://www.oricon.co.jp/special/77097/",
     "source": "ORICON"
+   },
+   {
+    "title": "年末年始にイッキ見したい！「2026年、韓ドラライターが本気でハマった韓国ドラマ」7選（webマガジン mi-mollet）",
+    "url": "https://news.yahoo.co.jp/articles/64ef1426c5dfa3f4f947eaac9879e541586faae3",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "プロが選んだ韓国ドラマ2026年ベスト5【ラブストーリー編】",
+    "url": "https://topics.smt.docomo.ne.jp/article/kankoku_drama/entertainment/kankoku_drama-34874?page=3",
+    "source": "d menu"
    }
   ]
  },
@@ -360,5 +380,101 @@
     "source": "日刊體育"
    }
   ]
+ },
+ {
+  "title": "移籍",
+  "traffic": 100,
+  "started": "2026-12-27T21:30:00Z",
+  "seen": "2026-12-27T21:47:25Z",
+  "news": []
+ },
+ {
+  "title": "波 うらら か に めおと 日和 ドラマ",
+  "traffic": 100,
+  "started": "2026-12-27T21:20:00Z",
+  "seen": "2026-12-27T21:47:25Z",
+  "news": [
+   {
+    "title": "穏やかな昭和12年の若夫婦を描いたドラマ『波うららかに めおと日和』のとても恐ろしいところ #エキスパートトピ",
+    "url": "https://news.yahoo.co.jp/expert/articles/0667ba5ad2422f7d9706ebd89d7b9ff634b603ba",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "小栗旬&市川実日子&木内天奏、3人で顔寄せ合う仲良しオフショットに「本当の親子みたいです」の声＜LOST10＞",
+    "url": "https://thetv.jp/news/detail/1472542/19788742/",
+    "source": "WEB The Television"
+   },
+   {
+    "title": "芳根京子&本田響矢&生田絵梨花&小関裕太、正装姿で清々しい表情の集合ショット公開＜波うららかに、めおと日和＞",
+    "url": "https://topics.smt.docomo.ne.jp/article/thetv/entertainment/thetv-1472564",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "ウクライナ",
+  "traffic": 200,
+  "started": "2026-12-27T21:20:00Z",
+  "seen": "2026-12-27T21:47:25Z",
+  "news": [
+   {
+    "title": "ロシア領にウクライナ製弾道弾 長距離攻撃の応酬再開（共同通信）",
+    "url": "https://news.yahoo.co.jp/articles/239ce765799d07eaff3cf5fd71572612dfbd95b8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "画像ギャラリー | 【安保三文書】1隻1兆円＆技術面も白紙!? 原潜導入の高いハードル→専門家が注目する「通常動力型VLS潜水艦」と「極超音速誘導弾」の組み合わせとは",
+    "url": "https://trafficnews.jp/photo/739627",
+    "source": "乘物新聞"
+   }
+  ]
+ },
+ {
+  "title": "箱根駅伝2027",
+  "traffic": 1000,
+  "started": "2026-12-27T21:20:00Z",
+  "seen": "2026-12-27T21:47:25Z",
+  "news": [
+   {
+    "title": "【箱根駅伝】戦力分析一覧 「本命」早大「対抗」は…全21チームランク・寸評つき大解剖（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/cf3c621739c3fc4c80420b17afb72a3202c7f4b6",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「1区誰ですか？」ド直球質問飛び交う 9度V青山学院大・原監督が語るスタートの重要性「次の準備がよろしいんですよ」",
+    "url": "https://news.ntv.co.jp/category/sports/81f5755856de4e4ab8440adef1379ed1",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "柏原竜二",
+  "traffic": 100,
+  "started": "2026-12-27T21:10:00Z",
+  "seen": "2026-12-27T21:47:25Z",
+  "news": [
+   {
+    "title": "柏原竜二氏と神野大地氏の2人を早くからスカウトしていた意外な大学名「熱心に誘っていただいた」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/bc87ac4793d347bcf770499721ff8f415ea9d311",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "神野大地氏 一目ぼれの選手はすぐ口説く青学大・原監督のスカウト術を明かす「君、名前は？」",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261227-0377",
+    "source": "d menu"
+   },
+   {
+    "title": "【記事全文】神野大地氏 一目ぼれの選手はすぐ口説く青学大・原監督のスカウト術を明かす「君、名前は？」",
+    "url": "https://www.sponichi.co.jp/sports/news/2026/12/27/articles/20261227s00063000352000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "算数",
+  "traffic": 100,
+  "started": "2026-12-27T21:10:00Z",
+  "seen": "2026-12-27T21:47:25Z",
+  "news": []
  }
 ]
