@@ -15,9 +15,9 @@
  },
  {
   "title": "mark ingram",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T16:30:00Z",
-  "seen": "2026-12-27T16:47:36Z",
+  "seen": "2026-12-27T17:17:06Z",
   "news": [
    {
     "title": "Paul Finebaum gives caller blunt answer when asked to apologize for Big Ten prediction",
@@ -35,7 +35,7 @@
   "title": "princess",
   "traffic": 200,
   "started": "2026-12-27T16:30:00Z",
-  "seen": "2026-12-27T16:47:36Z",
+  "seen": "2026-12-27T17:17:06Z",
   "news": [
    {
     "title": "Princess Cruises Sweeps 2026 With Major Awards and New AI Tools",
@@ -148,5 +148,106 @@
     "source": "路透"
    }
   ]
+ },
+ {
+  "title": "bruno fernandes",
+  "traffic": 200,
+  "started": "2026-12-27T16:50:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": []
+ },
+ {
+  "title": "harry potter series voldemort actor",
+  "traffic": 500,
+  "started": "2026-12-27T16:50:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": [
+   {
+    "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+    "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+    "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "titans vs raiders",
+  "traffic": 200,
+  "started": "2026-12-27T16:50:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": [
+   {
+    "title": "Why Tony Pollard is a must-start in Week 16",
+    "url": "https://sports.yahoo.com/video/why-tony-pollard-is-a-must-start-in-week-16-164423461.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "How to Watch Titans vs. Raiders: TV Channel, Live Stream, Time",
+    "url": "https://www.foxnews.com/outkick-sports/how-to-watch-titans-vs-raiders-tv-channel-live-stream-time-dec-27-2026",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "cardinals vs saints",
+  "traffic": 1000,
+  "started": "2026-12-27T16:40:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": [
+   {
+    "title": "How to Watch Cardinals vs. Saints: TV Channel, Live Stream, Time",
+    "url": "https://www.foxnews.com/outkick-sports/how-to-watch-cardinals-vs-saints-tv-channel-live-stream-time-dec-27-2026",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "chicago bears football",
+  "traffic": 2000,
+  "started": "2026-12-27T16:40:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": [
+   {
+    "title": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+    "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+    "source": "ESPN"
+   },
+   {
+    "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+    "url": "https://www.nbcnews.com/sports/nfl/packers-zaire-franklin-family-threatened-play-bears-monangai-rcna616506",
+    "source": "NBC News"
+   },
+   {
+    "title": "NFL Network: Bears' Kyle Monangai avoids ACL tear, has MCL sprain after Zaire Franklin tackle",
+    "url": "https://www.nfl.com/news/bears-kyle-monangai-avoids-acl-tear-has-mcl-sprain",
+    "source": "NFL"
+   }
+  ]
+ },
+ {
+  "title": "palantir ceo alex karp",
+  "traffic": 200,
+  "started": "2026-12-27T16:40:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": [
+   {
+    "title": "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palantir-ceo-alex-karp-sends-230700431.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "vbl codes",
+  "traffic": 200,
+  "started": "2026-12-27T16:40:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": []
+ },
+ {
+  "title": "chambersburg",
+  "traffic": 200,
+  "started": "2026-12-27T16:40:00Z",
+  "seen": "2026-12-27T17:17:06Z",
+  "news": []
  }
 ]
