@@ -2109,14 +2109,14 @@
   "title": "槙野智章",
   "traffic": 200,
   "started": "2026-12-27T04:00:00Z",
-  "seen": "2026-12-27T04:17:30Z",
+  "seen": "2026-12-27T04:47:11Z",
   "news": []
  },
  {
   "title": "台湾有事",
   "traffic": 200,
   "started": "2026-12-27T03:50:00Z",
-  "seen": "2026-12-27T04:17:30Z",
+  "seen": "2026-12-27T04:47:11Z",
   "news": []
  },
  {
@@ -2243,6 +2243,144 @@
     "title": "京都「冬ねぶた」本家と別物で…青森県知事苦言 「あまりにも違う」後援取り下げ示唆",
     "url": "https://news.tv-asahi.co.jp/news_society/articles/900207445.html",
     "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "神奈川地震",
+  "traffic": 200,
+  "started": "2026-12-27T04:30:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": [
+   {
+    "title": "週刊地震情報 2026.12.27 神奈川県東部震源の深い地震 東京都内で震度3の揺れ",
+    "url": "https://weathernews.jp/news/202612/270101/",
+    "source": "Weathernews"
+   }
+  ]
+ },
+ {
+  "title": "減税",
+  "traffic": 200,
+  "started": "2026-12-27T04:30:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": [
+   {
+    "title": "飲食料品の消費税率引き下げ 資金繰りの特別相談窓口を設置 四国経産局（KSB瀬戸内海放送）",
+    "url": "https://news.yahoo.co.jp/articles/fa35b43acb99af5ad232e8c691f403d82dc3a920",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "安くなるのか食料品 消費減税後の値下げに疑念 朝日世論調査 [消費税減税 給付付き税額控除]",
+    "url": "https://www.asahi.com/articles/ASVDR22S4VDRUZPS001M.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "消費税減税が生んだ参政・共産の接近 イデオロギーより生活の時代に",
+    "url": "https://www.nikkei.com/article/DGXZQOUA187D20Y6A211C2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "後藤拓実",
+  "traffic": 200,
+  "started": "2026-12-27T04:30:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": [
+   {
+    "title": "四千頭身・後藤拓実「テレビ電話で」元相方の都築拓紀と連絡取る「まだ報道という文字が怖い」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/b4e7309161abf04d913f91f6d81c19c7c6e16a93",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "お笑いトリオ「四千頭身」元メンバー･都築拓紀さんを不起訴処分 東京地検 スカートの上から20代女性の下半身を触った疑いで書類送検 今月芸能界引退を発表",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3176582",
+    "source": "TBS"
+   },
+   {
+    "title": "四千頭身の都築元メンバー不起訴 女性触った疑いで書類送検",
+    "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/nation/kyodo_nor-2026122201001666",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "島根対佐賀",
+  "traffic": 200,
+  "started": "2026-12-27T04:20:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": [
+   {
+    "title": "【SVリーグ】苦しい敗戦。明日の年内最後の試合に向けて修正をしていく。",
+    "url": "https://sports.yahoo.co.jp/official/detail/2026122600029-spnaviow",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "【Bプレミア】島根スサノオマジックが佐賀に快勝！クラブ歴代最少失点で今季4度目の連勝",
+    "url": "https://www.fnn.jp/articles/-/1179533",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "ロボット",
+  "traffic": 200,
+  "started": "2026-12-27T04:20:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": []
+ },
+ {
+  "title": "nhk one",
+  "traffic": 1000,
+  "started": "2026-12-27T04:10:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": [
+   {
+    "title": "2026 - N響「第9」演奏会(ラジオ)",
+    "url": "https://www.nhk.jp/p/rs/18625XYQJW/episode/re/KKZBST8SGG/",
+    "source": "NHK"
+   },
+   {
+    "title": "NHK ONE らじる★らじる",
+    "url": "https://www.nhk.or.jp/radioondemand/share/550_3502.html?p=18625XYQJW_01_4343668",
+    "source": "NHK"
+   }
+  ]
+ },
+ {
+  "title": "兼近大樹",
+  "traffic": 500,
+  "started": "2026-12-27T04:10:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": [
+   {
+    "title": "京都・市立中学校で生徒が暴力 教師7人“離脱”…学校側対応に不安の声も（テレビ朝日系（ANN））",
+    "url": "https://news.yahoo.co.jp/articles/e0bec94360e4bc48870ccff4e9ef5b93f2657d22",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "複数の1年生が暴言・暴力…公立中学校で教員の退職や長期休養相次ぐ 学校が保護者説明会 校長が“管理体制に不備”謝罪 京都市（2026年12月24日掲載）",
+    "url": "https://news.ntv.co.jp/category/society/d426e30a16224930951e264eccab79c9?p=2",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "nmb48",
+  "traffic": 200,
+  "started": "2026-12-27T04:00:00Z",
+  "seen": "2026-12-27T04:47:11Z",
+  "news": [
+   {
+    "title": "元NMB48キャプテン、ネガ発言の元AKB48メンバーを名指しで苦言「ダメダメ」「聞いたとしても言わないで」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/48a3d482f05d58c8a21c9dd8ae54624cbc65c079",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "元NMB48キャプテン小嶋花梨「ダメダメ！」爆弾発言のAKB48卒業生に苦言「ウワサで聞いても」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/25/kiji/20261225s00041000152000c.html",
+    "source": "體育日本"
    }
   ]
  }
