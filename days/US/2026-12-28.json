@@ -873,7 +873,7 @@
   "title": "will howard",
   "traffic": 20000,
   "started": "2026-12-27T19:30:00Z",
-  "seen": "2026-12-27T19:47:23Z",
+  "seen": "2026-12-27T20:17:06Z",
   "news": [
    {
     "title": "Panthers vs. Steelers score, live updates: Will Howard throws two INTs in first quarter of first career start",
@@ -896,10 +896,16 @@
  },
  {
   "title": "thunder vs rockets",
-  "traffic": 500,
+  "traffic": 20000,
   "started": "2026-12-27T19:30:00Z",
-  "seen": "2026-12-27T19:47:23Z",
-  "news": []
+  "seen": "2026-12-27T20:17:06Z",
+  "news": [
+   {
+    "title": "Thunder vs. Rockets: Live updates, highlights for Sunday's game",
+    "url": "https://sports.yahoo.com/nba/articles/thunder-vs-rockets-live-updates-193034884.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "patriots",
@@ -1016,5 +1022,122 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "spencer rattler",
+  "traffic": 20000,
+  "started": "2026-12-27T20:00:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": [
+   {
+    "title": "NFL Week 16 live scores and updates: Latest highlights, analysis from today’s games with Jets dominating Patriots",
+    "url": "https://www.nytimes.com/athletic/live-blogs/nfl-week-16-scores-live-updates-standings-playoff-picture/mrHNB3fmsHzB/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live?page=with:block-6b316cbf8f08da90aadd8b15",
+    "source": "衛報"
+   },
+   {
+    "title": "What NFL games are on today: TV channels, live stream info, kickoff times for Week 16",
+    "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-16",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "josiah trotter",
+  "traffic": 200,
+  "started": "2026-12-27T20:00:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": [
+   {
+    "title": "Buccaneers' Josiah Trotter: Won't return Sunday",
+    "url": "https://www.cbssports.com/fantasy/football/news/buccaneers-josiah-trotter-wont-return-sunday/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Buccaneers breakout rookie Josiah Trotter carted off after non-contact injury",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-breakout-rookie-josiah-trotter-carted-off-after-non-contact-injury-200145707.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "elijah sarratt",
+  "traffic": 2000,
+  "started": "2026-12-27T19:50:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": []
+ },
+ {
+  "title": "adonai mitchell",
+  "traffic": 200,
+  "started": "2026-12-27T19:50:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": [
+   {
+    "title": "Jets Rookie & Sophomore Power Rankings See Plenty of Movement Before Week 16 vs. Patriots",
+    "url": "https://www.si.com/nfl/jets/onsi/jets-rookie-sophomore-power-rankings-plenty-movement-before-week-16-patriots-01mad60y5ejf",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "marcus freeman",
+  "traffic": 200,
+  "started": "2026-12-27T19:50:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": [
+   {
+    "title": "Notre Dame WR Jordan Faison Sends Message to Departing Teammates Ahead of CFP",
+    "url": "https://sports.yahoo.com/college-football/articles/notre-dame-wr-jordan-faison-150500259.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Now-former Notre Dame QB makes official announcement about his future",
+    "url": "https://fightingirishwire.usatoday.com/story/sports/college/fighting-irish/football/2026/12/21/notre-dame-football-news-update-now-former-qb-blake-hebert-decision-future-transfer-portal/93333831007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "tamyra mensah stock",
+  "traffic": 1000,
+  "started": "2026-12-27T19:50:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": [
+   {
+    "title": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry'",
+    "url": "https://www.foxnews.com/outkick-sports/ex-olympian-former-wwe-prospect-fires-critical-essay-pro-wrestling-smut-rewarding-industry",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "david krumholtz",
+  "traffic": 200,
+  "started": "2026-12-27T19:40:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": [
+   {
+    "title": "‘Mr. Irrelevant’ star David Krumholtz reveals the real reason he wanted a break from acting",
+    "url": "https://pagesix.com/2026/12/27/celebrity-news/david-krumholtz-reveals-the-real-reason-he-wanted-a-break-from-acting/",
+    "source": "Page Six"
+   },
+   {
+    "title": "‘The Santa Clause’ Star David Krumholtz Says He Wants ‘Something New’ for His Life After Taking a Big Step Away from Acting",
+    "url": "https://people.com/david-krumholtz-wants-something-new-after-stepping-away-from-acting-12420665",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "kyle pitts",
+  "traffic": 200,
+  "started": "2026-12-27T19:40:00Z",
+  "seen": "2026-12-27T20:17:06Z",
+  "news": []
  }
 ]
