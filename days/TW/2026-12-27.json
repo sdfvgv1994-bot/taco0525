@@ -248,14 +248,14 @@
   "title": "籃網對鵜鶘",
   "traffic": 200,
   "started": "2026-12-26T23:20:00Z",
-  "seen": "2026-12-27T00:47:15Z",
+  "seen": "2026-12-27T01:17:12Z",
   "news": []
  },
  {
   "title": "生肖",
   "traffic": 2000,
   "started": "2026-12-26T23:20:00Z",
-  "seen": "2026-12-27T00:47:15Z",
+  "seen": "2026-12-27T01:17:12Z",
   "news": [
    {
     "title": "獨家／2027丁未羊年！3生肖大旺、4生肖犯太歲 命理師曝輕鬆改運5招",
@@ -278,7 +278,7 @@
   "title": "สภาพอากาศ",
   "traffic": 500,
   "started": "2026-12-26T23:10:00Z",
-  "seen": "2026-12-27T00:47:15Z",
+  "seen": "2026-12-27T01:17:12Z",
   "news": []
  },
  {
@@ -292,7 +292,7 @@
   "title": "每股盈餘",
   "traffic": 200,
   "started": "2026-12-26T23:10:00Z",
-  "seen": "2026-12-27T00:47:15Z",
+  "seen": "2026-12-27T01:17:12Z",
   "news": [
    {
     "title": "中鋼129萬股東有救了！2月盤價穩漲？金控投顧1次評：曝最新EPS、目標價- 上市櫃",
@@ -308,6 +308,16 @@
     "title": "受鋼鐵銷售毛利提升！中鋼115年11月稅前淨利增至新台幣8.81億元| 地方",
     "url": "https://www.nownews.com/news/6903782",
     "source": "NOWnews"
+   },
+   {
+    "title": "台灣大哥大尾牙熱鬧登場 AI升級成果豐碩獲利創高",
+    "url": "https://market.ltn.com.tw/article/19208",
+    "source": "自由時報"
+   },
+   {
+    "title": "前11月EPS達5.64元！蔡明忠、蔡明興尾牙撒60萬紅包 台灣大併「資訊服務龍頭」營收衝1943億",
+    "url": "https://tw.stock.yahoo.com/news/%E5%89%8D11%E6%9C%88eps%E9%81%945-64%E5%85%83-%E8%94%A1%E6%98%8E%E5%BF%A0-%E8%94%A1%E6%98%8E%E8%88%88%E5%B0%BE%E7%89%99%E6%92%9260%E8%90%AC%E7%B4%85%E5%8C%85-%E5%8F%B0%E7%81%A3%E5%A4%A7%E4%BD%B5-000000221.html",
+    "source": "Yahoo股市"
    }
   ]
  },
@@ -320,16 +330,16 @@
  },
  {
   "title": "魔術對暴龍",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T00:30:00Z",
-  "seen": "2026-12-27T00:47:15Z",
+  "seen": "2026-12-27T01:17:12Z",
   "news": []
  },
  {
   "title": "股息",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-26T23:40:00Z",
-  "seen": "2026-12-27T00:47:15Z",
+  "seen": "2026-12-27T01:17:12Z",
   "news": [
    {
     "title": "台股大跌搶買高股息錯了？專家揭配息繳稅真相：反彈爆發力還是看「這檔」",
@@ -352,12 +362,80 @@
   "title": "散戶",
   "traffic": 100,
   "started": "2026-12-26T23:30:00Z",
-  "seen": "2026-12-27T00:47:15Z",
+  "seen": "2026-12-27T01:17:12Z",
   "news": [
    {
     "title": "散戶狂買輝達恐陷入「價值陷阱」！Robinhood投資長稱更看好「這一股」",
     "url": "https://news.cnyes.com/news/id/6704432",
     "source": "鉅亨網"
+   },
+   {
+    "title": "台股跌 32大類股仍有25個在漲 「這族群」逆勢領漲！",
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E8%B7%8C-32%E5%A4%A7%E9%A1%9E%E8%82%A1%E4%BB%8D%E6%9C%8925%E5%80%8B%E5%9C%A8%E6%BC%B2-%E9%80%99%E6%97%8F%E7%BE%A4-%E9%80%86%E5%8B%A2%E9%A0%98%E6%BC%B2-084213775.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "台股年底行情 陳重銘：外資已放假 寄希望在「這群人」身上",
+    "url": "https://www.ctee.com.tw/news/20261225700630-430201",
+    "source": "工商時報"
+   },
+   {
+    "title": "盤勢分析》下週看內資作帳 指數震盪 外資已低接",
+    "url": "https://ec.ltn.com.tw/article/paper/1783626",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "投資",
+  "traffic": 500,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": []
+ },
+ {
+  "title": "獨行俠對太陽",
+  "traffic": 200,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "NBA》Flagg本月飆破場均30分！ 獨行俠迎戰太陽拚4連勝",
+    "url": "https://tw.sports.yahoo.com/news/nba-flagg%E6%9C%AC%E6%9C%88%E9%A3%86%E7%A0%B4%E5%A0%B4%E5%9D%8730%E5%88%86-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E8%BF%8E%E6%88%B0%E5%A4%AA%E9%99%BD%E6%8B%9A4%E9%80%A3%E5%8B%9D-093826825.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "【NBA2026-27】完成20歲以前的籃球之旅，Cooper Flagg從失敗中學習當領袖",
+    "url": "https://www.sportsv.net/articles/129953",
+    "source": "運動視界"
+   },
+   {
+    "title": "弗拉格歡慶20歲在泳池和女友鬥牛！後仰跳投美如畫 網友全被閃瞎",
+    "url": "https://www.nownews.com/news/6903519",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "伊能靜",
+  "traffic": 100,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "伊能靜帶10歲女兒遊米蘭！米粒近況曝光「身高竟快追上媽」",
+    "url": "https://www.chinatimes.com/realtimenews/20261226002967-260404",
+    "source": "中時"
+   },
+   {
+    "title": "伊能靜愛女暴風抽高「母女只差半顆頭」 逆天長腿全被拍",
+    "url": "https://star.ettoday.net/news/3294882",
+    "source": "ETtoday"
+   },
+   {
+    "title": "神基因完美複製！伊能靜帶米粒遊米蘭 10歲愛女暴風抽高快追平161公分親媽",
+    "url": "https://tw.news.yahoo.com/%E7%A5%9E%E5%9F%BA%E5%9B%A0%E5%AE%8C%E7%BE%8E%E8%A4%87%E8%A3%BD-%E4%BC%8A%E8%83%BD%E9%9D%9C%E5%B8%B6%E7%B1%B3%E7%B2%92%E9%81%8A%E7%B1%B3%E8%98%AD-10%E6%AD%B2%E6%84%9B%E5%A5%B3%E6%9A%B4%E9%A2%A8%E6%8A%BD%E9%AB%98%E5%BF%AB%E8%BF%BD%E5%B9%B3161%E5%85%AC%E5%88%86%E8%A6%AA%E5%AA%BD-223000434.html",
+    "source": "Yahoo新聞"
    }
   ]
  }

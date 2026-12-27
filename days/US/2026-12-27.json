@@ -1840,5 +1840,126 @@
     "source": "ESPN"
    }
   ]
+ },
+ {
+  "title": "jason kelce",
+  "traffic": 1000,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "“Christmas Has Been Ruined”: Jason Kelce Announces Unfortunate News After Kylie Calls Him Out for Buying Realistic Laser Tag Toys for Their Daughters",
+    "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/christmas-ruined-jason-kelce-announces-012523291.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "tina fey",
+  "traffic": 500,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "Tina Fey and Amy Poehler Convinced Us to Give Cool (Not Cheesy!) Prints a Try with These Sweaters",
+    "url": "https://people.com/tina-fey-amy-poehler-patterned-sweaters-quince-12404222",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "kyler murray",
+  "traffic": 500,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": []
+ },
+ {
+  "title": "montreal canadiens",
+  "traffic": 200,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": []
+ },
+ {
+  "title": "lvbp",
+  "traffic": 200,
+  "started": "2026-12-27T01:00:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": []
+ },
+ {
+  "title": "vikings schedule",
+  "traffic": 5000,
+  "started": "2026-12-27T00:50:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "Vikings' James Pierre: Not playing Week 16",
+    "url": "https://www.cbssports.com/fantasy/football/news/vikings-james-pierre-not-playing-week-16/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Vikings rule Kyle Van Noy out for Saturday",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-rule-kyle-van-noy-out-for-saturday",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "daycare",
+  "traffic": 500,
+  "started": "2026-12-27T00:50:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": []
+ },
+ {
+  "title": "bengals nfl standings",
+  "traffic": 50000,
+  "started": "2026-12-27T00:40:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+    "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+    "source": "ESPN"
+   },
+   {
+    "title": "Chase Brown is inactive for the Bengals on Saturday afternoon",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-is-inactive-for-the-bengals-on-saturday-afternoon",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "colts nfl standings",
+  "traffic": 20000,
+  "started": "2026-12-27T00:40:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7888726/2026/12/26/nfl-christmas-day-takeaways-packers-bears-bills-broncos-rams-seahawks/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Matt LaFleur Blames Penalties After Bears Win In Chicago",
+    "url": "https://sports.yahoo.com/nfl/articles/matt-lafleur-blames-penalties-bears-005249428.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "aaron jones",
+  "traffic": 500,
+  "started": "2026-12-27T00:40:00Z",
+  "seen": "2026-12-27T01:17:12Z",
+  "news": [
+   {
+    "title": "Vikings' RB Aaron Jones lost joy in football − giving back helped him find it",
+    "url": "https://www.usatoday.com/story/sports/nfl/vikings/2026/12/25/aaron-jones-military-charity-walter-payton-man-of-the-year/93371198007/",
+    "source": "USA Today"
+   }
+  ]
  }
 ]
