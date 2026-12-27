@@ -1323,21 +1323,21 @@
   "title": "persib bandung vs psim",
   "traffic": 500,
   "started": "2026-12-27T11:30:00Z",
-  "seen": "2026-12-27T12:46:53Z",
+  "seen": "2026-12-27T13:17:30Z",
   "news": []
  },
  {
   "title": "世運",
   "traffic": 200,
   "started": "2026-12-27T11:30:00Z",
-  "seen": "2026-12-27T12:46:53Z",
+  "seen": "2026-12-27T13:17:30Z",
   "news": []
  },
  {
   "title": "苗栗耶誕城",
   "traffic": 500,
   "started": "2026-12-27T11:30:00Z",
-  "seen": "2026-12-27T12:46:53Z",
+  "seen": "2026-12-27T13:17:30Z",
   "news": [
    {
     "title": "2026苗栗耶誕城平安夜開唱 韋禮安、Marz23點燃竹南夜空",
@@ -1353,9 +1353,9 @@
  },
  {
   "title": "發票",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T12:30:00Z",
-  "seen": "2026-12-27T12:46:53Z",
+  "seen": "2026-12-27T13:17:30Z",
   "news": [
    {
     "title": "花10元中千萬還沒領！4張發票倒數充公 桃園占2張",
@@ -1373,5 +1373,74 @@
     "source": "風傳媒"
    }
   ]
+ },
+ {
+  "title": "weather tomorrow",
+  "traffic": 1000,
+  "started": "2026-12-27T12:50:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": []
+ },
+ {
+  "title": "曾玟學",
+  "traffic": 200,
+  "started": "2026-12-27T12:50:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": [
+   {
+    "title": "政治人物下班都在幹嘛？曾玟學球場拚輸贏！葉忠倫健身房跟民眾「裸聊」 他們的生活比選戰還精彩！",
+    "url": "https://www.mirrormedia.mg/external/mnews_20261226nm001",
+    "source": "鏡週刊"
+   },
+   {
+    "title": "葉忠倫就職竹南鎮長 誓言以科技業效率打造「更好竹南」",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683691",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "明天的天氣",
+  "traffic": 50000,
+  "started": "2026-12-27T12:40:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": [
+   {
+    "title": "明天天氣18縣市防低溫 新竹、金門探6℃以下 元旦又一波冷氣團",
+    "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A318%E7%B8%A3%E5%B8%82%E9%98%B2%E4%BD%8E%E6%BA%AB-%E6%96%B0%E7%AB%B9%E3%80%81%E9%87%91%E9%96%80%E6%8E%A26%E2%84%83%E4%BB%A5%E4%B8%8B-%E5%85%83%E6%97%A6%E5%8F%88%E4%B8%80%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98-095307986.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "快訊／記得把自己包緊緊！18縣市「急凍」發低溫特報",
+    "url": "https://news.ebc.net.tw/news/living/587790",
+    "source": "東森"
+   },
+   {
+    "title": "20261227 公視午間新聞 完整版（無網路版權內容除外）｜新北富貴角最低溫僅7 8℃ 元旦再有新一波大陸冷氣團南下",
+    "url": "https://news.pts.org.tw/video/24360",
+    "source": "公視"
+   }
+  ]
+ },
+ {
+  "title": "cuaca besok",
+  "traffic": 2000,
+  "started": "2026-12-27T12:40:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": []
+ },
+ {
+  "title": "輝達",
+  "traffic": 1000,
+  "started": "2026-12-27T12:40:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": []
+ },
+ {
+  "title": "thời tiết ngày mai",
+  "traffic": 500,
+  "started": "2026-12-27T12:40:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": []
  }
 ]

@@ -4560,7 +4560,7 @@
   "title": "有働由美子",
   "traffic": 1000,
   "started": "2026-12-27T12:30:00Z",
-  "seen": "2026-12-27T12:46:53Z",
+  "seen": "2026-12-27T13:17:30Z",
   "news": [
    {
     "title": "有働由美子、ウエットスーツ姿にネット驚愕「凄い」 体当たりロケを報告「#潜水取材」（ENCOUNT）",
@@ -4576,9 +4576,9 @@
  },
  {
   "title": "堀大輔",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T12:30:00Z",
-  "seen": "2026-12-27T12:46:53Z",
+  "seen": "2026-12-27T13:17:30Z",
   "news": [
    {
     "title": "堀大輔氏と丸の内ＯＬレイナが破局 てんちむ、あやなん立ち会いの話し合いの末に（東スポWEB）",
@@ -4712,5 +4712,121 @@
     "source": "文春"
    }
   ]
+ },
+ {
+  "title": "タラソワ",
+  "traffic": 200,
+  "started": "2026-12-27T13:00:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": [
+   {
+    "title": "【フィギュア】タチアナ・タラソワさん死去 79歳 ロシア重鎮で浅田真央さんも指導＝現地報道（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/6d8aec352f94f3b5aa81d9a99f7d1b2708026fe1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "フィギュアスケートの名指導者、タチアナ・タラソワさんが死去 ７９歳 浅田真央、荒川静香らを指導",
+    "url": "https://www.daily.co.jp/general/2026/12/27/0021179488.shtml",
+    "source": "Daily Sports"
+   },
+   {
+    "title": "【フィギュア】タチアナ・タラソワさん死去 79歳 ロシア重鎮で浅田真央さんも指導＝現地報道",
+    "url": "https://www.tokyo-sports.co.jp/articles/-/414673",
+    "source": "東京體育"
+   }
+  ]
+ },
+ {
+  "title": "阿部慎之助復帰",
+  "traffic": 200,
+  "started": "2026-12-27T13:00:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": [
+   {
+    "title": "「球団からのクリスマスプレゼント」…阿部慎之助氏＆菅野智之「巨人復帰」……徳光和夫さん「ラジオ生放送」で歓喜",
+    "url": "https://news.yahoo.co.jp/articles/01b98ea85f8488183b214efa9e52121c06907a7e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "コンビニ スイーツ ジョブ チューン",
+  "traffic": 200,
+  "started": "2026-12-27T13:00:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": [
+   {
+    "title": "【ジョブチューンで最高評価！審査員が大絶賛！】ローソンで話題の171円スイーツに歓喜！（キャプテン福田） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/6cb94362088c36933523b9384f141d6890f453e5",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ジョブチューン ～アノ職業のヒミツぶっちゃけます！",
+    "url": "https://www.tbs.co.jp/jobtune/archive/202612261/",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "岩田剛典",
+  "traffic": 5000,
+  "started": "2026-12-27T13:00:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": [
+   {
+    "title": "岩田剛典 父の職業明かす 中学受験で猛勉強「父親が同じ大学っていうのもあって」「ちょっと洗脳状態」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/82bf68445a4cda7cb83ee4da75f3a9c969be1842",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "人生最高レストラン",
+    "url": "https://www.tbs.co.jp/saikourestaurant/archive/202612261/",
+    "source": "TBS"
+   },
+   {
+    "title": "岩田剛典、三代目JSBオーディション合格時は就職内定済み 母親は「泣いちゃって」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612270001000.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "阿部慎之助",
+  "traffic": 1000,
+  "started": "2026-12-27T12:50:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": []
+ },
+ {
+  "title": "ind vs sl",
+  "traffic": 500,
+  "started": "2026-12-27T12:50:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": []
+ },
+ {
+  "title": "岡部たかし",
+  "traffic": 200,
+  "started": "2026-12-27T12:50:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": [
+   {
+    "title": "「実は悪人じゃなかった？」大河ドラマが覆した光秀･道長･田沼意次の実像と『逆賊の幕臣』井伊直弼への期待",
+    "url": "https://news.yahoo.co.jp/articles/b069ae450cc5d6dba54ecf8e44376e25f0e633e4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "27年大河で岡部たかし大老井伊直弼役、主演の松坂桃李「本当に男前。吸い込まれそうな目力」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612240001710.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "入院",
+  "traffic": 1000,
+  "started": "2026-12-27T12:40:00Z",
+  "seen": "2026-12-27T13:17:30Z",
+  "news": []
  }
 ]
