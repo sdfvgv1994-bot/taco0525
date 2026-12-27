@@ -656,7 +656,7 @@
   "title": "寒流",
   "traffic": 50000,
   "started": "2026-12-27T04:30:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "寒流4天228人到院前心肺功能停止！ 醫揭致命關鍵：溫差比低溫更可怕",
@@ -712,14 +712,14 @@
   "title": "告訴我關於晶華軒在社群平台留言取消顧客訂位的最新爭議細節",
   "traffic": 200,
   "started": "2026-12-27T05:20:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": []
  },
  {
   "title": "蔣得勇",
   "traffic": 200,
   "started": "2026-12-27T05:10:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "蔣友柏21歲兒子練超壯！父子「猛男同框」他脫口：人都是犯賤",
@@ -768,9 +768,9 @@
  },
  {
   "title": "警察",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T05:50:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "加給留得住警察嗎？從五年辭職人數翻倍，反思警政體制與勤務制度改革",
@@ -788,7 +788,7 @@
   "title": "謝伊·吉爾傑斯-亞歷山大",
   "traffic": 200,
   "started": "2026-12-27T05:50:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": []
  },
  {
@@ -823,7 +823,7 @@
   "title": "駭客",
   "traffic": 100,
   "started": "2026-12-27T06:30:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "AI助攻Android惡意軟體 金融詐騙活動暴增176%",
@@ -839,6 +839,11 @@
     "title": "金管會證實13家銀行爆盜轉！資安風暴催生帳戶安全險新商機",
     "url": "https://inews.setn.com/news/1961933",
     "source": "三立"
+   },
+   {
+    "title": "大陸50多家企業帳戶遭駭客AI入侵有公司數百萬遭盜| 陸港經貿| 兩岸",
+    "url": "https://udn.com/news/story/7333/9964553",
+    "source": "聯合新聞網"
    }
   ]
  },
@@ -846,7 +851,7 @@
   "title": "pchome online新闻",
   "traffic": 100,
   "started": "2026-12-27T06:10:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "台灣有進口！西班牙調味料藏「劇毒種子」食藥署急啟動回收",
@@ -857,6 +862,80 @@
     "title": "快檢查廚房！胡椒粒鹽含劇毒 食藥署急公告下架回收",
     "url": "https://news.ebc.net.tw/news/living/587523",
     "source": "東森"
+   },
+   {
+    "title": "不畏寒暑守護家園26年嘉義市頂庄里守望相助隊獲評特優| 雲嘉南| 地方",
+    "url": "https://udn.com/news/story/7326/9964638",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "李慶然",
+  "traffic": 200,
+  "started": "2026-12-27T07:00:00Z",
+  "seen": "2026-12-27T07:17:12Z",
+  "news": [
+   {
+    "title": "賴總統晉升李天龍、李慶然上將未循軍中慣例 引軍中「開綠燈」討論",
+    "url": "https://udn.com/news/story/10930/9964472",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "國防祕辛》鄭榮豐、李慶然的東歐神祕任務 半途遭盯上火速返台",
+    "url": "https://def.ltn.com.tw/article/breakingnews/5684226",
+    "source": "自由時報"
+   },
+   {
+    "title": "政壇軍旅誌》從夜店浪子到金防部指揮官 二兵孔乃德不服輸拚上中將",
+    "url": "https://www.chinatimes.com/realtimenews/20261226001788-260417",
+    "source": "中時"
+   }
+  ]
+ },
+ {
+  "title": "狄鶯",
+  "traffic": 200,
+  "started": "2026-12-27T06:50:00Z",
+  "seen": "2026-12-27T07:17:12Z",
+  "news": [
+   {
+    "title": "獨家／狄鶯西進唱歌仔戲！合作當紅小生「小楊懷民」 驚人背景曝光",
+    "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E7%8B%84%E9%B6%AF%E8%A5%BF%E9%80%B2%E5%94%B1%E6%AD%8C%E4%BB%94%E6%88%B2-%E5%90%88%E4%BD%9C%E7%95%B6%E7%B4%85%E5%B0%8F%E7%94%9F-%E5%B0%8F%E6%A5%8A%E6%87%B7%E6%B0%91-%E9%A9%9A%E4%BA%BA%E8%83%8C%E6%99%AF%E6%9B%9D%E5%85%89-024800245.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "獨家》葉青、狄鶯師徒決裂延燒！郭美珠爆歌仔戲圈秘辛：我不是蹭流量- 娛樂",
+    "url": "https://www.chinatimes.com/realtimenews/20261226002129-260404",
+    "source": "中時"
+   },
+   {
+    "title": "狄鶯才遭恩師切割！全身紅露面笑喊「我是溫州人」 赴陸回爺奶家鄉",
+    "url": "https://news.tvbs.com.tw/entertainment/drama/4070753",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "太平山國家森林遊樂區",
+  "traffic": 200,
+  "started": "2026-12-27T05:30:00Z",
+  "seen": "2026-12-27T07:17:12Z",
+  "news": [
+   {
+    "title": "太平山驚現「樹冰」！20縣市低溫特報",
+    "url": "https://news.ebc.net.tw/news/living/587719",
+    "source": "東森"
+   },
+   {
+    "title": "太平山現況曝光了！1333人搶上山追雪 車流「一度回堵至家源橋」",
+    "url": "https://tw.news.yahoo.com/%E5%A4%AA%E5%B9%B3%E5%B1%B1%E7%8F%BE%E6%B3%81%E6%9B%9D%E5%85%89%E4%BA%86-1333%E4%BA%BA%E6%90%B6%E4%B8%8A%E5%B1%B1%E8%BF%BD%E9%9B%AA-%E8%BB%8A%E6%B5%81-%E5%BA%A6%E5%9B%9E%E5%A0%B5%E8%87%B3%E5%AE%B6%E6%BA%90%E6%A9%8B-011400663.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "宜蘭太平山飄冰霰 吸引逾4200人欣賞銀白世界",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1059820",
+    "source": "央廣"
    }
   ]
  }

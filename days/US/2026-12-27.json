@@ -3188,9 +3188,9 @@
  },
  {
   "title": "landman season 3",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T06:00:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "Taylor Sheridan’s Landman Season 3 Release Month Reportedly Confirmed",
@@ -3203,7 +3203,7 @@
   "title": "ben stiller",
   "traffic": 500,
   "started": "2026-12-27T06:00:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "‘Parks and Rec’ costars Amy Poehler and Aubrey Plaza reunite at Knicks game on Christmas Day",
@@ -3226,7 +3226,7 @@
   "title": "kendall jenner",
   "traffic": 200,
   "started": "2026-12-27T05:50:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "Kendall Jenner Invokes One of Winter 2026's Biggest Holiday Trends in a Schiaparelli Matching Set",
@@ -3252,21 +3252,21 @@
   "title": "seahawks no 6 seed chances",
   "traffic": 1000,
   "started": "2026-12-27T06:30:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": []
  },
  {
   "title": "sicario",
   "traffic": 200,
   "started": "2026-12-27T06:30:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": []
  },
  {
   "title": "shah rukh khan",
-  "traffic": 100,
+  "traffic": 2000,
   "started": "2026-12-27T06:30:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": [
    {
     "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
@@ -3279,7 +3279,34 @@
   "title": "chadwick boseman",
   "traffic": 200,
   "started": "2026-12-27T06:10:00Z",
-  "seen": "2026-12-27T06:47:25Z",
+  "seen": "2026-12-27T07:17:12Z",
+  "news": []
+ },
+ {
+  "title": "mason thames",
+  "traffic": 100,
+  "started": "2026-12-27T07:00:00Z",
+  "seen": "2026-12-27T07:17:12Z",
+  "news": []
+ },
+ {
+  "title": "snl tonight host",
+  "traffic": 200,
+  "started": "2026-12-27T06:40:00Z",
+  "seen": "2026-12-27T07:17:12Z",
+  "news": [
+   {
+    "title": "Is ‘SNL’ New Tonight, Dec. 26? What to Know About the Next Episode of Season 52",
+    "url": "https://people.com/is-snl-new-tonight-dec-26-what-to-know-about-the-next-episode-of-season-52-12413849",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "california lottery",
+  "traffic": 100,
+  "started": "2026-12-27T06:40:00Z",
+  "seen": "2026-12-27T07:17:12Z",
   "news": []
  }
 ]
