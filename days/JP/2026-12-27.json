@@ -3562,9 +3562,9 @@
  },
  {
   "title": "よしもと",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T08:30:00Z",
-  "seen": "2026-12-27T08:47:24Z",
+  "seen": "2026-12-27T09:17:21Z",
   "news": [
    {
     "title": "神保町よしもと漫才劇場7周年、翔メンバー39組集結「Kakeru KING」開催決定（お笑いナタリー）",
@@ -3575,16 +3575,16 @@
  },
  {
   "title": "springer nature",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T08:30:00Z",
-  "seen": "2026-12-27T08:47:24Z",
+  "seen": "2026-12-27T09:17:21Z",
   "news": []
  },
  {
   "title": "水沢競馬",
   "traffic": 100,
   "started": "2026-12-27T08:30:00Z",
-  "seen": "2026-12-27T08:47:24Z",
+  "seen": "2026-12-27T09:17:21Z",
   "news": [
    {
     "title": "岩手競馬の売り上げが過去最高 盛岡と水沢に競馬場、好調の理由は（朝日新聞）",
@@ -3595,6 +3595,21 @@
     "title": "岩手競馬の売り上げが過去最高 盛岡と水沢に競馬場、好調の理由は [岩手県]",
     "url": "https://www.asahi.com/articles/ASVDW1H0BVDWUJUB004M.html",
     "source": "朝日新聞"
+   },
+   {
+    "title": "【水沢・金杯結果】セイカールトンが逃げ切り重賞3勝目（netkeiba）",
+    "url": "https://news.yahoo.co.jp/articles/40d2e88207a67ceadddb0e5360933336fa89c522",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【金杯】岩手のホープ・リケアサンバが負けられない",
+    "url": "https://www.sanspo.com/race/article/general/20261227-E3QIU3E74VOXNFY4O43MCWRAS4/",
+    "source": "產經體育"
+   },
+   {
+    "title": "【水沢12R・金杯】リケアサンバ 2歳王者へ",
+    "url": "https://keiba.sponichi.co.jp/news/20261226s00004049400000c",
+    "source": "體育日本"
    }
   ]
  },
@@ -3602,7 +3617,7 @@
   "title": "京都サンガf.c.",
   "traffic": 500,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T08:47:24Z",
+  "seen": "2026-12-27T09:17:21Z",
   "news": [
    {
     "title": "京都よりMF本田が期限付き移籍加入【栃木Ｃ】",
@@ -3615,14 +3630,14 @@
   "title": "イッテq",
   "traffic": 200,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T08:47:24Z",
+  "seen": "2026-12-27T09:17:21Z",
   "news": []
  },
  {
   "title": "琉球ゴールデンキングス",
   "traffic": 200,
   "started": "2026-12-27T08:20:00Z",
-  "seen": "2026-12-27T08:47:24Z",
+  "seen": "2026-12-27T09:17:21Z",
   "news": [
    {
     "title": "【Bリーグ】「これ許されるの岸本だけだろ」 岸本隆一、琉球戦後に14年過ごした古巣の円陣へ…「だって14年もいたんだよ…」",
@@ -3697,6 +3712,77 @@
     "title": "みのもんたさん17億円豪邸に抵当権 遺族が6億円を延納へ (2026年12月27日掲載)",
     "url": "https://news.livedoor.com/topics/detail/33164422/",
     "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "テレビ番組",
+  "traffic": 200,
+  "started": "2026-12-27T09:00:00Z",
+  "seen": "2026-12-27T09:17:21Z",
+  "news": [
+   {
+    "title": "スマホ時代でもテレビ“番組”は強い…一日で最多の接触時間に ショート動画は50-60代でも6割超が視聴（オタク総研）",
+    "url": "https://news.yahoo.co.jp/articles/5e42108848ddeddaeb00f4dea953f77d1cb100a8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "松本人志が今年のＭ―１に言及「空気が重い回」 ＭＣ今田耕司と審査員の関係性に着目（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/15438aa1e1029cc3c1f85689944927fc2b7bcf86",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ユージ",
+  "traffic": 100,
+  "started": "2026-12-27T09:00:00Z",
+  "seen": "2026-12-27T09:17:21Z",
+  "news": [
+   {
+    "title": "(画像3/9) ユージ、熱海で家族5人のクリスマス旅行公開「リンクコーデの娘さん達可愛い」「幸せ溢れてる」",
+    "url": "https://mdpr.jp/photo/detail/20873735",
+    "source": "Modelpress"
+   },
+   {
+    "title": "ユージ、熱海で家族5人のクリスマス旅行公開「リンクコーデの娘さん達可愛い」「幸せ溢れてる」（モデルプレス）",
+    "url": "https://news.yahoo.co.jp/articles/3f3d502d2012158f8ce9e467dae3032e9c8061cc",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ユージ、熱海で家族5人のクリスマス旅行公開「リンクコーデの娘さん達可愛い」「幸せ溢れてる」",
+    "url": "https://mdpr.jp/news/detail/4901377",
+    "source": "Modelpress"
+   }
+  ]
+ },
+ {
+  "title": "村上宗隆",
+  "traffic": 200,
+  "started": "2026-12-27T08:50:00Z",
+  "seen": "2026-12-27T09:17:21Z",
+  "news": []
+ },
+ {
+  "title": "ナイツ",
+  "traffic": 200,
+  "started": "2026-12-27T08:40:00Z",
+  "seen": "2026-12-27T09:17:21Z",
+  "news": [
+   {
+    "title": "ナイツ塙 「Ｍ-１」オープニングでボケない訳 丸山ゴンザレス氏「そこまで考えてる…」と驚く（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/a4fb7786a83435ec9f25815d44d658b5385a70f4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ナイツ塙 Ｍ―１敗退のコンビを称賛「もう見違えるほど面白くなってた」なのに「９３点」つけた理由を激白",
+    "url": "https://hochi.news/articles/20261223-OHT1T51055.html",
+    "source": "體育報知"
+   },
+   {
+    "title": "Ｍ-１グランプリで勃発した「漫才とは」論争 審査員ナイツ塙が言及「はっきり言うと…」「Ｍ―１は絶対それをやらない」",
+    "url": "https://topics.smt.docomo.ne.jp/article/hochi/entertainment/hochi-20261223-OHT1T51031",
+    "source": "d menu"
    }
   ]
  }
