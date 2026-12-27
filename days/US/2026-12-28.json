@@ -1147,9 +1147,9 @@
  },
  {
   "title": "behren morton",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2026-12-27T20:30:00Z",
-  "seen": "2026-12-27T20:47:08Z",
+  "seen": "2026-12-27T21:16:47Z",
   "news": [
    {
     "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
@@ -1160,6 +1160,16 @@
     "title": "Patriots' Behren Morton: Operating as No. 2 QB for MNF",
     "url": "https://www.cbssports.com/fantasy/football/news/patriots-behren-morton-operating-as-no-2-qb-for-mnf/",
     "source": "CBS Sports"
+   },
+   {
+    "title": "Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/tommy-devito-multiple-patriots-starters-benched-during-blowout-vs-jets-203924298.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Kingsley Enagbare dumps DeVito to notch his second sack of the game so far",
+    "url": "https://www.nfl.com/videos/kingsley-enagbare-dumps-devito-to-notch-his-second-sack-of-the-game-so-far",
+    "source": "NFL"
    }
   ]
  },
@@ -1244,5 +1254,119 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "nfl mock draft",
+  "traffic": 500,
+  "started": "2026-12-27T21:00:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "How Jeremiah Smith returning to school reshapes the 2027 NFL mock draft",
+    "url": "https://draftwire.usatoday.com/story/sports/nfl/draft/2026/12/26/2027-nfl-mock-draft-jeremiah-smith-ohio-state-return-round-1/93383162007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "denzel ward",
+  "traffic": 2000,
+  "started": "2026-12-27T20:50:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "Ja’Kobi Lane Could Make A Statement Against Denzel Ward",
+    "url": "https://sports.yahoo.com/general/videos/ja-kobi-lane-could-statement-192519020.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "kaytron allen",
+  "traffic": 1000,
+  "started": "2026-12-27T20:50:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+    "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+    "source": "ESPN"
+   },
+   {
+    "title": "NFL forced to release statement after viral photo appears to show Pat Bryant down by contact before game-losing fumble vs. Bills",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-forced-release-statement-viral-205530220.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
+    "url": "https://apnews.com/article/denver-broncos-buffalo-bills-bryant-fumble-d8d7d8d1ea223a172085efe5909b9f71",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "mike tomlin",
+  "traffic": 500,
+  "started": "2026-12-27T20:50:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "Bill Simmons thinks Mike Tomlin's TV persona is a hint that he isn’t coming back to coach the Steelers",
+    "url": "https://sports.yahoo.com/nfl/articles/bill-simmons-thinks-mike-tomlins-052036215.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl draft order 2027",
+  "traffic": 1000,
+  "started": "2026-12-27T20:40:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "2027 NFL mock draft: Jeremiah Smith makes history, Mahomes gets a playmaker, Browns replace Shedeur Sanders",
+    "url": "https://www.cbssports.com/nfl/draft/news/2027-nfl-mock-draft-jeremiah-smith-history-mahomes-playmaker-browns-shedeur-sanders/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "NFL draft order update: Dolphins, Chargers battle with No. 1 pick on the line",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-draft-order-dolphins-chargers-203520307.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "the take netflix",
+  "traffic": 1000,
+  "started": "2026-12-27T20:40:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": []
+ },
+ {
+  "title": "deshaun watson",
+  "traffic": 200,
+  "started": "2026-12-27T20:40:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "Browns’ Stance on Shedeur Sanders’ Future Emerges Ahead of Ravens Game",
+    "url": "https://sports.yahoo.com/nfl/articles/browns-stance-shedeur-sanders-future-180209395.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "michael pittman jr",
+  "traffic": 200,
+  "started": "2026-12-27T20:40:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": []
+ },
+ {
+  "title": "cupertino",
+  "traffic": 200,
+  "started": "2026-12-27T20:40:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": []
  }
 ]

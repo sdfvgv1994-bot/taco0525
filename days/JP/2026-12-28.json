@@ -187,14 +187,29 @@
  },
  {
   "title": "めざましテレビ",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T20:30:00Z",
-  "seen": "2026-12-27T20:47:08Z",
+  "seen": "2026-12-27T21:16:47Z",
   "news": [
    {
     "title": "「めざましテレビ」お天気キャスター林佑香、へそ出し「今日のコーデ」かわいすぎてドキっ ディズニーに降臨",
     "url": "https://news.yahoo.co.jp/articles/100062a3b8fefd9e91118af9b84050a46498f562",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「可愛すぎて叫んだ♥」フジ【めざまし】生パフォの人気グループにＳＮＳ沸騰「朝からビジュ良すぎヤバ」「気がついたら泣いてた」「とんでも可愛い」（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/01782ecdbbc0a57bfcf53a720a43a3f0dc0288bf",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "めざましテレビ",
+    "url": "https://thetv.jp/program/0000914468/526/",
+    "source": "WEB The Television"
+   },
+   {
+    "title": "『めざましテレビ』25日放送のゲストに視聴者歓喜「地上波出演で泣いたのいつぶりだろう」",
+    "url": "https://topics.smt.docomo.ne.jp/article/encount/entertainment/encount-1122213",
+    "source": "d menu"
    }
   ]
  },
@@ -202,7 +217,7 @@
   "title": "福岡県議会蔵内勇夫",
   "traffic": 500,
   "started": "2026-12-27T20:10:00Z",
-  "seen": "2026-12-27T20:47:08Z",
+  "seen": "2026-12-27T21:16:47Z",
   "news": [
    {
     "title": "【独自】新たな疑惑「モロッコ視察」で観光も 福岡県議会の高すぎる海外視察問題（テレビ朝日系（ANN））",
@@ -213,6 +228,16 @@
     "title": "｢記憶にない｣を連発 県議会百条委員会証人尋問 自民党幹部“5人衆”の県議が出頭 ドバイで豪遊？ シャンパン･ワインに62万円 【福岡発】",
     "url": "https://www.fnn.jp/articles/-/1179711",
     "source": "FNN"
+   },
+   {
+    "title": "「記憶にない」を連発 県議会百条委員会証人尋問 自民党幹部“5人衆”の県議が出頭 ドバイで豪遊? シャンパン･ワインに62万円 【福岡発】（FNNプライムオンライン）",
+    "url": "https://news.yahoo.co.jp/articles/c8c9976ea990418849e8f7c6d271497b9b3a29d1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【福岡県議会】松本国寛・原口剣生の両議員に議員辞職勧告決議案提出へ…吉松源昭議員「百条委で虚偽証言」",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261227-GYS1T00002/2/",
+    "source": "讀賣新聞"
    }
   ]
  },
@@ -220,7 +245,7 @@
   "title": "日刊スポーツ",
   "traffic": 2000,
   "started": "2026-12-27T19:40:00Z",
-  "seen": "2026-12-27T20:47:08Z",
+  "seen": "2026-12-27T21:16:47Z",
   "news": [
    {
     "title": "【ボートレース】山田丈が白星発進「足は全体に少しずついい。バランスが取れている」／若松（日刊スポーツ）",
@@ -236,14 +261,104 @@
     "title": "東都、青学大４年生の進路判明 楽天ドラ１渡部海ら卒業予定６選手のうち５人が野球継続（日刊スポーツ）",
     "url": "https://news.yahoo.co.jp/articles/f2ac035811bcd9e59077c15ffce9ff5c5fa683ae",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "乃木坂46・６期生のツアー完走に菅原咲月「いちアイドルとしてメラメラ…」良い刺激は記者にも（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/38143fed72493d363e86fc671be8f548bacce627",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "乃木坂46・６期生のツアー完走に菅原咲月「いちアイドルとしてメラメラ…」良い刺激は記者にも",
+    "url": "https://www.nikkansports.com/entertainment/news/202612220002185.html",
+    "source": "日刊體育"
    }
   ]
  },
  {
   "title": "palace vs arsenal",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T19:30:00Z",
-  "seen": "2026-12-27T20:47:08Z",
+  "seen": "2026-12-27T21:16:47Z",
   "news": []
+ },
+ {
+  "title": "thứ hạng của man utd gặp nottingham forest",
+  "traffic": 500,
+  "started": "2026-12-27T21:00:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": []
+ },
+ {
+  "title": "年末年始天気",
+  "traffic": 2000,
+  "started": "2026-12-27T20:50:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "年末の道路影響予測 30日にかけて広い範囲で影響大 帰省や旅行は注意（日本気象協会tenki.jp）",
+    "url": "https://news.yahoo.co.jp/articles/0ca03fccb8edec0513fde4b63c397ccd030eda3d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "大晦日から元日に低気圧が急発達 荒れた天気で年越しに",
+    "url": "https://weathernews.jp/news/202612/270251/",
+    "source": "Weathernews"
+   },
+   {
+    "title": "大みそか～元日は全国的に荒天 その後、強い寒気が南下 Uターンラッシュに影響か(気象予報士 堂本 幸代)",
+    "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/27/41796.html",
+    "source": "tenki.jp"
+   }
+  ]
+ },
+ {
+  "title": "韓国ドラマ",
+  "traffic": 200,
+  "started": "2026-12-27T20:40:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "「国宝級ドラマ」 “見ないと人生損する韓国ドラマ”ランキング上位に「今まで見た韓ドラの中でも1、2を争う」「人生を取り戻す物語」「ベストオブベストです」の声（ねとらぼ）",
+    "url": "https://news.yahoo.co.jp/articles/6f8826c2a9e0b37b264efdbeba8ddd2ea5fa0669",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【2026年総まとめ】Prime Video韓ドラ、年末年始はこれを見ればいい イチオシ『9時から6時』から最新作『神の宝珠』まで一挙ガイド",
+    "url": "https://www.oricon.co.jp/special/77097/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "大納会",
+  "traffic": 200,
+  "started": "2026-12-27T20:30:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": []
+ },
+ {
+  "title": "klasemen manchester united f.c. vs nottingham forest",
+  "traffic": 200,
+  "started": "2026-12-27T20:00:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": []
+ },
+ {
+  "title": "いわき平競輪",
+  "traffic": 500,
+  "started": "2026-12-27T19:30:00Z",
+  "seen": "2026-12-27T21:16:47Z",
+  "news": [
+   {
+    "title": "【ヤンググランプリ2026】出場選手・予想・結果速報・レースコメントまとめ｜いわき平競輪 | 競輪まとめ - netkeirin（ネットケイリン）",
+    "url": "https://keirin.netkeiba.com/keirinmatome/detail.html?no=6146",
+    "source": "netkeiba"
+   },
+   {
+    "title": "【競輪】谷内健太は自力勝負にこだわる「力を出し切る準備はできた」／いわき平YGP",
+    "url": "https://www.nikkansports.com/public_race/news/202612270001844.html",
+    "source": "日刊體育"
+   }
+  ]
  }
 ]
