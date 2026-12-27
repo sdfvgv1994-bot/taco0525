@@ -2248,9 +2248,9 @@
  },
  {
   "title": "神奈川地震",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-27T04:30:00Z",
-  "seen": "2026-12-27T04:47:11Z",
+  "seen": "2026-12-27T05:17:40Z",
   "news": [
    {
     "title": "週刊地震情報 2026.12.27 神奈川県東部震源の深い地震 東京都内で震度3の揺れ",
@@ -2381,6 +2381,157 @@
     "title": "元NMB48キャプテン小嶋花梨「ダメダメ！」爆弾発言のAKB48卒業生に苦言「ウワサで聞いても」",
     "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/25/kiji/20261225s00041000152000c.html",
     "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "icc",
+  "traffic": 200,
+  "started": "2026-12-27T05:00:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "米制裁で存続危機のICC",
+    "url": "https://mainichi.jp/zukai/articles/20261224/zki/00m/010/018000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "【累計14万部突破】ICC所長・赤根智子氏の『戦争犯罪と闘う』に日本中の読者から賞賛と共感の声が続々！",
+    "url": "https://www.sankei.com/pressrelease/prtimes/3BUAP4XKXZLKTHDE5DYXOB5I7M/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "中山9レース",
+  "traffic": 200,
+  "started": "2026-12-27T05:00:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "【桜至郎の桜花爛漫・至極の一頭】日曜中山9R《無料公開》",
+    "url": "https://www.sanspo.com/race/article/general/20261226-RFNY3UXZ75PNNKF7M4YS6RRISU/",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "長嶋一茂",
+  "traffic": 500,
+  "started": "2026-12-27T04:50:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "長嶋一茂が「モーニングショー」欠席 MC羽鳥慎一が報告 理由は説明されず",
+    "url": "https://www.nikkansports.com/entertainment/news/202612250000202.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "長嶋一茂、きょう生放送『モーニングショー』を欠席 羽鳥慎一アナが冒頭で報告",
+    "url": "https://www.oricon.co.jp/news/2502312/full/",
+    "source": "ORICON"
+   },
+   {
+    "title": "長嶋一茂が「モーニングショー」を欠席 理由説明なし",
+    "url": "https://topics.smt.docomo.ne.jp/article/sanspo/entertainment/sanspo-_entertainment_geino_3DMNHXPOR5AKHNXG56TWDRLCWI",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "天皇杯決勝 チケット",
+  "traffic": 500,
+  "started": "2026-12-27T04:50:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "「ヒーローになってこい」 記憶に残る元日決勝の劇的弾…入院→9か月沈黙の背番号11と名将の絆（FOOTBALL ZONE）",
+    "url": "https://news.yahoo.co.jp/articles/17a53c68e98f413686dbe3a18f5e47e6258bb912",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "イーロン マスク",
+  "traffic": 1000,
+  "started": "2026-12-27T04:50:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "イーロン・マスク氏「日本は死につつある」投稿に楽しんごが反応「じゃなくて死んでる途中」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/9444c896375b7a987943522c4c55e9bf5390c8bd",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ジェームズ アウト マン",
+  "traffic": 500,
+  "started": "2026-12-27T04:50:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "来日を報告したサバシア（本人のXから）",
+    "url": "https://www.sponichi.co.jp/baseball/news/2026/12/25/gazo/20261225s10001007091000p.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "韓国移籍も実現せず…元ド軍逸材の“止まらぬ転落” 屈辱再出発「噂が絶えなかった」（Full-Count）",
+    "url": "https://news.yahoo.co.jp/articles/d6e3893025468afdc37dbc3420a81b6dcc1c1b49",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【実際の投稿・動画も】アウトマン、ドジャース時代のホームラン動画 2023年新人王の最終投票3人に残ったときの投稿も",
+    "url": "https://www.chunichi.co.jp/article/1358300",
+    "source": "中日新聞"
+   }
+  ]
+ },
+ {
+  "title": "黒田勇樹",
+  "traffic": 100,
+  "started": "2026-12-27T04:50:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": []
+ },
+ {
+  "title": "エボラ出血熱",
+  "traffic": 200,
+  "started": "2026-12-27T04:40:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "エボラ死者7000人超、コンゴ民主共和国 封じ込め追いつかず（ロイター）",
+    "url": "https://news.yahoo.co.jp/articles/3fa267820b09b702b06c0ee12b92f7d4d0d07d07",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "WHOの緊急宣言後、7千人死亡 エボラ熱、収束見通せず",
+    "url": "https://www.47news.jp/15440638.html",
+    "source": "共同通信"
+   },
+   {
+    "title": "エボラ出血熱 コンゴ民主共和国の死者7000人超 致死率50％超 治安悪化で収束見通せず",
+    "url": "https://news.tv-asahi.co.jp/news_international/articles/000558236.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "毛沢東",
+  "traffic": 100,
+  "started": "2026-12-27T04:40:00Z",
+  "seen": "2026-12-27T05:17:40Z",
+  "news": [
+   {
+    "title": "毛沢東生誕133年を中国当局が警戒 突然の連行や横断幕の撤去も",
+    "url": "https://www.asahi.com/articles/ASVDV1TF0VDVUHBI005M.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "「週休2日を徹底せよ」がスローガン、毛沢東の誕生日集会を中国当局が警戒する理由とは（高口康太） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/1413015ed03c4bc9e351ef429bd7e60f0a6f3c26",
+    "source": "Yahoo!ニュース"
    }
   ]
  }
