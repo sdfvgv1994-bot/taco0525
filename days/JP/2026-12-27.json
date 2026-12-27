@@ -5146,14 +5146,14 @@
   "title": "上川隆也",
   "traffic": 200,
   "started": "2026-12-27T15:00:00Z",
-  "seen": "2026-12-27T15:17:14Z",
+  "seen": "2026-12-27T15:47:23Z",
   "news": []
  },
  {
   "title": "ダウンタウン",
   "traffic": 100,
   "started": "2026-12-27T15:00:00Z",
-  "seen": "2026-12-27T15:17:14Z",
+  "seen": "2026-12-27T15:47:23Z",
   "news": [
    {
     "title": "松本人志 サプライズ参戦で「浜ちゃん見てる～？」 ロコディ堂前透が企画のライブ盛り上げた（スポニチアネックス）",
@@ -5171,7 +5171,7 @@
   "title": "ローラ",
   "traffic": 100,
   "started": "2026-12-27T14:50:00Z",
-  "seen": "2026-12-27T15:17:14Z",
+  "seen": "2026-12-27T15:47:23Z",
   "news": [
    {
     "title": "ローラ「ほんっとうに美味しかった」手作りの縄文漬けに反響「どんな味か気になる」「丁寧な生活憧れる」（モデルプレス）",
@@ -5187,6 +5187,16 @@
     "title": "ローラ 「今年もクリぼっち」ささやかなクリスマス報告も「素敵すぎる」「豊かですね」「憧れる」の声（スポニチアネックス）",
     "url": "https://news.yahoo.co.jp/articles/68eac221682ccb2f6c7cf1a383e9e0a590ad8387",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「ダウ90000」の蓮見翔",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/27/gazo/20261227s10041000146000p.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "ローラ 「今年もクリぼっち」ささやかなクリスマス報告も「素敵すぎる」「豊かですね」「憧れる」の声",
+    "url": "https://news.livedoor.com/article/detail/33164718/",
+    "source": "livedoor"
    }
   ]
  },
@@ -5217,7 +5227,7 @@
   "title": "中田翔",
   "traffic": 200,
   "started": "2026-12-27T14:40:00Z",
-  "seen": "2026-12-27T15:17:14Z",
+  "seen": "2026-12-27T15:47:23Z",
   "news": [
    {
     "title": "「家宝だぁ！！」中田翔のサイン入りユニホームに大興奮！ TAGRIGHT前田大輔、憧れの人と「奇跡の2ショット」",
@@ -5242,5 +5252,86 @@
   "started": "2026-12-27T14:40:00Z",
   "seen": "2026-12-27T15:17:14Z",
   "news": []
+ },
+ {
+  "title": "al-nassr vs al wasl",
+  "traffic": 200,
+  "started": "2026-12-27T15:30:00Z",
+  "seen": "2026-12-27T15:47:23Z",
+  "news": []
+ },
+ {
+  "title": "大野智",
+  "traffic": 200,
+  "started": "2026-12-27T15:20:00Z",
+  "seen": "2026-12-27T15:47:23Z",
+  "news": []
+ },
+ {
+  "title": "弘中綾香",
+  "traffic": 200,
+  "started": "2026-12-27T15:10:00Z",
+  "seen": "2026-12-27T15:47:23Z",
+  "news": [
+   {
+    "title": "広陵・中井元監督 指導方法を模索",
+    "url": "https://news.yahoo.co.jp/pickup/6607841",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "B'z・松本孝弘、『Mステ』卒業のタモリに感謝 34年間変わらぬテーマソング作曲「タモリさんに少し、恩返しができたのかな」",
+    "url": "https://www.oricon.co.jp/news/2502799/full/",
+    "source": "ORICON"
+   },
+   {
+    "title": "【画像まとめ】タモリさんが『ミュージックステーション』司会を卒業",
+    "url": "https://news.tv-asahi.co.jp/news_geinou/articles/photos/900207505.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "パンサー向井",
+  "traffic": 100,
+  "started": "2026-12-27T15:10:00Z",
+  "seen": "2026-12-27T15:47:23Z",
+  "news": [
+   {
+    "title": "#361:さらば森田が大量リーク!芸人×女子アナカップル!?【後編】",
+    "url": "https://abema.tv/video/episode/88-77_s1_p399",
+    "source": "ABEMA"
+   },
+   {
+    "title": "さらば森田、パンサー向井に立腹「勝手に彼女作って」 熱愛知らず「俺も独り身だから行くよって」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/44e3836542d8a739ea52daf0883273052352b3d3",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "富永啓生",
+  "traffic": 200,
+  "started": "2026-12-27T15:10:00Z",
+  "seen": "2026-12-27T15:47:23Z",
+  "news": [
+   {
+    "title": "Bプレミア最多 富永が3P10本成功",
+    "url": "https://news.yahoo.co.jp/pickup/6607838",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ドゥームズデイ スパイダーマン",
+  "traffic": 500,
+  "started": "2026-12-27T14:50:00Z",
+  "seen": "2026-12-27T15:47:23Z",
+  "news": [
+   {
+    "title": "トム・ホランド『シークレット・ウォーズ』参戦か スパイダーマンの行方 (2026年12月27日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33165832/",
+    "source": "livedoor"
+   }
+  ]
  }
 ]
