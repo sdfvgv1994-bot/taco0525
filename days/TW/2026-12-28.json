@@ -3,7 +3,7 @@
   "title": "曼聯對諾丁漢森林",
   "traffic": 500,
   "started": "2026-12-27T16:00:00Z",
-  "seen": "2026-12-27T17:17:06Z",
+  "seen": "2026-12-27T17:47:14Z",
   "news": [
    {
     "title": "足球運彩分析》12/28 曼聯傷兵滿營仍在降級區掙扎 森林Delap狀態火燙",
@@ -21,14 +21,14 @@
   "title": "toyz",
   "traffic": 200,
   "started": "2026-12-27T16:00:00Z",
-  "seen": "2026-12-27T17:17:06Z",
+  "seen": "2026-12-27T17:47:14Z",
   "news": []
  },
  {
   "title": "twitch",
   "traffic": 500,
   "started": "2026-12-27T16:50:00Z",
-  "seen": "2026-12-27T17:17:06Z",
+  "seen": "2026-12-27T17:47:14Z",
   "news": []
  },
  {
@@ -42,7 +42,21 @@
   "title": "แมนยู พบ ฟอเรสต์",
   "traffic": 100,
   "started": "2026-12-27T16:40:00Z",
-  "seen": "2026-12-27T17:17:06Z",
+  "seen": "2026-12-27T17:47:14Z",
+  "news": []
+ },
+ {
+  "title": "man utd đấu với nottm forest",
+  "traffic": 100,
+  "started": "2026-12-27T16:50:00Z",
+  "seen": "2026-12-27T17:47:14Z",
+  "news": []
+ },
+ {
+  "title": "man utd vs nottingham forest",
+  "traffic": 200,
+  "started": "2026-12-27T16:40:00Z",
+  "seen": "2026-12-27T17:47:14Z",
   "news": []
  }
 ]

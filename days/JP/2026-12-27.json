@@ -5353,7 +5353,7 @@
   "title": "マンu 対 ノッティンガム・フォレスト",
   "traffic": 2000,
   "started": "2026-12-27T15:50:00Z",
-  "seen": "2026-12-27T17:17:06Z",
+  "seen": "2026-12-27T17:47:14Z",
   "news": [
    {
     "title": "「オールド・トラッフォードを守れ！」 ユナイテッドサポーターが2万枚のプラカードで抗議へ、新スタジアム支持は24％に急落",
@@ -5366,7 +5366,7 @@
   "title": "天気予報雪",
   "traffic": 2000,
   "started": "2026-12-27T15:50:00Z",
-  "seen": "2026-12-27T17:17:06Z",
+  "seen": "2026-12-27T17:47:14Z",
   "news": [
    {
     "title": "明日は北日本で湿った雪 北陸〜山陰は雨で路面悪化注意",
@@ -5399,14 +5399,20 @@
   "title": "三浦翔平",
   "traffic": 200,
   "started": "2026-12-27T15:50:00Z",
-  "seen": "2026-12-27T17:17:06Z",
+  "seen": "2026-12-27T17:47:14Z",
   "news": []
  },
  {
   "title": "anthropic",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T15:40:00Z",
-  "seen": "2026-12-27T17:17:06Z",
-  "news": []
+  "seen": "2026-12-27T17:47:14Z",
+  "news": [
+   {
+    "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始：週末の「気になるニュース」一気読み！（2/3 ページ） - ITmedia PC USER",
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/27/news007_2.html",
+    "source": "ITmedia"
+   }
+  ]
  }
 ]
