@@ -10,7 +10,7 @@
   "title": "じゃああんたが作ってみろよ",
   "traffic": 2000,
   "started": "2026-12-27T16:10:00Z",
-  "seen": "2026-12-27T17:47:14Z",
+  "seen": "2026-12-27T18:17:10Z",
   "news": [
    {
     "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP [字]",
@@ -26,14 +26,19 @@
     "title": "第2話 「じゃあ、あんたが作ってみろよ」一挙放送SP",
     "url": "https://thetv.jp/program/0001083038/2/",
     "source": "WEB The Television"
+   },
+   {
+    "title": "第5話 「じゃあ、あんたが作ってみろよ」一挙放送SP",
+    "url": "https://thetv.jp/program/0001083038/5/",
+    "source": "WEB The Television"
    }
   ]
  },
  {
   "title": "テミスの不確かな法廷 キャスト",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T16:50:00Z",
-  "seen": "2026-12-27T17:47:14Z",
+  "seen": "2026-12-27T18:17:10Z",
   "news": [
    {
     "title": "松山ケンイチ主演ドラマ「テミスの不確かな法廷」明日深夜にNHKで再放送",
@@ -46,21 +51,47 @@
   "title": "roblox",
   "traffic": 200,
   "started": "2026-12-27T16:20:00Z",
-  "seen": "2026-12-27T17:47:14Z",
+  "seen": "2026-12-27T18:17:10Z",
   "news": []
  },
  {
   "title": "man utd đấu với nottm forest",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-27T16:50:00Z",
-  "seen": "2026-12-27T17:47:14Z",
+  "seen": "2026-12-27T18:17:10Z",
   "news": []
  },
  {
   "title": "冬コミ",
   "traffic": 100,
   "started": "2026-12-27T16:10:00Z",
-  "seen": "2026-12-27T17:47:14Z",
+  "seen": "2026-12-27T18:17:10Z",
+  "news": [
+   {
+    "title": "【C109】ホロライブ関連イラストレーターのサークル／コミケ頒布物一覧まとめ",
+    "url": "http://www.excite.co.jp/news/article/kaiyou_n_1509793971046613831/",
+    "source": "Excite"
+   }
+  ]
+ },
+ {
+  "title": "マンチェスターユナイテッド",
+  "traffic": 500,
+  "started": "2026-12-27T17:50:00Z",
+  "seen": "2026-12-27T18:17:10Z",
+  "news": [
+   {
+    "title": "「オールド・トラッフォードを守れ！」 ユナイテッドサポーターが2万枚のプラカードで抗議へ、新スタジアム支持は24％に急落",
+    "url": "https://news.yahoo.co.jp/articles/64c0d75702be452947002af3aafe16b0230ef818",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "iphone18pro",
+  "traffic": 100,
+  "started": "2026-12-27T17:30:00Z",
+  "seen": "2026-12-27T18:17:10Z",
   "news": []
  }
 ]
