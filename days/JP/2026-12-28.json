@@ -511,9 +511,9 @@
  },
  {
   "title": "テレビドラマ",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-27T22:30:00Z",
-  "seen": "2026-12-27T22:47:24Z",
+  "seen": "2026-12-27T23:17:00Z",
   "news": [
    {
     "title": "2026年版》「つまらなかったドラマ」ランキング！3位『VIVANT』、2位『102回目のプロポーズ』を抑えた1位は？（女性自身",
@@ -526,7 +526,7 @@
   "title": "スキー",
   "traffic": 200,
   "started": "2026-12-27T22:30:00Z",
-  "seen": "2026-12-27T22:47:24Z",
+  "seen": "2026-12-27T23:17:00Z",
   "news": [
    {
     "title": "やっとオープン！ 各地のスキー場にぎわう 長野県松本・木曽地域（市民タイムスWEB）",
@@ -629,6 +629,155 @@
     "title": "広島・三次市 芸備線の列車が倒木に接触し一時停車 けが人なし（2026年12月27日掲載）｜広テレ！NEWS NNN",
     "url": "https://news.ntv.co.jp/n/htv/category/society/ht86ce4d8673d54ede8d042c5172f3bb47",
     "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "トヨタ ランドクルーザー 250",
+  "traffic": 500,
+  "started": "2026-12-27T23:00:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "ランクル250ディーゼル再開 待ち続けた客の声を販売店が明かす (2026年12月27日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33168238/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "釧路天気",
+  "traffic": 100,
+  "started": "2026-12-27T23:00:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "【札幌市北区】12/28 最低-7℃、冷え込み、朝は雪の可能性も、夕方から夜も雪の予想【朝版】",
+    "url": "https://news.yahoo.co.jp/articles/4217c29884048c726102c8a8e3835483c0a314b0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【北海道(石狩・空知・後志地方)】12/28の天気予報",
+    "url": "https://www.fnn.jp/articles/-/1179951",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "グアム",
+  "traffic": 100,
+  "started": "2026-12-27T22:50:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "だからグアム・サイパンは凋落した…日本人だけじゃない、中国人も韓国人も行かなくなった理由（ダイヤモンド・オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/e62103355532ccd4e15dfda8c5b0c1326228d600",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "グアム・サイパンが凋落 日本人も中国人も韓国人も離れた理由 (2026年12月28日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33169621/",
+    "source": "livedoor"
+   },
+   {
+    "title": "グアム・サイパンより、なぜ「ハワイ」？円安でも日本人75万人が訪れる「意外な理由」 | News&Analysis",
+    "url": "https://diamond.jp/articles/-/406943",
+    "source": "Diamond"
+   }
+  ]
+ },
+ {
+  "title": "無印良品福缶",
+  "traffic": 200,
+  "started": "2026-12-27T22:50:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "無印良品の福缶2027、抽選券の店頭配布は本日スタート。申し込み・受け取り方法を確認しよう（トラベル Watch）",
+    "url": "https://news.yahoo.co.jp/articles/925d0496407d9605e6b530d57ef36c0c5fd412da",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "今年はネットストア抽選なし！ 【無印良品】同額ギフトカード付き「2027福缶」抽選券配布は12/28から",
+    "url": "https://www.asahi.com/and/w/article/17164280/31732852",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "ジョイフル本田",
+  "traffic": 200,
+  "started": "2026-12-27T22:50:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "ジョイフル本田とアークランズ、来年6月に共同持ち株会社設立（ロイター）",
+    "url": "https://news.yahoo.co.jp/articles/0d820132d0e82233cc6a5fb86aa97c01e05c879e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "渋野日向子",
+  "traffic": 200,
+  "started": "2026-12-27T22:40:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "渋野日向子 2026年序 日米４試合連続の予選落ち…メジャー初戦の出場は消滅（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/f9397cbad73c8737c40cf0e8562de65e33d410d5",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "渋野日向子 2026年序 日米４試合連続の予選落ち…メジャー初戦の出場は消滅",
+    "url": "https://www.tokyo-sports.co.jp/articles/-/414169",
+    "source": "東京體育"
+   },
+   {
+    "title": "渋野日向子 2026年序 日米４試合連続の予選落ち…メジャー初戦の出場は消滅",
+    "url": "https://news.livedoor.com/article/detail/33169347/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "キャプテン福田",
+  "traffic": 100,
+  "started": "2026-12-27T22:40:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "【これはスゴイ！めっちゃ美味しくてビックリ！】今週のコンビニスイーツランキング３（12月27日）（キャプテン福田） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/034e2b9281abbef8428bfe4f3d27ffa9963478a0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「カカオの香りがふわっと」【セブン-イレブン】大人が食べたい『新作おやつ』",
+    "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-d13c4935f7830d3089621ae49fa34127e7e01c99",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "日刊スポーツ映画大賞・石原裕次郎賞",
+  "traffic": 1000,
+  "started": "2026-12-27T22:40:00Z",
+  "seen": "2026-12-27T23:17:00Z",
+  "news": [
+   {
+    "title": "【映画大賞】横浜流星が主演男優賞「すべてを注ぎ込んだ20代最後の作品」で“三度目の正直”",
+    "url": "https://www.nikkansports.com/entertainment/news/202612260001666.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "「子どもが見られる戦争映画を」 生々しさ避け…監督が秘話紹介",
+    "url": "https://mainichi.jp/articles/20261227/k00/00m/310/011000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "【映画大賞】13歳の小八重葵美が新人賞「これからもいろんな映画に」初々しく喜び（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/5ed8963ed556cd706b6a535c55f7e7abf9c34ff6",
+    "source": "Yahoo!ニュース"
    }
   ]
  }
