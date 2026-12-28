@@ -2794,9 +2794,9 @@
  },
  {
   "title": "日経平均株価",
-  "traffic": 5000,
+  "traffic": 10000,
   "started": "2026-12-28T07:00:00Z",
-  "seen": "2026-12-28T07:17:36Z",
+  "seen": "2026-12-28T07:48:17Z",
   "news": [
    {
     "title": "日経平均午前235円安、6万円挟み攻防 Jフロント売りに映る消費不安",
@@ -2807,14 +2807,19 @@
     "title": "日経平均は小幅続落、6万円割れ 手掛かり難で一進一退（ロイター）",
     "url": "https://news.yahoo.co.jp/articles/3a8773caa2b092a3787de049ddf1154db966aee0",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "象印マホービン続落 27年11月期純利益23%減予想(28日の株式市場)",
+    "url": "https://www.nikkei.com/article/DGXZQOFL2839D0Y6A221C2000000/",
+    "source": "日經"
    }
   ]
  },
  {
   "title": "銀行",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2026-12-28T07:00:00Z",
-  "seen": "2026-12-28T07:17:36Z",
+  "seen": "2026-12-28T07:48:17Z",
   "news": [
    {
     "title": "三井住友FG、イエス銀行の追加取得を検討と認める 買収報道に「開示すべき事実なし」（ビジネス＋IT）",
@@ -2825,14 +2830,29 @@
     "title": "【速報】三井住友フィナンシャルグループは、インドの大手銀行を総額１兆円超で買収する方針を固めた",
     "url": "https://www.jiji.com/jc/article?k=2026122700292&g=flash",
     "source": "時事通信"
+   },
+   {
+    "title": "三井住友FG 印大手銀の買収検討",
+    "url": "https://news.yahoo.co.jp/pickup/6607844",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "三井住友FG、インド大手銀への追加出資「検討は事実」",
+    "url": "https://www.nikkei.com/article/DGXZQOUB281U30Y6A221C2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "三井住友FGが印イエス銀子会社化で最終調整、出資総額1兆円超に－関係者",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3187409",
+    "source": "TBS"
    }
   ]
  },
  {
   "title": "停戦",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T07:00:00Z",
-  "seen": "2026-12-28T07:17:36Z",
+  "seen": "2026-12-28T07:48:17Z",
   "news": [
    {
     "title": "ロシア企業家ら「戦争はあと2年」…プーチン大統領は終戦時期に言及せず（中央日報日本語版）",
@@ -2843,6 +2863,16 @@
     "title": "ロシアが停戦終了後に攻撃強化 ゼレンスキー氏、次の停戦前に「露軍が大規模攻撃準備」",
     "url": "https://www.sankei.com/article/20261228-C4WCDKUKGFJEJKAWSRKHX7OHQA/?outputType=asynd",
     "source": "產經新聞"
+   },
+   {
+    "title": "ロシア、恒久停戦に応じず ウクライナの目的は軍再編＝外相（ロイター）",
+    "url": "https://news.yahoo.co.jp/articles/b339af948cc060c4569a56ace4d453f59a6e38f2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "WSJ日本版：［社説］プーチン氏からの「メリークリスマス」",
+    "url": "https://mainichi.jp/articles/20261228/wsj/00m/020/009000c",
+    "source": "每日新聞"
    }
   ]
  },
@@ -2922,5 +2952,70 @@
     "source": "日經"
    }
   ]
+ },
+ {
+  "title": "秋田大学医学部附属病院",
+  "traffic": 200,
+  "started": "2026-12-28T07:30:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "麻生コンクリート工業",
+  "traffic": 200,
+  "started": "2026-12-28T07:30:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": [
+   {
+    "title": "麻生コンクリ 福岡市が排除措置",
+    "url": "https://news.yahoo.co.jp/pickup/6607929",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "麻生コンクリート工業 福岡市が１年間の排除措置 ”不正生コン”「ワンビル」「天神ビジネスセンター」にも使用判明",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3188391",
+    "source": "TBS"
+   },
+   {
+    "title": "福岡市、発注工事から麻生コンクリートを排除 不正受け1年間",
+    "url": "https://www.nikkei.com/article/DGXZQOJC281OE0Y6A221C2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "bbc",
+  "traffic": 100,
+  "started": "2026-12-28T07:30:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "cuba",
+  "traffic": 1000,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "吉村洋文",
+  "traffic": 200,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "ps6",
+  "traffic": 200,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "日本ビジネスプレス",
+  "traffic": 500,
+  "started": "2026-12-28T07:10:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
  }
 ]

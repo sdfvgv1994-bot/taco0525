@@ -3658,7 +3658,7 @@
   "title": "space telescope",
   "traffic": 200,
   "started": "2026-12-28T06:40:00Z",
-  "seen": "2026-12-28T07:17:36Z",
+  "seen": "2026-12-28T07:48:17Z",
   "news": [
    {
     "title": "Space Out in the Large Magellanic Cloud",
@@ -3671,14 +3671,108 @@
   "title": "sam elliott",
   "traffic": 500,
   "started": "2026-12-28T06:40:00Z",
-  "seen": "2026-12-28T07:17:36Z",
-  "news": []
+  "seen": "2026-12-28T07:48:17Z",
+  "news": [
+   {
+    "title": "Sam Elliott Voiced One Of TV's Most Beloved Safety Mascots",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/sam-elliott-voiced-one-tvs-151200861.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "sacramento weather",
   "traffic": 100,
   "started": "2026-12-28T06:40:00Z",
-  "seen": "2026-12-28T07:17:36Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "guy ritchie",
+  "traffic": 100,
+  "started": "2026-12-28T07:30:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "us attacks cuba",
+  "traffic": 20000,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": [
+   {
+    "title": "US launches strike on Cuba, Trump says",
+    "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+    "source": "CNN"
+   },
+   {
+    "title": "U.S. military launches strikes against Cuba following weeks of anticipated action, Trump says",
+    "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+    "source": "CBS News"
+   },
+   {
+    "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+    "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "bbc news",
+  "traffic": 1000,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": [
+   {
+    "title": "'Mothers at risk' overnight and 'Guards cut at military bases'",
+    "url": "https://www.bbc.com/news/articles/ck877d4jv8rxo",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "cubs",
+  "traffic": 200,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": [
+   {
+    "title": "Chicago quietly made minor league signing on Christmas. Here’s who they signed",
+    "url": "https://sports.yahoo.com/mlb/articles/chicago-quietly-made-minor-league-091820231.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "reuters",
+  "traffic": 200,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": [
+   {
+    "title": "US launches strike on Cuba, Trump says",
+    "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+    "source": "CNN"
+   },
+   {
+    "title": "U.S. military launches strikes against Cuba following weeks of anticipated action, Trump says",
+    "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "杭州车祸",
+  "traffic": 500,
+  "started": "2026-12-28T07:10:00Z",
+  "seen": "2026-12-28T07:48:17Z",
+  "news": []
+ },
+ {
+  "title": "dez bryant",
+  "traffic": 100,
+  "started": "2026-12-28T07:10:00Z",
+  "seen": "2026-12-28T07:48:17Z",
   "news": []
  }
 ]
