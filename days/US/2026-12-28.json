@@ -5169,9 +5169,9 @@
  },
  {
   "title": "chicago cubs",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T15:20:00Z",
-  "seen": "2026-12-28T15:47:22Z",
+  "seen": "2026-12-28T16:17:16Z",
   "news": [
    {
     "title": "Cubs BCB This Morning: The 5 worst Cubs games of 2026",
@@ -5189,28 +5189,28 @@
   "title": "spx",
   "traffic": 200,
   "started": "2026-12-28T15:20:00Z",
-  "seen": "2026-12-28T15:47:22Z",
+  "seen": "2026-12-28T16:17:16Z",
   "news": []
  },
  {
   "title": "jay clayton",
   "traffic": 500,
   "started": "2026-12-28T15:10:00Z",
-  "seen": "2026-12-28T15:47:22Z",
+  "seen": "2026-12-28T16:17:16Z",
   "news": []
  },
  {
   "title": "dni",
   "traffic": 200,
   "started": "2026-12-28T15:10:00Z",
-  "seen": "2026-12-28T15:47:22Z",
+  "seen": "2026-12-28T16:17:16Z",
   "news": []
  },
  {
   "title": "gunshot wound",
   "traffic": 200,
   "started": "2026-12-28T15:10:00Z",
-  "seen": "2026-12-28T15:47:22Z",
+  "seen": "2026-12-28T16:17:16Z",
   "news": []
  },
  {
@@ -5230,7 +5230,7 @@
   "title": "vgt",
   "traffic": 200,
   "started": "2026-12-28T15:10:00Z",
-  "seen": "2026-12-28T15:47:22Z",
+  "seen": "2026-12-28T16:17:16Z",
   "news": [
    {
     "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
@@ -5252,5 +5252,38 @@
   "started": "2026-12-28T15:00:00Z",
   "seen": "2026-12-28T15:47:22Z",
   "news": []
+ },
+ {
+  "title": "carlos gimenez",
+  "traffic": 500,
+  "started": "2026-12-28T15:50:00Z",
+  "seen": "2026-12-28T16:17:16Z",
+  "news": [
+   {
+    "title": "South Florida Rep. Mario Diaz Balart reacts to U.S. military strikes on Cuba",
+    "url": "https://www.cbsnews.com/miami/video/south-florida-rep-mario-diaz-balart-reacts-to-u-s-military-strikes-on-cuba/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "january 2027 calendar",
+  "traffic": 1000,
+  "started": "2026-12-28T15:40:00Z",
+  "seen": "2026-12-28T16:17:16Z",
+  "news": []
+ },
+ {
+  "title": "mock draft",
+  "traffic": 200,
+  "started": "2026-12-28T15:40:00Z",
+  "seen": "2026-12-28T16:17:16Z",
+  "news": [
+   {
+    "title": "Updating Eagles' 2027 draft pick with just 2 games to go",
+    "url": "https://sports.yahoo.com/nfl/articles/updating-eagles-2027-draft-pick-091616928.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
