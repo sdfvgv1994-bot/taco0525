@@ -5007,7 +5007,7 @@
   "title": "工藤慎作",
   "traffic": 2000,
   "started": "2026-12-28T14:30:00Z",
-  "seen": "2026-12-28T14:47:28Z",
+  "seen": "2026-12-28T15:17:11Z",
   "news": [
    {
     "title": "【箱根駅伝】戦力分析一覧 「本命」早大「対抗」は…全21チームランク・寸評つき大解剖",
@@ -5028,16 +5028,16 @@
  },
  {
   "title": "エルサルバドル",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T14:30:00Z",
-  "seen": "2026-12-28T14:47:28Z",
+  "seen": "2026-12-28T15:17:11Z",
   "news": []
  },
  {
   "title": "イーロン・マスク",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T14:30:00Z",
-  "seen": "2026-12-28T14:47:28Z",
+  "seen": "2026-12-28T15:17:11Z",
   "news": []
  },
  {
@@ -5114,6 +5114,121 @@
   "traffic": 200,
   "started": "2026-12-28T14:10:00Z",
   "seen": "2026-12-28T14:47:28Z",
+  "news": []
+ },
+ {
+  "title": "ジョゼ・モウリーニョ",
+  "traffic": 200,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "レアル・マドリーが調子を取り戻した理由。「モウリーニョ主義」と問われる真価。（森田泰史） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/49945f2b345a1f0400faeee9816bf53c7cbcda01",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "j t 株価",
+  "traffic": 100,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "JT株が高値から約24%下落 配当目当ての買い増しに注意点 (2026年12月28日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33176288/",
+    "source": "livedoor"
+   },
+   {
+    "title": "株価が約22％下落したJT株は買い増しの好機？",
+    "url": "https://news.infoseek.co.jp/article/financialfield_534763/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "ニューヨーク 屋敷",
+  "traffic": 100,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "粗品〝嫌いな芸人〟３人を発表 ニューヨーク・屋敷裕政は「もうＮＧ級です」（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/d61f12fe66d129a9845a658450079df24e96aaa6",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "粗品〝嫌いな芸人〟３人を発表 ニューヨーク・屋敷裕政は「もうＮＧ級です」",
+    "url": "https://www.tokyo-sports.co.jp/articles/-/414792",
+    "source": "東京體育"
+   },
+   {
+    "title": "粗品が嫌いな芸人3人を発表 ニューヨーク・屋敷裕政は「もうNG級です」 (2026年12月28日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33176969/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "パンサー",
+  "traffic": 100,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "彼女と手を繫いで現場入り芸人 「何が悪いのかわからない」と本気で首傾げる「ロケ車に乗るまではプライベート」",
+    "url": "https://news.yahoo.co.jp/articles/bbab1becb31cad30a6f1ace8118cddda8d187eb4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "東京ホテイソン・たける、彼女と手つなぎで現場入りも…まさかの破局告白「これはしんどいよ、本当に」",
+    "url": "https://www.asahi.com/and/entertainment/17168779",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "冬コミ",
+  "traffic": 200,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "12月29日から開催の「コミケ109」に向け携帯4社が通信対策、待機列周辺などに基地局を設置（INTERNET Watch）",
+    "url": "https://news.yahoo.co.jp/articles/94a8359a53e56a6e8cce317ef0ae1897f96cdfe5",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【コミケ109】2026年冬コミ企業ブース出展情報まとめ。『スタレ』『ゼンゼロ』『ブルアカ』『NIKKE』『白銀の城』やホロライブなど注目のブースを一挙紹介【随時更新】",
+    "url": "https://www.famitsu.com/article/202612/98462",
+    "source": "Famitsu"
+   },
+   {
+    "title": "コミックマーケットが手荷物確認 東京ビッグサイトの事件受け [東京都]",
+    "url": "https://www.asahi.com/articles/ASVDR11WWVDROXIE014M.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "バドミントン 全日本総合",
+  "traffic": 200,
+  "started": "2026-12-28T14:40:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "【バドミントン】福島＆松本が貫禄の勝利！髙橋＆中出も順当に準決勝へ！＜全日本総合2026準々決勝ダイジェスト／女子ダブルス＞（バド×スピ！／バドミントン・マガジン）",
+    "url": "https://news.yahoo.co.jp/articles/ac5ee3ff2bd6fdab443ae9371d49c714d0406564",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "木村萌那",
+  "traffic": 100,
+  "started": "2026-12-28T14:40:00Z",
+  "seen": "2026-12-28T15:17:11Z",
   "news": []
  }
 ]

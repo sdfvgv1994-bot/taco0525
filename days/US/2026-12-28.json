@@ -5033,5 +5033,138 @@
   "started": "2026-12-28T14:00:00Z",
   "seen": "2026-12-28T14:47:28Z",
   "news": []
+ },
+ {
+  "title": "avgo",
+  "traffic": 200,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big Share of It",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sundar-pichai-mark-zuckerberg-spending-123908494.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nasdaq index",
+  "traffic": 200,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": []
+ },
+ {
+  "title": "dell stock",
+  "traffic": 200,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": []
+ },
+ {
+  "title": "mack leftwich",
+  "traffic": 500,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "Ole Miss to hire Texas Tech OC Mack Leftwich as new offensive coordinator",
+    "url": "https://sports.yahoo.com/college-football/articles/ole-miss-hire-texas-tech-144738621.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Mack Leftwich Reportedly Leaves Texas Tech for Ole Miss OC Job After Loss to Miami in CFP",
+    "url": "https://bleacherreport.com/articles/25549771-mack-leftwich-reportedly-leaves-texas-tech-ole-miss-oc-job-after-loss-miami-cfp",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "s and p 500",
+  "traffic": 1000,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "The S&P 500 and Nvidia are flashing warning signs heading into 2027, says Todd Gordon",
+    "url": "https://www.cnbc.com/video/2026/12/23/the-sp-500-and-nvidia-are-flashing-warning-signs-heading-into-2027-says-todd-gordon.html",
+    "source": "CNBC"
+   }
+  ]
+ },
+ {
+  "title": "djt stock",
+  "traffic": 200,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "Truth Social Could Be Sold or Spun Off, and Trump Media Stock Is Down to a Record Low",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/truth-social-could-sold-spun-210233339.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ionq stock",
+  "traffic": 200,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "Should You Buy IonQ Stock Before 2027?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ionq-stock-2027-194002840.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "walmart stock",
+  "traffic": 200,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-stock-costs-3-times-052402639.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bears lions rest days comparison",
+  "traffic": 200,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "Bears vs. Lions odds: Opening lines for Week 17 matchup",
+    "url": "https://sports.yahoo.com/betting/articles/bears-vs-lions-odds-opening-012522363.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ro khanna",
+  "traffic": 200,
+  "started": "2026-12-28T14:50:00Z",
+  "seen": "2026-12-28T15:17:11Z",
+  "news": [
+   {
+    "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say",
+    "url": "https://www.reuters.com/world/potential-democratic-us-presidential-candidate-khanna-float-universal-healthcare-2026-12-24/",
+    "source": "路透"
+   },
+   {
+    "title": "Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid",
+    "url": "https://apnews.com/article/ro-khanna-progressives-2028-new-deal-5ed71682051c9ec6389af734bad87ac2",
+    "source": "美聯社"
+   },
+   {
+    "title": "Ro Khanna’s Stock-Trade Defense Isn't Working",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-24/ro-khanna-s-stock-trade-defense-isn-t-working",
+    "source": "彭博"
+   }
+  ]
  }
 ]
