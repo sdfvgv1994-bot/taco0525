@@ -2955,9 +2955,9 @@
  },
  {
   "title": "秋田大学医学部附属病院",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T07:30:00Z",
-  "seen": "2026-12-28T07:48:17Z",
+  "seen": "2026-12-28T08:17:29Z",
   "news": []
  },
  {
@@ -3017,5 +3017,155 @@
   "started": "2026-12-28T07:10:00Z",
   "seen": "2026-12-28T07:48:17Z",
   "news": []
+ },
+ {
+  "title": "ドル円",
+  "traffic": 2000,
+  "started": "2026-12-28T08:00:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "速水もこみち",
+  "traffic": 200,
+  "started": "2026-12-28T08:00:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "亀梨和也が速水もこみち、前田公輝と芸能人行きつけの名店で本音トーク＆プロ顔負けの料理の腕前を披露『亀梨和也のごちそうキッチン』 (TV LIFE web)",
+    "url": "https://news.yahoo.co.jp/articles/b73a63a6643df08bff2da96d12d82556a9dc694d/images/000",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "モデル・菅野結以、結婚&第1子出産を発表「あたらしい冒険も温かく見守っていただけますと幸いです」",
+    "url": "https://www.oricon.co.jp/news/2502674/",
+    "source": "ORICON"
+   },
+   {
+    "title": "亀梨和也、速水もこみちに料理振る舞う 『ごくせん』共演の2人が思い出トークさく裂",
+    "url": "https://www.sankei.com/article/20261226-DS6HNIK45JL57G7B6VJVBZF32A/?outputType=theme_oriconnews",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "sareee",
+  "traffic": 200,
+  "started": "2026-12-28T08:00:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "【Sareee－ISM】なつぽい、Sareeeから初勝利で号泣「出会ってくれてありがとう」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/4a7d4f97524a918d4d7d0b292b062182dad06fd8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "来年１・３「引退」なつぽい、Ｓａｒｅｅｅに劇的初勝利し号泣…「言葉にならない…心置きなく引退できます」…１２・２８後楽園ホール",
+    "url": "https://news.infoseek.co.jp/article/hochi_20261228-OHT1T51110/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "超 かぐや 姫 ミュージック コレクション",
+  "traffic": 100,
+  "started": "2026-12-28T08:00:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "VRChatのPC版、同時接続が過去最多の約9万人 その夜、日本では『超かぐや姫！』のライブがあった",
+    "url": "https://news.yahoo.co.jp/expert/articles/12c703afafa6315238d8deee5b49ed363877e2ea",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "（写真）【今夜放送】『今年イチバン聴いた歌』タイムテーブル 橋本環奈、沢尻エリカ出演 SPコラボも",
+    "url": "https://www.crank-in.net/gallery/news/196808/3",
+    "source": "Crank-in!"
+   }
+  ]
+ },
+ {
+  "title": "ボートレース住之江",
+  "traffic": 100,
+  "started": "2026-12-28T08:00:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "【ボートレース】ダービー＆ＧＰ制覇の賞金王・山田康二が好調の要因語る「新燃料とかの転換期にうまく対応できましたね」～住之江ＱＣでトークショー（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/8bbab44c8000bc1d974f1b9b978a6777b38f02b2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【住之江ボート PG1クイーンズクライマックス】GP覇者・山田康二 「怖過ぎるぐらい充実した1年」",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261228-0238",
+    "source": "d menu"
+   },
+   {
+    "title": "【住之江ボート・ＰＧＩクイーンズＣ】山田康二 賞金王＆〝書道家〟として今年の一文字を披露",
+    "url": "https://news.infoseek.co.jp/article/tospo_1510184613061132303/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "東北新幹線遅延",
+  "traffic": 200,
+  "started": "2026-12-28T07:50:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "東北新幹線「はやぶさ・こまち16号」が一時停止 最大47分遅れ、2800人に影響（青森放送）",
+    "url": "https://news.yahoo.co.jp/articles/8095f98459a70ab5440b1ccd81e7d8caf48a95e3",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "福永祐一",
+  "traffic": 200,
+  "started": "2026-12-28T07:50:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "福永祐一師 阪神C観戦中に思わず舌打ち!?川田将雅の騎乗に冗談交じり「なにしてんねん…」も最後は称賛",
+    "url": "https://news.netkeiba.com/?pid=news_view&no=353861",
+    "source": "netkeiba"
+   },
+   {
+    "title": "福永祐一師 阪神C観戦中に思わず舌打ち！？川田将雅の騎乗に冗談交じり「なにしてんねん…」も最後は称賛",
+    "url": "https://news.livedoor.com/article/detail/33172775/",
+    "source": "livedoor"
+   },
+   {
+    "title": "福永祐一師 阪神C観戦中に思わず舌打ち!?川田将雅の騎乗に冗談交じり「なにしてんねん…」も最後は称賛 | 競馬ニュース - netkeiba",
+    "url": "https://dir.netkeiba.com/keiba/news/news_preview.html?no=353861",
+    "source": "netkeiba"
+   }
+  ]
+ },
+ {
+  "title": "古巴",
+  "traffic": 200,
+  "started": "2026-12-28T07:40:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "田中聖",
+  "traffic": 2000,
+  "started": "2026-12-28T07:30:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "元「KAT-TUN」田中聖が運転中に物損事故 警視庁から任意の尿検査を求められて現場は一時騒然 本人は「疑われるのは仕方ないこと」（デイリー新潮）",
+    "url": "https://news.yahoo.co.jp/articles/350cf7daddbdb5991b85c09d2fa104e8e7ad7340",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "元KAT-TUN田中聖、運転中に物損事故起こしていた 尿検査も求められる事態に (2026年12月28日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33172908/",
+    "source": "livedoor"
+   }
+  ]
  }
 ]

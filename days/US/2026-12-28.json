@@ -3774,5 +3774,124 @@
   "started": "2026-12-28T07:10:00Z",
   "seen": "2026-12-28T07:48:17Z",
   "news": []
+ },
+ {
+  "title": "raul castro",
+  "traffic": 200,
+  "started": "2026-12-28T08:00:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "美国古巴",
+  "traffic": 200,
+  "started": "2026-12-28T07:50:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "npr",
+  "traffic": 200,
+  "started": "2026-12-28T07:50:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "Sunday Puzzle: new names in news",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6090459/sunday-puzzle-new-names-in-news",
+    "source": "NPR"
+   }
+  ]
+ },
+ {
+  "title": "nbc",
+  "traffic": 5000,
+  "started": "2026-12-28T07:50:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "Jason Garrett has a message for Cowboys, Jerry Jones: Go get Mike Tomlin - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7893147/2026/12/27/mike-tomlin-cowboys-coach-jason-garrett-jerry-jones/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Ex-Steelers Coach Mike Tomlin Gets Cowboys Job Pitch on Sunday Night Football",
+    "url": "https://sports.yahoo.com/nfl/articles/ex-steelers-coach-mike-tomlin-073722670.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Jason Garrett implores Jerry Jones to hire Mike Tomlin as next Cowboys head coach",
+    "url": "https://www.usatoday.com/story/sports/nfl/cowboys/2026/12/27/mike-tomlin-cowboys-coaching-search-jason-garret/93391527007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "msnbc",
+  "traffic": 200,
+  "started": "2026-12-28T07:40:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "al jazeera",
+  "traffic": 100,
+  "started": "2026-12-28T07:40:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+    "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+    "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/",
+    "source": "路透"
+   },
+   {
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "url": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "san francisco weather",
+  "traffic": 200,
+  "started": "2026-12-28T07:40:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "polymarket",
+  "traffic": 100,
+  "started": "2026-12-28T07:40:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "when is gta 6 online coming out",
+  "traffic": 100,
+  "started": "2026-12-28T07:40:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": []
+ },
+ {
+  "title": "la weather",
+  "traffic": 100,
+  "started": "2026-12-28T07:30:00Z",
+  "seen": "2026-12-28T08:17:29Z",
+  "news": [
+   {
+    "title": "Eaton Fire victims brace for flooding, mudslides as series of storms approach SoCal",
+    "url": "https://abc7.com/story/eaton-fire-victims-brace-flooding-mudslides-series-storms-approach-socal/20201247/",
+    "source": "ABC7"
+   },
+   {
+    "title": "Epic 10 feet of snow could fall on California’s Sierra as big storms pound state",
+    "url": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms",
+    "source": "洛杉磯時報"
+   }
+  ]
  }
 ]
