@@ -5051,7 +5051,7 @@
   "title": "nasdaq index",
   "traffic": 200,
   "started": "2026-12-28T15:00:00Z",
-  "seen": "2026-12-28T15:17:11Z",
+  "seen": "2026-12-28T15:47:22Z",
   "news": []
  },
  {
@@ -5166,5 +5166,91 @@
     "source": "彭博"
    }
   ]
+ },
+ {
+  "title": "chicago cubs",
+  "traffic": 500,
+  "started": "2026-12-28T15:20:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "Cubs BCB This Morning: The 5 worst Cubs games of 2026",
+    "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-5-worst-150000991.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Cubs Acquire Brewers Castoff Shortly After World Series Championship",
+    "url": "https://sports.yahoo.com/mlb/articles/cubs-acquire-brewers-castoff-shortly-145021872.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "spx",
+  "traffic": 200,
+  "started": "2026-12-28T15:20:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": []
+ },
+ {
+  "title": "jay clayton",
+  "traffic": 500,
+  "started": "2026-12-28T15:10:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": []
+ },
+ {
+  "title": "dni",
+  "traffic": 200,
+  "started": "2026-12-28T15:10:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": []
+ },
+ {
+  "title": "gunshot wound",
+  "traffic": 200,
+  "started": "2026-12-28T15:10:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": []
+ },
+ {
+  "title": "netflix stock",
+  "traffic": 200,
+  "started": "2026-12-28T15:10:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-071953599.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "vgt",
+  "traffic": 200,
+  "started": "2026-12-28T15:10:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/invest-300-month-vanguard-morningstar-222501983.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "aldi holiday hours jan 1",
+  "traffic": 2000,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": []
+ },
+ {
+  "title": "schd stock",
+  "traffic": 200,
+  "started": "2026-12-28T15:00:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": []
  }
 ]

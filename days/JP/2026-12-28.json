@@ -5118,9 +5118,9 @@
  },
  {
   "title": "ジョゼ・モウリーニョ",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T15:00:00Z",
-  "seen": "2026-12-28T15:17:11Z",
+  "seen": "2026-12-28T15:47:22Z",
   "news": [
    {
     "title": "レアル・マドリーが調子を取り戻した理由。「モウリーニョ主義」と問われる真価。（森田泰史） - エキスパート",
@@ -5133,7 +5133,7 @@
   "title": "j t 株価",
   "traffic": 100,
   "started": "2026-12-28T15:00:00Z",
-  "seen": "2026-12-28T15:17:11Z",
+  "seen": "2026-12-28T15:47:22Z",
   "news": [
    {
     "title": "JT株が高値から約24%下落 配当目当ての買い増しに注意点 (2026年12月28日掲載)",
@@ -5192,7 +5192,7 @@
   "title": "冬コミ",
   "traffic": 200,
   "started": "2026-12-28T14:50:00Z",
-  "seen": "2026-12-28T15:17:11Z",
+  "seen": "2026-12-28T15:47:22Z",
   "news": [
    {
     "title": "12月29日から開催の「コミケ109」に向け携帯4社が通信対策、待機列周辺などに基地局を設置（INTERNET Watch）",
@@ -5230,5 +5230,105 @@
   "started": "2026-12-28T14:40:00Z",
   "seen": "2026-12-28T15:17:11Z",
   "news": []
+ },
+ {
+  "title": "トランプ 台湾発言",
+  "traffic": 200,
+  "started": "2026-12-28T15:30:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "トランプ氏「台湾は中国の一部」 議員宛てメッセージで（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/ba4a8d59871a3afd372cd93c09edc918fa6613dd",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "小池徹平",
+  "traffic": 200,
+  "started": "2026-12-28T15:30:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "磯山さやか＆吉田仁人 “勤め先”のかわいい文具をアピール!「この文具欲しいー」「キュルっとしてる」の声『いま「余生」って言いました?』（めざましmedia）",
+    "url": "https://news.yahoo.co.jp/articles/063b520713bc8fe3ab274b1b3da1dc1a938936a6",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「この世は戦う価値がある」チーム。左から神尾楓珠、桜田ひより、岡田圭右（ますだおかだ） [画像ギャラリー 6/12]",
+    "url": "https://natalie.mu/eiga/gallery/news/704584/3058456",
+    "source": "音樂娜塔莉"
+   }
+  ]
+ },
+ {
+  "title": "佐藤佳奈",
+  "traffic": 500,
+  "started": "2026-12-28T15:20:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "【関西・年末特番】レインボー池田と結婚の佐藤佳奈アナ、夫を“シェアハピ”した相手と初共演【本気で勝ちに行きます！】（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/2d1e507acad7f6d6ae2ae0c6eab77867c5e6c37b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "『閉じ込めサバイバル The Walls』（C）ytv",
+    "url": "https://www.sankei.com/article/20261228-X6AFFQPHLNIGXMNKQQSPMWPK2E/photo/NAHU43JITJPWPJY4SUHGTPMJJE/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "高木菜那",
+  "traffic": 200,
+  "started": "2026-12-28T15:20:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": []
+ },
+ {
+  "title": "ディズニーシー 車椅子",
+  "traffic": 100,
+  "started": "2026-12-28T15:20:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "ディズニーシーの車いすユーザー「四つん這い」動画が波紋 拡散動画に運営会社が説明（J-CASTニュース）",
+    "url": "https://news.yahoo.co.jp/articles/010c9bda9ed24d4bc0c855a0a3524b82012093da",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "インフィニティウォー",
+  "traffic": 500,
+  "started": "2026-12-28T15:20:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "「感想」 アベンジャーズ インフィニティ・ウォー Life Gudieさんの映画レビュー（感想・評価）",
+    "url": "https://eiga.com/movie/84139/review/07375784/",
+    "source": "映画.com"
+   }
+  ]
+ },
+ {
+  "title": "ツッコミスター",
+  "traffic": 100,
+  "started": "2026-12-28T15:10:00Z",
+  "seen": "2026-12-28T15:47:22Z",
+  "news": [
+   {
+    "title": "「“お笑いの王様”になっていく人」フジテレビ『ツッコミスター』総合演出が同い年の粗品に寄せる期待（NEWSポストセブン）",
+    "url": "https://news.yahoo.co.jp/articles/2138c559ce535c21caf87270f2d77e9135d823f7",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "画像・写真 グラビアから転身した2000年代のレジェンドセクシー女優が登場 当時の出演料は「1本出たら1年暮らせました」(2/16)",
+    "url": "https://thetv.jp/news/detail/1472652/19793581/",
+    "source": "WEB The Television"
+   }
+  ]
  }
 ]
