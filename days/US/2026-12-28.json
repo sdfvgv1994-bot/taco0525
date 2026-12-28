@@ -3779,14 +3779,14 @@
   "title": "raul castro",
   "traffic": 200,
   "started": "2026-12-28T08:00:00Z",
-  "seen": "2026-12-28T08:17:29Z",
+  "seen": "2026-12-28T08:47:43Z",
   "news": []
  },
  {
   "title": "美国古巴",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T07:50:00Z",
-  "seen": "2026-12-28T08:17:29Z",
+  "seen": "2026-12-28T08:47:43Z",
   "news": []
  },
  {
@@ -3893,5 +3893,95 @@
     "source": "洛杉磯時報"
    }
   ]
+ },
+ {
+  "title": "aljazeera",
+  "traffic": 100,
+  "started": "2026-12-28T08:30:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": [
+   {
+    "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+    "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+    "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/",
+    "source": "路透"
+   },
+   {
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "url": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "war",
+  "traffic": 200,
+  "started": "2026-12-28T08:20:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": []
+ },
+ {
+  "title": "微博",
+  "traffic": 100,
+  "started": "2026-12-28T08:20:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": []
+ },
+ {
+  "title": "politico",
+  "traffic": 100,
+  "started": "2026-12-28T08:20:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": []
+ },
+ {
+  "title": "the guardian",
+  "traffic": 100,
+  "started": "2026-12-28T08:20:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": [
+   {
+    "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+    "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "ozempic",
+  "traffic": 100,
+  "started": "2026-12-28T08:20:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": [
+   {
+    "title": "The curious collision of cannabis and weight-loss drugs",
+    "url": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/",
+    "source": "華盛頓郵報"
+   }
+  ]
+ },
+ {
+  "title": "ataque a cuba",
+  "traffic": 200,
+  "started": "2026-12-28T08:10:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": [
+   {
+    "title": "Estados Unidos lanza un ataque contra Cuba, en vivo",
+    "url": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "firefly wedding",
+  "traffic": 100,
+  "started": "2026-12-28T08:10:00Z",
+  "seen": "2026-12-28T08:47:43Z",
+  "news": []
  }
 ]
