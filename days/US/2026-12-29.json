@@ -563,9 +563,9 @@
  },
  {
   "title": "gta patch",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-28T20:00:00Z",
-  "seen": "2026-12-28T20:46:48Z",
+  "seen": "2026-12-28T21:17:04Z",
   "news": [
    {
     "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
@@ -649,7 +649,7 @@
   "title": "is amon ra st brown playing tonight",
   "traffic": 5000,
   "started": "2026-12-28T20:20:00Z",
-  "seen": "2026-12-28T20:46:48Z",
+  "seen": "2026-12-28T21:17:04Z",
   "news": [
    {
     "title": "Schefty: St. Brown (ribs) ‘planning to play’",
@@ -670,9 +670,9 @@
  },
  {
   "title": "kent state vs kentucky",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T20:20:00Z",
-  "seen": "2026-12-28T20:46:48Z",
+  "seen": "2026-12-28T21:17:04Z",
   "news": [
    {
     "title": "LSU 125-37 Alcorn State (Dec 27, 2026) Game Recap",
@@ -698,7 +698,95 @@
   "title": "rieger lorenz",
   "traffic": 1000,
   "started": "2026-12-28T20:10:00Z",
-  "seen": "2026-12-28T20:46:48Z",
+  "seen": "2026-12-28T21:17:04Z",
   "news": []
+ },
+ {
+  "title": "porto fc",
+  "traffic": 200,
+  "started": "2026-12-28T20:50:00Z",
+  "seen": "2026-12-28T21:17:04Z",
+  "news": [
+   {
+    "title": "Why Premier League teams want Samu Aghehowa, Porto’s chance-magnet striker",
+    "url": "https://www.nytimes.com/athletic/7889708/2026/12/28/samu-aghehowa-premier-league-transfer/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "julia garner",
+  "traffic": 200,
+  "started": "2026-12-28T20:50:00Z",
+  "seen": "2026-12-28T21:17:04Z",
+  "news": [
+   {
+    "title": "Julia Garner and Mark Foster’s Romance Through the Years",
+    "url": "https://www.yahoo.com/entertainment/videos/julia-garner-mark-foster-romance-115500567.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "karl-anthony towns victor wembanyama defense",
+  "traffic": 500,
+  "started": "2026-12-28T20:40:00Z",
+  "seen": "2026-12-28T21:17:04Z",
+  "news": [
+   {
+    "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
+    "url": "https://www.foxnews.com/outkick-sports/ex-spurs-star-calls-out-knicks-karl-anthony-towns-incredibly-reckless-closeouts-victor-wembanyama",
+    "source": "Fox News"
+   },
+   {
+    "title": "Spurs’ Sean Elliott doesn’t hold back in rant on Karl-Anthony Towns’ Wemby closeouts",
+    "url": "https://sports.yahoo.com/nba/articles/spurs-sean-elliott-doesn-t-175625872.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "homelessness",
+  "traffic": 200,
+  "started": "2026-12-28T20:40:00Z",
+  "seen": "2026-12-28T21:17:04Z",
+  "news": [
+   {
+    "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "bears path to top seed",
+  "traffic": 2000,
+  "started": "2026-12-28T20:40:00Z",
+  "seen": "2026-12-28T21:17:04Z",
+  "news": [
+   {
+    "title": "Bears still have path to the No. 1 seed in the NFC playoffs",
+    "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/28/chicago-bears-playoffs-path-number-one-seed-nfc/93396397007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Chicago Bears' No. 1 Seed Chances Get Lifeline Thanks to 49ers' Week 16 Result",
+    "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-no-1-seed-162005551.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "kate middleton red manicure christmas",
+  "traffic": 2000,
+  "started": "2026-12-28T20:20:00Z",
+  "seen": "2026-12-28T21:17:04Z",
+  "news": [
+   {
+    "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+    "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
+    "source": "People"
+   }
+  ]
  }
 ]
