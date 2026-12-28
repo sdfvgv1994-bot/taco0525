@@ -801,9 +801,9 @@
  },
  {
   "title": "national grid power outage",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-28T21:30:00Z",
-  "seen": "2026-12-28T21:46:52Z",
+  "seen": "2026-12-28T22:17:15Z",
   "news": [
    {
     "title": "New England Braces for Heavy Rainstorm After Damaging Floods",
@@ -814,9 +814,9 @@
  },
  {
   "title": "trump homelessness program overhaul scotus",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T21:30:00Z",
-  "seen": "2026-12-28T21:46:52Z",
+  "seen": "2026-12-28T22:17:15Z",
   "news": [
    {
     "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
@@ -827,16 +827,32 @@
  },
  {
   "title": "justin reid",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T21:30:00Z",
-  "seen": "2026-12-28T21:46:52Z",
-  "news": []
+  "seen": "2026-12-28T22:17:15Z",
+  "news": [
+   {
+    "title": "Chiefs to sign Justin Reid to practice squad",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/chiefs-to-sign-justin-reid-to-practice-squad",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Kansas City Chiefs Add 2x Super Bowl Champion to Team",
+    "url": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-add-2x-214431260.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Justin Reid, Chiefs Agree to Contract Amid Playoff Race, NFL Rumors Reveal Details",
+    "url": "https://bleacherreport.com/articles/25549964-justin-reid-chiefs-agree-contract-amid-playoff-race-nfl-rumors-reveal-details",
+    "source": "Bleacher Report"
+   }
+  ]
  },
  {
   "title": "air jordan 72 sp launch",
   "traffic": 200,
   "started": "2026-12-28T21:20:00Z",
-  "seen": "2026-12-28T21:46:52Z",
+  "seen": "2026-12-28T22:17:15Z",
   "news": []
  },
  {
@@ -872,5 +888,64 @@
   "started": "2026-12-28T21:00:00Z",
   "seen": "2026-12-28T21:46:52Z",
   "news": []
+ },
+ {
+  "title": "the onion",
+  "traffic": 500,
+  "started": "2026-12-28T22:00:00Z",
+  "seen": "2026-12-28T22:17:15Z",
+  "news": []
+ },
+ {
+  "title": "julián quiñones wife",
+  "traffic": 1000,
+  "started": "2026-12-28T21:50:00Z",
+  "seen": "2026-12-28T22:17:15Z",
+  "news": []
+ },
+ {
+  "title": "deadpool wolverine in avengers doomsday",
+  "traffic": 500,
+  "started": "2026-12-28T21:50:00Z",
+  "seen": "2026-12-28T22:17:15Z",
+  "news": []
+ },
+ {
+  "title": "julian quiñones",
+  "traffic": 10000,
+  "started": "2026-12-28T21:40:00Z",
+  "seen": "2026-12-28T22:17:15Z",
+  "news": []
+ },
+ {
+  "title": "kilauea eruption",
+  "traffic": 200,
+  "started": "2026-12-28T21:40:00Z",
+  "seen": "2026-12-28T22:17:15Z",
+  "news": [
+   {
+    "title": "Lava Lovers Are Dazzled by a Hawaii Volcano’s Yearslong Eruption",
+    "url": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Fountain of lava pours from Hawaii’s Kilauea volcano",
+    "url": "https://apnews.com/video/fountain-of-lava-pours-from-hawaiis-kilauea-volcano-809a19c147174e58865aaf33b34a53fa",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "mn wild",
+  "traffic": 2000,
+  "started": "2026-12-28T21:30:00Z",
+  "seen": "2026-12-28T22:17:15Z",
+  "news": [
+   {
+    "title": "NHL Insiders Name 2 Potential Suitors For Penguins' Evgeni Malkin",
+    "url": "https://sports.yahoo.com/nhl/articles/nhl-insiders-name-2-potential-004820351.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
