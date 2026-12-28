@@ -266,9 +266,9 @@
  },
  {
   "title": "馬刺對老鷹",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-27T23:30:00Z",
-  "seen": "2026-12-28T00:47:23Z",
+  "seen": "2026-12-28T01:17:51Z",
   "news": []
  },
  {
@@ -360,14 +360,14 @@
   "title": "請告訴我實況主茶茶爆料遭金主包養8年,以及波及天菜小姐與金主現身toyz直播的最新消息。",
   "traffic": 1000,
   "started": "2026-12-28T00:00:00Z",
-  "seen": "2026-12-28T00:47:23Z",
+  "seen": "2026-12-28T01:17:51Z",
   "news": []
  },
  {
   "title": "辭職",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T00:00:00Z",
-  "seen": "2026-12-28T00:47:23Z",
+  "seen": "2026-12-28T01:17:51Z",
   "news": []
  },
  {
@@ -402,16 +402,16 @@
  },
  {
   "title": "籃籃",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T00:20:00Z",
-  "seen": "2026-12-28T00:47:23Z",
+  "seen": "2026-12-28T01:17:51Z",
   "news": []
  },
  {
   "title": "活塞對拓荒者",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T00:10:00Z",
-  "seen": "2026-12-28T00:47:23Z",
+  "seen": "2026-12-28T01:17:51Z",
   "news": []
  },
  {
@@ -434,6 +434,105 @@
     "title": "割網棄魚救36人 屏東漁船跨國救援獲頒感謝狀｜20261224 公視午間新聞 ｜ 公視新聞 PNN",
     "url": "https://news.pts.org.tw/video/24276",
     "source": "公視"
+   }
+  ]
+ },
+ {
+  "title": "台新新光金融控股",
+  "traffic": 100,
+  "started": "2026-12-28T00:50:00Z",
+  "seen": "2026-12-28T01:17:51Z",
+  "news": []
+ },
+ {
+  "title": "駭客",
+  "traffic": 100,
+  "started": "2026-12-28T00:50:00Z",
+  "seen": "2026-12-28T01:17:51Z",
+  "news": [
+   {
+    "title": "12月起先鴻海、國巨再晶豪科 今華邦電也遭駭客攻擊",
+    "url": "https://tw.news.yahoo.com/12%E6%9C%88%E8%B5%B7%E5%85%88%E9%B4%BB%E6%B5%B7-%E5%9C%8B%E5%B7%A8%E5%86%8D%E6%99%B6%E8%B1%AA%E7%A7%91-%E4%BB%8A%E8%8F%AF%E9%82%A6%E9%9B%BB%E4%B9%9F%E9%81%AD%E9%A7%AD%E5%AE%A2%E6%94%BB%E6%93%8A-184059852.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "晶豪科資訊系統遭駭 已採取必要防護及風險控管措施",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684563",
+    "source": "自由時報"
+   },
+   {
+    "title": "晶豪科、研華、國泰金接連遭駭！2個月狂爆逾60件異常通報「專家揪出元兇竟是它」資安是短線題材還2027年新剛需？",
+    "url": "https://wantrich.chinatimes.com/news/20261227900025-420101",
+    "source": "中時"
+   }
+  ]
+ },
+ {
+  "title": "華信航空",
+  "traffic": 100,
+  "started": "2026-12-28T00:50:00Z",
+  "seen": "2026-12-28T01:17:51Z",
+  "news": [
+   {
+    "title": "飛金門航班客艙加壓異常 華信：軟體重置已正常",
+    "url": "https://news.pts.org.tw/article/841757",
+    "source": "公視"
+   },
+   {
+    "title": "平安夜驚魂! 疑機械出現異常 華信飛金門急返航",
+    "url": "https://tw.news.yahoo.com/%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%A9%9A%E9%AD%82-%E7%96%91%E6%A9%9F%E6%A2%B0%E5%87%BA%E7%8F%BE%E7%95%B0%E5%B8%B8-%E8%8F%AF%E4%BF%A1%E9%A3%9B%E9%87%91%E9%96%80%E6%80%A5%E8%BF%94%E8%88%AA-032929528.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "疑艙壓異常！華信航空飛金門班機急折返 乘客憶：聞燃油味想吐",
+    "url": "https://news.ttv.com.tw/news/11512250037000N/amp",
+    "source": "台視"
+   }
+  ]
+ },
+ {
+  "title": "勇士對灰狼",
+  "traffic": 1000,
+  "started": "2026-12-28T00:40:00Z",
+  "seen": "2026-12-28T01:17:51Z",
+  "news": [
+   {
+    "title": "NBA》灰狼作客勇士！聖誕大戰都在主場吞敗 急需重新找回勝利節奏",
+    "url": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BC%E4%BD%9C%E5%AE%A2%E5%8B%87%E5%A3%AB-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0%E9%83%BD%E5%9C%A8%E4%B8%BB%E5%A0%B4%E5%90%9E%E6%95%97-%E6%80%A5%E9%9C%80%E9%87%8D%E6%96%B0%E6%89%BE%E5%9B%9E%E5%8B%9D%E5%88%A9%E7%AF%80%E5%A5%8F-094855602.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "不老詹皇率七六人踢館快艇 今日賽事預告與轉播",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5685087",
+    "source": "自由時報"
+   },
+   {
+    "title": "NBA 文字直播 黃蜂 和 熱火 在 2026-12-28 的 play by play",
+    "url": "https://tw-nba.udn.com/nba/play_by_play/014c89dd-e3f1-4f6f-a272-549b58bddcd1",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "日本股市",
+  "traffic": 1000,
+  "started": "2026-12-28T00:40:00Z",
+  "seen": "2026-12-28T01:17:51Z",
+  "news": [
+   {
+    "title": "晶片股領跌！日股一度失守6萬點 韓股挫1.5%",
+    "url": "https://finance.ettoday.net/news/3295659",
+    "source": "ETtoday"
+   },
+   {
+    "title": "韓國股市兩樣情 KOSPI全年漲24%對比KOSDAQ崩跌20%",
+    "url": "https://news.pchome.com.tw/finance/sunmedia/20261226/index-79824201143322329003.html",
+    "source": "PChome新聞"
+   },
+   {
+    "title": "NBIS 24小時下跌10.4%",
+    "url": "https://news.cnyes.com/news/id/6701416",
+    "source": "鉅亨網"
    }
   ]
  }
