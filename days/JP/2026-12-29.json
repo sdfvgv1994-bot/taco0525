@@ -236,7 +236,7 @@
   "title": "ジャパネットたかた",
   "traffic": 100,
   "started": "2026-12-28T20:20:00Z",
-  "seen": "2026-12-28T21:17:04Z",
+  "seen": "2026-12-28T21:46:52Z",
   "news": [
    {
     "title": "たかた創業者 息子に経営託した訳",
@@ -259,7 +259,7 @@
   "title": "イオン 薬屋のひとりごと",
   "traffic": 200,
   "started": "2026-12-28T21:00:00Z",
-  "seen": "2026-12-28T21:17:04Z",
+  "seen": "2026-12-28T21:46:52Z",
   "news": [
    {
     "title": "ワークマンがTVアニメ版「薬屋のひとりごと」とのコラボウォレットショルダーを発売：Mobile Weekly Top10 - ITmedia Mobile",
@@ -280,9 +280,9 @@
  },
  {
   "title": "天気予報年末年始雪",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-28T21:00:00Z",
-  "seen": "2026-12-28T21:17:04Z",
+  "seen": "2026-12-28T21:46:52Z",
   "news": [
    {
     "title": "29日・30日は北海道～北陸で雪による道路への影響度大 1月1日は関東や九州も（日本気象協会tenki.jp）",
@@ -303,9 +303,9 @@
  },
  {
   "title": "田中美久",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T20:50:00Z",
-  "seen": "2026-12-28T21:17:04Z",
+  "seen": "2026-12-28T21:46:52Z",
   "news": [
    {
     "title": "【実際の投稿】「デカ過ぎんだろ…」元HKT48の25歳女優・田中美久、永野芽郁のライバル『キャバ嬢』谷間、ファン大絶賛「指名したい！！！」",
@@ -328,7 +328,102 @@
   "title": "朝マック",
   "traffic": 500,
   "started": "2026-12-28T20:50:00Z",
-  "seen": "2026-12-28T21:17:04Z",
+  "seen": "2026-12-28T21:46:52Z",
   "news": []
+ },
+ {
+  "title": "中日ドラゴンズ",
+  "traffic": 100,
+  "started": "2026-12-28T21:20:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "トライアウト45人中30人が去就決定！現役続行は19人、前ロッテの強打者が日立製作所へ（高校野球ドットコム）",
+    "url": "https://news.yahoo.co.jp/articles/e156829e26ace6f2bc1245bc59db30aa2fdc196e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "実写",
+  "traffic": 500,
+  "started": "2026-12-28T21:10:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "笑ゥせぇるすまん＞令和版実写ドラマがきょうから放送 ロバート秋山が喪黒福造に（MANTANWEB）",
+    "url": "https://news.yahoo.co.jp/articles/61ef6229be10093d2434fe46a7136c261acdf25a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "テレビの変化？ 放送より先に配信番組で公開の狙いとは… 『笑ゥせぇるすまん』『池の水ぜんぶ抜く大作戦』も テレ東に聞いた",
+    "url": "https://mainichi.jp/articles/20261228/orc/00m/200/142000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "秋山竜次主演「笑ゥせぇるすまん」3夜連続地上波放送 ゲストに千葉雄大＆中川大志ら",
+    "url": "https://www.asahi.com/and/entertainment/17169195",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "高速道路渋滞",
+  "traffic": 200,
+  "started": "2026-12-28T21:10:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "【12月29日(火)】九州道の宮原SA付近で最大10キロ予想 九州内の高速道路 年末年始の渋滞予測 NEXCO西日本",
+    "url": "https://news.yahoo.co.jp/articles/f42317087a6b3006d4f945d3b23e7dad491be8d2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "年末年始の高速道路の渋滞予測",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3187343",
+    "source": "TBS"
+   },
+   {
+    "title": "高速道路が雪で通行止めも…年末年始の高速道路渋滞ピークは30日と1月2日 新幹線下りのピークは東海道新幹線が29日、東北新幹線などは30日",
+    "url": "https://news.ntv.co.jp/category/society/b876c7736a8c473e8f474743b5000692",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "株主",
+  "traffic": 100,
+  "started": "2026-12-28T20:40:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "ポールトゥウィンHD（3657）、｢デジタル優待倶楽部｣の特別株主優待を拡充！ 2027年1月末に1000株以上の保有で1万2000～7万ポイントがもらえる！（ダイヤモンド・ザイ）",
+    "url": "https://news.yahoo.co.jp/articles/e4202a8dc3f85295590d43f62b9979aed7aff029",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "児玉碧衣",
+  "traffic": 1000,
+  "started": "2026-12-28T20:30:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "【ヤンググランプリ2026結果】森田一郎が単騎V！地元・山崎歩夢は2着、3連単は11,890円/KEIRINグランプリシリーズ | 競輪ニュース - netkeirin（ネットケイリン）",
+    "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50933",
+    "source": "netkeiba"
+   },
+   {
+    "title": "【競輪】児玉碧衣が佐藤水菜を倒すヒントは小倉競輪祭女子王座戦／ヤマコウ - ヤマコウの時は来た!!",
+    "url": "https://www.nikkansports.com/public_race/keirin/yamakou/photonews/photonews_nsInc_202612280002184-0.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【競輪】太田りゆ、年初に掲げた目標達成へ「１２月２９日、ここに戻ってくること。もう一つは優勝すること」～いわき平ガールズＧＰ",
+    "url": "https://news.yahoo.co.jp/articles/85dc295c7f6ca826ad111eb2501dd9906fbed520",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]

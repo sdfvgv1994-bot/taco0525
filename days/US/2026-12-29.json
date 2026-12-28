@@ -703,14 +703,24 @@
  },
  {
   "title": "porto fc",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T20:50:00Z",
-  "seen": "2026-12-28T21:17:04Z",
+  "seen": "2026-12-28T21:46:52Z",
   "news": [
    {
     "title": "Why Premier League teams want Samu Aghehowa, Porto’s chance-magnet striker",
     "url": "https://www.nytimes.com/athletic/7889708/2026/12/28/samu-aghehowa-premier-league-transfer/",
     "source": "紐約時報"
+   },
+   {
+    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon",
+    "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+    "source": "NBC News"
    }
   ]
  },
@@ -718,7 +728,7 @@
   "title": "julia garner",
   "traffic": 200,
   "started": "2026-12-28T20:50:00Z",
-  "seen": "2026-12-28T21:17:04Z",
+  "seen": "2026-12-28T21:46:52Z",
   "news": [
    {
     "title": "Julia Garner and Mark Foster’s Romance Through the Years",
@@ -788,5 +798,79 @@
     "source": "People"
    }
   ]
+ },
+ {
+  "title": "national grid power outage",
+  "traffic": 1000,
+  "started": "2026-12-28T21:30:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "New England Braces for Heavy Rainstorm After Damaging Floods",
+    "url": "https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "trump homelessness program overhaul scotus",
+  "traffic": 500,
+  "started": "2026-12-28T21:30:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "justin reid",
+  "traffic": 500,
+  "started": "2026-12-28T21:30:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": []
+ },
+ {
+  "title": "air jordan 72 sp launch",
+  "traffic": 200,
+  "started": "2026-12-28T21:20:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": []
+ },
+ {
+  "title": "fc porto",
+  "traffic": 1000,
+  "started": "2026-12-28T21:10:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": []
+ },
+ {
+  "title": "kentucky women's basketball",
+  "traffic": 200,
+  "started": "2026-12-28T21:10:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": [
+   {
+    "title": "Kentucky jumps to No. 5 in AP women's basketball poll for first time in 13 years",
+    "url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "duke vs arizona",
+  "traffic": 20000,
+  "started": "2026-12-28T21:00:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": []
+ },
+ {
+  "title": "stock market index",
+  "traffic": 500,
+  "started": "2026-12-28T21:00:00Z",
+  "seen": "2026-12-28T21:46:52Z",
+  "news": []
  }
 ]
