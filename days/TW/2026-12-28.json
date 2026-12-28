@@ -1825,7 +1825,7 @@
   "title": "警察局",
   "traffic": 500,
   "started": "2026-12-28T12:30:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": []
  },
  {
@@ -1837,23 +1837,23 @@
  },
  {
   "title": "cuaca besok",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-28T12:50:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": []
  },
  {
   "title": "張婧儀",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T12:50:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": []
  },
  {
   "title": "莎莎",
   "traffic": 500,
   "started": "2026-12-28T12:50:00Z",
-  "seen": "2026-12-28T13:17:17Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": [
    {
     "title": "（影）小鬼生前《玩很大》連敗陷低潮！KID登門才知他私下有多拚",
@@ -1876,7 +1876,7 @@
   "title": "539開獎號碼",
   "traffic": 2000,
   "started": "2026-12-28T12:40:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": [
    {
     "title": "威力彩頭獎上看2.3億元！12/28最新中獎號碼出爐，今彩539、3星彩、4星彩一次看| 下班經濟學| 財經",
@@ -1899,14 +1899,14 @@
   "title": "thời tiết ngày mai",
   "traffic": 1000,
   "started": "2026-12-28T12:40:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": []
  },
  {
   "title": "dcard andrew",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T12:40:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": [
    {
     "title": "Dcard安主無預警宣布離婚 結束4年婚姻心聲曝",
@@ -1922,6 +1922,85 @@
     "title": "《電車吃漢》主持人宣布離婚！ 與前妻和平分手「細節保留彼此之間」",
     "url": "https://www.mirrormedia.mg/story/20261228edi064",
     "source": "鏡週刊"
+   },
+   {
+    "title": "無預警離婚！Dcard《電車吃漢》安主證實已結束4年婚姻",
+    "url": "https://tw.news.yahoo.com/%E7%84%A1%E9%A0%90%E8%AD%A6%E9%9B%A2%E5%A9%9A-dcard-%E9%9B%BB%E8%BB%8A%E5%90%83%E6%BC%A2-%E5%AE%89%E4%B8%BB%E8%AD%89%E5%AF%A6%E5%B7%B2%E7%B5%90%E6%9D%9F4%E5%B9%B4%E5%A9%9A%E5%A7%BB-121300361.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "Dcard安主無預警宣布離婚 結束4年婚姻心聲曝",
+    "url": "https://star.setn.com/news/1963038?utm_campaign=viewallnews",
+    "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "癌症",
+  "traffic": 200,
+  "started": "2026-12-28T13:50:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": [
+   {
+    "title": "不易得癌症者都在吃「這4種食物」！醫曝死亡風險全降低了",
+    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E6%98%93%E5%BE%97%E7%99%8C%E7%97%87%E8%80%85%E9%83%BD%E5%9C%A8%E5%90%83-%E9%80%994%E7%A8%AE%E9%A3%9F%E7%89%A9-%E9%86%AB%E6%9B%9D%E6%AD%BB%E4%BA%A1%E9%A2%A8%E9%9A%AA%E5%85%A8%E9%99%8D%E4%BD%8E%E4%BA%86-164800346.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "逾9萬人研究！常吃1類魚「肝癌風險降36％」、醫再揭吃核桃好處",
+    "url": "https://health.setn.com/news/1962291",
+    "source": "三立"
+   },
+   {
+    "title": "健康網》防癌不必迷信昂貴食材！醫揭4類食物 核桃、鮭魚入列",
+    "url": "https://health.ltn.com.tw/article/breakingnews/5685125",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "成份股",
+  "traffic": 1000,
+  "started": "2026-12-28T13:30:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": [
+   {
+    "title": "00929成份股增加台積電等16檔、00943納入仁寶等17檔",
+    "url": "https://www.ctee.com.tw/news/20261228701553-430403",
+    "source": "工商時報"
+   },
+   {
+    "title": "00929等三檔台股 ETF 換股出爐！成分股納入台積電、環球晶、群聯等",
+    "url": "https://money.udn.com/money/story/5618/9966725?from=edn_newestlist_cate_side",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "高息ETF成分股大洗牌！台積電也入列 33進33出名單出爐",
+    "url": "https://inews.setn.com/news/1962974",
+    "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "中國",
+  "traffic": 5000,
+  "started": "2026-12-28T13:10:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": [
+   {
+    "title": "川普兩度稱台灣是中國的！知名作家開轟 喊話台派川粉：該醒醒了",
+    "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%85%A9%E5%BA%A6%E7%A8%B1%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%AD%E5%9C%8B%E7%9A%84-%E7%9F%A5%E5%90%8D%E4%BD%9C%E5%AE%B6%E9%96%8B%E8%BD%9F-%E5%96%8A%E8%A9%B1%E5%8F%B0%E6%B4%BE%E5%B7%9D%E7%B2%89-%E8%A9%B2%E9%86%92%E9%86%92%E4%BA%86-134000424.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "美台觀測站》習近平「上課」成功！川普：「所有人都認為台灣是中國的一部分」",
+    "url": "https://talk.ltn.com.tw/article/breakingnews/5685827",
+    "source": "自由時報"
+   },
+   {
+    "title": "川普爆「台灣恐成第三次世界大戰」引爆點？與習近平私下長談3小時 談話內容全外流",
+    "url": "https://www.ftvnews.com.tw/news/detail/2026C28W0369",
+    "source": "民視"
    }
   ]
  }

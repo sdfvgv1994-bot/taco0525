@@ -4742,9 +4742,9 @@
  },
  {
   "title": "芦田愛菜",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2026-12-28T13:30:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": [
    {
     "title": "芦田愛菜＞悩む南、ある人物を訪ねる 信念をもとに選んだ道は？ 「南田南弁護士は天才肌」最終話（毎日キレイ）",
@@ -4762,7 +4762,7 @@
   "title": "田村淳",
   "traffic": 200,
   "started": "2026-12-28T13:30:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": [
    {
     "title": "「セクシーですね〜」田村淳、ミニスカサンタ姿に「AIかとおもたw」「意外と似合ってて好き」の声！（All About）",
@@ -4785,7 +4785,7 @@
   "title": "ロッテ",
   "traffic": 500,
   "started": "2026-12-28T13:20:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": [
    {
     "title": "ロッテ・坂倉将吾の人的補償候補は？ 高校野球部を経ずに盗塁王！ “育成出身の俊足外野手”も対象か",
@@ -4796,9 +4796,9 @@
  },
  {
   "title": "中国 eu",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T13:20:00Z",
-  "seen": "2026-12-28T13:47:07Z",
+  "seen": "2026-12-28T14:17:36Z",
   "news": []
  },
  {
@@ -4910,6 +4910,96 @@
     "title": "『ロンハー』「芸人スポーツテスト」さや香、たくろう、ラランド・ニシダが初参戦 “モモ神”田村淳は走り方教室で特訓（TV LIFE web）",
     "url": "https://news.yahoo.co.jp/articles/acb73c2c6595d193e22bd4bd0fb290e1cc3aa477",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "狩野英孝",
+  "traffic": 500,
+  "started": "2026-12-28T14:00:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": [
+   {
+    "title": "狩野英孝「ダメだ…飛ばん」「心折れそう」から大逆転！大雪の足止め“6時間超”乗り越え北海道上陸！（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/78b408cea6cd4fd3993e6eee22438d6aa48e7ebf",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "人気お笑いタレント「無理かも」「ダメだ‥飛ばん。心折れそうだ」有馬記念イベント開催危機も…",
+    "url": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612270000265-1.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "狩野英孝が札幌競馬場で有馬予想散るも大盛況、羽田6時間待機の軌跡",
+    "url": "https://topics.smt.docomo.ne.jp/article/zak2/entertainment/zak2-QSR47UZKNJGDXBDS6D6WYE33TE?page=3",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "有吉弘行",
+  "traffic": 500,
+  "started": "2026-12-28T14:00:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": []
+ },
+ {
+  "title": "救急車",
+  "traffic": 200,
+  "started": "2026-12-28T14:00:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": [
+   {
+    "title": "救急搬送中の救急車がシカと衝突し25分遅れる…男性は搬送先の病院で死亡確認～山口・美祢市消防本部",
+    "url": "https://news.yahoo.co.jp/pickup/6607928",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【山口】緊急走行中の救急車がシカと衝突 病院到着が約25分遅れ 搬送の男性は死亡",
+    "url": "https://topics.smt.docomo.ne.jp/article/yab/region/yab-20261228-00006644",
+    "source": "d menu"
+   },
+   {
+    "title": "道路脇からシカ…緊急搬送中の救急車が衝突 別の救急車で搬送の男性は死亡 山口・美祢",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3188082?page=2",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "降雪",
+  "traffic": 2000,
+  "started": "2026-12-28T13:40:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": []
+ },
+ {
+  "title": "モハメド・サラー",
+  "traffic": 200,
+  "started": "2026-12-28T13:40:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": []
+ },
+ {
+  "title": "めおと 日和",
+  "traffic": 1000,
+  "started": "2026-12-28T13:40:00Z",
+  "seen": "2026-12-28T14:17:36Z",
+  "news": [
+   {
+    "title": "＜芳根京子＞「私自身も信じられない気持ちでいっぱいです」 「めおと日和」続編最終話のラストでSPドラマの制作を発表",
+    "url": "https://news.yahoo.co.jp/articles/f452b22f264707bcad2891ab37440554834e5b92?page=2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「波うららかに、めおと日和」最終回で“現代転生”まさかの人物が出演し「お気づきいただけましたか？」",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261226-0187",
+    "source": "d menu"
+   },
+   {
+    "title": "【めおと日和】ラストで本田響矢“瀧昌”が手にする新聞に…さらなる“隠された言葉”に気づくドラマファンが続出「うおぉぉ～!!」「これは泣く～」「伏線回収になるのね」",
+    "url": "https://www.oricon.co.jp/news/2502685/full/",
+    "source": "ORICON"
    }
   ]
  }
