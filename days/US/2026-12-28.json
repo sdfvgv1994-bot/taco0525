@@ -3400,7 +3400,7 @@
   "title": "terry crews",
   "traffic": 500,
   "started": "2026-12-28T05:00:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": [
    {
     "title": "Terry Crews Reveals the Nutrition Change That Transformed His Fitness Routine",
@@ -3529,23 +3529,23 @@
  },
  {
   "title": "brad pitt streaming movie number one",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T05:20:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": []
  },
  {
   "title": "joe biden",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T05:20:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": []
  },
  {
   "title": "weather los angeles",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": [
    {
     "title": "Days of Rain and Snow Predicted for California",
@@ -3556,6 +3556,11 @@
     "title": "SoCal braces for atmospheric river bringing heavy rain for New Year",
     "url": "https://abc7.com/videoClip/20200981/",
     "source": "ABC7"
+   },
+   {
+    "title": "Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms",
+    "url": "https://www.latimes.com/california/story/2026-12-27/atmospheric-river-storms-headed-to-los-angeles-region-may-bring-heavy-rain-high-surf-mountain-snow",
+    "source": "洛杉磯時報"
    }
   ]
  },
@@ -3563,7 +3568,7 @@
   "title": "joe russo doomsday credits scene",
   "traffic": 200,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": [
    {
     "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
@@ -3576,7 +3581,7 @@
   "title": "isaiah likely",
   "traffic": 200,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": [
    {
     "title": "Giants vs Lions Player Props for Isaiah Likely, Malik Nabers, Sam LaPorta",
@@ -3602,7 +3607,7 @@
   "title": "blueface",
   "traffic": 200,
   "started": "2026-12-28T05:40:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": [
    {
     "title": "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both",
@@ -3613,6 +3618,39 @@
     "title": "Blueface’s Mom Karlissa Speaks Out on Viral Christmas Fight",
     "url": "https://www.tmz.com/2026/12/27/blueface-mom-karlissa-speaks-out-on-jaidyn-alexis-christmas-fight/",
     "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "costco anywhere visa rewards expire",
+  "traffic": 200,
+  "started": "2026-12-28T06:20:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": [
+   {
+    "title": "Costco shoppers face a Dec. 31 deadline that could cost them cash",
+    "url": "https://finance.yahoo.com/small-business/articles/costco-shoppers-face-dec-31-185902979.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "seahawks nfc 5th seed chances",
+  "traffic": 200,
+  "started": "2026-12-28T06:20:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": []
+ },
+ {
+  "title": "buzzfeed",
+  "traffic": 100,
+  "started": "2026-12-28T06:20:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": [
+   {
+    "title": "15 Zero-Filter Signs That Are Hilariously Eye-Popping This Holiday Season",
+    "url": "https://uk.news.yahoo.com/15-zero-filter-signs-hilariously-163026882.html",
+    "source": "Yahoo"
    }
   ]
  }

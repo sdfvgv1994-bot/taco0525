@@ -2621,7 +2621,7 @@
   "title": "堀越高校 サッカー",
   "traffic": 200,
   "started": "2026-12-28T05:50:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": [
    {
     "title": "堀越、選手層の厚みが強み「誰が出ても戦力落ちない」 高校サッカー [東京都]",
@@ -2639,7 +2639,7 @@
   "title": "kstyle",
   "traffic": 200,
   "started": "2026-12-28T05:40:00Z",
-  "seen": "2026-12-28T06:17:13Z",
+  "seen": "2026-12-28T06:46:54Z",
   "news": [
    {
     "title": "【写真】ブラック基調のカップルコーデでクリスマスデートを楽しむT．O．Pとナナ",
@@ -2650,6 +2650,11 @@
     "title": "BIGBANG出身T．O．Pと女優ナナ、クリスマスデートをキャッチ…ブラック基調のカップルコーデに注目",
     "url": "https://topics.smt.docomo.ne.jp/article/japanesejoins/world/japanesejoins-359598",
     "source": "d menu"
+   },
+   {
+    "title": "＆TEAMのKが全部門で最多得票！「Kstyle最強ビジュアルランキング」各部門TOP20が決勝へ…現在の順位は？【中間結果】",
+    "url": "https://news.yahoo.co.jp/articles/fc119db96cb4240a796508a576112942889e86b7",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -2663,6 +2668,107 @@
     "title": "イオンネットスーパー システム障害で注文できず（ABEMA TIMES）",
     "url": "https://news.yahoo.co.jp/articles/47274e4f8f3ae527d9ef0f33996e41d7e6b26813",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "イオンネットスーパー システム障害",
+  "traffic": 2000,
+  "started": "2026-12-28T06:30:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": [
+   {
+    "title": "イオンネットスーパー 注文などできず 「システム障害」で復旧めど立たず",
+    "url": "https://news.tv-asahi.co.jp/news_economy/articles/000558445.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "住宅",
+  "traffic": 500,
+  "started": "2026-12-28T06:30:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": [
+   {
+    "title": "木造２階建ての住宅１棟全焼 周辺の住宅など計３棟の一部にも延焼 山形市の住宅密集地での火事（YBC山形放送）",
+    "url": "https://news.yahoo.co.jp/articles/06832306f99cdec37bb23b1c24c14c975ac58468",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "早朝の火災 住宅１棟が全焼（山形）",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3188553?display=1",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "プロスピ",
+  "traffic": 500,
+  "started": "2026-12-28T06:20:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": []
+ },
+ {
+  "title": "裏金",
+  "traffic": 200,
+  "started": "2026-12-28T06:20:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": [
+   {
+    "title": "【速報】首相、自民裏金議員の閣僚起用見直しを否定",
+    "url": "https://www.47news.jp/15445339.html",
+    "source": "共同通信"
+   }
+  ]
+ },
+ {
+  "title": "国分太一",
+  "traffic": 100,
+  "started": "2026-12-28T06:20:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": []
+ },
+ {
+  "title": "ディオゴ・モレイラ",
+  "traffic": 200,
+  "started": "2026-12-28T06:10:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": []
+ },
+ {
+  "title": "円安",
+  "traffic": 100,
+  "started": "2026-12-28T06:10:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": [
+   {
+    "title": "東証14時 日経平均は6万円近辺で膠着 キオクシアは一段安",
+    "url": "https://www.nikkei.com/article/DGXZQOFL282470Y6A221C2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "世界で最もハンサムな顔 2026",
+  "traffic": 2000,
+  "started": "2026-12-28T05:30:00Z",
+  "seen": "2026-12-28T06:46:54Z",
+  "news": [
+   {
+    "title": "「世界で最も美しい顔2026」が発表 日本からANNAら6人（シネマトゥデイ）",
+    "url": "https://news.yahoo.co.jp/articles/933de0fc0577f080b8b1c2555ec1c3387958d82e",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「世界で最もハンサムな顔2026」が発表 日本から3人ランクイン",
+    "url": "https://www.cinematoday.jp/news/N0158787",
+    "source": "Cinema Today"
+   },
+   {
+    "title": "第2位はaespa・カリナ、日本勢トップは？ 批判も根強い「世界で最も美しい顔100人」K-POP勢が上位に並ぶ",
+    "url": "https://topics.smt.docomo.ne.jp/article/sportsseoulweb/entertainment/sportsseoulweb-167027",
+    "source": "d menu"
    }
   ]
  }
