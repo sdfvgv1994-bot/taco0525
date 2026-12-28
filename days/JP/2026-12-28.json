@@ -4940,7 +4940,7 @@
   "title": "有吉弘行",
   "traffic": 500,
   "started": "2026-12-28T14:00:00Z",
-  "seen": "2026-12-28T14:17:36Z",
+  "seen": "2026-12-28T14:47:28Z",
   "news": []
  },
  {
@@ -5002,5 +5002,118 @@
     "source": "ORICON"
    }
   ]
+ },
+ {
+  "title": "工藤慎作",
+  "traffic": 2000,
+  "started": "2026-12-28T14:30:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": [
+   {
+    "title": "【箱根駅伝】戦力分析一覧 「本命」早大「対抗」は…全21チームランク・寸評つき大解剖",
+    "url": "https://www.nikkansports.com/sports/athletics/news/202612230001181.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "早大・花田監督が箱根駅伝6区を宣言→本人は「えーっ??」「花田さんの言葉を信じて」前回青学大に1分以上負けた山﨑一吹が明かす“山下り”雪辱のシナリオ（Number Web）",
+    "url": "https://news.yahoo.co.jp/articles/5e52879df1e1b00410d6b27358b3ebad49cee4ca",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【第103回箱根駅伝】日テレアナウンサーの箱根駅伝取材担当チーム紹介動画【山梨学院大学】",
+    "url": "https://www.ntv.co.jp/hakone/articles/3758lnalzj0xjy3g10p7.html",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "エルサルバドル",
+  "traffic": 200,
+  "started": "2026-12-28T14:30:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": []
+ },
+ {
+  "title": "イーロン・マスク",
+  "traffic": 200,
+  "started": "2026-12-28T14:30:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": []
+ },
+ {
+  "title": "プーチン大統領",
+  "traffic": 100,
+  "started": "2026-12-28T14:30:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": [
+   {
+    "title": "フェイク根拠に戦果誇るプーチン氏のお粗末 戦争の終わりなお見えず",
+    "url": "https://www.asahi.com/articles/ASVDQ3HCWVDQUHBI00NM.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "チケプラ",
+  "traffic": 500,
+  "started": "2026-12-28T14:20:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": []
+ },
+ {
+  "title": "やぎ座",
+  "traffic": 200,
+  "started": "2026-12-28T14:20:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": [
+   {
+    "title": "今週の12星座占い「山羊座（やぎ座）」全体運・開運アドバイス【2026年12月28日（月）～2027年1月3日（日）今週の運勢】",
+    "url": "https://news.yahoo.co.jp/articles/a6c75f641ef476067da5cbbd65bca23ab1e9c9de",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "丸山ゴンザレス",
+  "traffic": 1000,
+  "started": "2026-12-28T14:10:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": [
+   {
+    "title": "『クレイジージャーニー』丸山ゴンザレスが南米の殺人発生率1位の国・エクアドルで体当たり取材 小池栄子「撃ってきたの!?」",
+    "url": "https://news.yahoo.co.jp/articles/40bb7800dccd7a57a8fd8012e8dd49ff3ae63a71",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ジャンポケ太田",
+  "traffic": 200,
+  "started": "2026-12-28T14:10:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": [
+   {
+    "title": "近藤千尋、麒麟・川島明の“超太っ腹”差し入れを公開「スタッフさん、演者さんへの愛が伝わり…」 今年最後の『ラヴィット!』の裏側",
+    "url": "https://www.oricon.co.jp/news/2502821/full/",
+    "source": "ORICON"
+   },
+   {
+    "title": "近藤千尋、サンタ姿の娘を抱っこ！ジャンポケ太田博久とのショットも披露に「超素敵」「何度見てもかわいすぎる」",
+    "url": "https://topics.smt.docomo.ne.jp/article/hochi/entertainment/hochi-20261227-OHT1T51290?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
+    "source": "d menu"
+   },
+   {
+    "title": "ラヴィット！",
+    "url": "https://thetv.jp/program/0001000131/295/",
+    "source": "WEB The Television"
+   }
+  ]
+ },
+ {
+  "title": "お見送り芸人しんいち",
+  "traffic": 200,
+  "started": "2026-12-28T14:10:00Z",
+  "seen": "2026-12-28T14:47:28Z",
+  "news": []
  }
 ]
