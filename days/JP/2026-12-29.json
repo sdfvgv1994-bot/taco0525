@@ -340,7 +340,7 @@
   "title": "中日ドラゴンズ",
   "traffic": 100,
   "started": "2026-12-28T21:20:00Z",
-  "seen": "2026-12-28T22:17:15Z",
+  "seen": "2026-12-28T22:46:55Z",
   "news": [
    {
     "title": "トライアウト45人中30人が去就決定！現役続行は19人、前ロッテの強打者が日立製作所へ（高校野球ドットコム）",
@@ -351,9 +351,9 @@
  },
  {
   "title": "実写",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-28T21:10:00Z",
-  "seen": "2026-12-28T22:17:15Z",
+  "seen": "2026-12-28T22:46:55Z",
   "news": [
    {
     "title": "笑ゥせぇるすまん＞令和版実写ドラマがきょうから放送 ロバート秋山が喪黒福造に（MANTANWEB）",
@@ -374,9 +374,9 @@
  },
  {
   "title": "高速道路渋滞",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T21:10:00Z",
-  "seen": "2026-12-28T22:17:15Z",
+  "seen": "2026-12-28T22:46:55Z",
   "news": [
    {
     "title": "【12月29日(火)】九州道の宮原SA付近で最大10キロ予想 九州内の高速道路 年末年始の渋滞予測 NEXCO西日本",
@@ -435,15 +435,31 @@
   "title": "渋滞情報",
   "traffic": 200,
   "started": "2026-12-28T21:50:00Z",
-  "seen": "2026-12-28T22:17:15Z",
+  "seen": "2026-12-28T22:46:55Z",
   "news": []
  },
  {
   "title": "北海道日本ハムファイターズ",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T21:30:00Z",
-  "seen": "2026-12-28T22:17:15Z",
-  "news": []
+  "seen": "2026-12-28T22:46:55Z",
+  "news": [
+   {
+    "title": "進化する新庄ハム強力打線 「9番」→「1番」への攻撃布陣…日本ハムの2027年スタメン予想（Full-Count）",
+    "url": "https://news.yahoo.co.jp/articles/89f0ccca9476311a314bee6e504f61b0bdb1b943",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【言葉の力・日本ハム編】新庄剛志監督「今年はさらに悔しいよ。悔しすぎて１周回ってるもんね」",
+    "url": "https://www.nikkansports.com/baseball/news/202612260001992.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "進化する新庄ハム強力打線 「9番」→「1番」への攻撃布陣…日本ハムの2027年スタメン予想",
+    "url": "https://www.excite.co.jp/news/article/Full_count_1510406791552254685/",
+    "source": "Excite"
+   }
+  ]
  },
  {
   "title": "ニューヨーク・タイムズ",
@@ -455,6 +471,90 @@
     "title": "在日米軍駐留経費「思いやり予算」約6割増は妥当か 韓国との比較で考える日本の負担 #エキスパートトピ",
     "url": "https://news.yahoo.co.jp/expert/articles/683d53bedf1c6ddc8f89d24dabde7b7af33fd9d2",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ナスダック総合指数",
+  "traffic": 500,
+  "started": "2026-12-28T22:20:00Z",
+  "seen": "2026-12-28T22:46:55Z",
+  "news": [
+   {
+    "title": "今日の株価材料（新聞など、29日）米国がキューバ攻撃、軍事施設など空爆",
+    "url": "https://www.nikkei.com/article/DGXZQOFL282E70Y6A221C2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "ＮＹダウ終値は５７ドル安の５万４８１ドル、キューバ軍事攻撃で地政学リスクへ警戒感",
+    "url": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00117/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "箱根駅伝区間エントリー",
+  "traffic": 1000,
+  "started": "2026-12-28T22:00:00Z",
+  "seen": "2026-12-28T22:46:55Z",
+  "news": [
+   {
+    "title": "箱根駅伝区間エントリー今日発表 2度目のV4狙う青学大、15年ぶり3冠へ早大、前回2位・國學院大の登録は!?（月刊陸上競技）",
+    "url": "https://news.yahoo.co.jp/articles/368ba37af04b281a6cfd729f41f6dcf4028a1b68",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "吉岡大翔が「ネガティブ君」を脱した日 最後の箱根路、もう迷わない [箱根駅伝]",
+    "url": "https://www.asahi.com/articles/ASVDT3QMCVDTUTQP01QM.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "静岡：野中、国学院Ｖへ全力 「チームのため一番走る」 浜松出身の主将 ：地域ニュース",
+    "url": "https://www.yomiuri.co.jp/local/shizuoka/news/20261228-GYTNT00126/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "リップル",
+  "traffic": 100,
+  "started": "2026-12-28T21:30:00Z",
+  "seen": "2026-12-28T22:46:55Z",
+  "news": []
+ },
+ {
+  "title": "富士山女子駅伝",
+  "traffic": 200,
+  "started": "2026-12-28T21:10:00Z",
+  "seen": "2026-12-28T22:46:55Z",
+  "news": [
+   {
+    "title": "復権の名城大か、連覇狙う城西大か、悲願Vの大東大か 暮れの静岡を彩る富士山女子駅伝を制するのは!?（月刊陸上競技）",
+    "url": "https://news.yahoo.co.jp/articles/5d2933c13385e1299abc61f5a2597446353a054d",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "グッドモーニング",
+  "traffic": 100,
+  "started": "2026-12-28T21:10:00Z",
+  "seen": "2026-12-28T22:46:55Z",
+  "news": [
+   {
+    "title": "「めちゃデカイ」「立派」気象予報士の今井春花さん、年末の「特別な」ショットに反響",
+    "url": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202612270001110-1.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "人気お天気お姉さん27歳、ピンクのニット×スカート姿が「スタイル抜群」「ナイス」 初カレンダーも話題",
+    "url": "https://www.crank-in.net/news/197051/1",
+    "source": "Crank-in!"
+   },
+   {
+    "title": "「グッド！モーニング」気象予報士・今井春花 ホワイト系コーデ披露に「爽やかで可愛い」「似合ってる」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/27/kiji/20261227s00041000174000c.html",
+    "source": "體育日本"
    }
   ]
  }
