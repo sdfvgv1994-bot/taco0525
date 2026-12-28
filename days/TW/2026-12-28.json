@@ -268,42 +268,58 @@
   "title": "馬刺對老鷹",
   "traffic": 200,
   "started": "2026-12-27T23:30:00Z",
-  "seen": "2026-12-27T23:46:57Z",
+  "seen": "2026-12-28T00:17:16Z",
   "news": []
  },
  {
   "title": "klasemen crystal palace vs arsenal",
   "traffic": 200,
   "started": "2026-12-27T23:30:00Z",
-  "seen": "2026-12-27T23:46:57Z",
+  "seen": "2026-12-28T00:17:16Z",
   "news": []
  },
  {
   "title": "白宮以川普名義發簡訊警告晶片出口管制恐引爆台海衝突並兩度稱台灣是中國一部分的最新報導",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-27T23:10:00Z",
-  "seen": "2026-12-27T23:46:57Z",
-  "news": []
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "川普稱台灣是中國的 拒簽晶片法案警告中國攻台恐「不可避免」將引爆三戰",
+    "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%A8%B1%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%AD%E5%9C%8B%E7%9A%84-%E6%8B%92%E7%B0%BD%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88%E8%AD%A6%E5%91%8A%E4%B8%AD%E5%9C%8B%E6%94%BB%E5%8F%B0%E6%81%90-%E4%B8%8D%E5%8F%AF%E9%81%BF%E5%85%8D-%E5%B0%87%E5%BC%95%E7%88%86%E4%B8%89%E6%88%B0-225500165.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "川普又變了！不簽不否決晶片管制法案、批美中最好關係毀了 CNN揭盤算",
+    "url": "https://udn.com/news/story/6813/9965418",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "川普改口拒簽晶片管制法案稱傷美中關係與美農民| 國際",
+    "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+    "source": "中央社"
+   }
+  ]
  },
  {
   "title": "尼古拉·托皮奇",
   "traffic": 200,
   "started": "2026-12-27T23:10:00Z",
-  "seen": "2026-12-27T23:46:57Z",
+  "seen": "2026-12-28T00:17:16Z",
   "news": []
  },
  {
   "title": "賈里德·麥凱恩",
   "traffic": 200,
   "started": "2026-12-27T23:10:00Z",
-  "seen": "2026-12-27T23:46:57Z",
+  "seen": "2026-12-28T00:17:16Z",
   "news": []
  },
  {
   "title": "學分",
   "traffic": 100,
   "started": "2026-12-27T23:10:00Z",
-  "seen": "2026-12-27T23:46:57Z",
+  "seen": "2026-12-28T00:17:16Z",
   "news": [
    {
     "title": "大學實習、實驗課可維持0學分 學生團體：應適度認列",
@@ -337,6 +353,50 @@
     "title": "2天3度！新自強號又出軌 卡新營站平交道",
     "url": "https://tw.news.yahoo.com/2%E5%A4%A93%E5%BA%A6-%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E5%8F%88%E5%87%BA%E8%BB%8C-%E5%8D%A1%E6%96%B0%E7%87%9F%E7%AB%99%E5%B9%B3%E4%BA%A4%E9%81%93-061500137.html",
     "source": "Yahoo新聞"
+   }
+  ]
+ },
+ {
+  "title": "請告訴我實況主茶茶爆料遭金主包養8年,以及波及天菜小姐與金主現身toyz直播的最新消息。",
+  "traffic": 1000,
+  "started": "2026-12-28T00:00:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": []
+ },
+ {
+  "title": "辭職",
+  "traffic": 200,
+  "started": "2026-12-28T00:00:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": []
+ },
+ {
+  "title": "2027行事曆",
+  "traffic": 200,
+  "started": "2026-12-28T00:00:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": []
+ },
+ {
+  "title": "熱火對黃蜂",
+  "traffic": 200,
+  "started": "2026-12-27T23:40:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "NBA》灰狼作客勇士！聖誕大戰都在主場吞敗 急需重新找回勝利節奏",
+    "url": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BC%E4%BD%9C%E5%AE%A2%E5%8B%87%E5%A3%AB-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0%E9%83%BD%E5%9C%A8%E4%B8%BB%E5%A0%B4%E5%90%9E%E6%95%97-%E6%80%A5%E9%9C%80%E9%87%8D%E6%96%B0%E6%89%BE%E5%9B%9E%E5%8B%9D%E5%88%A9%E7%AF%80%E5%A5%8F-094855602.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "不老詹皇率七六人踢館快艇 今日賽事預告與轉播",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5685087",
+    "source": "自由時報"
+   },
+   {
+    "title": "NBA 文字直播 黃蜂 和 熱火 在 2026-12-28 的 play by play",
+    "url": "https://tw-nba.udn.com/nba/play_by_play/014c89dd-e3f1-4f6f-a272-549b58bddcd1",
+    "source": "聯合新聞網"
    }
   ]
  }

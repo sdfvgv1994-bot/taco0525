@@ -2072,5 +2072,137 @@
   "started": "2026-12-27T23:10:00Z",
   "seen": "2026-12-27T23:46:57Z",
   "news": []
+ },
+ {
+  "title": "pacers vs nuggets",
+  "traffic": 2000,
+  "started": "2026-12-28T00:00:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": []
+ },
+ {
+  "title": "parker washington",
+  "traffic": 500,
+  "started": "2026-12-28T00:00:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": []
+ },
+ {
+  "title": "caricom warning us cuba military",
+  "traffic": 200,
+  "started": "2026-12-28T00:00:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+    "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+    "source": "衛報"
+   },
+   {
+    "title": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
+    "url": "https://www.cnn.com/2026/12/27/americas/caricom-mediation-us-cuba-tensions-intl-latam",
+    "source": "CNN"
+   },
+   {
+    "title": "US-Cuba Tensions: Regional Warning Issued Amid Military Moves",
+    "url": "https://www.newsweek.com/us-cuba-tensions-caribbean-warning-military-moves-12877300",
+    "source": "Newsweek"
+   }
+  ]
+ },
+ {
+  "title": "new jumanji movie",
+  "traffic": 200,
+  "started": "2026-12-28T00:00:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+    "source": "好萊塢報導者"
+   }
+  ]
+ },
+ {
+  "title": "bruins vs devils",
+  "traffic": 10000,
+  "started": "2026-12-27T23:50:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "Bruins vs. Devils Score, Live Updates, Highlights From NHL Game",
+    "url": "https://sports.yahoo.com/nhl/articles/bruins-vs-devils-score-live-230001128.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl mvp odds",
+  "traffic": 2000,
+  "started": "2026-12-27T23:50:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "Tracy Wolfson Celebrates Brock Purdy's Birthday Ahead Of 49ers vs. Chiefs",
+    "url": "https://sports.yahoo.com/nfl/articles/tracy-wolfson-celebrates-brock-purdys-191240344.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "NFL MVP odds: Joe Burrow’s struggles make Brock Purdy even heavier favorite - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7664501/2026/12/21/nfl-mvp-odds-tracker-favorites/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "With Patrick Mahomes struggling, Brock Purdy’s MVP run could get added juice vs Chiefs",
+    "url": "https://nypost.com/2026/12/27/sports/brock-purdy-patrick-mahomes-mvp-case-49ers-chiefs/",
+    "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "greta gerwig",
+  "traffic": 2000,
+  "started": "2026-12-27T23:50:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "How ‘Narnia: The Magician’s Nephew’ reimagines a classic fantasy world",
+    "url": "https://ew.com/how-narnia-the-magicians-nephew-reimagines-classic-fantasy-world-12383412",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "kenneth walker iii",
+  "traffic": 1000,
+  "started": "2026-12-27T23:50:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "Week 16 fantasy rankings: Kenneth Walker projects as fourth-best RB",
+    "url": "https://sports.yahoo.com/fantasy/articles/week-16-fantasy-rankings-kenneth-113048807.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "colonel klink",
+  "traffic": 500,
+  "started": "2026-12-27T23:50:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": []
+ },
+ {
+  "title": "mvp race nfl",
+  "traffic": 1000,
+  "started": "2026-12-27T23:50:00Z",
+  "seen": "2026-12-28T00:17:16Z",
+  "news": [
+   {
+    "title": "Examining Jaxon Smith-Njigba's MVP Chances: How Seahawks Star Could Actually Win",
+    "url": "https://www.si.com/nfl/seahawks/onsi/examining-jaxon-smith-njigba-mvp-chances-how-seahawks-star-could-actually-win",
+    "source": "運動畫刊"
+   }
+  ]
  }
 ]
