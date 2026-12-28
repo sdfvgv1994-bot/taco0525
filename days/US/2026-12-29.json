@@ -563,9 +563,9 @@
  },
  {
   "title": "gta patch",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T20:00:00Z",
-  "seen": "2026-12-28T20:17:00Z",
+  "seen": "2026-12-28T20:46:48Z",
   "news": [
    {
     "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
@@ -576,9 +576,9 @@
  },
  {
   "title": "porto vs nacional",
-  "traffic": 500,
+  "traffic": 2000,
   "started": "2026-12-28T19:50:00Z",
-  "seen": "2026-12-28T20:17:00Z",
+  "seen": "2026-12-28T20:46:48Z",
   "news": []
  },
  {
@@ -596,9 +596,9 @@
  },
  {
   "title": "giga chikadze",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T19:50:00Z",
-  "seen": "2026-12-28T20:17:00Z",
+  "seen": "2026-12-28T20:46:48Z",
   "news": [
    {
     "title": "Video: Shara Magomedov clocks Giga Chikadze in massive brawl at press conference",
@@ -609,9 +609,9 @@
  },
  {
   "title": "trump mexico",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T19:50:00Z",
-  "seen": "2026-12-28T20:17:00Z",
+  "seen": "2026-12-28T20:46:48Z",
   "news": [
    {
     "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
@@ -627,16 +627,78 @@
  },
  {
   "title": "vancouver international airport",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T19:50:00Z",
-  "seen": "2026-12-28T20:17:00Z",
+  "seen": "2026-12-28T20:46:48Z",
   "news": []
  },
  {
   "title": "madison hock",
   "traffic": 200,
   "started": "2026-12-28T19:50:00Z",
-  "seen": "2026-12-28T20:17:00Z",
+  "seen": "2026-12-28T20:46:48Z",
+  "news": [
+   {
+    "title": "ESPN Sideline Reporter Madison Hock Is Very Worried About Her Outfit Monday",
+    "url": "https://sports.yahoo.com/college-football/articles/espn-sideline-reporter-madison-hock-171824777.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "is amon ra st brown playing tonight",
+  "traffic": 5000,
+  "started": "2026-12-28T20:20:00Z",
+  "seen": "2026-12-28T20:46:48Z",
+  "news": [
+   {
+    "title": "Schefty: St. Brown (ribs) ‘planning to play’",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
+    "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer",
+    "source": "FOX Sports"
+   },
+   {
+    "title": "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR",
+    "url": "https://www.usatoday.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-injury-update-week-16/93394949007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "kent state vs kentucky",
+  "traffic": 200,
+  "started": "2026-12-28T20:20:00Z",
+  "seen": "2026-12-28T20:46:48Z",
+  "news": [
+   {
+    "title": "LSU 125-37 Alcorn State (Dec 27, 2026) Game Recap",
+    "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401912976",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "kate middleton surprise beauty christmas",
+  "traffic": 2000,
+  "started": "2026-12-28T20:10:00Z",
+  "seen": "2026-12-28T20:46:48Z",
+  "news": [
+   {
+    "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+    "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "rieger lorenz",
+  "traffic": 1000,
+  "started": "2026-12-28T20:10:00Z",
+  "seen": "2026-12-28T20:46:48Z",
   "news": []
  }
 ]
