@@ -1,9 +1,81 @@
 [
  {
   "title": "gabriel soto",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T16:00:00Z",
-  "seen": "2026-12-28T16:17:16Z",
+  "seen": "2026-12-28T16:47:25Z",
   "news": []
+ },
+ {
+  "title": "goldie hawn winter wonderland house",
+  "traffic": 200,
+  "started": "2026-12-28T16:30:00Z",
+  "seen": "2026-12-28T16:47:25Z",
+  "news": [
+   {
+    "title": "Goldie Hawn's famous family open doors to multi-million-dollar Colorado winter wonderland home — but fans are distracted",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/goldie-hawns-famous-family-open-114822710.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Kate Hudson Shares Photos of Aspen Holiday Celebration with Her Kids, Brother Oliver and Mom Goldie Hawn",
+    "url": "https://people.com/kate-hudson-holiday-festivities-kids-brother-oliver-mom-goldie-hawn-photos-12422058",
+    "source": "People"
+   },
+   {
+    "title": "Kate Hudson shares intimate glimpse at family’s Christmas — after very raunchy admission about holiday tradition",
+    "url": "https://pagesix.com/2026/12/28/parents/kate-hudson-shares-intimate-glimpse-at-familys-christmas-after-very-raunchy-admission-about-holiday-tradition/",
+    "source": "Page Six"
+   }
+  ]
+ },
+ {
+  "title": "six kings slam 2026",
+  "traffic": 200,
+  "started": "2026-12-28T16:30:00Z",
+  "seen": "2026-12-28T16:47:25Z",
+  "news": [
+   {
+    "title": "Six Kings Slam 2026 Bracket, Schedule, Prize Money and More for Tennis Exhibition",
+    "url": "https://bleacherreport.com/articles/25548704-six-kings-slam-2026-bracket-schedule-prize-money-and-more-tennis-exhibition",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "“They Look Dead Inside” – Fans Unimpressed By Carlos Alcaraz, Novak Djokovic, Alexander Zverev & Co.’s ‘Hyped’ Promo For Six Kings Slam",
+    "url": "https://sports.yahoo.com/tennis/articles/look-dead-inside-fans-unimpressed-195020652.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "blue jays vladimir guerrero jr",
+  "traffic": 200,
+  "started": "2026-12-28T16:20:00Z",
+  "seen": "2026-12-28T16:47:25Z",
+  "news": [
+   {
+    "title": "Blue Jays’ Vladimir Guerrero Jr Suffers Unfortunate Health Setback With New Team During Lockout",
+    "url": "https://sports.yahoo.com/mlb/articles/blue-jays-vladimir-guerrero-jr-135417117.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "anna duggar christmas outfit",
+  "traffic": 5000,
+  "started": "2026-12-28T16:10:00Z",
+  "seen": "2026-12-28T16:47:25Z",
+  "news": [
+   {
+    "title": "Anna Duggar now – Josh Duggar's wife wears revealing outfit in rare appearance",
+    "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/28/anna-duggar-now-rare-appearance/93394535007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Anna Duggar Wears Short Skirt and Sleeveless Top in Rare Photo",
+    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anna-duggar-wears-short-skirt-204130443.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]

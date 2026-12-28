@@ -5189,14 +5189,14 @@
   "title": "spx",
   "traffic": 200,
   "started": "2026-12-28T15:20:00Z",
-  "seen": "2026-12-28T16:17:16Z",
+  "seen": "2026-12-28T16:47:25Z",
   "news": []
  },
  {
   "title": "jay clayton",
   "traffic": 500,
   "started": "2026-12-28T15:10:00Z",
-  "seen": "2026-12-28T16:17:16Z",
+  "seen": "2026-12-28T16:47:25Z",
   "news": []
  },
  {
@@ -5257,7 +5257,7 @@
   "title": "carlos gimenez",
   "traffic": 500,
   "started": "2026-12-28T15:50:00Z",
-  "seen": "2026-12-28T16:17:16Z",
+  "seen": "2026-12-28T16:47:25Z",
   "news": [
    {
     "title": "South Florida Rep. Mario Diaz Balart reacts to U.S. military strikes on Cuba",
@@ -5270,19 +5270,30 @@
   "title": "january 2027 calendar",
   "traffic": 1000,
   "started": "2026-12-28T15:40:00Z",
-  "seen": "2026-12-28T16:17:16Z",
-  "news": []
+  "seen": "2026-12-28T16:47:25Z",
+  "news": [
+   {
+    "title": "The best PTO days to request in 2027",
+    "url": "https://www.axios.com/2026/12/27/vacation-days-pto-maximize",
+    "source": "Axios"
+   }
+  ]
  },
  {
   "title": "mock draft",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T15:40:00Z",
-  "seen": "2026-12-28T16:17:16Z",
+  "seen": "2026-12-28T16:47:25Z",
   "news": [
    {
     "title": "Updating Eagles' 2027 draft pick with just 2 games to go",
     "url": "https://sports.yahoo.com/nfl/articles/updating-eagles-2027-draft-pick-091616928.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Eagles move into top 5 of 2027 NFL draft order after Week 16 results",
+    "url": "https://theeagleswire.usatoday.com/story/sports/nfl/eagles/2026/12/27/eagles-2027-nfl-draft-order-top-five-pick-week-16-jaguars-howie-roseman/93390340007/",
+    "source": "USA Today"
    }
   ]
  }
