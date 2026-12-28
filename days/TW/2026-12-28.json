@@ -1282,21 +1282,21 @@
   "title": "全昭旻",
   "traffic": 200,
   "started": "2026-12-28T06:50:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": []
  },
  {
   "title": "4938",
   "traffic": 100,
   "started": "2026-12-28T06:50:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": []
  },
  {
   "title": "成長津貼",
-  "traffic": 100,
+  "traffic": 500,
   "started": "2026-12-28T06:50:00Z",
-  "seen": "2026-12-28T07:17:36Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": []
  },
  {
@@ -1354,14 +1354,14 @@
   "title": "cuba",
   "traffic": 2000,
   "started": "2026-12-28T07:20:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": []
  },
  {
   "title": "日經平均指數",
   "traffic": 200,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": [
    {
     "title": "《日股早盤》半導體軟 日經跌235點；MLCC漲",
@@ -1377,6 +1377,11 @@
     "title": "日股收盤／日經跌370點 半導體股拖累、午後一度跌逾460點",
     "url": "https://today.line.me/tw/v3/article/gzWkYRG",
     "source": "LINE TODAY"
+   },
+   {
+    "title": "《日股早盤》半導體軟 日經跌235點；MLCC漲",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=72f2d5a5-1f66-4e6c-81b4-223264fe30af",
+    "source": "MoneyDJ"
    }
   ]
  },
@@ -1384,7 +1389,7 @@
   "title": "快閃記憶體",
   "traffic": 500,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": [
    {
     "title": "快閃記憶體價格崩近6成！股東笑不出來 股海老牛反喊「太好了」原因曝光",
@@ -1412,21 +1417,21 @@
   "title": "asml",
   "traffic": 200,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": []
  },
  {
   "title": "2887",
   "traffic": 200,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": []
  },
  {
   "title": "4919",
   "traffic": 200,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:17:18Z",
   "news": []
  },
  {
@@ -1435,5 +1440,28 @@
   "started": "2026-12-28T07:40:00Z",
   "seen": "2026-12-28T08:47:43Z",
   "news": []
+ },
+ {
+  "title": "綜藝玩很大",
+  "traffic": 200,
+  "started": "2026-12-28T09:00:00Z",
+  "seen": "2026-12-28T09:17:18Z",
+  "news": [
+   {
+    "title": "小鬼生前《玩很大》連敗陷低潮！KID登門才知他私下有多拚",
+    "url": "https://tw.news.yahoo.com/%E5%B0%8F%E9%AC%BC%E7%94%9F%E5%89%8D-%E7%8E%A9%E5%BE%88%E5%A4%A7-%E9%80%A3%E6%95%97%E9%99%B7%E4%BD%8E%E6%BD%AE-kid%E7%99%BB%E9%96%80%E6%89%8D%E7%9F%A5%E4%BB%96%E7%A7%81%E4%B8%8B%E6%9C%89%E5%A4%9A%E6%8B%9A-073240357.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "莎莎情牽男友20年盼明年嫁 認了結婚就差這一步",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5685913",
+    "source": "自由時報"
+   },
+   {
+    "title": "坤達回《玩很大》有譜？ 憲哥親吐真實現況 小鬼生前狂練KID見這幕鼻酸",
+    "url": "https://star.ettoday.net/news/3296033",
+    "source": "ETtoday"
+   }
+  ]
  }
 ]
