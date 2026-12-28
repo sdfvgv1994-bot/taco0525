@@ -4133,9 +4133,9 @@
  },
  {
   "title": "prison",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T10:10:00Z",
-  "seen": "2026-12-28T11:17:21Z",
+  "seen": "2026-12-28T11:47:19Z",
   "news": [
    {
     "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
@@ -4178,14 +4178,14 @@
   "title": "power outage near me",
   "traffic": 100,
   "started": "2026-12-28T11:00:00Z",
-  "seen": "2026-12-28T11:17:21Z",
+  "seen": "2026-12-28T11:47:19Z",
   "news": []
  },
  {
   "title": "state of emergency nj",
   "traffic": 100,
   "started": "2026-12-28T10:50:00Z",
-  "seen": "2026-12-28T11:17:21Z",
+  "seen": "2026-12-28T11:47:19Z",
   "news": [
    {
     "title": "NEXT Weather Alert: Nor'easter set to bring rain, wind, flooding to Philadelphia area Monday",
@@ -4196,9 +4196,9 @@
  },
  {
   "title": "japan",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T10:40:00Z",
-  "seen": "2026-12-28T11:17:21Z",
+  "seen": "2026-12-28T11:47:19Z",
   "news": [
    {
     "title": "Japan executes 2 death row inmates including 2016 care home killer",
@@ -4214,9 +4214,9 @@
  },
  {
   "title": "notam",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T10:30:00Z",
-  "seen": "2026-12-28T11:17:21Z",
+  "seen": "2026-12-28T11:47:19Z",
   "news": [
    {
     "title": "FAA Bans U.S. Aircraft From Cuban Airspace",
@@ -4230,6 +4230,64 @@
   "traffic": 100,
   "started": "2026-12-28T10:00:00Z",
   "seen": "2026-12-28T11:17:21Z",
+  "news": []
+ },
+ {
+  "title": "how can steelers make playoffs",
+  "traffic": 2000,
+  "started": "2026-12-28T11:30:00Z",
+  "seen": "2026-12-28T11:47:19Z",
+  "news": [
+   {
+    "title": "Steelers playoff odds: Pittsburgh hangs onto playoff spot after Patriots, Browns losses",
+    "url": "https://sports.yahoo.com/nfl/articles/steelers-playoff-odds-pittsburgh-hangs-075654672.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "погода",
+  "traffic": 200,
+  "started": "2026-12-28T11:30:00Z",
+  "seen": "2026-12-28T11:47:19Z",
+  "news": []
+ },
+ {
+  "title": "dow futures",
+  "traffic": 500,
+  "started": "2026-12-28T11:10:00Z",
+  "seen": "2026-12-28T11:47:19Z",
+  "news": [
+   {
+    "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+    "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+    "source": "CNBC"
+   }
+  ]
+ },
+ {
+  "title": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
+  "traffic": 100,
+  "started": "2026-12-28T11:10:00Z",
+  "seen": "2026-12-28T11:47:19Z",
+  "news": [
+   {
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "url": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+    "source": "BBC"
+   },
+   {
+    "title": "Extreme snowfall kills at least nine in Kashmir region",
+    "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "wdbj7",
+  "traffic": 200,
+  "started": "2026-12-28T10:50:00Z",
+  "seen": "2026-12-28T11:47:19Z",
   "news": []
  }
 ]
