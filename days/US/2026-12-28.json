@@ -2515,5 +2515,137 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "bhayshul tuten",
+  "traffic": 2000,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": [
+   {
+    "title": "NFL Week 16 bold predictions: Bhayshul Tuten, Jahmyr Gibbs run wild over NFC East squads",
+    "url": "https://www.nfl.com/news/nfl-week-16-bold-predictions-bhayshul-tuten-jahmyr-gibbs-run-wild-over-nfc-east-squads",
+    "source": "NFL"
+   }
+  ]
+ },
+ {
+  "title": "jerry jones",
+  "traffic": 1000,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": [
+   {
+    "title": "Cowboys' Jerry Jones laments 'bum rap' about spending on coaches",
+    "url": "https://www.espn.com/nfl/story/_/id/50874641/cowboys-jerry-jones-laments-bum-rap-coach-spending",
+    "source": "ESPN"
+   },
+   {
+    "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "george pickens",
+  "traffic": 1000,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": [
+   {
+    "title": "Stephen Jones: George Pickens’ violation of team rules will factor into offseason decision",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stephen-jones-george-pickens-violation-of-team-rules-will-factor-into-offseason-decision",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Cowboys WR George Pickens posts on his social media: 'Everyone needs a scapegoat'",
+    "url": "https://sports.yahoo.com/nfl/article/cowboys-wr-george-pickens-posts-on-his-social-media-everyone-needs-a-scapegoat-222337223.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "'Coach's decision': Cowboys WR Pickens benched for opening series of road loss",
+    "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "ceedee lamb",
+  "traffic": 1000,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": [
+   {
+    "title": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K",
+    "url": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "météo demain",
+  "traffic": 500,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": []
+ },
+ {
+  "title": "clima para amanhã",
+  "traffic": 1000,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": []
+ },
+ {
+  "title": "tina fey",
+  "traffic": 500,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": []
+ },
+ {
+  "title": "richard branson",
+  "traffic": 200,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": [
+   {
+    "title": "Richard Branson Honors Late Wife Joan on Their 37th Wedding Anniversary",
+    "url": "https://people.com/richard-branson-honors-late-wife-joan-on-their-37th-wedding-anniversary-12402757",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "columbus blue jackets",
+  "traffic": 500,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": [
+   {
+    "title": "Columbus Blue Jackets Lines, Defensive Pairings, & Scratches For Tonight's Game vs. Edmonton Oilers",
+    "url": "https://sports.yahoo.com/nhl/articles/columbus-blue-jackets-lines-defensive-202641758.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "grizzlies - lakers",
+  "traffic": 200,
+  "started": "2026-12-28T01:30:00Z",
+  "seen": "2026-12-28T01:47:49Z",
+  "news": [
+   {
+    "title": "Is Luka Doncic playing tonight? Lakers vs. Grizzlies injury report",
+    "url": "https://sports.yahoo.com/nba/articles/luka-doncic-playing-tonight-lakers-163836358.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Luka Dončić out for Christmas Day game against Sixers",
+    "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
+    "source": "NBA"
+   }
+  ]
  }
 ]
