@@ -471,7 +471,7 @@
   "title": "demar derozan",
   "traffic": 5000,
   "started": "2026-12-28T19:30:00Z",
-  "seen": "2026-12-28T19:47:00Z",
+  "seen": "2026-12-28T20:17:00Z",
   "news": [
    {
     "title": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources",
@@ -482,6 +482,16 @@
     "title": "DeMar DeRozan not with Nuggets, sides reportedly discussing future",
     "url": "https://www.nbcsports.com/nba/news/demar-derozan-not-with-nuggets-sides-reportedly-discussion-future",
     "source": "NBC Sports"
+   },
+   {
+    "title": "Sources -- Nuggets granting veteran DeMar DeRozan his release",
+    "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
+    "source": "ESPN"
+   },
+   {
+    "title": "DeMar DeRozan's Top Landing Spots After Reportedly Being Released from Nuggets Contract",
+    "url": "https://bleacherreport.com/articles/25549888-demar-derozans-top-landing-spots-after-reportedly-being-released-nuggets-contract",
+    "source": "Bleacher Report"
    }
   ]
  },
@@ -489,7 +499,7 @@
   "title": "rose bowl",
   "traffic": 2000,
   "started": "2026-12-28T19:30:00Z",
-  "seen": "2026-12-28T19:47:00Z",
+  "seen": "2026-12-28T20:17:00Z",
   "news": [
    {
     "title": "2027 Rose Bowl weather forecast: Rare metorogical event threatening to dump rain on CFP quarterfinal",
@@ -525,7 +535,7 @@
   "title": "joe mixon seahawks debut",
   "traffic": 200,
   "started": "2026-12-28T19:30:00Z",
-  "seen": "2026-12-28T19:47:00Z",
+  "seen": "2026-12-28T20:17:00Z",
   "news": [
    {
     "title": "Mike Florio's Joe Mixon report was so bad that even NBC Sports would've been better off ignoring it",
@@ -549,6 +559,84 @@
   "traffic": 200,
   "started": "2026-12-28T18:50:00Z",
   "seen": "2026-12-28T19:47:00Z",
+  "news": []
+ },
+ {
+  "title": "gta patch",
+  "traffic": 500,
+  "started": "2026-12-28T20:00:00Z",
+  "seen": "2026-12-28T20:17:00Z",
+  "news": [
+   {
+    "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
+    "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "porto vs nacional",
+  "traffic": 500,
+  "started": "2026-12-28T19:50:00Z",
+  "seen": "2026-12-28T20:17:00Z",
+  "news": []
+ },
+ {
+  "title": "kate middleton",
+  "traffic": 500,
+  "started": "2026-12-28T19:50:00Z",
+  "seen": "2026-12-28T20:17:00Z",
+  "news": [
+   {
+    "title": "Signs That Kate Middleton Was \"Overwhelmed\" on Christmas Day Walkabout Amid Viral Clip Scandal",
+    "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/signs-kate-middleton-overwhelmed-christmas-134203088.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "giga chikadze",
+  "traffic": 500,
+  "started": "2026-12-28T19:50:00Z",
+  "seen": "2026-12-28T20:17:00Z",
+  "news": [
+   {
+    "title": "Video: Shara Magomedov clocks Giga Chikadze in massive brawl at press conference",
+    "url": "https://mmajunkie.usatoday.com/story/sports/mma/2026/12/28/shara-magomedov-punches-giga-chikadze-massive-hype-fc-brawl-ufc-fighters-mma/93398442007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "trump mexico",
+  "traffic": 200,
+  "started": "2026-12-28T19:50:00Z",
+  "seen": "2026-12-28T20:17:00Z",
+  "news": [
+   {
+    "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
+    "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+    "source": "CBS News"
+   },
+   {
+    "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
+    "source": "彭博"
+   }
+  ]
+ },
+ {
+  "title": "vancouver international airport",
+  "traffic": 200,
+  "started": "2026-12-28T19:50:00Z",
+  "seen": "2026-12-28T20:17:00Z",
+  "news": []
+ },
+ {
+  "title": "madison hock",
+  "traffic": 200,
+  "started": "2026-12-28T19:50:00Z",
+  "seen": "2026-12-28T20:17:00Z",
   "news": []
  }
 ]
