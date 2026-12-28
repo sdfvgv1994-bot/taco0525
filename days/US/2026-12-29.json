@@ -247,14 +247,14 @@
   "title": "robinhood",
   "traffic": 1000,
   "started": "2026-12-28T18:00:00Z",
-  "seen": "2026-12-28T18:17:24Z",
+  "seen": "2026-12-28T18:47:40Z",
   "news": []
  },
  {
   "title": "jauan jennings",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T17:50:00Z",
-  "seen": "2026-12-28T18:17:24Z",
+  "seen": "2026-12-28T18:47:40Z",
   "news": [
    {
     "title": "Jauan Jennings agrees to sign with Commanders practice squad",
@@ -272,21 +272,21 @@
   "title": "the irishman",
   "traffic": 500,
   "started": "2026-12-28T17:50:00Z",
-  "seen": "2026-12-28T18:17:24Z",
+  "seen": "2026-12-28T18:47:40Z",
   "news": []
  },
  {
   "title": "marítimo vs braga",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T17:50:00Z",
-  "seen": "2026-12-28T18:17:24Z",
+  "seen": "2026-12-28T18:47:40Z",
   "news": []
  },
  {
   "title": "how did the today show hosts announce emilie ikeda's baby birth",
   "traffic": 1000,
   "started": "2026-12-28T17:40:00Z",
-  "seen": "2026-12-28T18:17:24Z",
+  "seen": "2026-12-28T18:47:40Z",
   "news": [
    {
     "title": "‘Today’ Hosts Celebrate Star Welcoming Baby No. 1 on Christmas",
@@ -306,5 +306,89 @@
   "started": "2026-12-28T17:10:00Z",
   "seen": "2026-12-28T18:17:24Z",
   "news": []
+ },
+ {
+  "title": "michael hawkins jr",
+  "traffic": 500,
+  "started": "2026-12-28T18:20:00Z",
+  "seen": "2026-12-28T18:47:40Z",
+  "news": [
+   {
+    "title": "History Says Big 12 Player of the Year is in Mike Hawkins Jr.'s Future at WVU",
+    "url": "https://www.si.com/college/westvirginia/football/history-says-big-12-player-of-the-year-is-in-mike-hawkins-jr-s-future-at-wvu",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "st. brown availability lions giants",
+  "traffic": 2000,
+  "started": "2026-12-28T18:20:00Z",
+  "seen": "2026-12-28T18:47:40Z",
+  "news": [
+   {
+    "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
+    "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer",
+    "source": "FOX Sports"
+   },
+   {
+    "title": "Fantasy Football Injury News: Amon-Ra St. Brown Wants to Play on Monday Night Football",
+    "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-injury-news-amon-175720064.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR",
+    "url": "https://www.usatoday.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-injury-update-week-16/93394949007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "golden knights vs wild",
+  "traffic": 2000,
+  "started": "2026-12-28T18:10:00Z",
+  "seen": "2026-12-28T18:47:40Z",
+  "news": [
+   {
+    "title": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday",
+    "url": "https://www.espn.com/nhl/story/_/id/50891872/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+    "source": "ESPN"
+   },
+   {
+    "title": "Wild vs. Golden Knights live stream: How to watch NHL, TV channel, start time",
+    "url": "https://sports.yahoo.com/nhl/articles/wild-vs-golden-knights-live-180000693.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "al ahly vs al ittihad",
+  "traffic": 200,
+  "started": "2026-12-28T18:10:00Z",
+  "seen": "2026-12-28T18:47:40Z",
+  "news": []
+ },
+ {
+  "title": "shedeur sanders stays in bounds",
+  "traffic": 500,
+  "started": "2026-12-28T17:50:00Z",
+  "seen": "2026-12-28T18:47:40Z",
+  "news": [
+   {
+    "title": "Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss",
+    "url": "https://www.foxnews.com/outkick-sports/shedeur-sanders-shares-mind-numbing-answer-staying-bounds-crucial-play-browns-loss",
+    "source": "Fox News"
+   },
+   {
+    "title": "“Jerry Jeudy Is Absolutely Right,” “Never Had That Type of Issue With Deshaun Watson”: NFL Fans React to Shedeur Sanders Arguing With Browns WR on Sidelines",
+    "url": "https://sports.yahoo.com/nfl/articles/jerry-jeudy-absolutely-never-had-173815116.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Shedeur Sanders has confusing answer for questionable late-game decision",
+    "url": "https://www.usatoday.com/story/sports/nfl/browns/2026/12/28/shedeur-sanders-fourth-quarter-mistake-browns-ravens/93396621007/",
+    "source": "USA Today"
+   }
+  ]
  }
 ]
