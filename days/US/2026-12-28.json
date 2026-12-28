@@ -2647,5 +2647,147 @@
     "source": "NBA"
    }
   ]
+ },
+ {
+  "title": "cam little",
+  "traffic": 5000,
+  "started": "2026-12-28T02:00:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jake-moody-makes-64-yard-field-goal-chad-ryland-makes-62-yard-field-goal-minutes-apart",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Jake Moody puts Falcons on the board with 30-yard FG",
+    "url": "https://www.nfl.com/videos/jake-moody-puts-falcons-on-the-board-with-30-yard-fg",
+    "source": "NFL"
+   },
+   {
+    "title": "Can't-Miss Play: Chad Ryland's 62-yard FG marks the longest of his NFL career so far",
+    "url": "https://sports.yahoo.com/general/videos/cant-miss-play-chad-rylands-194224632.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "shavon revel",
+  "traffic": 1000,
+  "started": "2026-12-28T02:00:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "Cowboys' Shavon Revel: Good to go for Week 16",
+    "url": "https://www.cbssports.com/fantasy/football/news/cowboys-shavon-revel-good-to-go-for-week-16/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "cowboys injury",
+  "traffic": 500,
+  "started": "2026-12-28T02:00:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "Cowboys WR Dealt Season-Ending Injury News",
+    "url": "https://sports.yahoo.com/nfl/articles/cowboys-wr-dealt-season-ending-205819612.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Cowboys' Tyler Goodson: Back in action in Week 16",
+    "url": "https://www.cbssports.com/fantasy/football/news/cowboys-tyler-goodson-back-in-action-in-week-16/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "carter bryant",
+  "traffic": 500,
+  "started": "2026-12-28T02:00:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": []
+ },
+ {
+  "title": "mariska hargitay",
+  "traffic": 1000,
+  "started": "2026-12-28T02:00:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "Mariska Hargitay Teases Broadway Return After Her ‘Life-Changing’ Debut: ‘Oh, You’ll See Me Again’",
+    "url": "https://people.com/mariska-hargitay-teases-broadway-return-after-every-brilliant-thing-12413005",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "celine dion",
+  "traffic": 500,
+  "started": "2026-12-28T02:00:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": []
+ },
+ {
+  "title": "rob lowe",
+  "traffic": 2000,
+  "started": "2026-12-28T01:50:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "Rob Lowe Recalls Getting Kicked in the Crotch by His Son After Dressing Up as Bigfoot to Scare His Kids (Exclusive)",
+    "url": "https://people.com/rob-lowe-kicked-in-the-crotch-by-his-son-exclusive-12411101",
+    "source": "People"
+   },
+   {
+    "title": "Chad Lowe Details His Search for Meaning 2 Months After Daughter Fiona’s Death",
+    "url": "https://www.eonline.com/news/1439072/chad-lowe-details-search-for-meaning-after-daughter-fionas-death",
+    "source": "E! News"
+   },
+   {
+    "title": "Chad Lowe's new message for late daughter Fiona, 13, is beyond heartbreaking",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chad-lowes-message-daughter-fiona-194411486.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "anthony campanile",
+  "traffic": 500,
+  "started": "2026-12-28T01:50:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": []
+ },
+ {
+  "title": "jake ferguson",
+  "traffic": 500,
+  "started": "2026-12-28T01:50:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "Cowboys TE Jake Ferguson has season-ending surgery",
+    "url": "https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "lakers vs grizzlies",
+  "traffic": 200,
+  "started": "2026-12-28T01:50:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "Is Luka Doncic playing tonight? Lakers vs. Grizzlies injury report",
+    "url": "https://sports.yahoo.com/nba/articles/luka-doncic-playing-tonight-lakers-163836358.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Luka Dončić out for Christmas Day game against Sixers",
+    "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
+    "source": "NBA"
+   }
+  ]
  }
 ]

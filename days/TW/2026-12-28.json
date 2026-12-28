@@ -439,10 +439,26 @@
  },
  {
   "title": "台新新光金融控股",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T00:50:00Z",
-  "seen": "2026-12-28T01:47:49Z",
-  "news": []
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "跨年小心領不到錢！12/31起2大銀行合併新制上路，網銀ATM停機看這",
+    "url": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E5%B0%8F%E5%BF%83%E9%A0%98%E4%B8%8D%E5%88%B0%E9%8C%A2-12-31%E8%B5%B72%E5%A4%A7%E9%8A%80%E8%A1%8C%E5%90%88%E4%BD%B5%E6%96%B0%E5%88%B6%E4%B8%8A%E8%B7%AF-%E7%B6%B2%E9%8A%80atm%E5%81%9C%E6%A9%9F%E7%9C%8B%E9%80%99-000000235.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "ATM提款注意！12/31起4大銀行新制上路「有錢也領不出」，全台網銀/ 金融卡都受影響",
+    "url": "https://www.storm.mg/lifestyle/11194575",
+    "source": "風傳媒"
+   },
+   {
+    "title": "跨年先領錢！4銀行元旦合併大停機 新光ATM停逾78小時",
+    "url": "https://finance.ettoday.net/news/3295417",
+    "source": "ETtoday"
+   }
+  ]
  },
  {
   "title": "駭客",
@@ -543,16 +559,16 @@
  },
  {
   "title": "鄭正鈐",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T01:30:00Z",
-  "seen": "2026-12-28T01:47:49Z",
+  "seen": "2026-12-28T02:17:13Z",
   "news": []
  },
  {
   "title": "快艇對 76人",
   "traffic": 200,
   "started": "2026-12-28T01:30:00Z",
-  "seen": "2026-12-28T01:47:49Z",
+  "seen": "2026-12-28T02:17:13Z",
   "news": [
    {
     "title": "背部與坐骨神經不適 LeBron James客場戰快艇確定缺席",
@@ -568,6 +584,11 @@
     "title": "本季看不到詹杜對決！詹皇突因腰痛避戰KD 名嘴諷：原因太明顯了",
     "url": "https://www.nownews.com/news/6903041",
     "source": "NOWnews"
+   },
+   {
+    "title": "NBA》76人終止4連敗卻折損Embiid 腳傷恐讓他缺席對湖人的聖誕大戰",
+    "url": "https://tw.sports.yahoo.com/news/nba%E3%80%8B76%E4%BA%BA%E7%B5%82%E6%AD%A24%E9%80%A3%E6%95%97%E5%8D%BB%E6%8A%98%E6%90%8Dembiid-%E8%85%B3%E5%82%B7%E6%81%90%E8%AE%93%E4%BB%96%E7%BC%BA%E5%B8%AD%E5%B0%8D%E6%B9%96%E4%BA%BA%E7%9A%84%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0-063151449.html",
+    "source": "Yahoo運動"
    }
   ]
  },
@@ -575,28 +596,44 @@
   "title": "請告訴我台股封關倒數4天重返4萬點的走勢,以及內資作帳與美國晶片管制的最新影響。",
   "traffic": 100,
   "started": "2026-12-28T01:30:00Z",
-  "seen": "2026-12-28T01:47:49Z",
+  "seen": "2026-12-28T02:17:13Z",
   "news": []
  },
  {
   "title": "中華資安",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T01:30:00Z",
-  "seen": "2026-12-28T01:47:49Z",
-  "news": []
+  "seen": "2026-12-28T02:17:13Z",
+  "news": [
+   {
+    "title": "資安妖股它兩週漲幅逾200% 法人這樣看",
+    "url": "https://inews.setn.com/news/1962048",
+    "source": "三立"
+   },
+   {
+    "title": "資安股暫代科技股最強選手 台廠10強出列",
+    "url": "https://tw.news.yahoo.com/%E8%B3%87%E5%AE%89%E8%82%A1%E6%9A%AB%E4%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E6%9C%80%E5%BC%B7%E9%81%B8%E6%89%8B-%E5%8F%B0%E5%BB%A010%E5%BC%B7%E5%87%BA%E5%88%97-235000661.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "AI 駭客、量子威脅雙重夾擊！台股四大類 20 檔資安 PQC 概念股一次看",
+    "url": "https://finance.technews.tw/2026/12/28/quantum-threat/",
+    "source": "科技新報"
+   }
+  ]
  },
  {
   "title": "中磊",
   "traffic": 100,
   "started": "2026-12-28T01:20:00Z",
-  "seen": "2026-12-28T01:47:49Z",
+  "seen": "2026-12-28T02:17:13Z",
   "news": []
  },
  {
   "title": "文化大學",
   "traffic": 100,
   "started": "2026-12-28T01:20:00Z",
-  "seen": "2026-12-28T01:47:49Z",
+  "seen": "2026-12-28T02:17:13Z",
   "news": [
    {
     "title": "王子奇性醜聞文大董座嘆家門不幸- 國際",
@@ -619,14 +656,14 @@
   "title": "湖人對灰熊",
   "traffic": 500,
   "started": "2026-12-28T01:10:00Z",
-  "seen": "2026-12-28T01:47:49Z",
+  "seen": "2026-12-28T02:17:13Z",
   "news": []
  },
  {
   "title": "台鐵",
   "traffic": 1000,
   "started": "2026-12-28T01:10:00Z",
-  "seen": "2026-12-28T01:47:49Z",
+  "seen": "2026-12-28T02:17:13Z",
   "news": [
    {
     "title": "上班上學好難！台鐵新左營站號誌故障列車延誤 通勤族哀怨",
@@ -644,5 +681,12 @@
     "source": "Yahoo新聞"
    }
   ]
+ },
+ {
+  "title": "所羅門",
+  "traffic": 100,
+  "started": "2026-12-28T01:50:00Z",
+  "seen": "2026-12-28T02:17:13Z",
+  "news": []
  }
 ]
