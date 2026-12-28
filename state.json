@@ -1,7 +1,7 @@
 {
  "daily_tries": {
   "count": 1,
-  "day": "2026-12-28"
+  "day": "2026-12-29"
  },
  "first_collect": "2026-12-26T05:02:41Z",
  "last_by_country": {
@@ -10,7 +10,7 @@
   "US": "2026-12-28T23:17:16Z"
  },
  "last_collect": "2026-12-28T23:17:16Z",
- "last_daily": "2026-12-28",
+ "last_daily": "2026-12-29",
  "last_weekly": "2026-12-27",
  "shown": [
   {
@@ -348,9 +348,181 @@
     }
    ],
    "title": "火箭對雷霆"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "跨年連假天氣一次看 今天天氣回暖、跨年夜低溫17℃ 冷氣團接力再降溫",
+     "url": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E9%80%A3%E5%81%87%E5%A4%A9%E6%B0%A3%E4%B8%80%E6%AC%A1%E7%9C%8B-%E4%BB%8A%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%9B%9E%E6%9A%96%E3%80%81%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%BD%8E%E6%BA%AB17%E2%84%83-%E5%86%B7%E6%B0%A3%E5%9C%98%E6%8E%A5%E5%8A%9B%E5%86%8D%E9%99%8D%E6%BA%AB-023501142.html"
+    },
+    {
+     "title": "跨年連假天氣一圖看懂！這天急凍剩12度，６縣市恐下雨、元旦曙光碰運氣",
+     "url": "https://supertaste.tvbs.com.tw/hot/363137"
+    },
+    {
+     "title": "低溫特報",
+     "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html"
+    }
+   ],
+   "title": "天氣"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "寒流急凍「全台4天228人OHCA」 猝死不只找上老人！醫揭2高風險時刻",
+     "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81%E6%80%A5%E5%87%8D-%E5%85%A8%E5%8F%B04%E5%A4%A9228%E4%BA%BAohca-%E7%8C%9D%E6%AD%BB%E4%B8%8D%E5%8F%AA%E6%89%BE%E4%B8%8A%E8%80%81%E4%BA%BA-%E9%86%AB%E6%8F%AD2%E9%AB%98%E9%A2%A8%E9%9A%AA%E6%99%82%E5%88%BB-075622548.html"
+    },
+    {
+     "title": "冷空氣發威 醫示警三高族群與長輩留意溫差｜20261227 公視午間新聞 ｜ 公視新聞 PNN",
+     "url": "https://news.pts.org.tw/video/24363"
+    }
+   ],
+   "title": "pchome online新闻"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "和大開盤直攻漲停！人形機器人減速機布局添想像空間",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5685450"
+    },
+    {
+     "title": "13檔機器人概念股一次看，誰已出貨、誰還在送樣？為何大摩看好和大、上銀？",
+     "url": "https://www.bnext.com.tw/article/93669/robot-concept-stocks-taiwan-2026"
+    },
+    {
+     "title": "大摩估2050年機器人產值達25兆美元 和大、穎漢亮燈漲停",
+     "url": "https://news.tvbs.com.tw/money/4071429"
+    }
+   ],
+   "title": "1536"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "台灣又有10所私立學校退場！3間大學宣布合併、70年名校也停招，新校名/ 學生去向一次看",
+     "url": "https://www.storm.mg/lifestyle/11194783"
+    },
+    {
+     "title": "台灣2所國立大學要合併了！最快2028年正式掛牌，新校名/併校進度/ 退場學校一次看",
+     "url": "https://www.storm.mg/lifestyle/11194700"
+    }
+   ],
+   "title": "學校"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "接連入選00919、00929新成分股！「這檔記憶體」已連5日收紅 三大法人連買10日再加碼5406張",
+     "url": "https://tw.stock.yahoo.com/news/%E6%8E%A5%E9%80%A3%E5%85%A5%E9%81%B800919-00929%E6%96%B0%E6%88%90%E5%88%86%E8%82%A1-%E9%80%99%E6%AA%94%E8%A8%98%E6%86%B6%E9%AB%94-%E5%B7%B2%E9%80%A35%E6%97%A5%E6%94%B6%E7%B4%85-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E9%80%A3%E8%B2%B710%E6%97%A5%E5%86%8D%E5%8A%A0%E7%A2%BC5406%E5%BC%B5-124500495.html"
+    },
+    {
+     "title": "00929成份股增加台積電等16檔、00943納入仁寶等17檔",
+     "url": "https://www.ctee.com.tw/news/20261228701553-430403"
+    },
+    {
+     "title": "00929等三檔台股 ETF 換股出爐！成分股納入台積電、環球晶、群聯等",
+     "url": "https://money.udn.com/money/story/5618/9966725?from=edn_newestlist_cate_side"
+    }
+   ],
+   "title": "00929成分股最新調整名單有哪些,台積電納入與鴻海剔除何時生效?"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "Dcard主持人Andrew驚爆離婚 親揭夫妻分歧原因 證實已恢單",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5686202"
+    },
+    {
+     "title": "無預警離婚！Dcard《電車吃漢》安主證實已結束4年婚姻",
+     "url": "https://tw.news.yahoo.com/%E7%84%A1%E9%A0%90%E8%AD%A6%E9%9B%A2%E5%A9%9A-dcard-%E9%9B%BB%E8%BB%8A%E5%90%83%E6%BC%A2-%E5%AE%89%E4%B8%BB%E8%AD%89%E5%AF%A6%E5%B7%B2%E7%B5%90%E6%9D%9F4%E5%B9%B4%E5%A9%9A%E5%A7%BB-121300361.html"
+    },
+    {
+     "title": "Dcard安主無預警宣布離婚 結束4年婚姻心聲曝",
+     "url": "https://star.setn.com/news/1963038?utm_campaign=viewallnews"
+    }
+   ],
+   "title": "andrew 離婚"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "NBA》灰狼作客勇士！聖誕大戰都在主場吞敗 急需重新找回勝利節奏",
+     "url": "https://tw.sports.yahoo.com/news/nba-%E7%81%B0%E7%8B%BC%E4%BD%9C%E5%AE%A2%E5%8B%87%E5%A3%AB-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0%E9%83%BD%E5%9C%A8%E4%B8%BB%E5%A0%B4%E5%90%9E%E6%95%97-%E6%80%A5%E9%9C%80%E9%87%8D%E6%96%B0%E6%89%BE%E5%9B%9E%E5%8B%9D%E5%88%A9%E7%AF%80%E5%A5%8F-094855602.html"
+    },
+    {
+     "title": "不老詹皇率七六人踢館快艇 今日賽事預告與轉播",
+     "url": "https://sports.ltn.com.tw/news/breakingnews/5685087"
+    },
+    {
+     "title": "NBA 文字直播 黃蜂 和 熱火 在 2026-12-28 的 play by play",
+     "url": "https://tw-nba.udn.com/nba/play_by_play/014c89dd-e3f1-4f6f-a272-549b58bddcd1"
+    }
+   ],
+   "title": "勇士對灰狼"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "上班上學好難！台鐵新左營站號誌故障列車延誤 通勤族哀怨",
+     "url": "https://udn.com/news/story/7266/9965479"
+    },
+    {
+     "title": "台鐵新自強號出軌事件初步勘驗 運安會：軌道上有異物拖行痕跡",
+     "url": "https://news.pts.org.tw/article/841834"
+    },
+    {
+     "title": "「不要開了」！乘客崩潰哭一團 新自強號廁所炸開...他嗆台鐵「別拿上百條人命開玩笑」",
+     "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%A6%81%E9%96%8B%E4%BA%86-%E4%B9%98%E5%AE%A2%E5%B4%A9%E6%BD%B0%E5%93%AD-%E5%9C%98-%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E5%BB%81%E6%89%80%E7%82%B8%E9%96%8B-%E4%BB%96%E5%97%86%E5%8F%B0%E9%90%B5-060625046.html"
+    }
+   ],
+   "title": "台鐵"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "D&E台北小巨蛋演唱會12/28登記抽籤！寬宏售票時間、票價、座位圖、實名制一次看－活動旅遊全攻略",
+     "url": "https://www.businessweekly.com.tw/style/blog/3023854"
+    },
+    {
+     "title": "SJ-D&E明年2/13、14攻蛋！今寬宏實名登記至12/30止 規則一次看",
+     "url": "https://www.nownews.com/news/6904151"
+    },
+    {
+     "title": "SJ-D&E明年北高嗨唱4場 NCT 127下週狂野攻蛋",
+     "url": "https://ent.ltn.com.tw/news/paper/1783644"
+    }
+   ],
+   "title": "寬宏"
+  },
+  {
+   "day": "2026-12-29",
+   "news": [
+    {
+     "title": "晶片股領跌！日股一度失守6萬點 韓股挫1.5%",
+     "url": "https://finance.ettoday.net/news/3295659"
+    },
+    {
+     "title": "韓國股市兩樣情 KOSPI全年漲24%對比KOSDAQ崩跌20%",
+     "url": "https://news.pchome.com.tw/finance/sunmedia/20261226/index-79824201143322329003.html"
+    },
+    {
+     "title": "NBIS 24小時下跌10.4%",
+     "url": "https://news.cnyes.com/news/id/6701416"
+    }
+   ],
+   "title": "日本股市"
   }
  ],
- "weekday_sent_at": "2026-12-27T23:32:18Z",
+ "weekday_sent_at": "2026-12-28T23:32:04Z",
  "weekly_tries": {
   "count": 1,
   "day": "2026-12-27"
