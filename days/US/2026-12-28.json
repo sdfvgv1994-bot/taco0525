@@ -3928,7 +3928,7 @@
   "title": "微博",
   "traffic": 100,
   "started": "2026-12-28T08:20:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": []
  },
  {
@@ -3942,7 +3942,7 @@
   "title": "the guardian",
   "traffic": 200,
   "started": "2026-12-28T08:20:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
@@ -4033,7 +4033,7 @@
   "title": "brad pitt movies cliff booth",
   "traffic": 200,
   "started": "2026-12-28T09:00:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
@@ -4044,16 +4044,16 @@
  },
  {
   "title": "sydney fc",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T09:00:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": []
  },
  {
   "title": "venezuela",
   "traffic": 100,
   "started": "2026-12-28T08:50:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output",
@@ -4066,7 +4066,7 @@
   "title": "lol",
   "traffic": 100,
   "started": "2026-12-28T08:40:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "League Of Legends Mobile Game Officially Shutting Down On January 26",
@@ -4077,9 +4077,58 @@
  },
  {
   "title": "iran war",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T08:50:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": []
+ },
+ {
+  "title": "washington post",
+  "traffic": 100,
+  "started": "2026-12-28T10:00:00Z",
+  "seen": "2026-12-28T10:17:03Z",
+  "news": [
+   {
+    "title": "How Ukraine Is Fighting Russia Around the World",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Ukraine unnerves backers by aiding al-Qaeda-linked rebels to target Russians",
+    "url": "https://www.washingtonpost.com/world/2026/12/21/bolder-ukraine-targets-russians-far-front-lines/",
+    "source": "華盛頓郵報"
+   }
+  ]
+ },
+ {
+  "title": "covid symptoms",
+  "traffic": 500,
+  "started": "2026-12-28T10:00:00Z",
+  "seen": "2026-12-28T10:17:03Z",
+  "news": [
+   {
+    "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?",
+    "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
+    "source": "TODAY"
+   },
+   {
+    "title": "Maps Show 3 States Where COVID Perijove Will Bring Misery for Christmas",
+    "url": "https://www.newsweek.com/maps-show-3-states-where-covid-perijove-will-bring-misery-for-christmas-12856243",
+    "source": "Newsweek"
+   }
+  ]
+ },
+ {
+  "title": "cobalt in cuba",
+  "traffic": 100,
+  "started": "2026-12-28T09:20:00Z",
+  "seen": "2026-12-28T10:17:03Z",
+  "news": [
+   {
+    "title": "MTG Hits Trump With 'Some Serious Questions' On Cuba: 'What Happened To America First?'",
+    "url": "https://www.yahoo.com/mtg-hits-trump-serious-questions-144457002.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]

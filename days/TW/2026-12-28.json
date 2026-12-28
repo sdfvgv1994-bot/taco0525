@@ -1347,14 +1347,14 @@
   "title": "兒少成長津貼",
   "traffic": 1000,
   "started": "2026-12-28T07:30:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": []
  },
  {
   "title": "cuba",
   "traffic": 2000,
   "started": "2026-12-28T07:20:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": []
  },
  {
@@ -1438,14 +1438,14 @@
   "title": "bbc",
   "traffic": 100,
   "started": "2026-12-28T07:40:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": []
  },
  {
   "title": "綜藝玩很大",
   "traffic": 200,
   "started": "2026-12-28T09:00:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "小鬼生前《玩很大》連敗陷低潮！KID登門才知他私下有多拚",
@@ -1461,6 +1461,11 @@
     "title": "坤達回《玩很大》有譜？ 憲哥親吐真實現況 小鬼生前狂練KID見這幕鼻酸",
     "url": "https://star.ettoday.net/news/3296033",
     "source": "ETtoday"
+   },
+   {
+    "title": "吳宗憲嘆坤達「失去戰場的將軍最悲哀」 鬆口盼給機會回歸",
+    "url": "https://stars.udn.com/star/story/10091/9966493",
+    "source": "聯合新聞網"
    }
   ]
  },
@@ -1468,12 +1473,17 @@
   "title": "平野惠一",
   "traffic": 100,
   "started": "2026-12-28T09:10:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "平野惠一有望續掌黃衫軍兵符！談約進展順利 兄弟曝最新進度",
     "url": "https://sports.ettoday.net/news/3295906",
     "source": "ETtoday"
+   },
+   {
+    "title": "中職》與平野惠一年前續約？中信兄弟球團回應了",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5686082",
+    "source": "自由時報"
    }
   ]
  },
@@ -1481,7 +1491,7 @@
   "title": "杭州",
   "traffic": 100,
   "started": "2026-12-28T08:40:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "杭州一轎車直衝斑馬線行人9人搶救中 目擊者：看起來沒踩煞車",
@@ -1497,6 +1507,16 @@
     "title": "無煞猛撞！「把人當保齡球撞飛」驚悚片曝光 現場混亂多人倒地",
     "url": "https://www.ettoday.net/news/20261228/3295966.htm",
     "source": "ETtoday"
+   },
+   {
+    "title": "杭州嚴重車禍！轎車猛撞斑馬線上人群「死傷未知」 驚悚瞬間曝",
+    "url": "https://tw.news.yahoo.com/%E6%9D%AD%E5%B7%9E%E5%9A%B4%E9%87%8D%E8%BB%8A%E7%A6%8D-%E8%BD%8E%E8%BB%8A%E7%8C%9B%E6%92%9E%E6%96%91%E9%A6%AC%E7%B7%9A%E4%B8%8A%E4%BA%BA%E7%BE%A4-%E6%AD%BB%E5%82%B7%E6%9C%AA%E7%9F%A5-%E9%A9%9A%E6%82%9A%E7%9E%AC%E9%96%93%E6%9B%9D-084528721.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "杭州轎車「保齡球式」撞人群肇事駕駛遭制伏9人送醫｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/videos/y57MBPWBVdc",
+    "source": "TVBS"
    }
   ]
  },
@@ -1504,7 +1524,7 @@
   "title": "謝子涵",
   "traffic": 100,
   "started": "2026-12-28T07:30:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "何欣純內閣爆黑馬！「選過立委的她」傳接客委會主委 亮眼資歷曝光",
@@ -1520,6 +1540,11 @@
     "title": "擁中央專業與地方經驗中市社會局長傳由現任副局長林資芮升任| 2026九合一選舉",
     "url": "https://udn.com/vote2026/story/7325/9966192",
     "source": "聯合新聞網"
+   },
+   {
+    "title": "何欣純公布第四波人事 謝子涵掌客委會、林資芮升社會局長",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685791",
+    "source": "自由時報"
    }
   ]
  },
@@ -1527,7 +1552,7 @@
   "title": "美國打古巴",
   "traffic": 20000,
   "started": "2026-12-28T07:20:00Z",
-  "seen": "2026-12-28T09:47:10Z",
+  "seen": "2026-12-28T10:17:03Z",
   "news": [
    {
     "title": "川普打古巴...台股夜盤跳水500點！國泰證期名師：影響暫時有限",
@@ -1545,5 +1570,19 @@
     "source": "聯合新聞網"
    }
   ]
+ },
+ {
+  "title": "全球百大帥哥 2026 完整名單",
+  "traffic": 100,
+  "started": "2026-12-28T10:00:00Z",
+  "seen": "2026-12-28T10:17:03Z",
+  "news": []
+ },
+ {
+  "title": "arema fc vs persita",
+  "traffic": 100,
+  "started": "2026-12-28T10:00:00Z",
+  "seen": "2026-12-28T10:17:03Z",
+  "news": []
  }
 ]
