@@ -2476,7 +2476,7 @@
   "title": "田中聖",
   "traffic": 200,
   "started": "2026-12-28T05:30:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "元「KAT-TUN」田中聖が運転中に物損事故 警視庁から任意の尿検査を求められて現場は一時騒然 本人は「疑われるのは仕方ないこと」（デイリー新潮）",
@@ -2487,6 +2487,11 @@
     "title": "スピッツの崎山龍男（Dr）。（撮影：田中聖太郎）",
     "url": "https://natalie.mu/music/gallery/news/704823/3059768",
     "source": "音樂娜塔莉"
+   },
+   {
+    "title": "元KAT-TUN田中聖、運転中に物損事故起こしていた 尿検査も求められる事態に (2026年12月28日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33172908/",
+    "source": "livedoor"
    }
   ]
  },
@@ -2494,7 +2499,7 @@
   "title": "知能爆発",
   "traffic": 200,
   "started": "2026-12-28T05:30:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "「さらば、Claude」…アンソロピックの方針転換にAI研究者が猛反発、ボイコットの動きも（海外）",
@@ -2517,7 +2522,7 @@
   "title": "おかしな刑事",
   "traffic": 200,
   "started": "2026-12-28T05:30:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": []
  },
  {
@@ -2537,7 +2542,7 @@
   "title": "マクドナルド",
   "traffic": 2000,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "マクドナルドに「2026年最後の新商品」が登場 食べた正直な感想（進撃のグルメ） - エキスパート",
@@ -2578,7 +2583,7 @@
   "title": "辞職勧告決議",
   "traffic": 500,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "福岡県議２人が自民党県議団に脱会届…百条委の井上正文議員と金銭授受疑惑を証言した江藤秀之議員",
@@ -2594,20 +2599,69 @@
  },
  {
   "title": "アンメット",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": []
  },
  {
   "title": "映画ランキング",
   "traffic": 100,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "2026年、映画興収100億円突破は「4本」タイ記録か。すべてアニメ。「VIVANT」は来年の対象 #エキスパートトピ",
     "url": "https://news.yahoo.co.jp/expert/articles/b269f99927bf4eda2055346d0f7302b15aaf768c",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "堀越高校 サッカー",
+  "traffic": 200,
+  "started": "2026-12-28T05:50:00Z",
+  "seen": "2026-12-28T06:17:13Z",
+  "news": [
+   {
+    "title": "堀越、選手層の厚みが強み「誰が出ても戦力落ちない」 高校サッカー [東京都]",
+    "url": "https://www.asahi.com/articles/ASVDT1SLPVDTOXIE02CM.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "【高校サッカー選手権】堀越の登録メンバーが発表（高校サッカードットコム）",
+    "url": "https://news.yahoo.co.jp/articles/06c37b290d53b27dea83a33236fb0a389aae7938",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "kstyle",
+  "traffic": 200,
+  "started": "2026-12-28T05:40:00Z",
+  "seen": "2026-12-28T06:17:13Z",
+  "news": [
+   {
+    "title": "【写真】ブラック基調のカップルコーデでクリスマスデートを楽しむT．O．Pとナナ",
+    "url": "https://www.jiji.com/jc/article?k=20261228_359599&g=cnp",
+    "source": "時事通信"
+   },
+   {
+    "title": "BIGBANG出身T．O．Pと女優ナナ、クリスマスデートをキャッチ…ブラック基調のカップルコーデに注目",
+    "url": "https://topics.smt.docomo.ne.jp/article/japanesejoins/world/japanesejoins-359598",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "イオン",
+  "traffic": 1000,
+  "started": "2026-12-28T05:30:00Z",
+  "seen": "2026-12-28T06:17:13Z",
+  "news": [
+   {
+    "title": "イオンネットスーパー システム障害で注文できず（ABEMA TIMES）",
+    "url": "https://news.yahoo.co.jp/articles/47274e4f8f3ae527d9ef0f33996e41d7e6b26813",
     "source": "Yahoo!ニュース"
    }
   ]

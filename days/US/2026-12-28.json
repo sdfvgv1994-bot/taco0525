@@ -3393,14 +3393,14 @@
   "title": "내일 날씨",
   "traffic": 500,
   "started": "2026-12-28T05:00:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": []
  },
  {
   "title": "terry crews",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T05:00:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "Terry Crews Reveals the Nutrition Change That Transformed His Fitness Routine",
@@ -3413,7 +3413,7 @@
   "title": "nfl standings cowboys",
   "traffic": 50000,
   "started": "2026-12-28T04:50:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
@@ -3531,21 +3531,21 @@
   "title": "brad pitt streaming movie number one",
   "traffic": 200,
   "started": "2026-12-28T05:20:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": []
  },
  {
   "title": "joe biden",
   "traffic": 200,
   "started": "2026-12-28T05:20:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": []
  },
  {
   "title": "weather los angeles",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "Days of Rain and Snow Predicted for California",
@@ -3563,7 +3563,7 @@
   "title": "joe russo doomsday credits scene",
   "traffic": 200,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
@@ -3576,7 +3576,7 @@
   "title": "isaiah likely",
   "traffic": 200,
   "started": "2026-12-28T05:10:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "Giants vs Lions Player Props for Isaiah Likely, Malik Nabers, Sam LaPorta",
@@ -3589,12 +3589,30 @@
   "title": "army vs virginia tech prediction",
   "traffic": 200,
   "started": "2026-12-28T05:00:00Z",
-  "seen": "2026-12-28T05:47:10Z",
+  "seen": "2026-12-28T06:17:13Z",
   "news": [
    {
     "title": "Three offensive players on Army to watch in the Military Bowl against Virginia Tech",
     "url": "https://www.si.com/college/virginiatech/football/three-offensive-players-on-army-to-watch-in-the-military-bowl-against-virginia-tech-01mawr4rmzr9",
     "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "blueface",
+  "traffic": 200,
+  "started": "2026-12-28T05:40:00Z",
+  "seen": "2026-12-28T06:17:13Z",
+  "news": [
+   {
+    "title": "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/blueface-mom-hoped-him-back-184551815.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Blueface’s Mom Karlissa Speaks Out on Viral Christmas Fight",
+    "url": "https://www.tmz.com/2026/12/27/blueface-mom-karlissa-speaks-out-on-jaidyn-alexis-christmas-fight/",
+    "source": "TMZ"
    }
   ]
  }
