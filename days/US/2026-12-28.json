@@ -3393,14 +3393,14 @@
   "title": "내일 날씨",
   "traffic": 500,
   "started": "2026-12-28T05:00:00Z",
-  "seen": "2026-12-28T05:17:36Z",
+  "seen": "2026-12-28T05:47:10Z",
   "news": []
  },
  {
   "title": "terry crews",
   "traffic": 200,
   "started": "2026-12-28T05:00:00Z",
-  "seen": "2026-12-28T05:17:36Z",
+  "seen": "2026-12-28T05:47:10Z",
   "news": [
    {
     "title": "Terry Crews Reveals the Nutrition Change That Transformed His Fitness Routine",
@@ -3411,9 +3411,9 @@
  },
  {
   "title": "nfl standings cowboys",
-  "traffic": 20000,
+  "traffic": 50000,
   "started": "2026-12-28T04:50:00Z",
-  "seen": "2026-12-28T05:17:36Z",
+  "seen": "2026-12-28T05:47:10Z",
   "news": [
    {
     "title": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
@@ -3424,6 +3424,11 @@
     "title": "Cowboys CB Shavon Revel carted with left ankle injury",
     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-cb-shavon-revel-carted-with-left-ankle-injury",
     "source": "NBC Sports"
+   },
+   {
+    "title": "Cowboys 3rd-round defender carted off vs Jags",
+    "url": "https://sports.yahoo.com/nfl/articles/cowboys-3rd-round-defender-carted-021635520.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3452,14 +3457,19 @@
  },
  {
   "title": "lions vs giants",
-  "traffic": 200,
+  "traffic": 2000,
   "started": "2026-12-28T04:40:00Z",
-  "seen": "2026-12-28T05:17:36Z",
+  "seen": "2026-12-28T05:47:10Z",
   "news": [
    {
     "title": "NFL Week 16 ATS picks highlight the Giants in Detroit, plus a money-line parlay - The Athletic",
     "url": "https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/",
     "source": "紐約時報"
+   },
+   {
+    "title": "Who plays on ‘Monday Night Football’ tonight? Time, TV channel, schedule, live stream for NFL Week 16 game",
+    "url": "https://sports.yahoo.com/nfl/articles/plays-monday-night-football-tonight-051001733.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3514,6 +3524,77 @@
     "title": "Ex-Broncos Starter Called NFL’s Biggest Free Agent Bust",
     "url": "https://sports.yahoo.com/nfl/articles/ex-broncos-starter-called-nfl-233434665.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "brad pitt streaming movie number one",
+  "traffic": 200,
+  "started": "2026-12-28T05:20:00Z",
+  "seen": "2026-12-28T05:47:10Z",
+  "news": []
+ },
+ {
+  "title": "joe biden",
+  "traffic": 200,
+  "started": "2026-12-28T05:20:00Z",
+  "seen": "2026-12-28T05:47:10Z",
+  "news": []
+ },
+ {
+  "title": "weather los angeles",
+  "traffic": 200,
+  "started": "2026-12-28T05:10:00Z",
+  "seen": "2026-12-28T05:47:10Z",
+  "news": [
+   {
+    "title": "Days of Rain and Snow Predicted for California",
+    "url": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "SoCal braces for atmospheric river bringing heavy rain for New Year",
+    "url": "https://abc7.com/videoClip/20200981/",
+    "source": "ABC7"
+   }
+  ]
+ },
+ {
+  "title": "joe russo doomsday credits scene",
+  "traffic": 200,
+  "started": "2026-12-28T05:10:00Z",
+  "seen": "2026-12-28T05:47:10Z",
+  "news": [
+   {
+    "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+    "url": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
+    "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "isaiah likely",
+  "traffic": 200,
+  "started": "2026-12-28T05:10:00Z",
+  "seen": "2026-12-28T05:47:10Z",
+  "news": [
+   {
+    "title": "Giants vs Lions Player Props for Isaiah Likely, Malik Nabers, Sam LaPorta",
+    "url": "https://sports.yahoo.com/betting/articles/giants-vs-lions-player-props-030002166.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "army vs virginia tech prediction",
+  "traffic": 200,
+  "started": "2026-12-28T05:00:00Z",
+  "seen": "2026-12-28T05:47:10Z",
+  "news": [
+   {
+    "title": "Three offensive players on Army to watch in the Military Bowl against Virginia Tech",
+    "url": "https://www.si.com/college/virginiatech/football/three-offensive-players-on-army-to-watch-in-the-military-bowl-against-virginia-tech-01mawr4rmzr9",
+    "source": "運動畫刊"
    }
   ]
  }
