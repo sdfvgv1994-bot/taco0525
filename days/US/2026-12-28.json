@@ -4033,7 +4033,7 @@
   "title": "brad pitt movies cliff booth",
   "traffic": 200,
   "started": "2026-12-28T09:00:00Z",
-  "seen": "2026-12-28T10:17:03Z",
+  "seen": "2026-12-28T10:47:06Z",
   "news": [
    {
     "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
@@ -4046,14 +4046,14 @@
   "title": "sydney fc",
   "traffic": 200,
   "started": "2026-12-28T09:00:00Z",
-  "seen": "2026-12-28T10:17:03Z",
+  "seen": "2026-12-28T10:47:06Z",
   "news": []
  },
  {
   "title": "venezuela",
   "traffic": 100,
   "started": "2026-12-28T08:50:00Z",
-  "seen": "2026-12-28T10:17:03Z",
+  "seen": "2026-12-28T10:47:06Z",
   "news": [
    {
     "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output",
@@ -4079,14 +4079,14 @@
   "title": "iran war",
   "traffic": 200,
   "started": "2026-12-28T08:50:00Z",
-  "seen": "2026-12-28T10:17:03Z",
+  "seen": "2026-12-28T10:47:06Z",
   "news": []
  },
  {
   "title": "washington post",
   "traffic": 100,
   "started": "2026-12-28T10:00:00Z",
-  "seen": "2026-12-28T10:17:03Z",
+  "seen": "2026-12-28T10:47:06Z",
   "news": [
    {
     "title": "How Ukraine Is Fighting Russia Around the World",
@@ -4104,7 +4104,7 @@
   "title": "covid symptoms",
   "traffic": 500,
   "started": "2026-12-28T10:00:00Z",
-  "seen": "2026-12-28T10:17:03Z",
+  "seen": "2026-12-28T10:47:06Z",
   "news": [
    {
     "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?",
@@ -4120,9 +4120,9 @@
  },
  {
   "title": "cobalt in cuba",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T09:20:00Z",
-  "seen": "2026-12-28T10:17:03Z",
+  "seen": "2026-12-28T10:47:06Z",
   "news": [
    {
     "title": "MTG Hits Trump With 'Some Serious Questions' On Cuba: 'What Happened To America First?'",
@@ -4130,5 +4130,37 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "prison",
+  "traffic": 100,
+  "started": "2026-12-28T10:10:00Z",
+  "seen": "2026-12-28T10:47:06Z",
+  "news": [
+   {
+    "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+    "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Elizabeth Holmes has a new legal team",
+    "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+    "source": "TechCrunch"
+   }
+  ]
+ },
+ {
+  "title": "石油",
+  "traffic": 100,
+  "started": "2026-12-28T09:30:00Z",
+  "seen": "2026-12-28T10:47:06Z",
+  "news": []
+ },
+ {
+  "title": "bahamas",
+  "traffic": 100,
+  "started": "2026-12-28T09:00:00Z",
+  "seen": "2026-12-28T10:47:06Z",
+  "news": []
  }
 ]
