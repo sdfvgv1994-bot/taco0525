@@ -4086,7 +4086,7 @@
   "title": "washington post",
   "traffic": 100,
   "started": "2026-12-28T10:00:00Z",
-  "seen": "2026-12-28T10:47:06Z",
+  "seen": "2026-12-28T11:17:21Z",
   "news": [
    {
     "title": "How Ukraine Is Fighting Russia Around the World",
@@ -4104,7 +4104,7 @@
   "title": "covid symptoms",
   "traffic": 500,
   "started": "2026-12-28T10:00:00Z",
-  "seen": "2026-12-28T10:47:06Z",
+  "seen": "2026-12-28T11:17:21Z",
   "news": [
    {
     "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?",
@@ -4122,7 +4122,7 @@
   "title": "cobalt in cuba",
   "traffic": 200,
   "started": "2026-12-28T09:20:00Z",
-  "seen": "2026-12-28T10:47:06Z",
+  "seen": "2026-12-28T11:17:21Z",
   "news": [
    {
     "title": "MTG Hits Trump With 'Some Serious Questions' On Cuba: 'What Happened To America First?'",
@@ -4135,7 +4135,7 @@
   "title": "prison",
   "traffic": 100,
   "started": "2026-12-28T10:10:00Z",
-  "seen": "2026-12-28T10:47:06Z",
+  "seen": "2026-12-28T11:17:21Z",
   "news": [
    {
     "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
@@ -4153,14 +4153,83 @@
   "title": "石油",
   "traffic": 100,
   "started": "2026-12-28T09:30:00Z",
-  "seen": "2026-12-28T10:47:06Z",
-  "news": []
+  "seen": "2026-12-28T11:17:21Z",
+  "news": [
+   {
+    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+    "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
+    "source": "路透"
+   },
+   {
+    "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+    "source": "彭博"
+   }
+  ]
  },
  {
   "title": "bahamas",
   "traffic": 100,
   "started": "2026-12-28T09:00:00Z",
   "seen": "2026-12-28T10:47:06Z",
+  "news": []
+ },
+ {
+  "title": "power outage near me",
+  "traffic": 100,
+  "started": "2026-12-28T11:00:00Z",
+  "seen": "2026-12-28T11:17:21Z",
+  "news": []
+ },
+ {
+  "title": "state of emergency nj",
+  "traffic": 100,
+  "started": "2026-12-28T10:50:00Z",
+  "seen": "2026-12-28T11:17:21Z",
+  "news": [
+   {
+    "title": "NEXT Weather Alert: Nor'easter set to bring rain, wind, flooding to Philadelphia area Monday",
+    "url": "https://www.cbsnews.com/philadelphia/news/noreaster-storm-rain-wind-forecast-philadelphia-dec-27-2026/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "japan",
+  "traffic": 200,
+  "started": "2026-12-28T10:40:00Z",
+  "seen": "2026-12-28T11:17:21Z",
+  "news": [
+   {
+    "title": "Japan executes 2 death row inmates including 2016 care home killer",
+    "url": "https://www.cnn.com/2026/12/28/asia/japan-execution-care-home-killer-intl-hnk",
+    "source": "CNN"
+   },
+   {
+    "title": "Japan executes man who stabbed 19 people in a care home",
+    "url": "https://www.bbc.com/news/articles/cv5yyewknr3go",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "notam",
+  "traffic": 100,
+  "started": "2026-12-28T10:30:00Z",
+  "seen": "2026-12-28T11:17:21Z",
+  "news": [
+   {
+    "title": "FAA Bans U.S. Aircraft From Cuban Airspace",
+    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/faa-bans-u-s-aircraft-from-cuban-airspace-Kr7jcPLzsoyVLmfrU2wN",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "کوبا",
+  "traffic": 100,
+  "started": "2026-12-28T10:00:00Z",
+  "seen": "2026-12-28T11:17:21Z",
   "news": []
  }
 ]
