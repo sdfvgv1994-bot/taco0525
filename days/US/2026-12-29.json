@@ -90,14 +90,19 @@
  },
  {
   "title": "aeropuerto internacional de miami",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T17:00:00Z",
-  "seen": "2026-12-28T17:47:15Z",
+  "seen": "2026-12-28T18:17:24Z",
   "news": [
    {
     "title": "Ataque de EEUU a Cuba provoca interrupciones de vuelos en el Caribe y más allá",
     "url": "https://apnews.com/article/cuba-eeuu-caribe-vuelos-faa-bahamas-miami-224e68fd2ae653002c36d0e9841b4f9b",
     "source": "美聯社"
+   },
+   {
+    "title": "¿Viajas al Caribe? Ataque a Cuba provoca cancelaciones y retrasos",
+    "url": "https://www.usatoday.com/story/travel/news/2026/12/28/eeuu-restringe-vuelos-sobre-cuba-aerolineas-destinos-afectados/93397816007/",
+    "source": "USA Today"
    }
   ]
  },
@@ -105,7 +110,7 @@
   "title": "ian rapoport mike mccarthy update",
   "traffic": 5000,
   "started": "2026-12-28T17:00:00Z",
-  "seen": "2026-12-28T17:47:15Z",
+  "seen": "2026-12-28T18:17:24Z",
   "news": [
    {
     "title": "Sources shed light on embattled Mike McCarthy's clock management sequence",
@@ -202,22 +207,27 @@
  },
  {
   "title": "lakers 7-2 center acquisition",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T17:30:00Z",
-  "seen": "2026-12-28T17:47:15Z",
+  "seen": "2026-12-28T18:17:24Z",
   "news": [
    {
     "title": "Walker Kessler rises up for the dunk",
     "url": "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-21",
     "source": "NBA"
+   },
+   {
+    "title": "Lakers Urged to Cut Ties With $52M Star to Address Pressing Roster Concern",
+    "url": "https://sports.yahoo.com/nba/articles/lakers-urged-cut-ties-52m-164747338.html",
+    "source": "Yahoo"
    }
   ]
  },
  {
   "title": "globe soccer awards 2026",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T17:10:00Z",
-  "seen": "2026-12-28T17:47:15Z",
+  "seen": "2026-12-28T18:17:24Z",
   "news": [
    {
     "title": "Cristiano Ronaldo, Lionel Messi Vying for Individual Honors to End 2026 on a High",
@@ -231,6 +241,70 @@
   "traffic": 200,
   "started": "2026-12-28T17:00:00Z",
   "seen": "2026-12-28T17:47:15Z",
+  "news": []
+ },
+ {
+  "title": "robinhood",
+  "traffic": 1000,
+  "started": "2026-12-28T18:00:00Z",
+  "seen": "2026-12-28T18:17:24Z",
+  "news": []
+ },
+ {
+  "title": "jauan jennings",
+  "traffic": 500,
+  "started": "2026-12-28T17:50:00Z",
+  "seen": "2026-12-28T18:17:24Z",
+  "news": [
+   {
+    "title": "Jauan Jennings agrees to sign with Commanders practice squad",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-agrees-to-sign-with-commanders-practice-squad",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Jauan Jennings Reportedly Signs Commanders Contract After Vikings Release, 49ers Rumors",
+    "url": "https://bleacherreport.com/articles/25549833-jauan-jennings-reportedly-signs-commanders-contract-after-vikings-release-49ers-rumors",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "the irishman",
+  "traffic": 500,
+  "started": "2026-12-28T17:50:00Z",
+  "seen": "2026-12-28T18:17:24Z",
+  "news": []
+ },
+ {
+  "title": "marítimo vs braga",
+  "traffic": 200,
+  "started": "2026-12-28T17:50:00Z",
+  "seen": "2026-12-28T18:17:24Z",
+  "news": []
+ },
+ {
+  "title": "how did the today show hosts announce emilie ikeda's baby birth",
+  "traffic": 1000,
+  "started": "2026-12-28T17:40:00Z",
+  "seen": "2026-12-28T18:17:24Z",
+  "news": [
+   {
+    "title": "‘Today’ Hosts Celebrate Star Welcoming Baby No. 1 on Christmas",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/today-hosts-celebrate-star-welcoming-141200163.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Emilie Ikeda Welcomes Her First Baby! See Sweet Pics of the Mom and Daughter",
+    "url": "https://www.today.com/parents/emilie-ikeda-gives-birth-daughter-rcna616719",
+    "source": "TODAY"
+   }
+  ]
+ },
+ {
+  "title": "nora muchanic",
+  "traffic": 2000,
+  "started": "2026-12-28T17:10:00Z",
+  "seen": "2026-12-28T18:17:24Z",
   "news": []
  }
 ]
