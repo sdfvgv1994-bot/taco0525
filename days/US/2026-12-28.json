@@ -3326,7 +3326,7 @@
   "title": "brook lopez",
   "traffic": 200,
   "started": "2026-12-28T04:20:00Z",
-  "seen": "2026-12-28T04:47:42Z",
+  "seen": "2026-12-28T05:17:36Z",
   "news": [
    {
     "title": "Clippers' Brook Lopez: Starting Sunday",
@@ -3337,14 +3337,19 @@
     "title": "Should Lakers Trade for Brook Lopez Despite Clippers' Hefty Asking Price Revealed in NBA Rumors?",
     "url": "https://bleacherreport.com/articles/25549382-should-lakers-trade-brook-lopez-despite-clippers-hefty-asking-price-revealed-nba-rumors",
     "source": "Bleacher Report"
+   },
+   {
+    "title": "Brook Lopez scores 21 points as starter vs. 76ers",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/brook-lopez-scores-21-points-as-starter-vs-76ers",
+    "source": "NBC Sports"
    }
   ]
  },
  {
   "title": "is amon ra playing this week",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-28T04:20:00Z",
-  "seen": "2026-12-28T04:47:42Z",
+  "seen": "2026-12-28T05:17:36Z",
   "news": [
    {
     "title": "Amon-Ra St. Brown injury update adds another layer to Lions-Giants game",
@@ -3381,6 +3386,134 @@
     "title": "Robert Eggers on Why Werwulf's Ending Was Always Going to Be 'Incredibly Bleak and Merciless'",
     "url": "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
     "source": "TIME"
+   }
+  ]
+ },
+ {
+  "title": "내일 날씨",
+  "traffic": 500,
+  "started": "2026-12-28T05:00:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": []
+ },
+ {
+  "title": "terry crews",
+  "traffic": 200,
+  "started": "2026-12-28T05:00:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": [
+   {
+    "title": "Terry Crews Reveals the Nutrition Change That Transformed His Fitness Routine",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/terry-crews-reveals-nutrition-change-034915525.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl standings cowboys",
+  "traffic": 20000,
+  "started": "2026-12-28T04:50:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": [
+   {
+    "title": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
+    "url": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
+    "source": "ESPN"
+   },
+   {
+    "title": "Cowboys CB Shavon Revel carted with left ankle injury",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-cb-shavon-revel-carted-with-left-ankle-injury",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "jaguars nfl standings",
+  "traffic": 50000,
+  "started": "2026-12-28T04:50:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": [
+   {
+    "title": "Updated 2026-27 NFL Playoffs Bracket Picture and Standings After Bo Nix, Broncos Clinch Berth",
+    "url": "https://bleacherreport.com/articles/25545753-updated-2026-27-nfl-playoffs-bracket-picture-and-standings-after-bo-nix-broncos-clinch-berth",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Broncos clinch third straight playoff berth thanks to Patriots' loss to Jets",
+    "url": "https://www.nfl.com/news/broncos-clinch-playoff-berth",
+    "source": "NFL"
+   },
+   {
+    "title": "Broncos clinch AFC playoff berth thanks to loss by Patriots",
+    "url": "https://www.nytimes.com/athletic/7881724/2026/12/27/broncos-clinch-afc-playoff-berth/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "lions vs giants",
+  "traffic": 200,
+  "started": "2026-12-28T04:40:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": [
+   {
+    "title": "NFL Week 16 ATS picks highlight the Giants in Detroit, plus a money-line parlay - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "clippers",
+  "traffic": 2000,
+  "started": "2026-12-28T04:30:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": [
+   {
+    "title": "76ers rule out LeBron James (lower back) vs. Clippers",
+    "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
+    "source": "ESPN"
+   },
+   {
+    "title": "LA Clippers vs. Philadelphia 76ers ‑ Game Highlights 12/27/2026",
+    "url": "https://www.nba.com/sixers/videos/la-clippers-vs-philadelphia-76ers-game-highlights-12-27-2026",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "timberwolves vs golden state warriors",
+  "traffic": 5000,
+  "started": "2026-12-28T04:20:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": [
+   {
+    "title": "Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
+    "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury",
+    "source": "ESPN"
+   },
+   {
+    "title": "Austin Reaves (illness) available vs. Memphis",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/austin-reaves-illness-available-vs-memphis",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "j.k. dobbins",
+  "traffic": 5000,
+  "started": "2026-12-28T04:10:00Z",
+  "seen": "2026-12-28T05:17:36Z",
+  "news": [
+   {
+    "title": "Ex-Broncos running back named among biggest free agent busts of 2026",
+    "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/27/nfl-jk-dobbins-among-biggest-free-agency-busts/93318362007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Ex-Broncos Starter Called NFL’s Biggest Free Agent Bust",
+    "url": "https://sports.yahoo.com/nfl/articles/ex-broncos-starter-called-nfl-233434665.html",
+    "source": "Yahoo"
    }
   ]
  }
