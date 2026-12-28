@@ -89,16 +89,16 @@
  },
  {
   "title": "2027",
-  "traffic": 100,
+  "traffic": 500,
   "started": "2026-12-28T21:30:00Z",
-  "seen": "2026-12-28T22:46:55Z",
+  "seen": "2026-12-28T23:17:16Z",
   "news": []
  },
  {
   "title": "黑名單",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T21:50:00Z",
-  "seen": "2026-12-28T22:46:55Z",
+  "seen": "2026-12-28T23:17:16Z",
   "news": [
    {
     "title": "自由開講》晶片流向中國 管制落在台灣",
@@ -142,9 +142,9 @@
  },
  {
   "title": "天氣",
-  "traffic": 20000,
+  "traffic": 50000,
   "started": "2026-12-28T22:30:00Z",
-  "seen": "2026-12-28T22:46:55Z",
+  "seen": "2026-12-28T23:17:16Z",
   "news": [
    {
     "title": "低溫特報",
@@ -165,9 +165,9 @@
  },
  {
   "title": "台北天氣",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T22:30:00Z",
-  "seen": "2026-12-28T22:46:55Z",
+  "seen": "2026-12-28T23:17:16Z",
   "news": [
    {
     "title": "中市社會局啟動低溫關懷助街友度寒冬 鼓勵街友到人安基金會臨時避寒處所",
@@ -185,29 +185,45 @@
   "title": "天气",
   "traffic": 200,
   "started": "2026-12-28T22:30:00Z",
-  "seen": "2026-12-28T22:46:55Z",
+  "seen": "2026-12-28T23:17:16Z",
   "news": []
  },
  {
   "title": "thời tiết",
   "traffic": 2000,
   "started": "2026-12-28T22:20:00Z",
-  "seen": "2026-12-28T22:46:55Z",
+  "seen": "2026-12-28T23:17:16Z",
   "news": []
  },
  {
   "title": "สภาพอากาศ",
   "traffic": 500,
   "started": "2026-12-28T22:20:00Z",
-  "seen": "2026-12-28T22:46:55Z",
+  "seen": "2026-12-28T23:17:16Z",
   "news": []
  },
  {
   "title": "中央氣象局",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T22:20:00Z",
-  "seen": "2026-12-28T22:46:55Z",
-  "news": []
+  "seen": "2026-12-28T23:17:16Z",
+  "news": [
+   {
+    "title": "南投縣- 縣市預報",
+    "url": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10008",
+    "source": "氣象署"
+   },
+   {
+    "title": "縣市預報 - 雲林縣",
+    "url": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10009&T=202612290500",
+    "source": "氣象署"
+   },
+   {
+    "title": "臺南市- 縣市預報",
+    "url": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=67&T=202612281700",
+    "source": "氣象署"
+   }
+  ]
  },
  {
   "title": "發票",
@@ -231,5 +247,19 @@
     "source": "東森"
    }
   ]
+ },
+ {
+  "title": "weather",
+  "traffic": 1000,
+  "started": "2026-12-28T22:40:00Z",
+  "seen": "2026-12-28T23:17:16Z",
+  "news": []
+ },
+ {
+  "title": "天気",
+  "traffic": 100,
+  "started": "2026-12-28T22:30:00Z",
+  "seen": "2026-12-28T23:17:16Z",
+  "news": []
  }
 ]
