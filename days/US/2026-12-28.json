@@ -2809,7 +2809,7 @@
   "title": "florida",
   "traffic": 1000,
   "started": "2026-12-28T02:30:00Z",
-  "seen": "2026-12-28T02:47:44Z",
+  "seen": "2026-12-28T03:18:10Z",
   "news": [
    {
     "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show",
@@ -2827,7 +2827,7 @@
   "title": "is lebron playing tonight",
   "traffic": 1000,
   "started": "2026-12-28T02:30:00Z",
-  "seen": "2026-12-28T02:47:44Z",
+  "seen": "2026-12-28T03:18:10Z",
   "news": [
    {
     "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
@@ -2943,5 +2943,105 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "jonathan kuminga",
+  "traffic": 200,
+  "started": "2026-12-28T03:00:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": [
+   {
+    "title": "Former Warriors rising star gets warm welcome in first return since trade",
+    "url": "https://sports.yahoo.com/nba/articles/former-warriors-rising-star-gets-023834457.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Jonathan Kuminga (foot) available vs. GSW",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/jonathan-kuminga-foot-available-vs-gsw",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "2027 state minimum wage increases",
+  "traffic": 500,
+  "started": "2026-12-28T02:50:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": []
+ },
+ {
+  "title": "michael buble",
+  "traffic": 200,
+  "started": "2026-12-28T02:50:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": []
+ },
+ {
+  "title": "dallas stars",
+  "traffic": 1000,
+  "started": "2026-12-28T02:40:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": [
+   {
+    "title": "Boston Bruins at New Jersey Devils - NHL Game Summary - Dec 27, 2026",
+    "url": "https://www.usatoday.com/sports/nhl/event/2026/2998809/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=5",
+    "source": "USA Today"
+   },
+   {
+    "title": "Edmonton Oilers at Columbus Blue Jackets - NHL Game Summary - Dec 27, 2026",
+    "url": "https://www.usatoday.com/sports/nhl/event/2026/2999393/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=4",
+    "source": "USA Today"
+   },
+   {
+    "title": "Ottawa Senators at New York Islanders - NHL Game Summary - Dec 27, 2026",
+    "url": "https://www.usatoday.com/sports/nhl/event/2026/2998906/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=6",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "josh hines-allen",
+  "traffic": 20000,
+  "started": "2026-12-28T02:40:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": [
+   {
+    "title": "It’s Become Obvious How This Movie Will End for Kirk Cousins and the Vikings",
+    "url": "https://www.si.com/nfl/how-movie-ends-for-kirk-cousins-and-vikings",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "Pittsburgh Steelers quarterback Drew Allar's first NFL pass locates wide receiver DK Metcalf for 14 yards",
+    "url": "https://www.nfl.com/videos/drew-allar-s-first-nfl-pass-locates-metcalf-for-14-yards",
+    "source": "NFL"
+   }
+  ]
+ },
+ {
+  "title": "los angeles dodgers",
+  "traffic": 500,
+  "started": "2026-12-28T02:40:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": [
+   {
+    "title": "Dodgers folk hero bares all losing $52 million, going bankrupt with millions in debt",
+    "url": "https://nypost.com/2026/12/27/sports/former-dodgers-star-yasiel-puig-opens-up-about-9-4m-debt/",
+    "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "mt rose avalanche",
+  "traffic": 500,
+  "started": "2026-12-28T02:40:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": []
+ },
+ {
+  "title": "fantasy television",
+  "traffic": 200,
+  "started": "2026-12-28T02:30:00Z",
+  "seen": "2026-12-28T03:18:10Z",
+  "news": []
  }
 ]
