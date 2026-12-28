@@ -1345,23 +1345,23 @@
  },
  {
   "title": "兒少成長津貼",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T07:30:00Z",
-  "seen": "2026-12-28T08:47:43Z",
+  "seen": "2026-12-28T09:47:10Z",
   "news": []
  },
  {
   "title": "cuba",
   "traffic": 2000,
   "started": "2026-12-28T07:20:00Z",
-  "seen": "2026-12-28T09:17:18Z",
+  "seen": "2026-12-28T09:47:10Z",
   "news": []
  },
  {
   "title": "日經平均指數",
   "traffic": 200,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T09:17:18Z",
+  "seen": "2026-12-28T09:47:10Z",
   "news": [
    {
     "title": "《日股早盤》半導體軟 日經跌235點；MLCC漲",
@@ -1389,7 +1389,7 @@
   "title": "快閃記憶體",
   "traffic": 500,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T09:17:18Z",
+  "seen": "2026-12-28T09:47:10Z",
   "news": [
    {
     "title": "快閃記憶體價格崩近6成！股東笑不出來 股海老牛反喊「太好了」原因曝光",
@@ -1417,7 +1417,7 @@
   "title": "asml",
   "traffic": 200,
   "started": "2026-12-28T07:10:00Z",
-  "seen": "2026-12-28T09:17:18Z",
+  "seen": "2026-12-28T09:47:10Z",
   "news": []
  },
  {
@@ -1445,7 +1445,7 @@
   "title": "綜藝玩很大",
   "traffic": 200,
   "started": "2026-12-28T09:00:00Z",
-  "seen": "2026-12-28T09:17:18Z",
+  "seen": "2026-12-28T09:47:10Z",
   "news": [
    {
     "title": "小鬼生前《玩很大》連敗陷低潮！KID登門才知他私下有多拚",
@@ -1461,6 +1461,88 @@
     "title": "坤達回《玩很大》有譜？ 憲哥親吐真實現況 小鬼生前狂練KID見這幕鼻酸",
     "url": "https://star.ettoday.net/news/3296033",
     "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "平野惠一",
+  "traffic": 100,
+  "started": "2026-12-28T09:10:00Z",
+  "seen": "2026-12-28T09:47:10Z",
+  "news": [
+   {
+    "title": "平野惠一有望續掌黃衫軍兵符！談約進展順利 兄弟曝最新進度",
+    "url": "https://sports.ettoday.net/news/3295906",
+    "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "杭州",
+  "traffic": 100,
+  "started": "2026-12-28T08:40:00Z",
+  "seen": "2026-12-28T09:47:10Z",
+  "news": [
+   {
+    "title": "杭州一轎車直衝斑馬線行人9人搶救中 目擊者：看起來沒踩煞車",
+    "url": "https://udn.com/news/story/7332/9966561",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "中國西安39死車禍後不到一週！杭州白車「時速近80公里」撞飛路人、多人倒地",
+    "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E8%A5%BF%E5%AE%8939%E6%AD%BB%E8%BB%8A%E7%A6%8D%E5%BE%8C%E4%B8%8D%E5%88%B0-%E9%80%B1-%E6%9D%AD%E5%B7%9E%E7%99%BD%E8%BB%8A-%E6%99%82%E9%80%9F%E8%BF%9180%E5%85%AC%E9%87%8C-%E6%92%9E%E9%A3%9B%E8%B7%AF%E4%BA%BA-080112031.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "無煞猛撞！「把人當保齡球撞飛」驚悚片曝光 現場混亂多人倒地",
+    "url": "https://www.ettoday.net/news/20261228/3295966.htm",
+    "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "謝子涵",
+  "traffic": 100,
+  "started": "2026-12-28T07:30:00Z",
+  "seen": "2026-12-28T09:47:10Z",
+  "news": [
+   {
+    "title": "何欣純內閣爆黑馬！「選過立委的她」傳接客委會主委 亮眼資歷曝光",
+    "url": "https://tw.news.yahoo.com/%E4%BD%95%E6%AC%A3%E7%B4%94%E5%85%A7%E9%96%A3%E7%88%86%E9%BB%91%E9%A6%AC-%E9%81%B8%E9%81%8E%E7%AB%8B%E5%A7%94%E7%9A%84%E5%A5%B9-%E5%82%B3%E6%8E%A5%E5%AE%A2%E5%A7%94%E6%9C%83%E4%B8%BB%E5%A7%94-%E4%BA%AE%E7%9C%BC%E8%B3%87%E6%AD%B7%E6%9B%9D%E5%85%89-040927383.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "何欣純新一波小內閣社會局長林資芮、客委會主委謝子涵| 地方",
+    "url": "https://www.cna.com.tw/news/aloc/202612280125.aspx",
+    "source": "中央社"
+   },
+   {
+    "title": "擁中央專業與地方經驗中市社會局長傳由現任副局長林資芮升任| 2026九合一選舉",
+    "url": "https://udn.com/vote2026/story/7325/9966192",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "美國打古巴",
+  "traffic": 20000,
+  "started": "2026-12-28T07:20:00Z",
+  "seen": "2026-12-28T09:47:10Z",
+  "news": [
+   {
+    "title": "川普打古巴...台股夜盤跳水500點！國泰證期名師：影響暫時有限",
+    "url": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%89%93%E5%8F%A4%E5%B7%B4%E5%8F%B0%E8%82%A1%E5%A4%9C%E7%9B%A4%E8%B7%B3%E6%B0%B4500%E9%BB%9E%EF%BC%81%E5%9C%8B%E6%B3%B0%E8%AD%89%E6%9C%9F%E5%90%8D%E5%B8%AB%EF%BC%9A%E5%BD%B1%E9%9F%BF%E6%9A%AB%E6%99%82%E6%9C%89%E9%99%90-084107428.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "美國與古巴的百年恩怨：豬玀灣、飛彈危機、關塔那摩，華府與哈瓦那為何總是不對頭| 李忠謙",
+    "url": "https://www.storm.mg/article/11195252",
+    "source": "風傳媒"
+   },
+   {
+    "title": "美軍突襲古巴！川普宣布摧毀哈瓦那軍事設施 隨時準備再出擊",
+    "url": "https://udn.com/news/story/6809/9966453",
+    "source": "聯合新聞網"
    }
   ]
  }
