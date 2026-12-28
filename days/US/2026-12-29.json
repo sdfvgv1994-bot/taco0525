@@ -245,9 +245,9 @@
  },
  {
   "title": "robinhood",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-28T18:00:00Z",
-  "seen": "2026-12-28T18:47:40Z",
+  "seen": "2026-12-28T19:16:53Z",
   "news": []
  },
  {
@@ -311,12 +311,17 @@
   "title": "michael hawkins jr",
   "traffic": 500,
   "started": "2026-12-28T18:20:00Z",
-  "seen": "2026-12-28T18:47:40Z",
+  "seen": "2026-12-28T19:16:53Z",
   "news": [
    {
     "title": "History Says Big 12 Player of the Year is in Mike Hawkins Jr.'s Future at WVU",
     "url": "https://www.si.com/college/westvirginia/football/history-says-big-12-player-of-the-year-is-in-mike-hawkins-jr-s-future-at-wvu",
     "source": "運動畫刊"
+   },
+   {
+    "title": "West Virginia quarterback Michael Hawkins re-signing for 2027 season",
+    "url": "https://sports.yahoo.com/college-football/articles/west-virginia-quarterback-michael-hawkins-181840007.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -324,7 +329,7 @@
   "title": "st. brown availability lions giants",
   "traffic": 2000,
   "started": "2026-12-28T18:20:00Z",
-  "seen": "2026-12-28T18:47:40Z",
+  "seen": "2026-12-28T19:16:53Z",
   "news": [
    {
     "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
@@ -345,9 +350,9 @@
  },
  {
   "title": "golden knights vs wild",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2026-12-28T18:10:00Z",
-  "seen": "2026-12-28T18:47:40Z",
+  "seen": "2026-12-28T19:16:53Z",
   "news": [
    {
     "title": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday",
@@ -363,16 +368,16 @@
  },
  {
   "title": "al ahly vs al ittihad",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T18:10:00Z",
-  "seen": "2026-12-28T18:47:40Z",
+  "seen": "2026-12-28T19:16:53Z",
   "news": []
  },
  {
   "title": "shedeur sanders stays in bounds",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T17:50:00Z",
-  "seen": "2026-12-28T18:47:40Z",
+  "seen": "2026-12-28T19:16:53Z",
   "news": [
    {
     "title": "Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss",
@@ -390,5 +395,61 @@
     "source": "USA Today"
    }
   ]
+ },
+ {
+  "title": "zac brown",
+  "traffic": 500,
+  "started": "2026-12-28T19:00:00Z",
+  "seen": "2026-12-28T19:16:53Z",
+  "news": [
+   {
+    "title": "Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony",
+    "url": "https://people.com/zac-brown-kendra-scott-split-12182085",
+    "source": "People"
+   },
+   {
+    "title": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
+    "url": "https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/",
+    "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "rockstar games gta vi",
+  "traffic": 2000,
+  "started": "2026-12-28T18:50:00Z",
+  "seen": "2026-12-28T19:16:53Z",
+  "news": [
+   {
+    "title": "'GTA 6’ Actor Michael Jai White Says He Hasn't Played The Game, And Called Playing As A Grown Man “the Definition Of Wasted Time\"",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gta-6-actor-michael-jai-020118093.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "judge",
+  "traffic": 2000,
+  "started": "2026-12-28T18:50:00Z",
+  "seen": "2026-12-28T19:16:53Z",
+  "news": [
+   {
+    "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+    "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+    "source": "NBC News"
+   },
+   {
+    "title": "DOJ asks court to 'unrelate' a case so Judge Reyes can't keep ruling against Trump in her court",
+    "url": "https://www.yahoo.com/news/politics/articles/doj-asks-court-unrelate-case-144312637.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "cholangiocarcinoma",
+  "traffic": 500,
+  "started": "2026-12-28T18:40:00Z",
+  "seen": "2026-12-28T19:16:53Z",
+  "news": []
  }
 ]
