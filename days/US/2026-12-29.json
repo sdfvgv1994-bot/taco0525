@@ -92,14 +92,20 @@
   "title": "aeropuerto internacional de miami",
   "traffic": 200,
   "started": "2026-12-28T17:00:00Z",
-  "seen": "2026-12-28T17:17:32Z",
-  "news": []
+  "seen": "2026-12-28T17:47:15Z",
+  "news": [
+   {
+    "title": "Ataque de EEUU a Cuba provoca interrupciones de vuelos en el Caribe y más allá",
+    "url": "https://apnews.com/article/cuba-eeuu-caribe-vuelos-faa-bahamas-miami-224e68fd2ae653002c36d0e9841b4f9b",
+    "source": "美聯社"
+   }
+  ]
  },
  {
   "title": "ian rapoport mike mccarthy update",
   "traffic": 5000,
   "started": "2026-12-28T17:00:00Z",
-  "seen": "2026-12-28T17:17:32Z",
+  "seen": "2026-12-28T17:47:15Z",
   "news": [
    {
     "title": "Sources shed light on embattled Mike McCarthy's clock management sequence",
@@ -117,19 +123,24 @@
   "title": "major richard star act",
   "traffic": 200,
   "started": "2026-12-28T17:00:00Z",
-  "seen": "2026-12-28T17:17:32Z",
+  "seen": "2026-12-28T17:47:15Z",
   "news": []
  },
  {
   "title": "american airlines cuba faa ban",
   "traffic": 2000,
   "started": "2026-12-28T16:40:00Z",
-  "seen": "2026-12-28T17:17:32Z",
+  "seen": "2026-12-28T17:47:15Z",
   "news": [
    {
     "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
     "source": "CNBC"
+   },
+   {
+    "title": "Skies over Cuba empty after US strikes, airspace bans",
+    "url": "https://www.reuters.com/world/americas/skies-over-cuba-empty-after-us-strikes-airspace-bans-2026-12-28/",
+    "source": "路透"
    }
   ]
  },
@@ -137,14 +148,25 @@
   "title": "six kings slam",
   "traffic": 1000,
   "started": "2026-12-28T16:40:00Z",
-  "seen": "2026-12-28T17:17:32Z",
-  "news": []
+  "seen": "2026-12-28T17:47:15Z",
+  "news": [
+   {
+    "title": "Six Kings Slam 2026 Quarterfinals Scores, Bracket, Results, Highlights, Semis Schedule",
+    "url": "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "“They Look Dead Inside” – Fans Unimpressed By Carlos Alcaraz, Novak Djokovic, Alexander Zverev & Co.’s ‘Hyped’ Promo For Six Kings Slam",
+    "url": "https://sports.yahoo.com/tennis/articles/look-dead-inside-fans-unimpressed-195020652.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "gta 6 player complaints fix",
   "traffic": 200,
   "started": "2026-12-28T16:40:00Z",
-  "seen": "2026-12-28T17:17:32Z",
+  "seen": "2026-12-28T17:47:15Z",
   "news": [
    {
     "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
@@ -157,7 +179,7 @@
   "title": "is amon ra going to play",
   "traffic": 2000,
   "started": "2026-12-28T16:40:00Z",
-  "seen": "2026-12-28T17:17:32Z",
+  "seen": "2026-12-28T17:47:15Z",
   "news": [
    {
     "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
@@ -176,6 +198,39 @@
   "traffic": 500,
   "started": "2026-12-28T16:30:00Z",
   "seen": "2026-12-28T17:17:32Z",
+  "news": []
+ },
+ {
+  "title": "lakers 7-2 center acquisition",
+  "traffic": 200,
+  "started": "2026-12-28T17:30:00Z",
+  "seen": "2026-12-28T17:47:15Z",
+  "news": [
+   {
+    "title": "Walker Kessler rises up for the dunk",
+    "url": "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-21",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "globe soccer awards 2026",
+  "traffic": 200,
+  "started": "2026-12-28T17:10:00Z",
+  "seen": "2026-12-28T17:47:15Z",
+  "news": [
+   {
+    "title": "Cristiano Ronaldo, Lionel Messi Vying for Individual Honors to End 2026 on a High",
+    "url": "https://www.si.com/soccer/cristiano-ronaldo-lionel-messi-vying-individual-honors-end-2026",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "popular haircuts in 2027",
+  "traffic": 200,
+  "started": "2026-12-28T17:00:00Z",
+  "seen": "2026-12-28T17:47:15Z",
   "news": []
  }
 ]
