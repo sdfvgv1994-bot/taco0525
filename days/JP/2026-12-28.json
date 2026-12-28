@@ -2675,20 +2675,30 @@
   "title": "イオンネットスーパー システム障害",
   "traffic": 2000,
   "started": "2026-12-28T06:30:00Z",
-  "seen": "2026-12-28T06:46:54Z",
+  "seen": "2026-12-28T07:17:36Z",
   "news": [
    {
     "title": "イオンネットスーパー 注文などできず 「システム障害」で復旧めど立たず",
     "url": "https://news.tv-asahi.co.jp/news_economy/articles/000558445.html",
     "source": "朝日電視台"
+   },
+   {
+    "title": "イオンネットスーパー 利用停止",
+    "url": "https://news.yahoo.co.jp/pickup/6607925",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "イオンのネットスーパー、不正アクセスで注文停止 復旧時期は未定",
+    "url": "https://www.nikkei.com/article/DGXZQOUC282LP0Y6A221C2000000/",
+    "source": "日經"
    }
   ]
  },
  {
   "title": "住宅",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T06:30:00Z",
-  "seen": "2026-12-28T06:46:54Z",
+  "seen": "2026-12-28T07:17:36Z",
   "news": [
    {
     "title": "木造２階建ての住宅１棟全焼 周辺の住宅など計３棟の一部にも延焼 山形市の住宅密集地での火事（YBC山形放送）",
@@ -2699,6 +2709,16 @@
     "title": "早朝の火災 住宅１棟が全焼（山形）",
     "url": "https://newsdig.tbs.co.jp/articles/-/3188553?display=1",
     "source": "TBS"
+   },
+   {
+    "title": "早朝の火災 住宅1棟が全焼（山形）（テレビユー山形）",
+    "url": "https://news.yahoo.co.jp/articles/db2f4131604c72d5dc356591fbba9845cb799143",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "木造２階建ての住宅１棟全焼 周辺の住宅など計３棟の一部にも延焼 山形市の住宅密集地での火事",
+    "url": "https://news.ntv.co.jp/n/ybc/category/society/ybcf4b2bc1c5eb48e3aa8c05ecb23fa317",
+    "source": "日本電視台"
    }
   ]
  },
@@ -2706,7 +2726,7 @@
   "title": "プロスピ",
   "traffic": 500,
   "started": "2026-12-28T06:20:00Z",
-  "seen": "2026-12-28T06:46:54Z",
+  "seen": "2026-12-28T07:17:36Z",
   "news": []
  },
  {
@@ -2769,6 +2789,137 @@
     "title": "第2位はaespa・カリナ、日本勢トップは？ 批判も根強い「世界で最も美しい顔100人」K-POP勢が上位に並ぶ",
     "url": "https://topics.smt.docomo.ne.jp/article/sportsseoulweb/entertainment/sportsseoulweb-167027",
     "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "日経平均株価",
+  "traffic": 5000,
+  "started": "2026-12-28T07:00:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "日経平均午前235円安、6万円挟み攻防 Jフロント売りに映る消費不安",
+    "url": "https://www.nikkei.com/article/DGXZQOUB280HLTY6A221C2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "日経平均は小幅続落、6万円割れ 手掛かり難で一進一退（ロイター）",
+    "url": "https://news.yahoo.co.jp/articles/3a8773caa2b092a3787de049ddf1154db966aee0",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "銀行",
+  "traffic": 2000,
+  "started": "2026-12-28T07:00:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "三井住友FG、イエス銀行の追加取得を検討と認める 買収報道に「開示すべき事実なし」（ビジネス＋IT）",
+    "url": "https://news.yahoo.co.jp/articles/c4aaeb65d16c4aeb01b4975992117962333ceab7",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【速報】三井住友フィナンシャルグループは、インドの大手銀行を総額１兆円超で買収する方針を固めた",
+    "url": "https://www.jiji.com/jc/article?k=2026122700292&g=flash",
+    "source": "時事通信"
+   }
+  ]
+ },
+ {
+  "title": "停戦",
+  "traffic": 100,
+  "started": "2026-12-28T07:00:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "ロシア企業家ら「戦争はあと2年」…プーチン大統領は終戦時期に言及せず（中央日報日本語版）",
+    "url": "https://news.yahoo.co.jp/articles/3521301f96810df77a9f0dee9f9597ca693a3fdf",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ロシアが停戦終了後に攻撃強化 ゼレンスキー氏、次の停戦前に「露軍が大規模攻撃準備」",
+    "url": "https://www.sankei.com/article/20261228-C4WCDKUKGFJEJKAWSRKHX7OHQA/?outputType=asynd",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "bs10",
+  "traffic": 100,
+  "started": "2026-12-28T07:00:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "ソン・ジュンギとイ・ソンミンの名演光る“人生やり直し”劇「財閥家の末息子」 年末を熱くする一挙放送が決定（WEBザテレビジョン）",
+    "url": "https://news.yahoo.co.jp/articles/35ae5646ca86c581b65e7b9846b96a4955b98de6",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【あすから】ソン・ジュンギが一発逆転を狙う…新たな人生ゲーム 韓国ドラマ『財閥家の末息子～Reborn Rich～』放送スタート＜キャスト・あらすじ＞",
+    "url": "https://www.asahi.com/and/entertainment/17168185",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "ソン・ジュンギ主演『財閥家の末息子～Reborn Rich～』(C) SLL Joongang Co.,Ltd, Raemongraein Co., Ltd. all rights reserved.",
+    "url": "https://www.sankei.com/article/20261227-KICOELEFWNJHBJPT6J3OFDJGQQ/photo/5WAQ7TH22JK4FPOMNWPWPDEUAQ/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "鈴木奈々",
+  "traffic": 1000,
+  "started": "2026-12-28T06:50:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "鈴木奈々「生放送で『付き合ってます！』って」男性芸人と密着ショットに「お似合いです」「二人してイチャイチャ」（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/df89c26cd401f258515179f4f698a763f33a2416",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "鈴木奈々、離婚後に「ずーっと連絡先を聞かれてる」共演の芸人を告白「一生教え無くて良い」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612270001493.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "青山ほとり",
+  "traffic": 100,
+  "started": "2026-12-28T06:50:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "「足を上げる振りやめました」東京農大チア、箱根駅伝で衣装も踊りも変更、最後の舞台で踊らない学生も…悪質投稿から1年を追う",
+    "url": "https://news.yahoo.co.jp/articles/e45c30b36aaf1b69947e8effaaa18596fa9017ec",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "学生が悪質動画被害に…箱根駅伝・東京農業大学の「大根踊り」に異変 (2026年12月28日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33171341/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "ギュられるとは",
+  "traffic": 100,
+  "started": "2026-12-28T06:40:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "「ギュられる」にマジで怯える大人たち…AIネイティブ世代は根本から考え方が違うワケ（ビジネス＋IT）",
+    "url": "https://news.yahoo.co.jp/articles/1cff7fe8e32a2703375aa20bddb5a3f103a7f976",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "大課長、ちいかわ構文、現金枯渇民…下半期の新語・流行語、いくつ知ってる？ ギュられる、ドパ中も",
+    "url": "https://www.nikkei.com/article/DGXZQOUD155IS0V11C26A2000000/",
+    "source": "日經"
    }
   ]
  }

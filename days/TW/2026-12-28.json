@@ -1196,16 +1196,16 @@
  },
  {
   "title": "2337",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T06:30:00Z",
-  "seen": "2026-12-28T06:46:54Z",
+  "seen": "2026-12-28T07:17:36Z",
   "news": []
  },
  {
   "title": "2002",
   "traffic": 100,
   "started": "2026-12-28T06:30:00Z",
-  "seen": "2026-12-28T06:46:54Z",
+  "seen": "2026-12-28T07:17:36Z",
   "news": []
  },
  {
@@ -1249,5 +1249,93 @@
   "started": "2026-12-28T06:10:00Z",
   "seen": "2026-12-28T06:46:54Z",
   "news": []
+ },
+ {
+  "title": "1536",
+  "traffic": 200,
+  "started": "2026-12-28T07:00:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "和大開盤直攻漲停！人形機器人減速機布局添想像空間",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685450",
+    "source": "自由時報"
+   },
+   {
+    "title": "13檔機器人概念股一次看，誰已出貨、誰還在送樣？為何大摩看好和大、上銀？",
+    "url": "https://www.bnext.com.tw/article/93669/robot-concept-stocks-taiwan-2026",
+    "source": "數位時代"
+   },
+   {
+    "title": "大摩估2050年機器人產值達25兆美元 和大、穎漢亮燈漲停",
+    "url": "https://news.tvbs.com.tw/money/4071429",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "全昭旻",
+  "traffic": 200,
+  "started": "2026-12-28T06:50:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": []
+ },
+ {
+  "title": "4938",
+  "traffic": 100,
+  "started": "2026-12-28T06:50:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": []
+ },
+ {
+  "title": "成長津貼",
+  "traffic": 100,
+  "started": "2026-12-28T06:50:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": []
+ },
+ {
+  "title": "6285",
+  "traffic": 100,
+  "started": "2026-12-28T06:50:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": []
+ },
+ {
+  "title": "手機出現假系統更新畫面導致網銀存款遭駭客盜領的最新詐騙手法與防範方式",
+  "traffic": 1000,
+  "started": "2026-12-28T06:40:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": []
+ },
+ {
+  "title": "3715",
+  "traffic": 100,
+  "started": "2026-12-28T06:40:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": []
+ },
+ {
+  "title": "金州勇士",
+  "traffic": 200,
+  "started": "2026-12-28T06:40:00Z",
+  "seen": "2026-12-28T07:17:36Z",
+  "news": [
+   {
+    "title": "勇士迎來2屆阻攻王透納？願送走波爾辛吉斯、穆迪 但公鹿得加碼",
+    "url": "https://www.nownews.com/news/6904169",
+    "source": "NOWnews"
+   },
+   {
+    "title": "NBA／柯瑞傷退驚魂 倫德伯格致勝罰球助勇士逆轉灰狼",
+    "url": "https://udn.com/news/story/7002/9966057",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "柯瑞下一戰不打！撞上嘴綠痛苦摀右膝 醫學專家：沒韌帶損傷動作",
+    "url": "https://www.nownews.com/news/6904206",
+    "source": "NOWnews"
+   }
+  ]
  }
 ]
