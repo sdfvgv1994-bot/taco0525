@@ -1094,5 +1094,137 @@
     "source": "d menu"
    }
   ]
+ },
+ {
+  "title": "関文部科学大臣",
+  "traffic": 2000,
+  "started": "2026-12-28T00:30:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": []
+ },
+ {
+  "title": "死刑執行",
+  "traffic": 2000,
+  "started": "2026-12-28T00:30:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": []
+ },
+ {
+  "title": "関文部科学大臣辞任",
+  "traffic": 200,
+  "started": "2026-12-28T00:30:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": []
+ },
+ {
+  "title": "ニチレイ",
+  "traffic": 100,
+  "started": "2026-12-28T00:30:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": [
+   {
+    "title": "オアシス、ニチレイへのTOB検討 株買い増し保有10.4%に",
+    "url": "https://www.nikkei.com/article/DGXZQOUB257PJ0V21C26A2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "コストコ年末年始おすすめ",
+  "traffic": 500,
+  "started": "2026-12-28T00:30:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": [
+   {
+    "title": "【コストコ】「12/28～30限定で大幅値下げ！」いま狙うべき超お得3選（舞） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/1a1b5120717a65cb10c0a2b31469720f076c2720",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "マンチェスター・シティfc",
+  "traffic": 200,
+  "started": "2026-12-28T00:20:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": [
+   {
+    "title": "マン・Cでミス続くドンナルンマ、来夏に退団か…インテルが獲得の可能性（GOAL）",
+    "url": "https://news.yahoo.co.jp/articles/1ee749c526267306ab17f2e90c0835de90c7114c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "マンC指揮官、再びミスから失点のGKドンナルンマに苦言「休ませることを検討する」",
+    "url": "https://www.soccer-king.jp/news/world/eng/20261227/2242807.html",
+    "source": "Soccer King"
+   }
+  ]
+ },
+ {
+  "title": "京都新聞",
+  "traffic": 100,
+  "started": "2026-12-28T00:20:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": [
+   {
+    "title": "【関西の雪と雨 どうなる?】大阪・京都・兵庫・滋賀・奈良・和歌山…近畿地方1月2日（土）にかけて3時間ごとの雪と雨のシミュレーション（RSK山陽放送）",
+    "url": "https://news.yahoo.co.jp/articles/66b0faa6a5a17b83bd9c9e1a02df10657d59ae0b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【関西の雪と雨 どうなる？】大阪・京都・兵庫・滋賀・奈良・和歌山…近畿地方1月2日（土）にかけて3時間ごとの雪と雨のシミュレーション",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3187456",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "帰省ラッシュ",
+  "traffic": 100,
+  "started": "2026-12-28T00:20:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": [
+   {
+    "title": "帰省ラッシュを警報級の大雪直撃、新千歳空港で３９００人が一夜過ごす…列車再開で一層混雑か",
+    "url": "https://www.yomiuri.co.jp/national/20261228-GYT1T00051/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "【ヤフコメで話題】「新千歳空港の悪天候時対応に課題」「空港・交通インフラの改善を求める声」 - 北海道の大雪による空港滞留問題",
+    "url": "https://news.yahoo.co.jp/articles/93cacdcae02343759090e1c5d4142833b4ef043c",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "島田明",
+  "traffic": 100,
+  "started": "2026-12-28T00:20:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": [
+   {
+    "title": "NTT島田明社長、サイバー防御へ「不要データ消すルール作る」",
+    "url": "https://www.nikkei.com/article/DGXZQOUC222630S6A221C2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "機密データ持ち出しの監視工数をほぼゼロに NTT-ATが築いた「仕組みが守る」運用",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004166/",
+    "source": "ITmedia"
+   }
+  ]
+ },
+ {
+  "title": "株年末年始",
+  "traffic": 100,
+  "started": "2026-12-28T00:20:00Z",
+  "seen": "2026-12-28T00:47:23Z",
+  "news": [
+   {
+    "title": "日本市場、米半導体規制や地政学リスク交錯し小動き－海外投資家不在",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3187469",
+    "source": "TBS"
+   }
+  ]
  }
 ]
