@@ -559,16 +559,16 @@
  },
  {
   "title": "鄭正鈐",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-28T01:30:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": []
  },
  {
   "title": "快艇對 76人",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-28T01:30:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": [
    {
     "title": "背部與坐骨神經不適 LeBron James客場戰快艇確定缺席",
@@ -589,14 +589,19 @@
     "title": "NBA》76人終止4連敗卻折損Embiid 腳傷恐讓他缺席對湖人的聖誕大戰",
     "url": "https://tw.sports.yahoo.com/news/nba%E3%80%8B76%E4%BA%BA%E7%B5%82%E6%AD%A24%E9%80%A3%E6%95%97%E5%8D%BB%E6%8A%98%E6%90%8Dembiid-%E8%85%B3%E5%82%B7%E6%81%90%E8%AE%93%E4%BB%96%E7%BC%BA%E5%B8%AD%E5%B0%8D%E6%B9%96%E4%BA%BA%E7%9A%84%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0-063151449.html",
     "source": "Yahoo運動"
+   },
+   {
+    "title": "NBA》聖誕大戰擊退老東家後休兵 James因背傷缺席對快艇之戰",
+    "url": "https://tw.sports.yahoo.com/news/nba-%E8%81%96%E8%AA%95%E5%A4%A7%E6%88%B0%E6%93%8A%E9%80%80%E8%80%81%E6%9D%B1%E5%AE%B6%E5%BE%8C%E4%BC%91%E5%85%B5-james%E5%9B%A0%E8%83%8C%E5%82%B7%E7%BC%BA%E5%B8%AD%E5%B0%8D%E5%BF%AB%E8%89%87%E4%B9%8B%E6%88%B0-020600973.html",
+    "source": "Yahoo運動"
    }
   ]
  },
  {
   "title": "請告訴我台股封關倒數4天重返4萬點的走勢,以及內資作帳與美國晶片管制的最新影響。",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T01:30:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": []
  },
  {
@@ -688,5 +693,92 @@
   "started": "2026-12-28T01:50:00Z",
   "seen": "2026-12-28T02:17:13Z",
   "news": []
+ },
+ {
+  "title": "星巴克買一送一",
+  "traffic": 200,
+  "started": "2026-12-28T02:30:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "本周咖啡優惠！7-11全家寄杯半價 美廉社買2送3、萊爾富99⭢39元",
+    "url": "https://www.nownews.com/news/6903956",
+    "source": "NOWnews"
+   },
+   {
+    "title": "星巴克買一送一最後１天！紫耀抹茶、草莓優格星冰樂開賣，星沁爽99元倒數",
+    "url": "https://supertaste.tvbs.com.tw/pack/363136",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "和大",
+  "traffic": 200,
+  "started": "2026-12-28T02:30:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "機器人逆勢撐盤！和大、穎漢3檔飆漲停 盟立爆量擠入成交量前十大",
+    "url": "https://tw.stock.yahoo.com/news/%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%80%86%E5%8B%A2%E6%92%90%E7%9B%A4%EF%BC%81%E5%92%8C%E5%A4%A7%E3%80%81%E7%A9%8E%E6%BC%A23%E6%AA%94%E9%A3%86%E6%BC%B2%E5%81%9C-%E7%9B%9F%E7%AB%8B%E7%88%86%E9%87%8F%E6%93%A0%E5%85%A5%E6%88%90%E4%BA%A4%E9%87%8F%E5%89%8D%E5%8D%81%E5%A4%A7-015108325.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "資安狂飆大漲後、機器人有沒有機會接棒？國巨等AI弱勢股怎麼看？",
+    "url": "https://news.cnyes.com/news/id/6704026",
+    "source": "鉅亨網"
+   }
+  ]
+ },
+ {
+  "title": "亞塞爾·普伊格",
+  "traffic": 200,
+  "started": "2026-12-28T02:20:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": []
+ },
+ {
+  "title": "亞歷山大·茲維列夫",
+  "traffic": 200,
+  "started": "2026-12-28T02:20:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": []
+ },
+ {
+  "title": "warriors vs timberwolves",
+  "traffic": 100,
+  "started": "2026-12-28T02:20:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": []
+ },
+ {
+  "title": "併購",
+  "traffic": 100,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": []
+ },
+ {
+  "title": "詹雅雯",
+  "traffic": 200,
+  "started": "2026-12-28T01:40:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "詹雅雯突對外介紹「小女兒」...合體時間曝 證實「半退休」洩動向",
+    "url": "https://tw.news.yahoo.com/%E8%A9%B9%E9%9B%85%E9%9B%AF%E7%AA%81%E5%B0%8D%E5%A4%96%E4%BB%8B%E7%B4%B9-%E5%B0%8F%E5%A5%B3%E5%85%92-%E5%90%88%E9%AB%94%E6%99%82%E9%96%93%E6%9B%9D-%E8%AD%89%E5%AF%A6-%E5%8D%8A%E9%80%80%E4%BC%91-012500016.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "59歲詹雅雯歷經生離死別認走不出傷痛 宣布喜迎「愛女」",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5685314",
+    "source": "自由時報"
+   },
+   {
+    "title": "詹雅雯半年內歷經生離死別認「走不出傷痛」 無預警宣布喜迎愛女",
+    "url": "https://news.nextapple.com/entertainment/20261227/DF99ACE9228770C0ED56BA661133B970",
+    "source": "壹蘋"
+   }
+  ]
  }
 ]

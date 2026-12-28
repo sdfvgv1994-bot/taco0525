@@ -1492,7 +1492,7 @@
   "title": "マック メニュー",
   "traffic": 2000,
   "started": "2026-12-28T02:00:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": [
    {
     "title": "【マクドナルド】サイドサラダが2027年2月初旬から順次販売終了へ。カップ時代を振り返ってみた（あかし） - エキスパート",
@@ -1515,7 +1515,7 @@
   "title": "高知新聞",
   "traffic": 100,
   "started": "2026-12-28T02:00:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": [
    {
     "title": "安田町で火事 けが人なし【高知】（2026年12月26日掲載）｜RKC NEWS NNN",
@@ -1533,12 +1533,22 @@
   "title": "高校ラグビー 速報",
   "traffic": 2000,
   "started": "2026-12-28T02:00:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": [
    {
     "title": "石見智翠館（島根）が初戦突破 大会史上最多の１８３点で米子工（鳥取）を圧倒 全国高校ラグビー（山陰中央新報）",
     "url": "https://news.yahoo.co.jp/articles/4d5f1b2765c754dcfd31a5ae25b932fec2d29085",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【高校ラグビー】山梨学院がラインアウトからの鉄板アタックで勝利 フィジーからの留学生ラヴゥアメが起点（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/d94faa9fd796c5aac9c6728f239f400591949979",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "富山第一が2回戦へ 山形中央を破る 全国高校ラグビー",
+    "url": "https://mainichi.jp/articles/20261228/k00/00m/050/040000c",
+    "source": "每日新聞"
    }
   ]
  },
@@ -1546,14 +1556,14 @@
   "title": "元旦",
   "traffic": 100,
   "started": "2026-12-28T02:00:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": []
  },
  {
   "title": "ドナルド・トランプ",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-28T01:50:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": [
    {
     "title": "半導体輸出規制 米大統領が容認へ",
@@ -1564,6 +1574,11 @@
     "title": "トランプ氏、半導体の中国輸出規制に「署名しない」 法案成立は容認",
     "url": "https://www.nikkei.com/article/DGXZQOGN2802S0Y6A221C2000000/",
     "source": "日經"
+   },
+   {
+    "title": "トランプ氏が半導体規制「署名せず」 法案は自然成立か、「中国（台湾！）」とも表記",
+    "url": "https://www.sankei.com/article/20261228-TV5PWKEYRZOJHNSUDN256773Y4/?outputType=asynd",
+    "source": "產經新聞"
    }
   ]
  },
@@ -1634,5 +1649,89 @@
   "started": "2026-12-28T01:50:00Z",
   "seen": "2026-12-28T02:17:13Z",
   "news": []
+ },
+ {
+  "title": "三山凌輝",
+  "traffic": 1000,
+  "started": "2026-12-28T02:20:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "三山凌輝 花乃まりあとのスキャンダルもどこ吹く風 ファンとＢＢＱで語った「本音」（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/05cee4bfe011ac13c85e29da18bb64ce790b53cf",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "三山凌輝 疑惑報道後もファンとBBQ 語った本音 (2026年12月28日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33169345/",
+    "source": "livedoor"
+   },
+   {
+    "title": "三山凌輝 花乃まりあとのスキャンダルもどこ吹く風 ファンとＢＢＱで語った「本音」",
+    "url": "https://www.tokyo-sports.co.jp/articles/-/414088",
+    "source": "東京體育"
+   }
+  ]
+ },
+ {
+  "title": "石井亮次",
+  "traffic": 200,
+  "started": "2026-12-28T02:20:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "福岡県議会「5人衆」辞職や離団も新たな“公費支出”疑惑 “ドン”「記憶ない」",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/900207607.html",
+    "source": "朝日電視台"
+   },
+   {
+    "title": "海外視察の業者選定、蔵内氏ら複数議員が関与か 福岡県議会",
+    "url": "https://mainichi.jp/articles/20261227/k00/00m/010/217000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "｢記憶にない｣を連発 県議会百条委員会証人尋問 自民党幹部“5人衆”の県議が出頭 ドバイで豪遊？ シャンパン･ワインに62万円 【福岡発】",
+    "url": "https://www.fnn.jp/articles/-/1179711",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "平和島競艇",
+  "traffic": 100,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "【平和島ボート BTS横浜開設19周年記念】浅見昌克 通算1900勝達成 「ありがたいですね」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/7e9cadcc91e8139f22ab12e3c29310d51d4cc42a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【ボートレース】浅見昌克、通算1900勝達成「来年は休みなく走って2000勝を…」／平和島",
+    "url": "https://www.nikkansports.com/public_race/news/202612270001812.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "村上宗隆",
+  "traffic": 500,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": []
+ },
+ {
+  "title": "記事",
+  "traffic": 100,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "泉谷楓真騎手と亀田温心騎手の２５歳ジョッキー２人が電撃引退 年内で ＪＲＡ発表（馬トク報知）",
+    "url": "https://news.yahoo.co.jp/articles/445903e342268497e649ad92fa422ade2a4762be",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]

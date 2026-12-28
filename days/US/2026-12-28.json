@@ -2652,7 +2652,7 @@
   "title": "cam little",
   "traffic": 5000,
   "started": "2026-12-28T02:00:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": [
    {
     "title": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart",
@@ -2668,19 +2668,34 @@
     "title": "Can't-Miss Play: Chad Ryland's 62-yard FG marks the longest of his NFL career so far",
     "url": "https://sports.yahoo.com/general/videos/cant-miss-play-chad-rylands-194224632.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart",
+    "url": "https://sports.yahoo.com/nfl/articles/jake-moody-makes-64-yard-194406224.html",
+    "source": "Yahoo"
    }
   ]
  },
  {
   "title": "shavon revel",
-  "traffic": 1000,
+  "traffic": 5000,
   "started": "2026-12-28T02:00:00Z",
-  "seen": "2026-12-28T02:17:13Z",
+  "seen": "2026-12-28T02:47:44Z",
   "news": [
    {
     "title": "Cowboys' Shavon Revel: Good to go for Week 16",
     "url": "https://www.cbssports.com/fantasy/football/news/cowboys-shavon-revel-good-to-go-for-week-16/",
     "source": "CBS Sports"
+   },
+   {
+    "title": "Cowboys CB Shavon Revel carted with left ankle injury",
+    "url": "https://sports.yahoo.com/nfl/articles/cowboys-cb-shavon-revel-carted-021652763.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Cowboys CB Shavon Revel Jr. put in air cast, carted off on Sunday Night Football",
+    "url": "https://www.usatoday.com/story/sports/nfl/cowboys/2026/12/27/shavon-revel-jr-injury-update-cowboys-jaguars/93392184007/",
+    "source": "USA Today"
    }
   ]
  },
@@ -2787,6 +2802,145 @@
     "title": "Luka Dončić out for Christmas Day game against Sixers",
     "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
     "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "florida",
+  "traffic": 1000,
+  "started": "2026-12-28T02:30:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show",
+    "url": "https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing",
+    "source": "CNN"
+   },
+   {
+    "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+    "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "is lebron playing tonight",
+  "traffic": 1000,
+  "started": "2026-12-28T02:30:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
+    "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+    "source": "ESPN"
+   },
+   {
+    "title": "LeBron James, Bronny Sign 1-of-1 Topps Card After Making NBA History in Lakers vs. 76ers",
+    "url": "https://bleacherreport.com/articles/25549263-lebron-james-bronny-sign-1-1-topps-card-after-making-nba-history-lakers-vs-76ers",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Game Recap: 76ers 126, Lakers 104 (Dec. 25)",
+    "url": "https://www.nba.com/watch/video/game-recap-76ers-126-lakers-104-dec-25",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "terence steele",
+  "traffic": 200,
+  "started": "2026-12-28T02:20:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
+    "url": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "tyler goodson",
+  "traffic": 1000,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "Cowboys WR Dealt Season-Ending Injury News",
+    "url": "https://sports.yahoo.com/nfl/articles/cowboys-wr-dealt-season-ending-205819612.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Cowboys' Tyler Goodson: Back in action in Week 16",
+    "url": "https://www.cbssports.com/fantasy/football/news/cowboys-tyler-goodson-back-in-action-in-week-16/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "von miller",
+  "traffic": 500,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "Nik Bonitto Joins Von Miller, Simon Fletcher in Exclusive Broncos Sack Club",
+    "url": "https://sports.yahoo.com/nfl/articles/nik-bonitto-joins-von-miller-194211934.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach",
+    "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "cowboys coach",
+  "traffic": 2000,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "Jason Garrett stumps for Mike Tomlin as next Cowboys coach on SNF pregame show - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7893147/2026/12/27/mike-tomlin-cowboys-coach-jason-garrett-jerry-jones/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Jason Garrett implores Jerry Jones to hire Mike Tomlin as next Cowboys head coach",
+    "url": "https://www.usatoday.com/story/sports/nfl/cowboys/2026/12/27/mike-tomlin-cowboys-coaching-search-jason-garret/93391527007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "NOTES & QUOTES FROM 2026 WEEK 16 EDITION OF FOOTBALL NIGHT IN AMERICA ON NBC AND PEACOCK",
+    "url": "https://www.nbcsports.com/pressbox/press-releases/notes-quotes-from-2026-week-16-edition-of-football-night-in-america-on-nbc-and-peacock",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "who plays dumbledore in the new harry potter series",
+  "traffic": 500,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "How John Lithgow Mastered Dumbledore’s Voice in New ‘Harry Potter’ Series (Exclusive)",
+    "url": "https://people.com/john-lithgow-explains-dumbledore-voice-harry-potter-series-exclusive-12402760",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "law and order svu",
+  "traffic": 200,
+  "started": "2026-12-28T02:10:00Z",
+  "seen": "2026-12-28T02:47:44Z",
+  "news": [
+   {
+    "title": "Mariska Hargitay takes family to 'new heights' in latest vacation photos",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/mariska-hargitay-takes-family-heights-210000336.html",
+    "source": "Yahoo"
    }
   ]
  }
