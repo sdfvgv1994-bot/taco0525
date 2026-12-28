@@ -1088,5 +1088,116 @@
     "source": "美聯社"
    }
   ]
+ },
+ {
+  "title": "retirement",
+  "traffic": 2000,
+  "started": "2026-12-28T23:30:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+    "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+    "source": "衛報"
+   },
+   {
+    "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+    "url": "https://apnews.com/article/trump-veterans-benefits-bill-signing-fe0b235024027e428f60084801b48a60",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "pelicans vs raptors",
+  "traffic": 200,
+  "started": "2026-12-28T23:30:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "4 Keys to Raptors Bouncing Back versus Pelicans",
+    "url": "https://sports.yahoo.com/nba/articles/4-keys-raptors-bouncing-back-140005140.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "wcco on-air staff exits",
+  "traffic": 200,
+  "started": "2026-12-28T23:30:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "WCCO celebrates the careers and contributions of our journalists moving on in 2027",
+    "url": "https://www.cbsnews.com/minnesota/news/wcco-celebrates-careers-journalists-moving-on-2027/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "lions injury report",
+  "traffic": 200,
+  "started": "2026-12-28T23:30:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
+    "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "eagles coach leaves late season",
+  "traffic": 200,
+  "started": "2026-12-28T23:20:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": []
+ },
+ {
+  "title": "riley burruss",
+  "traffic": 200,
+  "started": "2026-12-28T23:20:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "Kandi Burruss’ Daughter Says She Wasn’t Invited to Christmas With Her Siblings. Her Stepsister Brings Up a Text",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/kandi-burruss-daughter-says-she-213036781.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "red wings vs sabres",
+  "traffic": 2000,
+  "started": "2026-12-28T23:10:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "Todd McLellan Reveals Red Wings Starting Goalie, Injury Update vs. Sabres",
+    "url": "https://sports.yahoo.com/nhl/articles/todd-mclellan-reveals-red-wings-192000579.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "sharks vs jets",
+  "traffic": 2000,
+  "started": "2026-12-28T23:10:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": []
+ },
+ {
+  "title": "lightning vs hurricanes",
+  "traffic": 2000,
+  "started": "2026-12-28T23:10:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": []
+ },
+ {
+  "title": "predators vs panthers",
+  "traffic": 1000,
+  "started": "2026-12-28T23:10:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": []
  }
 ]

@@ -562,7 +562,7 @@
   "title": "豊川稲荷 ゴジラ",
   "traffic": 200,
   "started": "2026-12-28T23:00:00Z",
-  "seen": "2026-12-28T23:17:16Z",
+  "seen": "2026-12-28T23:47:04Z",
   "news": [
    {
     "title": "豊川稲荷にゴジラの立像（東愛知新聞）",
@@ -573,6 +573,16 @@
     "title": "豊川稲荷、12月28日に年末恒例「奉納縁起」開催！ 映画『ゴジラ-0.0』コラボではゴジラ立像をお披露目、ちびゴジラも登場",
     "url": "https://crea.bunshun.jp/ud/pressrelease/6b2f5b967079c85d8d00000b",
     "source": "文春"
+   },
+   {
+    "title": "豊川稲荷、12月28日に年末恒例「奉納縁起」開催！ 映画『ゴジラ-0.0』コラボではゴジラ立像をお披露目、ちびゴジラも登場",
+    "url": "https://www.oricon.co.jp/pressrelease/3154037/",
+    "source": "ORICON"
+   },
+   {
+    "title": "『ゴジラ-0.0』キングギドラの西元祐貴による墨絵新作を豊川稲荷で公開",
+    "url": "https://topics.smt.docomo.ne.jp/article/theatertainment/entertainment/theatertainment-159830",
+    "source": "d menu"
    }
   ]
  },
@@ -585,9 +595,9 @@
  },
  {
   "title": "サンリオピューロランド",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-28T23:00:00Z",
-  "seen": "2026-12-28T23:17:16Z",
+  "seen": "2026-12-28T23:47:04Z",
   "news": [
    {
     "title": "【ひつじ年】ハーモニーランドの年末年始は晴れ着姿の「マイスウィートピアノ」が主役！（ファンファン福岡）",
@@ -712,6 +722,160 @@
     "title": "文田健一郎、9歳下の後輩に完敗／レスリング（写真・画像 1/1）",
     "url": "https://www.sanspo.com/article/20261226-AJJ7UTXOJVOAHNK3U7PCOF62OU/photo/7SCMAYKZSVM3THEXWX5MOWROF4",
     "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "サンシャイン 池崎結婚保護猫",
+  "traffic": 100,
+  "started": "2026-12-28T23:30:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "ハライチ岩井勇気、クマムシ長谷川俊輔らサンシャイン池崎の結婚を祝福「サンシャインブレードでケーキ入刀してね」",
+    "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900207627.html",
+    "source": "朝日電視台"
+   },
+   {
+    "title": "サンシャイン池崎、ラジオで結婚報告 お相手について説明「めちゃくちゃ呑む」",
+    "url": "https://www.sankei.com/article/20261229-B6F3PTUB4NI47ECWUUVSWK7ZWU/",
+    "source": "產經新聞"
+   },
+   {
+    "title": "サンシャイン池崎結婚 妻だけが知ってる45歳絶叫芸人の静かな素顔",
+    "url": "https://topics.smt.docomo.ne.jp/article/zak2/entertainment/zak2-AW5KW3PBKJG5LOLWXN5ETWNKGQ?page=3",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "松岡朱里",
+  "traffic": 2000,
+  "started": "2026-12-28T23:30:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "玉川徹氏、結婚していた時の帰省事情 妻の実家は「殿様のように扱われる」「それが良かった」（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/91eb90975c84dbd9fa314d0fc9acd5ec7bb74764",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "テレ朝・松岡朱里アナ「そうか、セパレート帰省…」「一緒に帰っていいんじゃないかなと」",
+    "url": "https://topics.smt.docomo.ne.jp/article/iza_nettrend/entertainment/iza_nettrend-LME4TZUFP5GQZGU347EFJTFF6I",
+    "source": "d menu"
+   },
+   {
+    "title": "羽鳥慎一アナ、年末年始の帰省に持論「まだまだ減らないなぁ」にネットで疑問の声",
+    "url": "https://mdpr.jp/news/detail/4901958",
+    "source": "Modelpress"
+   }
+  ]
+ },
+ {
+  "title": "u12 全日本少年サッカー大会 2026",
+  "traffic": 100,
+  "started": "2026-12-28T23:30:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "【全日本U-12サッカー】決勝カードが決定！ RB大宮アルディージャと川崎フロンターレが頂上決戦 準決勝は2試合とも延長戦の激闘（日テレNEWS NNN）",
+    "url": "https://news.yahoo.co.jp/articles/4ac839ecfc51e8a0bad226220024a03ab8bdd6aa",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "坂本勇人",
+  "traffic": 500,
+  "started": "2026-12-28T23:20:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "「辞めたほうがいいのかな」巨人・坂本勇人が明かしたプロ20年目の葛藤と変わらぬ思い（産経新聞）",
+    "url": "https://news.yahoo.co.jp/articles/15b9b678d4244c2f8103498692cdff7f850fc23d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "巨人・坂本勇人「辞めてもいいな」 引退よぎった２０年目振り返る 現役続行背中押した「同い年の選手」",
+    "url": "https://hochi.news/articles/20261228-OHT1T51190.html",
+    "source": "體育報知"
+   },
+   {
+    "title": "「僕と勇人のストーリー」坂本勇人に強烈なトラウマ植え付け育てたと巨人OBが声高らか「僕がうまくさせた」",
+    "url": "https://news.ntv.co.jp/category/sports/19b038f9801e4f0f85772e01d647c145",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "上坂樹里",
+  "traffic": 200,
+  "started": "2026-12-28T23:20:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "見上愛、『風、薫る』29日の総集編放送を場面カットとともに告知「写真だけで泣きそう」「また会えるとは」フォロワー感激",
+    "url": "https://news.yahoo.co.jp/articles/afabc565bb0bdb5349299d98b5e25d5635bf9424",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "〈朝ドラ「風、薫る」総集編きょう〉りん（見上愛）が手放した恋 シマケン（佐野晶哉）の旅立ち、忍び寄る戦争【第21週】",
+    "url": "https://dot.asahi.com/articles/-/301100",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "さんま",
+  "traffic": 200,
+  "started": "2026-12-28T23:20:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "内田有紀、結婚「してるんです」 夫と明石家さんまのエピソード明かす（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/2ccfc4d8c779cba5ee43418625dfffb7e305cfb1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "内田有紀、本気の怖い話を披露「男の子たちが4人か5人ぐらいで」「連れていかれそうに」「これ下手したらニュースになると」",
+    "url": "https://www.asahi.com/and/entertainment/17170625",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "明石家さんま、撮影遅刻で大物女優からピシャリ「車の前で土下座して謝った」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612260001463.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "さんタク",
+  "traffic": 200,
+  "started": "2026-12-28T23:20:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "目黒蓮、寺西拓人、原嘉孝、末澤誠也の“ほぼ同期STARTO軍団”が、さんま＆木村拓哉と「ゲーセン対決」＜さんタク",
+    "url": "https://thetv.jp/news/detail/1472639/",
+    "source": "WEB The Television"
+   }
+  ]
+ },
+ {
+  "title": "ソン・ガン",
+  "traffic": 100,
+  "started": "2026-12-28T23:10:00Z",
+  "seen": "2026-12-28T23:47:04Z",
+  "news": [
+   {
+    "title": "BTSのVと俳優ソン・ガン、1年ぶりに再びクリスマスに焼き肉店で目撃…変わらぬ軍隊での縁（中央日報日本語版）",
+    "url": "https://news.yahoo.co.jp/articles/b54e7c02b8b0add13d26693b79079be85f8e0e03",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【写真】クリスマスシーズンに焼き肉店で会ったVとソン・ガン",
+    "url": "https://www.jiji.com/jc/article?k=20261228_359605&g=cnp",
+    "source": "時事通信"
    }
   ]
  }
