@@ -8,9 +8,9 @@
  },
  {
   "title": "goldie hawn winter wonderland house",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-28T16:30:00Z",
-  "seen": "2026-12-28T16:47:25Z",
+  "seen": "2026-12-28T17:17:32Z",
   "news": [
    {
     "title": "Goldie Hawn's famous family open doors to multi-million-dollar Colorado winter wonderland home — but fans are distracted",
@@ -51,11 +51,21 @@
   "title": "blue jays vladimir guerrero jr",
   "traffic": 200,
   "started": "2026-12-28T16:20:00Z",
-  "seen": "2026-12-28T16:47:25Z",
+  "seen": "2026-12-28T17:17:32Z",
   "news": [
    {
     "title": "Blue Jays’ Vladimir Guerrero Jr Suffers Unfortunate Health Setback With New Team During Lockout",
     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-vladimir-guerrero-jr-135417117.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Blue Jays’ Vladimir Guerrero Jr Suffers Unfortunate Health Setback With New Team During Lockout",
+    "url": "https://www.forbes.com/sites/peterchawaga/2026/12/28/blue-jays-vladimir-guerrero-jr-suffers-unfortunate-health-setback-with-new-team-during-lockout/",
+    "source": "富比士"
+   },
+   {
+    "title": "How Vlad Guerrero Jr. ended up batting third for Tigres del Licey in the Dominican winter league",
+    "url": "https://sports.yahoo.com/mlb/article/how-vlad-guerrero-jr-ended-up-batting-third-for-tigres-del-licey-in-the-dominican-winter-league-002530433.html",
     "source": "Yahoo"
    }
   ]
@@ -77,5 +87,95 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "aeropuerto internacional de miami",
+  "traffic": 200,
+  "started": "2026-12-28T17:00:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": []
+ },
+ {
+  "title": "ian rapoport mike mccarthy update",
+  "traffic": 5000,
+  "started": "2026-12-28T17:00:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": [
+   {
+    "title": "Sources shed light on embattled Mike McCarthy's clock management sequence",
+    "url": "https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
+    "source": "ESPN"
+   },
+   {
+    "title": "Mike McCarthy's poor clock management explained: Why Steelers coach hesitated in overtime tie with Ravens",
+    "url": "https://sports.yahoo.com/nfl/article/mike-mccarthys-poor-clock-management-explained-why-steelers-coach-hesitated-in-overtime-tie-with-ravens-160416770.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "major richard star act",
+  "traffic": 200,
+  "started": "2026-12-28T17:00:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": []
+ },
+ {
+  "title": "american airlines cuba faa ban",
+  "traffic": 2000,
+  "started": "2026-12-28T16:40:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": [
+   {
+    "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+    "source": "CNBC"
+   }
+  ]
+ },
+ {
+  "title": "six kings slam",
+  "traffic": 1000,
+  "started": "2026-12-28T16:40:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": []
+ },
+ {
+  "title": "gta 6 player complaints fix",
+  "traffic": 200,
+  "started": "2026-12-28T16:40:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": [
+   {
+    "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
+    "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "is amon ra going to play",
+  "traffic": 2000,
+  "started": "2026-12-28T16:40:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": [
+   {
+    "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
+    "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer",
+    "source": "FOX Sports"
+   },
+   {
+    "title": "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR",
+    "url": "https://www.usatoday.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-injury-update-week-16/93394949007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "carlos alcaraz",
+  "traffic": 500,
+  "started": "2026-12-28T16:30:00Z",
+  "seen": "2026-12-28T17:17:32Z",
+  "news": []
  }
 ]
