@@ -2530,7 +2530,7 @@
   "title": "geraldo rivera",
   "traffic": 200,
   "started": "2026-12-29T05:00:00Z",
-  "seen": "2026-12-29T05:17:27Z",
+  "seen": "2026-12-29T05:46:59Z",
   "news": [
    {
     "title": "Geraldo Rivera: Cuba's fragile, but regime has proven resilient over the years",
@@ -2556,14 +2556,14 @@
   "title": "nate bargatze",
   "traffic": 200,
   "started": "2026-12-29T04:50:00Z",
-  "seen": "2026-12-29T05:17:27Z",
+  "seen": "2026-12-29T05:46:59Z",
   "news": []
  },
  {
   "title": "powerball winning numbers",
   "traffic": 1000,
   "started": "2026-12-29T04:50:00Z",
-  "seen": "2026-12-29T05:17:27Z",
+  "seen": "2026-12-29T05:46:59Z",
   "news": [
    {
     "title": "Powerball results for Dec. 28: Did anyone win $128M?",
@@ -2583,7 +2583,7 @@
   "title": "nikola jokic",
   "traffic": 500,
   "started": "2026-12-29T04:40:00Z",
-  "seen": "2026-12-29T05:17:27Z",
+  "seen": "2026-12-29T05:46:59Z",
   "news": [
    {
     "title": "Nuggets 125-102 Pacers (Dec 27, 2026) Game Recap",
@@ -2596,7 +2596,7 @@
   "title": "rudy gobert",
   "traffic": 500,
   "started": "2026-12-29T04:40:00Z",
-  "seen": "2026-12-29T05:17:27Z",
+  "seen": "2026-12-29T05:46:59Z",
   "news": [
    {
     "title": "Rudy Gobert ascends for the slam!",
@@ -2607,9 +2607,9 @@
  },
  {
   "title": "nuggets",
-  "traffic": 10000,
+  "traffic": 20000,
   "started": "2026-12-29T04:30:00Z",
-  "seen": "2026-12-29T05:17:27Z",
+  "seen": "2026-12-29T05:46:59Z",
   "news": [
    {
     "title": "Sources -- Nuggets granting veteran DeMar DeRozan his release",
@@ -2625,6 +2625,62 @@
     "title": "DeMar DeRozan Reportedly Apologized to Nuggets Players, Coaches Before Release from Contract",
     "url": "https://bleacherreport.com/articles/25549894-demar-derozan-reportedly-apologized-nuggets-players-coaches-release-contract",
     "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "justin hartley",
+  "traffic": 200,
+  "started": "2026-12-29T05:20:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "Taylor Sheridan Officially Brings Back 2 ‘Yellowstone’ Spin-Offs in 2027",
+    "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/taylor-sheridan-officially-brings-back-203012995.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "when does spider man brand new day come to netflix",
+  "traffic": 500,
+  "started": "2026-12-29T05:10:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "‘Spider-Man: Brand New Day’ Extended Cut New On Netflix This Week After Short Theatrical Run",
+    "url": "https://www.forbes.com/sites/timlammers/2026/12/28/spider-man-brand-new-day-extended-cut-new-on-netflix-this-week-after-short-theatrical-run/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "kona fire",
+  "traffic": 200,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": []
+ },
+ {
+  "title": "nfl standings lions",
+  "traffic": 20000,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "Live tracking the NFL playoff picture: Updated chances to make the postseason, win divisions",
+    "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+    "source": "ESPN"
+   },
+   {
+    "title": "Examining NFC playoff picture after 'MNF' in Week 16 | 'NFL GameDay Final'",
+    "url": "https://www.nfl.com/videos/examining-nfc-playoff-picture-after-mnf-in-week-16-nfl-gameday-final",
+    "source": "NFL"
+   },
+   {
+    "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+    "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+    "source": "CBS Sports"
    }
   ]
  }

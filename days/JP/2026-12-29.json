@@ -2379,7 +2379,7 @@
   "title": "vivant 映画",
   "traffic": 5000,
   "started": "2026-12-29T05:00:00Z",
-  "seen": "2026-12-29T05:17:27Z",
+  "seen": "2026-12-29T05:46:59Z",
   "news": [
    {
     "title": "『VIVANT』は映画で“原点回帰”を果たした 3年越しに浮かび上がった「敵か味方か」の本質（リアルサウンド）",
@@ -2390,6 +2390,16 @@
     "title": "堺雅人、阿部寛を“オッサン”呼びに戸惑い「おっさんがおっさんに『おっさん』と言うんですよ？」",
     "url": "https://www.sankei.com/article/20261228-GE5EK27BYZMWTPYEVFWJRKM6UU/?outputType=theme_oriconnews",
     "source": "產經新聞"
+   },
+   {
+    "title": "『VIVANT』続編に言及【堺雅人】「体を鍛えて頑張ります」「続編やるなら早めに言って」1人3役以上も「やれと言われたら多分やる」（TBS NEWS DIG Powered by JNN）",
+    "url": "https://news.yahoo.co.jp/articles/904293e72c93a2c97a7e193ad32042f60f6c55a8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「正直微妙でした」 VIVANT おおとろさんの映画レビュー（感想・評価）",
+    "url": "https://eiga.com/movie/107341/review/07376963/",
+    "source": "映画.com"
    }
   ]
  },
@@ -2493,5 +2503,139 @@
   "started": "2026-12-29T04:40:00Z",
   "seen": "2026-12-29T05:17:27Z",
   "news": []
+ },
+ {
+  "title": "和田アキ子",
+  "traffic": 10000,
+  "started": "2026-12-29T05:30:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "和田アキ子 テレビ本番中に突然の涙 ミセス若井「ごめんなさい」に「違う…」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/822ed2336df014400cfa36217c071e961904f024",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "和田アキ子「もう、さぶいぼ」 鳥肌が立った大物歌手が自宅で披露した“割り箸マイク”の歌声",
+    "url": "https://www.nikkansports.com/entertainment/news/202612290000336.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "千葉市事故",
+  "traffic": 200,
+  "started": "2026-12-29T05:30:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "「乗用車が大破」軽自動車がトラックに衝突か 4台絡む事故で4人死傷 千葉市（FNNプライムオンライン（フジテレビ系））",
+    "url": "https://news.yahoo.co.jp/articles/00b3a74cc569f17614e6053ed01e5c6aebdca4d1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "乗用車やトラックなど4台絡む事故 60代くらいの男性が病院で死亡 ほかにも男女3人がけが 千葉市美浜区",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3189177",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "投資ファンド",
+  "traffic": 100,
+  "started": "2026-12-29T05:30:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": []
+ },
+ {
+  "title": "帝京高校 サッカー",
+  "traffic": 200,
+  "started": "2026-12-29T05:20:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "2大会ぶり出場の帝京、目指すは35年ぶり7度目頂点 主将DF住野空来「胸の星をもう1個増やさないといけない」／高校サッカー",
+    "url": "https://news.yahoo.co.jp/articles/bee5959e2693e457b4f37ef8258665fd523e99db",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【スポーツ特集】高校サッカー日本一へ…帝京長岡の挑戦 全国高校サッカー選手権出場《新潟》",
+    "url": "https://news.ntv.co.jp/n/teny/category/sports/tee924659384494add995b6d60d9c0c844?p=3",
+    "source": "日本電視台"
+   },
+   {
+    "title": "狙うはユニホームの「10個目の星」 全国高校サッカーへ燃える帝京 [東京都]",
+    "url": "https://www.asahi.com/articles/ASVDT2TS0VDTOXIE01MM.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "糸井嘉男",
+  "traffic": 200,
+  "started": "2026-12-29T05:20:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "阪神ドラ７石井康 糸井ＳＡの“超人ボディー”目標に肉体強化「動ける状態で９０キロ乗せたい」球団新人最多６２登板超え狙う",
+    "url": "https://news.yahoo.co.jp/articles/b7b977bd4a5a424233122112d99872368302a57a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "阪神・糸井ＳＡ ３連覇キーマン即答「ストッパー工藤や！」藤川監督の球団最多４６Ｓ目指せ “完全体・工藤”なら「スゴイ記録出す」",
+    "url": "https://www.daily.co.jp/tigers/2026/12/29/0021182582.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "桂川有人小祝 さくら",
+  "traffic": 2000,
+  "started": "2026-12-29T05:10:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "桂川有人が小祝さくらとの離婚発表「自身の行動の至らなさ、相手への配慮が足りなかったことを深く反省」（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/9af44438143aed14adc84fb1e2bf5912ec699f3f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "小祝さくらと桂川有人が離婚 桂川が謝罪「自分自身の行動や至らなさ、相手への配慮が足りなかったことを深く反省しております」",
+    "url": "https://topics.smt.docomo.ne.jp/article/dailysports/sports/20261229049",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "飯塚高校サッカー",
+  "traffic": 200,
+  "started": "2026-12-29T05:10:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": []
+ },
+ {
+  "title": "山梨学院",
+  "traffic": 500,
+  "started": "2026-12-29T05:10:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": []
+ },
+ {
+  "title": "河村勇輝",
+  "traffic": 100,
+  "started": "2026-12-29T05:10:00Z",
+  "seen": "2026-12-29T05:46:59Z",
+  "news": [
+   {
+    "title": "「回復してるのかな？」 足首負傷の河村勇輝、サンタ帽かぶったオフショットに「しっかり治して」「なんでポンポン真ん中なの笑」",
+    "url": "https://www.47news.jp/15448734.html",
+    "source": "共同通信"
+   },
+   {
+    "title": "「回復してるのかな？」 足首負傷の河村勇輝、サンタ帽かぶったオフショットに「しっかり治して」「なんでポンポン真ん中なの笑」",
+    "url": "https://news.livedoor.com/article/detail/33178551/",
+    "source": "livedoor"
+   }
+  ]
  }
 ]
