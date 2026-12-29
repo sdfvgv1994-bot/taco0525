@@ -1897,5 +1897,169 @@
     "source": "映画.com"
    }
   ]
+ },
+ {
+  "title": "高速鉄道",
+  "traffic": 500,
+  "started": "2026-12-29T03:30:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "そりゃ借金が150兆円に膨らむわ…時速400kmの中国高速鉄道に「乗客20人」のガラガラ駅が生まれるワケ",
+    "url": "https://diamond.jp/articles/-/406990?page=2",
+    "source": "Diamond"
+   }
+  ]
+ },
+ {
+  "title": "高校サッカー 速報",
+  "traffic": 100,
+  "started": "2026-12-29T03:30:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "全国高校サッカー選手権 開会式 富山第一高校 堂々の行進（北日本放送）",
+    "url": "https://news.yahoo.co.jp/articles/bacbecbf22d267a2eb67e662bbc2d9d48bcd0c17",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【高校サッカー富山全力応援】今大会最多出場タイ 富山第一 旧国立最後の王者が挑む36回目の選手権",
+    "url": "https://news.ntv.co.jp/category/sports/9218e2c123724fdf9c57a72254a60f4f",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "飲酒運転",
+  "traffic": 500,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "市職員ら１３人懲戒処分…飲酒運転の６３歳再任用職員・虚偽１１０番をした３２歳消防士長をそれぞれ停職（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/7b62e334897e84424e559ab3cb829c18c402e013",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "後輩の携帯から「助けて」とウソの110番通報… 32歳消防士長を懲戒処分 飲酒運転で事故の職員も 兵庫・明石市",
+    "url": "https://topics.smt.docomo.ne.jp/article/mbs_news/region/mbs_news-3189423?fm=latestnews",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "聖和学園 サッカー",
+  "traffic": 200,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "全国高校サッカー開幕 県代表高知も行進【高知】（RKC高知放送）",
+    "url": "https://news.yahoo.co.jp/articles/856551c13192fb29fe762880697519bd1b50d16a",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "deep",
+  "traffic": 200,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": []
+ },
+ {
+  "title": "製薬",
+  "traffic": 200,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "製薬4社の増収率に明暗…2ケタの中外製薬・アステラス・第一三共に対し、武田薬品が1ケタにとどまった理由",
+    "url": "https://diamond.jp/articles/-/406588",
+    "source": "Diamond"
+   },
+   {
+    "title": "「大手の後追いでは意味がない」 エーザイ次期CEOが語る成長戦略",
+    "url": "https://www.asahi.com/articles/ASVDR2Q12VDRULFA007M.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "エリー・デラクルーズ",
+  "traffic": 200,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "「条件の提案を受けている」ドジャース、球界激震の超大型トレードがまさかの争奪戦に発展か！？ 米メディアが示唆「複数の球団から」（ベースボールチャンネル）",
+    "url": "https://news.yahoo.co.jp/articles/17ebd422e53330340596fd409bffa06fafef677d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【ドジャース】テオスカーの〝ブルージェイズ復帰〟レジェンドＯＢが後押し「彼ならすぐなじめる」",
+    "url": "https://www.tokyo-sports.co.jp/articles/-/414772",
+    "source": "東京體育"
+   }
+  ]
+ },
+ {
+  "title": "東京新聞",
+  "traffic": 500,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "【年末年始支援情報】「まずは年を越したい」生活保護ためらう60代も…都庁前の無料食品配布会に長蛇の列",
+    "url": "https://www.tokyo-np.co.jp/article/537955",
+    "source": "東京新聞"
+   },
+   {
+    "title": "「家族4人で食べる！」 神戸の洋菓子店にクリスマスケーキ求める多くの人／兵庫県（サンテレビ）",
+    "url": "https://news.yahoo.co.jp/articles/4489280e995a7a8b89d694d889ff833ea20d30f9",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ニホンザル",
+  "traffic": 500,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "パンチくんの銅像設置へ 市川市動植物園 2月に市役所でお別れ会、動画など公開（テレビ朝日系（ANN））",
+    "url": "https://news.yahoo.co.jp/articles/c1cd5e27bc9666a4dd2b7d35996f353bb25a2a96",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "市川市動植物園、入園者数が前年の倍以上に 今年は51.5万人 パンチくん効果で来園者多数 死因公表は1月中旬と公表",
+    "url": "https://mainichi.jp/articles/20261228/orc/00m/200/174000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "aiバブル",
+  "traffic": 1000,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏",
+    "url": "https://www.nikkei.com/article/DGXZQOFL2401HTU6A221C2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "AI株は底打ちしたのか？ 反発の理由と「まだ早い」と言える3つの根拠（MONEY PLUS）",
+    "url": "https://news.yahoo.co.jp/articles/a4f5d699f691464ff772a672cc5b6e5892942b1a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "AI関連投資は「つるはし」から「中小型IT」へ－投資家の熱視線広がる",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3189218?display=1",
+    "source": "TBS"
+   }
+  ]
  }
 ]

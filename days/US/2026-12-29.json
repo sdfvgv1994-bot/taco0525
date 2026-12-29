@@ -2056,7 +2056,7 @@
   "title": "charles barkley",
   "traffic": 500,
   "started": "2026-12-29T03:00:00Z",
-  "seen": "2026-12-29T03:17:55Z",
+  "seen": "2026-12-29T03:47:11Z",
   "news": [
    {
     "title": "How the (NFL) Grinch stole the NBA’s Christmas - The Athletic",
@@ -2079,7 +2079,7 @@
   "title": "devin booker",
   "traffic": 500,
   "started": "2026-12-29T03:00:00Z",
-  "seen": "2026-12-29T03:17:55Z",
+  "seen": "2026-12-29T03:47:11Z",
   "news": [
    {
     "title": "Cooper Flagg Makes NBA History in Mavs' Win vs. Devin Booker's Suns, Box Score Stats & Highlights",
@@ -2150,5 +2150,101 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "jordan walsh",
+  "traffic": 500,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": []
+ },
+ {
+  "title": "neemias queta",
+  "traffic": 200,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": []
+ },
+ {
+  "title": "sam merrill",
+  "traffic": 200,
+  "started": "2026-12-29T03:20:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "Merrill: Cavs beginning to build the right habits",
+    "url": "https://www.nbcsports.com/watch/nba/cleveland-cavaliers-beginning-to-build-the-right-habits-says-sam-merrill",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "why is teslaa inactive",
+  "traffic": 20000,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "Lions WR Amon-Ra St. Brown active for MNF despite broken rib",
+    "url": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
+    "source": "ESPN"
+   },
+   {
+    "title": "Schefty: St. Brown (ribs) ‘planning to play’",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "cedrick wilson jr.",
+  "traffic": 10000,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Giants vs. Lions, NFL Monday Night Football",
+    "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-giants-vs-lions-nfl-monday-night-football/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "star trek actress dies",
+  "traffic": 2000,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
+    "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+    "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "drew petzing",
+  "traffic": 200,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": [
+   {
+    "title": "Steelers' head coach candidates if Mike McCarthy is fired before 2027 season",
+    "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/28/steelers-head-coach-options-mike-mccarthy-fired-nfl-news/93387759007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "antonio cipriano halftime show",
+  "traffic": 500,
+  "started": "2026-12-29T03:10:00Z",
+  "seen": "2026-12-29T03:47:11Z",
+  "news": []
  }
 ]
