@@ -150,7 +150,136 @@
   "title": "premier league",
   "traffic": 100,
   "started": "2026-12-29T20:20:00Z",
-  "seen": "2026-12-29T20:32:10Z",
+  "seen": "2026-12-29T21:01:58Z",
   "news": []
+ },
+ {
+  "title": "プレミアリーグ 順位",
+  "traffic": 200,
+  "started": "2026-12-29T20:50:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "日本人クラブが大躍進のプレミア最新順位 マンUは降格圏脱出…ブライトン、リーズが上位争い（FOOTBALL ZONE）",
+    "url": "https://news.yahoo.co.jp/articles/21301302f43c787bdb659244af00aecb628bf4ef",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "松田元太",
+  "traffic": 100,
+  "started": "2026-12-29T20:50:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "増田貴久、松田元太、松倉海斗の『真夏の果実』カバーに賛否…繰り返されるアイドルの“名曲カバー”への違和感指摘",
+    "url": "https://news.yahoo.co.jp/articles/95237c4d74069f3aacb410d466977d8a5ee2a5f7",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "増田貴久、松田元太、松倉海斗の『真夏の果実』カバーに賛否…繰り返されるアイドルの“名曲カバー”への違和感指摘",
+    "url": "https://topics.smt.docomo.ne.jp/article/smartflash/entertainment/smartflash-444579?page=2",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "空手",
+  "traffic": 100,
+  "started": "2026-12-29T20:40:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": []
+ },
+ {
+  "title": "朝マック",
+  "traffic": 100,
+  "started": "2026-12-29T20:40:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": []
+ },
+ {
+  "title": "高速道路渋滞情報",
+  "traffic": 2000,
+  "started": "2026-12-29T20:40:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "年末年始の高速渋滞ピークは３０日と２・３日 最大３０キロの予想（tvkニュース（テレビ神奈川））",
+    "url": "https://news.yahoo.co.jp/articles/36034f3343413257127ac33c03260828e98c453e",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【12月30日(水)】九州道の宮原SA付近で最大15キロ予想 九州内の高速道路 年末年始の渋滞予測 NEXCO西日本",
+    "url": "https://www.fnn.jp/articles/-/1180610",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "everton vs man city",
+  "traffic": 200,
+  "started": "2026-12-29T20:30:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": []
+ },
+ {
+  "title": "運転",
+  "traffic": 1000,
+  "started": "2026-12-29T20:30:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "千葉で1人死亡の多重事故 運転していた女性からアルコール検出",
+    "url": "https://news.yahoo.co.jp/pickup/6608076",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "追突したとみられる30代女性から基準値超のアルコール 68歳男性死亡 車4台絡む事故 30～40代の男女3人もけが 千葉市",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3189861",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "南田南弁護士は天才肌",
+  "traffic": 2000,
+  "started": "2026-12-29T20:30:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "全方位ハッピーエンドでよかったが…フジテレビが芦田愛菜『南田南』の大ヒットを素直に喜べない複雑なワケ【ネタバレあり】",
+    "url": "https://news.yahoo.co.jp/articles/36150b743926046ae09c6ab5418806c15639d78c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「芦田愛菜新章開幕」涙と笑顔の名演技…『南田南弁護士』圧巻の最終回 次は『紅白歌合戦』へ【ネタバレあり】",
+    "url": "https://www.oricon.co.jp/news/2503129/full/",
+    "source": "ORICON"
+   },
+   {
+    "title": "芦田愛菜、最終回で見せた圧巻の演技に絶賛の声「元、天才子役と言っちゃいけないな」「一人の立派な女優」",
+    "url": "https://news.infoseek.co.jp/topics/mynavi_3260962/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "福岡県議会蔵内勇夫",
+  "traffic": 10000,
+  "started": "2026-12-29T20:00:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "蔵内勇夫氏が会長名義で海外視察も、福岡県議らの任意団体が解散へ…議会棟に事務局",
+    "url": "https://news.yahoo.co.jp/pickup/6608035",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "福岡県議会の松本国寛議員「議員辞職勧告決議案の採決留保を」、百条委などでの事実解明まで…議長に申し入れ",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261229-GYS1T00020/2/",
+    "source": "讀賣新聞"
+   }
+  ]
  }
 ]

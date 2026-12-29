@@ -776,16 +776,16 @@
  },
  {
   "title": "benfica vs sporting",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T20:10:00Z",
-  "seen": "2026-12-29T20:32:10Z",
+  "seen": "2026-12-29T21:01:58Z",
   "news": []
  },
  {
   "title": "usc vs wisconsin",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-29T20:10:00Z",
-  "seen": "2026-12-29T20:32:10Z",
+  "seen": "2026-12-29T21:01:58Z",
   "news": [
    {
     "title": "USC women's basketball begins a four-game mini-season",
@@ -801,9 +801,9 @@
  },
  {
   "title": "washington supreme court",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T20:10:00Z",
-  "seen": "2026-12-29T20:32:10Z",
+  "seen": "2026-12-29T21:01:58Z",
   "news": [
    {
     "title": "Washington Supreme Court commissioner denies emergency bid to keep males out of girls' sports",
@@ -821,7 +821,7 @@
   "title": "barry cutler",
   "traffic": 5000,
   "started": "2026-12-29T20:00:00Z",
-  "seen": "2026-12-29T20:32:10Z",
+  "seen": "2026-12-29T21:01:58Z",
   "news": [
    {
     "title": "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
@@ -837,6 +837,11 @@
     "title": "‘Seinfeld’ and ‘Days of Our Lives’ actor Barry Cutler dies at 79",
     "url": "https://ew.com/barry-cutler-dead-seinfeld-days-of-our-lives-actor-79-12428069",
     "source": "Entertainment Weekly"
+   },
+   {
+    "title": "“Seinfeld ”and “Days of Our Lives” actor Barry Cutler dies at 79",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/seinfeld-days-lives-actor-barry-194557533.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -844,7 +849,7 @@
   "title": "championship",
   "traffic": 500,
   "started": "2026-12-29T20:00:00Z",
-  "seen": "2026-12-29T20:32:10Z",
+  "seen": "2026-12-29T21:01:58Z",
   "news": [
    {
     "title": "PDC World Darts last 16: Beau Greaves v Rob Cross, Luke Littler v Cor Dekker – live",
@@ -897,5 +902,63 @@
     "source": "富比士"
    }
   ]
+ },
+ {
+  "title": "elon musk spacex nvidia deal",
+  "traffic": 200,
+  "started": "2026-12-29T20:40:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl week 18 scheduling challenges",
+  "traffic": 200,
+  "started": "2026-12-29T20:40:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "The NFL has a potential Week 18 mess, and it could become a regular occurrence",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-nfl-has-a-potential-week-18-mess-and-it-could-become-a-regular-occurrence",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Anticlimactic Week 18 Looms for NFL",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-stares-down-anticlimactic-week-183956646.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "popular donut chain closes stores",
+  "traffic": 500,
+  "started": "2026-12-29T20:30:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": [
+   {
+    "title": "Popular donut chain closes all stores after 14 years",
+    "url": "https://finance.yahoo.com/small-business/articles/popular-donut-chain-closes-stores-210000919.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "donnie walsh lived life fullest",
+  "traffic": 500,
+  "started": "2026-12-29T20:20:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": []
+ },
+ {
+  "title": "dartmouth basketball",
+  "traffic": 200,
+  "started": "2026-12-29T20:20:00Z",
+  "seen": "2026-12-29T21:01:58Z",
+  "news": []
  }
 ]
