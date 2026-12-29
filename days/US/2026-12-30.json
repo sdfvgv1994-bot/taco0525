@@ -1,0 +1,27 @@
+[
+ {
+  "title": "mike waltz",
+  "traffic": 200,
+  "started": "2026-12-29T16:10:00Z",
+  "seen": "2026-12-29T16:32:10Z",
+  "news": [
+   {
+    "title": "Opinion | Trump’s Strikes on Cuba Are a Cold War Trap",
+    "url": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+    "source": "NPR"
+   }
+  ]
+ },
+ {
+  "title": "south africa vs india",
+  "traffic": 1000,
+  "started": "2026-12-29T16:00:00Z",
+  "seen": "2026-12-29T16:32:10Z",
+  "news": []
+ }
+]

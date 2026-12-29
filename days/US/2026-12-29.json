@@ -4095,9 +4095,9 @@
  },
  {
   "title": "emilie kiser",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T15:00:00Z",
-  "seen": "2026-12-29T16:02:27Z",
+  "seen": "2026-12-29T16:32:10Z",
   "news": [
    {
     "title": "Emilie Kiser Reveals Whether Family Will Keep Pool Nearly 2 Years After Son Trigg’s Drowning Death",
@@ -4113,6 +4113,11 @@
     "title": "Emilie Kiser Reveals Whether Her Family Will Keep Their Pool Nearly Two Years After Son Trigg’s Drowning Death",
     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/emilie-kiser-reveals-whether-her-105602430.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Emilie Kiser Reveals If She Will Get Rid of Pool After Son Trigg’s Death, Hints Family Almost Moved",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/emilie-kiser-reveals-she-rid-165926540.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -4120,14 +4125,14 @@
   "title": "kelly ripa",
   "traffic": 200,
   "started": "2026-12-29T14:50:00Z",
-  "seen": "2026-12-29T16:02:27Z",
+  "seen": "2026-12-29T16:32:10Z",
   "news": []
  },
  {
   "title": "ncis",
   "traffic": 1000,
   "started": "2026-12-29T15:40:00Z",
-  "seen": "2026-12-29T16:02:27Z",
+  "seen": "2026-12-29T16:32:10Z",
   "news": [
    {
     "title": "‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show",
@@ -4138,9 +4143,9 @@
  },
  {
   "title": "canelo unfinished business rematch",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-29T15:40:00Z",
-  "seen": "2026-12-29T16:02:27Z",
+  "seen": "2026-12-29T16:32:10Z",
   "news": [
    {
     "title": "Terence Crawford Gets Offered Historic 6th-Division Title Shot",
@@ -4151,9 +4156,9 @@
  },
  {
   "title": "fidel castro daughter",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-29T15:40:00Z",
-  "seen": "2026-12-29T16:02:27Z",
+  "seen": "2026-12-29T16:32:10Z",
   "news": [
    {
     "title": "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
@@ -4176,9 +4181,9 @@
  },
  {
   "title": "oregon football",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-29T15:30:00Z",
-  "seen": "2026-12-29T16:02:27Z",
+  "seen": "2026-12-29T16:32:10Z",
   "news": [
    {
     "title": "What time is Oregon football vs. Houston in Alamo Bowl today? TV channel, streaming, how to watch online",
@@ -4191,7 +4196,7 @@
   "title": "matt dinniman new book release",
   "traffic": 200,
   "started": "2026-12-29T15:30:00Z",
-  "seen": "2026-12-29T16:02:27Z",
+  "seen": "2026-12-29T16:32:10Z",
   "news": [
    {
     "title": "The wait for the next 'Dungeon Crawler Carl' book was too long, so fans took matters into their own hands",
@@ -4220,6 +4225,24 @@
     "title": "US AI chip curbs have made rare-earth stocks a bet on who can supply magnets from outside China",
     "url": "https://www.businessinsider.com/rare-earth-stocks-china-magnets-nvidia-ai-chip-export-curbs-2026-12",
     "source": "Business Insider"
+   }
+  ]
+ },
+ {
+  "title": "hollywood legend dies",
+  "traffic": 20000,
+  "started": "2026-12-29T15:20:00Z",
+  "seen": "2026-12-29T16:32:10Z",
+  "news": [
+   {
+    "title": "Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "‘Star Trek’ and Disney Actress Eve Brenner Dies at 101 After Nearly Eight Decades in Entertainment",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/star-trek-disney-actress-eve-154556432.html",
+    "source": "Yahoo"
    }
   ]
  }
