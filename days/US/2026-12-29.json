@@ -2777,21 +2777,27 @@
   "title": "stable ronaldo",
   "traffic": 200,
   "started": "2026-12-29T06:30:00Z",
-  "seen": "2026-12-29T06:46:52Z",
+  "seen": "2026-12-29T07:17:41Z",
   "news": []
  },
  {
   "title": "a24",
   "traffic": 1000,
   "started": "2026-12-29T06:30:00Z",
-  "seen": "2026-12-29T06:46:52Z",
-  "news": []
+  "seen": "2026-12-29T07:17:41Z",
+  "news": [
+   {
+    "title": "Doctors, Docs, and A24 hits are coming to HBO Max in January",
+    "url": "https://www.newsweek.com/entertainment/hbo-max-january-2027-new-movies-shows-streaming-12871293",
+    "source": "Newsweek"
+   }
+  ]
  },
  {
   "title": "natalie portman",
   "traffic": 200,
   "started": "2026-12-29T06:20:00Z",
-  "seen": "2026-12-29T06:46:52Z",
+  "seen": "2026-12-29T07:17:41Z",
   "news": []
  },
  {
@@ -2805,14 +2811,14 @@
   "title": "weather san diego",
   "traffic": 200,
   "started": "2026-12-29T06:20:00Z",
-  "seen": "2026-12-29T06:46:52Z",
+  "seen": "2026-12-29T07:17:41Z",
   "news": []
  },
  {
   "title": "when is new years eve",
   "traffic": 100,
   "started": "2026-12-29T06:20:00Z",
-  "seen": "2026-12-29T06:46:52Z",
+  "seen": "2026-12-29T07:17:41Z",
   "news": []
  },
  {
@@ -2856,6 +2862,70 @@
     "title": "Ubisoft Just Gave Gamers the Best Christmas Present: No Internet Required",
     "url": "https://www.polygon.com/ubisoft-riders-republic-offline-mode-december-2026/",
     "source": "Polygon"
+   }
+  ]
+ },
+ {
+  "title": "christian bale",
+  "traffic": 100,
+  "started": "2026-12-29T07:00:00Z",
+  "seen": "2026-12-29T07:17:41Z",
+  "news": [
+   {
+    "title": "Christopher Nolan's Sci-Fi Masterpiece Is Leaving Netflix Ahead of Historic Theatrical Release",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/christopher-nolans-sci-fi-masterpiece-233011239.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "power",
+  "traffic": 10000,
+  "started": "2026-12-29T06:50:00Z",
+  "seen": "2026-12-29T07:17:41Z",
+  "news": [
+   {
+    "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
+    "url": "https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "magnus carlsen",
+  "traffic": 100,
+  "started": "2026-12-29T06:50:00Z",
+  "seen": "2026-12-29T07:17:41Z",
+  "news": [
+   {
+    "title": "Chess World Blitz Championship begins; Indian Women's League continues: Indian Sports LIVE, December 29",
+    "url": "https://www.espn.com/espn/story/_/id/50906184/chess-world-blitz-championship-begins-indian-women-league-iwl-football-continues-indian-sports-live-december-29",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "san francisco weather",
+  "traffic": 500,
+  "started": "2026-12-29T06:40:00Z",
+  "seen": "2026-12-29T07:17:41Z",
+  "news": []
+ },
+ {
+  "title": "buzzfeed",
+  "traffic": 100,
+  "started": "2026-12-29T06:40:00Z",
+  "seen": "2026-12-29T07:17:41Z",
+  "news": [
+   {
+    "title": "21 Trends From This Year That Pissed People Off BIG TIME",
+    "url": "https://sg.style.yahoo.com/21-trends-pissed-people-off-013103511.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "23 \"Then Vs. Now\" Photos Of Celebs Who Looked Different After Becoming Famous",
+    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/23-then-vs-now-photos-001602364.html",
+    "source": "Yahoo"
    }
   ]
  }
