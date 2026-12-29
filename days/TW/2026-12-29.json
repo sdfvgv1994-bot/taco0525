@@ -1877,7 +1877,7 @@
   "title": "現金殖利率",
   "traffic": 500,
   "started": "2026-12-29T11:50:00Z",
-  "seen": "2026-12-29T13:02:31Z",
+  "seen": "2026-12-29T13:32:43Z",
   "news": []
  },
  {
@@ -1922,30 +1922,46 @@
  },
  {
   "title": "呂秋遠",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T12:20:00Z",
-  "seen": "2026-12-29T13:02:31Z",
-  "news": []
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "懷孕歧視！呂秋遠被控逼女律師墮胎、離職 二審今改判賠30萬元",
+    "url": "https://udn.com/news/story/7321/9968941",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "呂秋遠慘了！逼女律師「墮胎或離職」2選1判決確定",
+    "url": "https://tw.news.yahoo.com/%E5%91%82%E7%A7%8B%E9%81%A0%E6%85%98%E4%BA%86-%E9%80%BC%E5%A5%B3%E5%BE%8B%E5%B8%AB-%E5%A2%AE%E8%83%8E%E6%88%96%E9%9B%A2%E8%81%B7-2%E9%81%B81%E5%88%A4%E6%B1%BA%E7%A2%BA%E5%AE%9A-095721607.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "懷呂秋遠孩子遭逼「墮胎離職2選1」！林沄蓁怒求償 二審判決曝光",
+    "url": "https://www.ettoday.net/news/20261229/3296711.htm",
+    "source": "ETtoday"
+   }
+  ]
  },
  {
   "title": "公職人員",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T12:20:00Z",
-  "seen": "2026-12-29T13:02:31Z",
+  "seen": "2026-12-29T13:32:43Z",
   "news": []
  },
  {
   "title": "晶圓",
   "traffic": 500,
   "started": "2026-12-29T12:50:00Z",
-  "seen": "2026-12-29T13:02:31Z",
+  "seen": "2026-12-29T13:32:43Z",
   "news": []
  },
  {
   "title": "黃立成",
   "traffic": 100,
   "started": "2026-12-29T12:40:00Z",
-  "seen": "2026-12-29T13:02:31Z",
+  "seen": "2026-12-29T13:32:43Z",
   "news": [
    {
     "title": "不心疼? 黃立成投資幣圈慘賠 首度坦言:虧損至少11億",
@@ -1961,14 +1977,19 @@
     "title": "黃立行淡出多年！麻吉大哥揭退休近況 突cue「沈伯洋很喜歡他」",
     "url": "https://star.setn.com/news/1963566",
     "source": "三立"
+   },
+   {
+    "title": "黃立行神隱7年被問復出機率 黃立成鬆口揭近況：再也看不到他了",
+    "url": "https://tw.news.yahoo.com/%E9%BB%83%E7%AB%8B%E8%A1%8C%E7%A5%9E%E9%9A%B17%E5%B9%B4%E8%A2%AB%E5%95%8F%E5%BE%A9%E5%87%BA%E6%A9%9F%E7%8E%87-%E9%BB%83%E7%AB%8B%E6%88%90%E9%AC%86%E5%8F%A3%E6%8F%AD%E8%BF%91%E6%B3%81-%E5%86%8D%E4%B9%9F%E7%9C%8B%E4%B8%8D%E5%88%B0%E4%BB%96%E4%BA%86-110954478.html",
+    "source": "Yahoo新聞"
    }
   ]
  },
  {
   "title": "沈伯洋",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-29T12:30:00Z",
-  "seen": "2026-12-29T13:02:31Z",
+  "seen": "2026-12-29T13:32:43Z",
   "news": [
    {
     "title": "限量！撲馬春聯、議員聯名款首曝光！「這些地點」領得到！",
@@ -1979,6 +2000,81 @@
     "title": "神隱一週沈伯洋出現了！原來帶女兒去寶可夢樂園",
     "url": "https://www.setn.com/news/1962757",
     "source": "三立"
+   },
+   {
+    "title": "沈伯洋再次開放抖內！還未開播網友狂刷33萬 留言區又變「抖內瀑布」",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687263",
+    "source": "自由時報"
+   },
+   {
+    "title": "沈伯洋明晚節目回歸直播 他猜：可能與紡織或吃的有關！",
+    "url": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%98%8E%E6%99%9A%E7%AF%80%E7%9B%AE%E5%9B%9E%E6%AD%B8%E7%9B%B4%E6%92%AD-%E4%BB%96%E7%8C%9C-%E5%8F%AF%E8%83%BD%E8%88%87%E7%B4%A1%E7%B9%94%E6%88%96%E5%90%83%E7%9A%84%E6%9C%89%E9%97%9C-082954983.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "吸金力驚人！沈伯洋直播前抖內已破19萬元 4千人在線等",
+    "url": "https://today.line.me/tw/v3/article/kE1v0pM",
+    "source": "LINE TODAY"
+   }
+  ]
+ },
+ {
+  "title": "機場",
+  "traffic": 200,
+  "started": "2026-12-29T13:20:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": []
+ },
+ {
+  "title": "個人資訊",
+  "traffic": 100,
+  "started": "2026-12-29T13:20:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": []
+ },
+ {
+  "title": "作弊",
+  "traffic": 100,
+  "started": "2026-12-29T13:00:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "滿分考生遭控AI作弊後身亡！韓國警方跨國追查ChatGPT、Gemini使用紀錄",
+    "url": "https://ai.ettoday.net/news/3296359",
+    "source": "ETtoday"
+   },
+   {
+    "title": "南韓高麗大學教授設陷阱 期末考抓到164人涉嫌用AI作弊",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5680019",
+    "source": "自由時報"
+   },
+   {
+    "title": "在人工智能時代，還能公平地評核學生嗎？",
+    "url": "https://tw.news.yahoo.com/%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%99%82%E4%BB%A3-%E9%82%84%E8%83%BD%E5%85%AC%E5%B9%B3%E5%9C%B0%E8%A9%95%E6%A0%B8%E5%AD%B8%E7%94%9F%E5%97%8E-044952855.html",
+    "source": "Yahoo新聞"
+   }
+  ]
+ },
+ {
+  "title": "539開獎",
+  "traffic": 2000,
+  "started": "2026-12-29T12:40:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "威力彩頭獎上看2.3億！3生肖橫財大發 大獎小獎不斷",
+    "url": "https://tw.news.yahoo.com/%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%A0%AD%E7%8D%8E%E4%B8%8A%E7%9C%8B2-3%E5%84%84-3%E7%94%9F%E8%82%96%E6%A9%AB%E8%B2%A1%E5%A4%A7%E7%99%BC-%E5%A4%A7%E7%8D%8E%E5%B0%8F%E7%8D%8E%E4%B8%8D%E6%96%B7-072707237.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "12/28今彩539頭獎狂開2注！800萬獎落台中、苗栗 中獎彩券行出爐",
+    "url": "https://www.nownews.com/news/6904377",
+    "source": "NOWnews"
+   },
+   {
+    "title": "大樂透第115118期開獎",
+    "url": "https://udn.com/news/story/7266/9969437",
+    "source": "聯合新聞網"
    }
   ]
  }

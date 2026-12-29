@@ -4772,5 +4772,137 @@
   "started": "2026-12-29T12:30:00Z",
   "seen": "2026-12-29T13:02:31Z",
   "news": []
+ },
+ {
+  "title": "しまむら スヌーピー",
+  "traffic": 1000,
+  "started": "2026-12-29T13:20:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": []
+ },
+ {
+  "title": "報道ステーション",
+  "traffic": 100,
+  "started": "2026-12-29T13:20:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "報ステ大越健介氏「来年はもう少しリスペクトし合える社会に」年内ラスト放送で思い語る",
+    "url": "https://www.nikkansports.com/entertainment/news/202612250000454.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "報ステ大越健介氏「来年はもう少しリスペクトし合える社会に」年内ラスト放送で思い語る (2026年12月25日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33152305/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "東京シンデレラマイル",
+  "traffic": 100,
+  "started": "2026-12-29T13:20:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "＜重賞レース分析＞東京シンデレラマイルは、負担重量や臨戦過程に注目！",
+    "url": "https://sports.yahoo.co.jp/official/detail/2026122900040-spnaviow",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "【前売・東京シンデレラマイル】好調ホーリーグレイルが連覇へ",
+    "url": "https://www.sanspo.com/race/article/general/20261229-7RRKMVKY6JOYDPUQ3KUIUCSRQA/",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "アベンジャーズ ドゥームズデイ",
+  "traffic": 500,
+  "started": "2026-12-29T13:10:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "ついに公開！『アベンジャーズ／ドゥームズデイ』豪華キャストの恋愛事情【Part2】（25ansウエディング）",
+    "url": "https://news.yahoo.co.jp/articles/066a601fbeb9c72d9cf6a4273e9163ad5b630708",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ついに公開！『アベンジャーズ／ドゥームズデイ』豪華キャストの恋愛事情【Part1】（25ansウエディング）",
+    "url": "https://news.yahoo.co.jp/articles/d08a74e08e95d93715907c4e4ba055f482d6a039?page=2",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "栗山英樹",
+  "traffic": 200,
+  "started": "2026-12-29T13:10:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "王朝に迫る世代交代…1番・大谷から最強布陣 233発男はベンチも？ ド軍来季スタメン最速予想（Full-Count）",
+    "url": "https://news.yahoo.co.jp/articles/23fe6fc6a12d8d5e6966bdbae226b6e77e971e95",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "大谷翔平は投打と育児の“三刀流”…2児の父でますます心配される体への負担【2026年スポーツ界 書かなかった話】",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkangendai/sports/nikkangendai-1275816",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "アベンジャーズ キャラ",
+  "traffic": 200,
+  "started": "2026-12-29T13:10:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "【ネタバレ】『アベンジャーズ／ドゥームズデイ』ヒーローたちはどこへ…衝撃ラスト受け公式SNSが異例の変化",
+    "url": "https://www.cinematoday.jp/news/N0158698",
+    "source": "Cinema Today"
+   }
+  ]
+ },
+ {
+  "title": "ジェイソンステイサム",
+  "traffic": 100,
+  "started": "2026-12-29T13:10:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": []
+ },
+ {
+  "title": "トムホランド",
+  "traffic": 200,
+  "started": "2026-12-29T13:00:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "トム・ホランド『シークレット・ウォーズ』参戦か スパイダーマンの行方 (2026年12月27日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33165832/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "小沢一郎",
+  "traffic": 200,
+  "started": "2026-12-29T13:00:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": [
+   {
+    "title": "参院議員2氏除籍 岩手・立憲 知事選の影響焦点 ／岩手",
+    "url": "https://mainichi.jp/articles/20261229/ddl/k03/010/062000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "エアポート",
+  "traffic": 200,
+  "started": "2026-12-29T13:00:00Z",
+  "seen": "2026-12-29T13:32:43Z",
+  "news": []
  }
 ]
