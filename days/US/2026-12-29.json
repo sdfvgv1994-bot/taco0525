@@ -3196,14 +3196,14 @@
   "title": "kt tunstall",
   "traffic": 200,
   "started": "2026-12-29T10:50:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": []
  },
  {
   "title": "cramer urges buying tech stock",
   "traffic": 5000,
   "started": "2026-12-29T10:30:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": [
    {
     "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
@@ -3221,14 +3221,14 @@
   "title": "va",
   "traffic": 500,
   "started": "2026-12-29T10:30:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": []
  },
  {
   "title": "zoo",
   "traffic": 100,
   "started": "2026-12-29T10:20:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": []
  },
  {
@@ -3261,6 +3261,65 @@
   "traffic": 100,
   "started": "2026-12-29T09:20:00Z",
   "seen": "2026-12-29T11:02:18Z",
+  "news": []
+ },
+ {
+  "title": "michael hawkins west virginia football",
+  "traffic": 500,
+  "started": "2026-12-29T11:10:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": [
+   {
+    "title": "West Virginia star quarterback Michael Hawkins Jr. announces he'll return in 2027",
+    "url": "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "marilee fiebig",
+  "traffic": 100,
+  "started": "2026-12-29T11:00:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": []
+ },
+ {
+  "title": "sadie sink",
+  "traffic": 100,
+  "started": "2026-12-29T10:50:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": []
+ },
+ {
+  "title": "guantanamo bay",
+  "traffic": 1000,
+  "started": "2026-12-29T10:50:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": [
+   {
+    "title": "What Is Guantanamo Bay and Why Does the U.S. Have a Base There?",
+    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/what-is-guantanamo-bay-and-why-does-the-u-s-have-a-base-there--G61s25HziGKHZ2UpNWXT",
+    "source": "華爾街日報"
+   },
+   {
+    "title": "What Is the Guantánamo Bay Base in Cuba?",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "jubilación",
+  "traffic": 200,
+  "started": "2026-12-29T10:40:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": []
+ },
+ {
+  "title": "ucla vs smu bowl game",
+  "traffic": 100,
+  "started": "2026-12-29T10:20:00Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": []
  }
 ]

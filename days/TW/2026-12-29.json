@@ -1618,7 +1618,7 @@
   "title": "信用卡",
   "traffic": 200,
   "started": "2026-12-29T09:40:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": [
    {
     "title": "金管會祭銀行4大禁令 信用卡等6大業務納管",
@@ -1718,9 +1718,9 @@
  },
  {
   "title": "孫",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T10:20:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": []
  },
  {
@@ -1750,21 +1750,21 @@
   "title": "請告訴我本季流感重症及最新公費加強型疫苗擴大接種的相關消息",
   "traffic": 200,
   "started": "2026-12-29T10:40:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": []
  },
  {
   "title": "小松菜奈",
   "traffic": 200,
   "started": "2026-12-29T10:40:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": []
  },
  {
   "title": "姚淑文",
   "traffic": 100,
   "started": "2026-12-29T10:10:00Z",
-  "seen": "2026-12-29T11:02:18Z",
+  "seen": "2026-12-29T11:32:08Z",
   "news": [
    {
     "title": "姚淑文今現身市政會議 北市府證實轉任市府顧問：提供市政諮詢與建議",
@@ -1775,6 +1775,89 @@
     "title": "月薪破10萬！前社會局長姚淑文轉任有給職顧問 北市府證實",
     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687149",
     "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "三星galaxy系列",
+  "traffic": 100,
+  "started": "2026-12-29T11:20:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": [
+   {
+    "title": "三星Galaxy Unpacked 2027傳2月登場！S27 Ultra顏色與S27跑分曝光",
+    "url": "https://www.sogi.com.tw/articles/samsung-galaxy-s27-ultra/6270433",
+    "source": "SOGI"
+   },
+   {
+    "title": "三星新晶片Exynos 2700改採並排封裝 散熱大升級",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ef7721d0-9cfd-4720-8ebf-20d6718dba44",
+    "source": "MoneyDJ"
+   },
+   {
+    "title": "三星Galaxy S27 Ultra配色曝光！傳推香草粉、覆盆莓紅更吸睛",
+    "url": "https://tech.udn.com/tech/story/123151/9968584?list_ch2_index",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "請告訴我國民黨徵詢殉職警二姊凃怡婷參選台南立委補選的最新消息",
+  "traffic": 200,
+  "started": "2026-12-29T11:10:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": []
+ },
+ {
+  "title": "免費貼圖",
+  "traffic": 200,
+  "started": "2026-12-29T11:00:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": [
+   {
+    "title": "再不領就沒了！LINE免費貼圖「新年快樂、羊年祝福、早安晚安」一次看，1 款明天起停止下載",
+    "url": "https://www.storm.mg/lifestyle/11195441",
+    "source": "風傳媒"
+   },
+   {
+    "title": "華南銀攜「嗚比的朋友」推羊年LINE免費貼圖",
+    "url": "https://tw.news.yahoo.com/%E8%8F%AF%E5%8D%97%E9%8A%80%E6%94%9C-%E5%97%9A%E6%AF%94%E7%9A%84%E6%9C%8B%E5%8F%8B-%E6%8E%A8%E7%BE%8A%E5%B9%B4line%E5%85%8D%E8%B2%BB%E8%B2%BC%E5%9C%96-114826078.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "LINE貼圖35組免費下載！跨年貼圖免加好友 早安圖新年快樂不用錢 | 3C車市",
+    "url": "https://www.nownews.com/news/6904636",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "資料洩露",
+  "traffic": 100,
+  "started": "2026-12-29T11:00:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": []
+ },
+ {
+  "title": "山口茜",
+  "traffic": 100,
+  "started": "2026-12-29T10:40:00Z",
+  "seen": "2026-12-29T11:32:08Z",
+  "news": [
+   {
+    "title": "超級爆冷！17歲女高中生全日賽逆轉扳倒世界第3山口茜",
+    "url": "https://sports.ettoday.net/news/3296635",
+    "source": "ETtoday"
+   },
+   {
+    "title": "羽球》山口茜談15分新制的心理挑戰 直言「比分不太容易拉開」",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5684853",
+    "source": "自由時報"
+   },
+   {
+    "title": "全日羽賽改用15分賽制 山口茜僅花26分鐘過關卻說：沒有比較輕鬆",
+    "url": "https://www.nownews.com/news/6904369",
+    "source": "NOWnews"
    }
   ]
  }
