@@ -1169,5 +1169,115 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "drew mestemaker",
+  "traffic": 500,
+  "started": "2026-12-29T22:10:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": [
+   {
+    "title": "Dolphins Deep Dive: Should Miami draft a QB in first round?",
+    "url": "https://sports.yahoo.com/nfl/articles/dolphins-deep-dive-miami-draft-211200534.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "How History Suggests It Should Be QB or Trade-Down at Number 1 for the Dolphins",
+    "url": "https://www.si.com/nfl/dolphins/onsi/how-history-suggests-it-should-be-qb-or-trade-down-at-number-1-for-the-dolphins-01mb17dsc1qk",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "bribery",
+  "traffic": 200,
+  "started": "2026-12-29T22:10:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": []
+ },
+ {
+  "title": "ice",
+  "traffic": 1000,
+  "started": "2026-12-29T22:00:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": [
+   {
+    "title": "NYPD criticized after ICE arrests suspended traffic agent facing rape charges",
+    "url": "https://www.yahoo.com/news/videos/nypd-criticized-ice-arrests-suspended-153705395.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "arizona air national guard",
+  "traffic": 500,
+  "started": "2026-12-29T22:00:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": []
+ },
+ {
+  "title": "carlos robles",
+  "traffic": 200,
+  "started": "2026-12-29T22:00:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": []
+ },
+ {
+  "title": "russell crowe new action movie",
+  "traffic": 200,
+  "started": "2026-12-29T22:00:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": [
+   {
+    "title": "Michael Sirow and Tennyson Crowe Join Sci-Fi Action Thriller Bluefly",
+    "url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+    "source": "Variety"
+   }
+  ]
+ },
+ {
+  "title": "ray dalio",
+  "traffic": 200,
+  "started": "2026-12-29T22:00:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": [
+   {
+    "title": "Ray Dalio warns humans have invented a ‘new species’ that could eclipse them as AI agents become increasingly autonomous",
+    "url": "https://tech.yahoo.com/ai/articles/ray-dalio-warns-humans-invented-181752181.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "shane beamer",
+  "traffic": 500,
+  "started": "2026-12-29T21:50:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": []
+ },
+ {
+  "title": "anton stach",
+  "traffic": 200,
+  "started": "2026-12-29T21:50:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": []
+ },
+ {
+  "title": "frontier airlines",
+  "traffic": 5000,
+  "started": "2026-12-29T21:40:00Z",
+  "seen": "2026-12-29T22:32:02Z",
+  "news": [
+   {
+    "title": "Frontier Airlines flight #2652 lands at LaGuardia after bomb threat",
+    "url": "https://abc7ny.com/post/frontier-airlines-flight-2652-lands-laguardia-bomb-threat/20205510/",
+    "source": "ABC7 紐約"
+   },
+   {
+    "title": "Police investigate \"non-credible\" threat to airplane that landed safely at LaGuardia",
+    "url": "https://www.cbsnews.com/newyork/video/police-investigate-non-credible-threat-to-airplane-that-landed-safely-at-laguardia/",
+    "source": "CBS News"
+   }
+  ]
  }
 ]
