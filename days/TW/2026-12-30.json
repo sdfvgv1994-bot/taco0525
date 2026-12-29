@@ -3,7 +3,7 @@
   "title": "證券",
   "traffic": 1000,
   "started": "2026-12-29T16:10:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": []
  },
  {
@@ -17,14 +17,14 @@
   "title": "陳靖可",
   "traffic": 100,
   "started": "2026-12-29T16:50:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": []
  },
  {
   "title": "地震",
   "traffic": 200,
   "started": "2026-12-29T17:00:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": [
    {
     "title": "台北士林區發生規模3.1地震 最大震度1級",
@@ -42,14 +42,14 @@
   "title": "夏天倫",
   "traffic": 100,
   "started": "2026-12-29T16:40:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": []
  },
  {
   "title": "台灣大哥大",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T18:00:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": [
    {
     "title": "iPhone換原廠電池最低1,990元！21款適用 不限電信用戶都能搶",
@@ -60,28 +60,33 @@
     "title": "便宜換iPhone原廠電池！台灣大哥大推換修優惠省千元 21款最低67折",
     "url": "https://tech.udn.com/tech/story/123151/9968536?from=redpush",
     "source": "聯合新聞網"
+   },
+   {
+    "title": "剪線潮未停！台灣大搶攻OTT TV，林之晨揭寬頻EBITDA貢獻已超越第四台、目標攜手全台系統商| 魏鑫陽",
+    "url": "https://www.storm.mg/article/11195744",
+    "source": "風傳媒"
    }
   ]
  },
  {
   "title": "anthony davis",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-29T18:40:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": []
  },
  {
   "title": "ad",
   "traffic": 200,
   "started": "2026-12-29T18:40:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": []
  },
  {
   "title": "勇士",
   "traffic": 10000,
   "started": "2026-12-29T18:40:00Z",
-  "seen": "2026-12-29T19:02:25Z",
+  "seen": "2026-12-29T19:32:41Z",
   "news": [
    {
     "title": "分析／勇士輸球卻非毫無收穫 威廉斯被找到使用說明書創歷史效率",
@@ -97,6 +102,52 @@
     "title": "他能在鳳凰城重新升起嗎？當 Booker 熄火之際，Dejounte Murray 用最熟悉的中距離接管比賽！",
     "url": "https://www.sportsv.net/articles/130019",
     "source": "運動視界"
+   }
+  ]
+ },
+ {
+  "title": "李多慧",
+  "traffic": 500,
+  "started": "2026-12-29T19:20:00Z",
+  "seen": "2026-12-29T19:32:41Z",
+  "news": [
+   {
+    "title": "中職／味全龍小龍女公布4人離隊包括權喜原 球團：與經紀公司討論結果",
+    "url": "https://udn.com/news/story/7001/9968555",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "離開小龍女後首度發聲！「魚丸」權喜原87字告別球迷：真的很愛你們",
+    "url": "https://tw.sports.yahoo.com/news/%E9%9B%A2%E9%96%8B%E5%B0%8F%E9%BE%8D%E5%A5%B3%E5%BE%8C%E9%A6%96%E5%BA%A6%E7%99%BC%E8%81%B2-%E9%AD%9A%E4%B8%B8-%E6%AC%8A%E5%96%9C%E5%8E%9F87%E5%AD%97%E5%91%8A%E5%88%A5%E7%90%83%E8%BF%B7-%E7%9C%9F%E7%9A%84%E5%BE%88%E6%84%9B%E4%BD%A0%E5%80%91-082020266.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "宜芳離開台灣赴日！官方發出畢業文 她籲：不要把網路文字當作武器",
+    "url": "https://star.setn.com/news/1963490",
+    "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "請告訴我美股開盤走勢,以及晶片管制與空襲古巴對台積電adr和費城半導體指數的影響。",
+  "traffic": 200,
+  "started": "2026-12-29T19:10:00Z",
+  "seen": "2026-12-29T19:32:41Z",
+  "news": [
+   {
+    "title": "【Follow法人】外資買盤回來了！今買超224億元 連4日加碼近600億元",
+    "url": "https://tw.stock.yahoo.com/news/%E3%80%90follow%E6%B3%95%E4%BA%BA%E3%80%91%E5%A4%96%E8%B3%87%E8%B2%B7%E7%9B%A4%E5%9B%9E%E4%BE%86%E4%BA%86%EF%BC%81%E4%BB%8A%E8%B2%B7%E8%B6%85224%E5%84%84%E5%85%83-%E9%80%A34%E6%97%A5%E5%8A%A0%E7%A2%BC%E8%BF%91600%E5%84%84%E5%85%83-070348384.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "《台股盤後》量縮收漲904點、重返月線，外資連四買- 新聞",
+    "url": "https://m.moneydj.com/news/hot/cc38d8c6-3d61-498c-ada8-57585799e6cb",
+    "source": "MoneyDJ"
+   },
+   {
+    "title": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
+    "url": "https://www.cna.com.tw/news/afe/202612290142.aspx",
+    "source": "中央社"
    }
   ]
  }
