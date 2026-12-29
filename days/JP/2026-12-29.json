@@ -4775,16 +4775,16 @@
  },
  {
   "title": "しまむら スヌーピー",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-29T13:20:00Z",
-  "seen": "2026-12-29T13:32:43Z",
+  "seen": "2026-12-29T14:02:38Z",
   "news": []
  },
  {
   "title": "報道ステーション",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T13:20:00Z",
-  "seen": "2026-12-29T13:32:43Z",
+  "seen": "2026-12-29T14:02:38Z",
   "news": [
    {
     "title": "報ステ大越健介氏「来年はもう少しリスペクトし合える社会に」年内ラスト放送で思い語る",
@@ -4904,5 +4904,147 @@
   "started": "2026-12-29T13:00:00Z",
   "seen": "2026-12-29T13:32:43Z",
   "news": []
+ },
+ {
+  "title": "テリー伊藤",
+  "traffic": 500,
+  "started": "2026-12-29T13:40:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": [
+   {
+    "title": "世田谷一家殺害事件から26年 「諦めない」解決願う、現場隣で集会（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/db2174559fa7069cba1eff4dfc9c52870d14ede1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「残された時間は長くない」テリー伊藤氏が「世田谷一家殺人事件」追悼集会に足を運ぶ理由…77歳が語る「冗談じゃない」解決への執念",
+    "url": "https://topics.smt.docomo.ne.jp/article/smartflash/nation/smartflash-444351",
+    "source": "d menu"
+   },
+   {
+    "title": "世田谷一家4人殺害事件 まもなく26年 事件の解決願う",
+    "url": "https://abema.tv/video/episode/89-93_s10_p64286",
+    "source": "ABEMA"
+   }
+  ]
+ },
+ {
+  "title": "x-men",
+  "traffic": 200,
+  "started": "2026-12-29T13:40:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": []
+ },
+ {
+  "title": "若隆景",
+  "traffic": 200,
+  "started": "2026-12-29T13:40:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": []
+ },
+ {
+  "title": "アベンジャーズ/ドゥームズデイ",
+  "traffic": 2000,
+  "started": "2026-12-29T13:30:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": [
+   {
+    "title": "ついに公開！『アベンジャーズ／ドゥームズデイ』豪華キャストの恋愛事情【Part2】（25ansウエディング）",
+    "url": "https://news.yahoo.co.jp/articles/066a601fbeb9c72d9cf6a4273e9163ad5b630708",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ついに公開！『アベンジャーズ／ドゥームズデイ』豪華キャストの恋愛事情【Part1】（25ansウエディング）",
+    "url": "https://news.yahoo.co.jp/articles/d08a74e08e95d93715907c4e4ba055f482d6a039?page=2",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "俺のことなんか言ってた 浜田雅功",
+  "traffic": 500,
+  "started": "2026-12-29T13:30:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": [
+   {
+    "title": "なぜ浜田雅功の出演が実現？ Netflix出演、磯山晶氏が語る舞台裏 ダメ元オファーかなえた長年の縁（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/a3de0343451b711d10380a532f30587d0916a2aa",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "なぜ浜田雅功の出演が実現？ Netflix出演、磯山晶氏が語る舞台裏 ダメ元オファーかなえた長年の縁",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261228-0112?page=2",
+    "source": "d menu"
+   },
+   {
+    "title": "美女気象予報士・穂川果音、ショーパン×透け感タイツ＆タイトなニットで美貌ダダ漏れ 「スタイル抜群」",
+    "url": "https://news.yahoo.co.jp/articles/4a60ac0397e09d5742cad3da2c57a13744e1655c",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "川淵三郎",
+  "traffic": 200,
+  "started": "2026-12-29T13:30:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": [
+   {
+    "title": "創業2年で上場の藤田晋 81歳・川淵三郎に断られると思った依頼 (2026年12月29日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33179288/",
+    "source": "livedoor"
+   },
+   {
+    "title": "サイバーエージェント藤田晋がMリーグ創設で頼った81歳・川淵三郎…「まず断られる」と思った依頼はなぜ即答でOKだったのか",
+    "url": "https://news.yahoo.co.jp/articles/ecc41aa94258ac625baa107e6a63700ea96f1fc6",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "アンガールズ田中",
+  "traffic": 200,
+  "started": "2026-12-29T13:30:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": [
+   {
+    "title": "アンガールズ田中「やーまーねー！と言ってしまいそう」お菓子写真にファン「想像以上」「もはや本人」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/d6dcaf54f8f06fa4847251e97a502740a89206c9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「アンガールズ」田中卓志のインスタグラム（@ungirls_tanaka）から",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/29/gazo/20261229s10041000157000p.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "【画像】アンガ田中、相方・山根にそっくりな「東京の名物スイーツ」を発見⇨「確かに！」「気づいたのすごい」",
+    "url": "https://www.huffingtonpost.jp/entry/story_jp_6b30b5a5e4b08783e2777d7b",
+    "source": "HuffPost 日本"
+   }
+  ]
+ },
+ {
+  "title": "王貞治",
+  "traffic": 200,
+  "started": "2026-12-29T13:30:00Z",
+  "seen": "2026-12-29T14:02:38Z",
+  "news": [
+   {
+    "title": "江本孟紀氏 一打サヨナラのピンチで3番敬遠、4番・王貞治と勝負！敬遠した3番打者の名前（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/632402a5d08939e7887168b12092ed7bee64f261",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "江本孟紀氏 一打サヨナラのピンチで3番敬遠、4番・王貞治と勝負！敬遠した3番打者の名前",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261228-0333?page=2",
+    "source": "d menu"
+   },
+   {
+    "title": "江本孟紀氏 一打サヨナラのピンチで3番敬遠、4番・王貞治と勝負！敬遠した3番打者の名前",
+    "url": "https://news.livedoor.com/article/detail/33176884/",
+    "source": "livedoor"
+   }
+  ]
  }
 ]
