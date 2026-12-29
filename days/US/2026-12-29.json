@@ -4062,9 +4062,9 @@
  },
  {
   "title": "ticketmaster",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2026-12-29T14:40:00Z",
-  "seen": "2026-12-29T15:32:35Z",
+  "seen": "2026-12-29T16:02:27Z",
   "news": []
  },
  {
@@ -4097,12 +4097,22 @@
   "title": "emilie kiser",
   "traffic": 200,
   "started": "2026-12-29T15:00:00Z",
-  "seen": "2026-12-29T15:32:35Z",
+  "seen": "2026-12-29T16:02:27Z",
   "news": [
    {
     "title": "Emilie Kiser Reveals Whether Family Will Keep Pool Nearly 2 Years After Son Trigg’s Drowning Death",
     "url": "https://people.com/emilie-kiser-whether-family-will-keep-pool-nearly-2-years-son-triggs-drowning-death-12425830",
     "source": "People"
+   },
+   {
+    "title": "Emilie Kiser Says She Was ‘Blinded by Rage’ at Husband Brady, Considered Leaving Him After Son’s Fatal Drowning",
+    "url": "https://people.com/emilie-kiser-blinded-by-rage-at-husband-brady-considered-leaving-him-after-sons-fatal-drowning-12427134",
+    "source": "People"
+   },
+   {
+    "title": "Emilie Kiser Reveals Whether Her Family Will Keep Their Pool Nearly Two Years After Son Trigg’s Drowning Death",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/emilie-kiser-reveals-whether-her-105602430.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -4110,7 +4120,107 @@
   "title": "kelly ripa",
   "traffic": 200,
   "started": "2026-12-29T14:50:00Z",
-  "seen": "2026-12-29T15:32:35Z",
+  "seen": "2026-12-29T16:02:27Z",
   "news": []
+ },
+ {
+  "title": "ncis",
+  "traffic": 1000,
+  "started": "2026-12-29T15:40:00Z",
+  "seen": "2026-12-29T16:02:27Z",
+  "news": [
+   {
+    "title": "‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show",
+    "url": "https://ew.com/ncis-mcgee-leaving-future-sean-murray-response-12411433",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "canelo unfinished business rematch",
+  "traffic": 200,
+  "started": "2026-12-29T15:40:00Z",
+  "seen": "2026-12-29T16:02:27Z",
+  "news": [
+   {
+    "title": "Terence Crawford Gets Offered Historic 6th-Division Title Shot",
+    "url": "https://www.forbes.com/sites/brianmazique/2026/12/24/terence-crawford-gets-offered-historic-6th-division-title-shot/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "fidel castro daughter",
+  "traffic": 200,
+  "started": "2026-12-29T15:40:00Z",
+  "seen": "2026-12-29T16:02:27Z",
+  "news": [
+   {
+    "title": "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
+    "url": "https://nypost.com/2026/12/28/us-news/fidel-castros-exiled-daughter-sends-powerful-message-to-family-still-in-cuba-realize-you-have-lost/",
+    "source": "紐約郵報"
+   },
+   {
+    "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+    "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+  "traffic": 200,
+  "started": "2026-12-29T15:40:00Z",
+  "seen": "2026-12-29T16:02:27Z",
+  "news": []
+ },
+ {
+  "title": "oregon football",
+  "traffic": 1000,
+  "started": "2026-12-29T15:30:00Z",
+  "seen": "2026-12-29T16:02:27Z",
+  "news": [
+   {
+    "title": "What time is Oregon football vs. Houston in Alamo Bowl today? TV channel, streaming, how to watch online",
+    "url": "https://sports.yahoo.com/college-football/articles/time-oregon-football-vs-houston-141117184.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "matt dinniman new book release",
+  "traffic": 200,
+  "started": "2026-12-29T15:30:00Z",
+  "seen": "2026-12-29T16:02:27Z",
+  "news": [
+   {
+    "title": "The wait for the next 'Dungeon Crawler Carl' book was too long, so fans took matters into their own hands",
+    "url": "https://www.polygon.com/dungeon-crawler-carl-rpg-fan-made-game/",
+    "source": "Polygon"
+   }
+  ]
+ },
+ {
+  "title": "usar stock",
+  "traffic": 200,
+  "started": "2026-12-29T14:40:00Z",
+  "seen": "2026-12-29T16:02:27Z",
+  "news": [
+   {
+    "title": "USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-7-today-145159575.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+    "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "US AI chip curbs have made rare-earth stocks a bet on who can supply magnets from outside China",
+    "url": "https://www.businessinsider.com/rare-earth-stocks-china-magnets-nvidia-ai-chip-export-curbs-2026-12",
+    "source": "Business Insider"
+   }
+  ]
  }
 ]
