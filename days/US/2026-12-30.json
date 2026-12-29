@@ -31,9 +31,9 @@
  },
  {
   "title": "bowl game schedule",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T16:40:00Z",
-  "seen": "2026-12-29T17:02:21Z",
+  "seen": "2026-12-29T17:32:11Z",
   "news": [
    {
     "title": "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
@@ -67,9 +67,9 @@
  },
  {
   "title": "rachael ray",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T16:30:00Z",
-  "seen": "2026-12-29T17:02:21Z",
+  "seen": "2026-12-29T17:32:11Z",
   "news": [
    {
     "title": "'Teary' Rachael Ray shares personal message in emotional new video — fans send support",
@@ -80,16 +80,121 @@
  },
  {
   "title": "harry potter series actor recast",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-29T16:30:00Z",
-  "seen": "2026-12-29T17:02:21Z",
-  "news": []
+  "seen": "2026-12-29T17:32:11Z",
+  "news": [
+   {
+    "title": "Voldemort Casting Rumors Swirl As ‘Harry Potter’ Series Keeps Actor Secret",
+    "url": "https://www.newsweek.com/entertainment/voldemort-casting-rumors-swirl-as-harry-potter-series-keeps-actor-secret-12888337",
+    "source": "Newsweek"
+   },
+   {
+    "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+    "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+    "source": "Deadline"
+   }
+  ]
  },
  {
   "title": "ricky morton",
   "traffic": 1000,
   "started": "2026-12-29T16:20:00Z",
   "seen": "2026-12-29T17:02:21Z",
+  "news": []
+ },
+ {
+  "title": "wrexham vs blackburn rovers",
+  "traffic": 500,
+  "started": "2026-12-29T17:10:00Z",
+  "seen": "2026-12-29T17:32:11Z",
+  "news": [
+   {
+    "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "george kittle on kyle shanahan",
+  "traffic": 200,
+  "started": "2026-12-29T17:10:00Z",
+  "seen": "2026-12-29T17:32:11Z",
+  "news": [
+   {
+    "title": "49ers star's wife critical of officiating in team's loss to Chiefs",
+    "url": "https://www.foxnews.com/outkick-sports/49ers-star-wife-critical-officiating-team-loss-chiefs",
+    "source": "Fox News"
+   },
+   {
+    "title": "49ers' Keenan Allen unleashes on NFL refs after loss to Chiefs, Kyle Shanahan agrees",
+    "url": "https://www.usatoday.com/story/sports/nfl/49ers/2026/12/28/keenan-allen-kyle-shanahan-refs-49ers-chiefs-penalties/93392714007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "virginia vs clemson",
+  "traffic": 2000,
+  "started": "2026-12-29T17:00:00Z",
+  "seen": "2026-12-29T17:32:11Z",
+  "news": [
+   {
+    "title": "Full ACC Basketball Preview: Virginia a Clear Contender",
+    "url": "https://www.si.com/college/virginia/full-acc-basketball-preview-virginia-a-clear-contender-01mapyew4s5k",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "trump administration electricity grid orders",
+  "traffic": 200,
+  "started": "2026-12-29T17:00:00Z",
+  "seen": "2026-12-29T17:32:11Z",
+  "news": []
+ },
+ {
+  "title": "nba trade ideas kyrie irving",
+  "traffic": 200,
+  "started": "2026-12-29T17:00:00Z",
+  "seen": "2026-12-29T17:32:11Z",
+  "news": [
+   {
+    "title": "A New Kyrie Irving Blockbuster NBA Trade Idea",
+    "url": "https://bleacherreport.com/articles/25549686-new-kyrie-irving-blockbuster-nba-trade-idea",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "\"I don't see the logic\" - Tim MacMahon doesn't think it makes sense for the Mavericks to trade Kyrie Irving",
+    "url": "https://sports.yahoo.com/nba/articles/dont-see-logic-tim-macmahon-093400624.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "raúl castro",
+  "traffic": 200,
+  "started": "2026-12-29T16:50:00Z",
+  "seen": "2026-12-29T17:32:11Z",
+  "news": [
+   {
+    "title": "Raul Castro instructs family to kill him if US tries to take him alive",
+    "url": "https://www.yahoo.com/news/us/articles/raul-castro-instructs-family-kill-060000578.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Calls for Raul Castro to face justice grow after US strikes on Cuba",
+    "url": "https://www.foxnews.com/video/6410280399112",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "blizzard warnings heavy snow gusts",
+  "traffic": 2000,
+  "started": "2026-12-29T16:30:00Z",
+  "seen": "2026-12-29T17:32:11Z",
   "news": []
  }
 ]
