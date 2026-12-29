@@ -3897,9 +3897,9 @@
  },
  {
   "title": "francesca eastwood tribute clint eastwood",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T14:10:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": [
    {
     "title": "Our top 10 things to watch in the stock market Tuesday",
@@ -3932,7 +3932,7 @@
   "title": "car chase",
   "traffic": 500,
   "started": "2026-12-29T14:10:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": [
    {
     "title": "Irving DWI suspect shot, killed by officers after police chase, standoff and exchange of gunfire in Dallas, officials say",
@@ -3945,7 +3945,7 @@
   "title": "today show",
   "traffic": 200,
   "started": "2026-12-29T14:10:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": [
    {
     "title": "We Tried Hundreds of Amazon Products in 2026 — These Are the Best, From $8",
@@ -3961,14 +3961,19 @@
     "title": "37 Beauty Products From Amazon Our Readers Loved In 2026",
     "url": "https://shopping.yahoo.com/beauty/articles/37-beauty-products-amazon-readers-123103459.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Best Shop TODAY Finds From 2026: Astercook, Carhartt, More!",
+    "url": "https://www.yahoo.com/news/videos/best-shop-today-finds-2026-134951358.html",
+    "source": "Yahoo"
    }
   ]
  },
  {
   "title": "sitcom",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2026-12-29T14:00:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": [
    {
     "title": "‘The King of Queens’ writer says working on sitcom was a ‘nightmare’",
@@ -3986,7 +3991,7 @@
   "title": "today's bowl game matchups",
   "traffic": 200,
   "started": "2026-12-29T14:00:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": [
    {
     "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Houston-Oregon",
@@ -4009,7 +4014,7 @@
   "title": "jonathan haight",
   "traffic": 500,
   "started": "2026-12-29T13:50:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": []
  },
  {
@@ -4059,14 +4064,14 @@
   "title": "ticketmaster",
   "traffic": 2000,
   "started": "2026-12-29T14:40:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": []
  },
  {
   "title": "rich reese minnesota twins veteran",
   "traffic": 200,
   "started": "2026-12-29T14:30:00Z",
-  "seen": "2026-12-29T15:02:22Z",
+  "seen": "2026-12-29T15:32:35Z",
   "news": [
    {
     "title": "Former Twins infielder Rich Reese dead at 85",
@@ -4087,5 +4092,25 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "emilie kiser",
+  "traffic": 200,
+  "started": "2026-12-29T15:00:00Z",
+  "seen": "2026-12-29T15:32:35Z",
+  "news": [
+   {
+    "title": "Emilie Kiser Reveals Whether Family Will Keep Pool Nearly 2 Years After Son Trigg’s Drowning Death",
+    "url": "https://people.com/emilie-kiser-whether-family-will-keep-pool-nearly-2-years-son-triggs-drowning-death-12425830",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "kelly ripa",
+  "traffic": 200,
+  "started": "2026-12-29T14:50:00Z",
+  "seen": "2026-12-29T15:32:35Z",
+  "news": []
  }
 ]
