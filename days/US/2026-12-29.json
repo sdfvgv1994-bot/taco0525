@@ -3045,16 +3045,16 @@
  },
  {
   "title": "seahawks playoff picture after lions",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T08:00:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": []
  },
  {
   "title": "sofia vergara",
   "traffic": 200,
   "started": "2026-12-29T07:50:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": [
    {
     "title": "Sofía Vergara’s Backless Floral Maxi Meets Zoey Deutch’s Black Minidress",
@@ -3072,7 +3072,7 @@
   "title": "mlb lockout",
   "traffic": 100,
   "started": "2026-12-29T07:50:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": [
    {
     "title": "Blake Snell Reveals True Feelings Over Tarik Skubal’s Departure",
@@ -3103,7 +3103,7 @@
   "title": "joseph zada",
   "traffic": 1000,
   "started": "2026-12-29T08:30:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": [
    {
     "title": "‘Hunger Games: Sunrise On The Reaping’ Crosses $580 Million At Box Office As Film Arrives On Digital",
@@ -3116,7 +3116,7 @@
   "title": "daredevil",
   "traffic": 200,
   "started": "2026-12-29T08:10:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": [
    {
     "title": "Spider-Man 5 Gets Great Insider Update Involving Daredevil’s Role & New MCU Costume",
@@ -3134,21 +3134,37 @@
   "title": "南大碎尸案",
   "traffic": 200,
   "started": "2026-12-29T08:50:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": []
  },
  {
   "title": "snowfall",
-  "traffic": 100,
+  "traffic": 1000,
   "started": "2026-12-29T08:50:00Z",
-  "seen": "2026-12-29T09:55:54Z",
-  "news": []
+  "seen": "2026-12-29T10:32:43Z",
+  "news": [
+   {
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "url": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+    "source": "BBC"
+   },
+   {
+    "title": "Extreme snowfall kills at least nine in Kashmir region",
+    "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+    "source": "衛報"
+   },
+   {
+    "title": "Seven killed in heavy snowfall in Indian Kashmir",
+    "url": "https://edition.cnn.com/2026/12/26/asia/india-kashmir-deaths-snow-intl",
+    "source": "CNN"
+   }
+  ]
  },
  {
   "title": "blueface",
   "traffic": 100,
   "started": "2026-12-29T08:40:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": [
    {
     "title": "Blueface's Baby Mama Nevaeh Trashes His GF Ashley’s Belongings On Live Stream",
@@ -3166,7 +3182,14 @@
   "title": "lake tahoe weather",
   "traffic": 1000,
   "started": "2026-12-29T09:20:00Z",
-  "seen": "2026-12-29T09:55:54Z",
+  "seen": "2026-12-29T10:32:43Z",
+  "news": []
+ },
+ {
+  "title": "mona kimura",
+  "traffic": 100,
+  "started": "2026-12-29T08:50:00Z",
+  "seen": "2026-12-29T10:32:43Z",
   "news": []
  }
 ]
