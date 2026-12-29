@@ -865,7 +865,7 @@
   "title": "秀泰",
   "traffic": 200,
   "started": "2026-12-29T04:00:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": [
    {
     "title": "女戲院勸阻開手電筒遭男子攻擊！母控經理拒代報警 秀泰影城回應網氣炸不買單",
@@ -888,7 +888,7 @@
   "title": "川普稱台灣為中國一部分並指台製晶片為中國製造,國民黨要求賴清德與林佳龍說明的最新消息",
   "traffic": 5000,
   "started": "2026-12-29T03:50:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": [
    {
     "title": "為何稱台灣是中國一部分？ 川普遭記者當面連問2次反應曝",
@@ -904,6 +904,16 @@
     "title": "川普提「中國(台灣)」 卓榮泰：勿以地理位置決定台灣命運",
     "url": "https://www.rti.org.tw/news?uid=3&pid=1060217",
     "source": "央廣"
+   },
+   {
+    "title": "美國FBI派專人駐台將滿10年！從查緝跨國走私、中國駭客到台積電，為何聯邦調查局與台灣合作越來越廣？",
+    "url": "https://www.storm.mg/article/11195459",
+    "source": "風傳媒"
+   },
+   {
+    "title": "川普稱「台灣是中國的一部分」 陸學者：或為晶片案安撫北京",
+    "url": "https://udn.com/news/story/7331/9968046",
+    "source": "聯合新聞網"
    }
   ]
  },
@@ -911,21 +921,88 @@
   "title": "德文·布克",
   "traffic": 100,
   "started": "2026-12-29T03:50:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": []
  },
  {
   "title": "celtics vs cavaliers",
   "traffic": 100,
   "started": "2026-12-29T03:50:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": []
  },
  {
   "title": "併購",
   "traffic": 100,
   "started": "2026-12-29T03:50:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": []
+ },
+ {
+  "title": "00406a",
+  "traffic": 1000,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": []
+ },
+ {
+  "title": "玖壹壹",
+  "traffic": 200,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "玖壹壹爆心結！健志造型師太太傳報價過高、帳目不清 春風、洋蔥不滿質疑",
+    "url": "https://tw.news.yahoo.com/%E7%8E%96%E5%A3%B9%E5%A3%B9%E7%88%86%E5%BF%83%E7%B5%90-%E5%81%A5%E5%BF%97%E9%80%A0%E5%9E%8B%E5%B8%AB%E5%A4%AA%E5%A4%AA%E5%82%B3%E5%A0%B1%E5%83%B9%E9%81%8E%E9%AB%98-%E5%B8%B3%E7%9B%AE%E4%B8%8D%E6%B8%85-%E6%98%A5%E9%A2%A8-%E6%B4%8B%E8%94%A5%E4%B8%8D%E6%BB%BF%E8%B3%AA%E7%96%91-010500742.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "補辦完美婚禮／獨家！健志老婆造型費帳目超行情 玖壹壹春風洋蔥爆不滿",
+    "url": "https://star.setn.com/news/1963149",
+    "source": "三立"
+   },
+   {
+    "title": "玖壹壹被爆有心結 健志造型師老婆疑「帳目不清」惹到春風",
+    "url": "https://news.tvbs.com.tw/entertainment/music/4071993",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "諾瓦克·喬科維奇",
+  "traffic": 100,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "六王滿貫》捍衛Zverev世界第一資格 Djokovic呼籲結束爭論",
+    "url": "https://tw.sports.yahoo.com/news/%E5%85%AD%E7%8E%8B%E6%BB%BF%E8%B2%AB-%E6%8D%8D%E8%A1%9Bzverev%E4%B8%96%E7%95%8C%E7%AC%AC-%E8%B3%87%E6%A0%BC-djokovic%E5%91%BC%E7%B1%B2%E7%B5%90%E6%9D%9F%E7%88%AD%E8%AB%96-015258547.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "網球》「右膝讓我有點擔心」 艾卡拉茲爆冷不敵義大利帥哥",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5686659",
+    "source": "自由時報"
+   },
+   {
+    "title": "六王大滿貫4強出爐！喬科維奇強碰新科球王 艾卡拉茲拚近2億獎金",
+    "url": "https://www.nownews.com/news/6904220",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "德瓊泰·莫瑞",
+  "traffic": 200,
+  "started": "2026-12-29T04:10:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": []
+ },
+ {
+  "title": "跨年後兩波強冷氣團對台北氣溫與天氣的最新影響為何?",
+  "traffic": 50000,
+  "started": "2026-12-29T03:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": []
  }
 ]

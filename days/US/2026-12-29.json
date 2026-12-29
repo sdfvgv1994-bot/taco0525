@@ -2249,9 +2249,9 @@
  },
  {
   "title": "warren buffett",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-29T04:00:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": [
    {
     "title": "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him",
@@ -2264,7 +2264,7 @@
   "title": "peyton manning",
   "traffic": 500,
   "started": "2026-12-29T04:00:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": [
    {
     "title": "Monday Night Football schedule: Is there a 'ManningCast' tonight?",
@@ -2275,6 +2275,16 @@
     "title": "Colts’ Anthony Richardson draws Jalen Hurts comparison from ex-Peyton Manning weapon who was part of record-breaking season",
     "url": "https://sports.yahoo.com/nfl/articles/colts-anthony-richardson-draws-jalen-230753286.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan",
+    "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
+    "source": "ESPN"
+   },
+   {
+    "title": "Julian Edelman Reacts to the Chiefs' Upset Over the 49ers",
+    "url": "https://www.foxnews.com/video/6410265002112",
+    "source": "Fox News"
    }
   ]
  },
@@ -2324,9 +2334,9 @@
  },
  {
   "title": "samsung s27 ultra release timeline",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T04:00:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": []
  },
  {
@@ -2377,6 +2387,142 @@
     "title": "Von Miller Active for Giants vs. Lions; Isaac TeSlaa Inactive",
     "url": "https://sports.yahoo.com/nfl/articles/von-miller-active-giants-vs-003603392.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "anthony edwards",
+  "traffic": 2000,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
+    "url": "https://www.espn.com/soccer/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain",
+    "source": "ESPN"
+   },
+   {
+    "title": "Timberwolves' Jonathan Kuminga exits game vs. Warriors, later ruled out with shoulder injury",
+    "url": "https://sports.yahoo.com/nba/article/timberwolves-jonathan-kuminga-exits-game-vs-warriors-later-ruled-out-with-shoulder-injury-032506602.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "incarnate word cardinals men's basketball vs arizona wildcats men's basketball",
+  "traffic": 500,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "Derek Dixon leads No. 11 Arizona in 91-61 rout of Incarnate Word",
+    "url": "https://www.cbssports.com/college-basketball/news/derek-dixon-leads-no-11-arizona-in-91-61-rout-of-incarnate-word/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Bryce James' Box Score Stats, Highlights from Arizona's Win vs. Incarnate Word",
+    "url": "https://bleacherreport.com/articles/25550075-bryce-james-box-score-stats-highlights-arizonas-win-vs-incarnate-word",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "commanders schedule",
+  "traffic": 10000,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
+    "url": "https://www.espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad",
+    "source": "ESPN"
+   },
+   {
+    "title": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
+    "url": "https://www.cbssports.com/nfl/news/commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Jauan Jennings agrees to sign with Commanders practice squad",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-agrees-to-sign-with-commanders-practice-squad",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "nfc east standings",
+  "traffic": 2000,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "Commanders playoff picture: Washington cuts into NFC East deficit after Giants loss",
+    "url": "https://sports.yahoo.com/nfl/articles/commanders-playoff-picture-washington-cuts-042231426.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Division or Bust: Giants' Only Path to the Playoffs Just Got Tougher",
+    "url": "https://www.si.com/nfl/giants/onsi/giants-nfc-playoff-picture-nfc-east-standings-week-16-01mavxw8n8nk",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "week 17 fantasy rankings",
+  "traffic": 1000,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "2026 NFL fantasy football waiver wire, Week 17: RB Audric Estimé headlines top 15 targets",
+    "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-17-rb-audric-estime-headlines-top-15-targets",
+    "source": "NFL"
+   },
+   {
+    "title": "Fantasy football pickups: Jordyn Tyson, Justice Hill lead the way for Week 17",
+    "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50900727/fantasy-football-waivers-free-agent-pickups-nfl-week-17",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "giants playoff chances",
+  "traffic": 10000,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
+    "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+    "source": "ESPN"
+   },
+   {
+    "title": "NFL Week 16 Sunday aftermath: Chiefs' blueprint for beating 49ers; AFC wild-card race stuck in mud",
+    "url": "https://www.nfl.com/news/nfl-week-16-sunday-aftermath-chiefs-blueprint-for-beating-49ers-afc-wild-card-race-stuck-in-mud",
+    "source": "NFL"
+   },
+   {
+    "title": "5 momentous plays in Week 16: Mike McCarthy's slow hook hurt Steelers, late INT pushed Dolphins closer to No. 1 pick",
+    "url": "https://sports.yahoo.com/nfl/article/5-momentous-plays-in-week-16-mike-mccarthys-slow-hook-hurt-steelers-late-int-pushed-dolphins-closer-to-no-1-pick-013148331.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "week 17 nfl schedule",
+  "traffic": 500,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "Week 17 odds for every game: Bears early favorites over Lions",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
+    "source": "ESPN"
+   },
+   {
+    "title": "NFL Week 17 early odds: Bears' line shifts against Lions, Patriots home underdogs after demoralizing loss",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-17-early-odds-bears-lions-patriots-broncos/",
+    "source": "CBS Sports"
    }
   ]
  }

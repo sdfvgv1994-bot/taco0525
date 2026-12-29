@@ -2066,12 +2066,17 @@
   "title": "福岡県議会",
   "traffic": 1000,
   "started": "2026-12-29T04:00:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": [
    {
     "title": "蔵内勇夫氏が会長名義で海外視察も、福岡県議らの任意団体が解散へ…議会棟に事務局（読売新聞オンライン）",
     "url": "https://news.yahoo.co.jp/articles/0c221225c6e6313f7eff2d9649c450107ebd168d",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "蔵内勇夫氏ら設立「九州の自立を考える会」解散へ…福岡県議会棟に事務局、海外視察に会長名義で参加も",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261229-GYS1T00019/",
+    "source": "讀賣新聞"
    }
   ]
  },
@@ -2079,12 +2084,17 @@
   "title": "ホテイウオ",
   "traffic": 200,
   "started": "2026-12-29T04:00:00Z",
-  "seen": "2026-12-29T04:17:28Z",
+  "seen": "2026-12-29T04:46:48Z",
   "news": [
    {
     "title": "店頭から水族館に ホテイウオ人気",
     "url": "https://news.yahoo.co.jp/pickup/6608026",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "魚津水族館（富山県）のホテイウオ、ＳＮＳで人気 １・９万いいね「かわいい」「癒やし」",
+    "url": "https://topics.smt.docomo.ne.jp/article/kitanihon/region/kitanihon-20261228214944?fm=latestnews",
+    "source": "d menu"
    }
   ]
  },
@@ -2218,6 +2228,145 @@
     "title": "陸尉死亡、防衛省・自衛隊は「膿を出し切れるか」 与党から厳しい声",
     "url": "https://www.nikkei.com/article/DGXZQOUA241R60U6A221C2000000/",
     "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "千葉市事件",
+  "traffic": 5000,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "民家で4人死亡、心中か 浴槽に練炭 千葉（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/e2a290cfbd3f558bf49d2d81e2da66e18746d785",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "千葉・中央区の住宅の浴室で子どもの男女含む4人の遺体",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000558663.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "abema",
+  "traffic": 500,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "ABEMAがポーカー番組を無料一挙放送「POKERチャンネル」が年末年始に期間限定で復活（WEBザテレビジョン）",
+    "url": "https://news.yahoo.co.jp/articles/f3e3120be85edbf1c67b8d98968831f06b6de3ec",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「舐め腐ってんな！」“ポーカー歴1時間”のオードリー春日、世界のヨコサワ相手に“前代未聞の挑発”連発でスタジオ爆笑",
+    "url": "https://news.livedoor.com/article/detail/33177061/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "柳ヶ浦高校サッカー",
+  "traffic": 100,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "全国高校サッカー選手権大会の開会式 大分県代表の柳ヶ浦 堂々の入場行進（TOSテレビ大分）",
+    "url": "https://news.yahoo.co.jp/articles/295ff4db7e0e9ab86586d992fe9d7355f9e0fdcc",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "列車事故",
+  "traffic": 2000,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "特急列車とトラックが接触 JR予讃線・高松〜坂出間 運転見合わせで帰省ラッシュ直撃「マリンライナー」19号〜36号「いしづち」5・7・9・10・12・14号が一部区間で運休【29日正午現在】（RSK山陽放送）",
+    "url": "https://news.yahoo.co.jp/articles/4fb7a0234ff8b71ff0c63ebbad68305b068f9127",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【速報】JR予讃線 列車と車が衝突 車は大破 けが人情報確認中 香川・高松市",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000558747.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "キテレツ 赤西仁",
+  "traffic": 200,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "「KEY TO LIT」名付け親は赤西仁",
+    "url": "https://news.yahoo.co.jp/pickup/6608019",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "KEY TO LIT“名付け親”は赤西仁 STARTO社の依頼で実現…理由は「何か面白いことが起きそうだから」",
+    "url": "https://www.oricon.co.jp/news/2503059/full/",
+    "source": "ORICON"
+   },
+   {
+    "title": "KEY TO LITの名付け親は赤西仁だった！サプライズ対面が実現",
+    "url": "https://natalie.mu/music/news/705363",
+    "source": "音樂娜塔莉"
+   }
+  ]
+ },
+ {
+  "title": "孫正義",
+  "traffic": 200,
+  "started": "2026-12-29T04:20:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "「時間がない」69歳の孫正義氏、AIに人生かけたが株価は半分（中央日報日本語版）",
+    "url": "https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "OpenAIがソフトバンク傘下と組む狙い 独自半導体300メガワット導入で「脱NVIDIA」へ",
+    "url": "https://news.infoseek.co.jp/article/itmedia_bizmakoto_20261208042/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "バスケットライブ",
+  "traffic": 1000,
+  "started": "2026-12-29T04:10:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "サンロッカーズ アシスタントゼネラルマネジャーの堀健太郎氏が退団「貴重な経験…かけがえのない財産」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/140dd37b3ed08e133e24d1e71dc782b60bf457e8",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "桂川有人",
+  "traffic": 2000,
+  "started": "2026-12-29T04:10:00Z",
+  "seen": "2026-12-29T04:46:48Z",
+  "news": [
+   {
+    "title": "プロゴルファーの小祝さくらと桂川有人が離婚 SNSで報告「自分自身の行動や至らなさ、相手への配慮が足りなかった」",
+    "url": "https://news.yahoo.co.jp/articles/ec3cae928289ce029c342f5e9f995dd9dc994908",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "小祝さくらと桂川有人が離婚 桂川が謝罪「自分自身の行動や至らなさ、相手への配慮が足りなかったことを深く反省しております」",
+    "url": "https://topics.smt.docomo.ne.jp/article/dailysports/sports/20261229049",
+    "source": "d menu"
    }
   ]
  }
