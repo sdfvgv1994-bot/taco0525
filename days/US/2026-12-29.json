@@ -2933,7 +2933,7 @@
   "title": "blue",
   "traffic": 500,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "Popular donut chain closes all stores after 14 years",
@@ -2946,7 +2946,7 @@
   "title": "ali larter",
   "traffic": 100,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "Landman Season 3 First-Look Photos Show Tommy Norris’ Return",
@@ -2964,9 +2964,9 @@
  },
  {
   "title": "tom felton",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T07:20:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "Draco Malfoy gets a stylish makeover in HBO's 'Harry Potter' series",
@@ -2979,7 +2979,7 @@
   "title": "el chapo",
   "traffic": 100,
   "started": "2026-12-29T07:20:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": []
  },
  {
@@ -3047,18 +3047,23 @@
   "title": "seahawks playoff picture after lions",
   "traffic": 100,
   "started": "2026-12-29T08:00:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": []
  },
  {
   "title": "sofia vergara",
   "traffic": 100,
   "started": "2026-12-29T07:50:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "Sofía Vergara’s Backless Floral Maxi Meets Zoey Deutch’s Black Minidress",
     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-backless-floral-maxi-061725899.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Sofía Vergara Stuns in Lacy Yellow Dress in Cozy Photo With Rumored Beau",
+    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-stuns-lacy-yellow-073900236.html",
     "source": "Yahoo"
    }
   ]
@@ -3067,7 +3072,7 @@
   "title": "mlb lockout",
   "traffic": 100,
   "started": "2026-12-29T07:50:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "Blake Snell Reveals True Feelings Over Tarik Skubal’s Departure",
@@ -3080,7 +3085,7 @@
   "title": "mark ruffalo",
   "traffic": 100,
   "started": "2026-12-29T07:40:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
@@ -3091,6 +3096,31 @@
     "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
     "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
     "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "joseph zada",
+  "traffic": 200,
+  "started": "2026-12-29T08:30:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": []
+ },
+ {
+  "title": "daredevil",
+  "traffic": 100,
+  "started": "2026-12-29T08:10:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": [
+   {
+    "title": "Spider-Man 5 Gets Great Insider Update Involving Daredevil’s Role & New MCU Costume",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/spider-man-5-gets-great-161629263.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
+    "url": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+    "source": "Polygon"
    }
   ]
  }

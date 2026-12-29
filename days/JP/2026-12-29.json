@@ -3231,7 +3231,7 @@
   "title": "韓国総合株価指数",
   "traffic": 500,
   "started": "2026-12-29T08:00:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "今年の韓国株、外国人売り越しトップ5が個人買い越しトップ5に（朝鮮日報日本語版）",
@@ -3242,21 +3242,26 @@
     "title": "韓国株29日 反発 米半導体株高が波及 機関投資家と海外勢は売り",
     "url": "https://www.nikkei.com/article/DGXZQOFL2913E0Z21C26A2000000/",
     "source": "日經"
+   },
+   {
+    "title": "「キューバはイランではない」…米軍の空爆にも韓国株価指数5200回復、原油価格と金価格は下落（中央日報日本語版）",
+    "url": "https://news.yahoo.co.jp/articles/cf0f4f907def9f99e9116572cd579dc13837c831",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "テレビ番組",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T08:00:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": []
  },
  {
   "title": "真空ジェシカ 川北",
   "traffic": 10000,
   "started": "2026-12-29T07:50:00Z",
-  "seen": "2026-12-29T08:17:17Z",
+  "seen": "2026-12-29T08:46:45Z",
   "news": [
    {
     "title": "東京０３飯塚悟志、メンバー２人に猛クレーム「お笑いおろそかにしている」 角田晃広は俳優業で大忙しも、豊本明長は「普通に…」とバッサリ（デイリースポーツ）",
@@ -3267,6 +3272,11 @@
     "title": "木村拓哉→きむらバンドへの贈り物に仰天！爆笑問題・太田「あの服もらったのお前!?」",
     "url": "https://post.tv-asahi.co.jp/post-932640/",
     "source": "朝日電視台"
+   },
+   {
+    "title": "真空ジェシカ・川北がありえない放送事故「大人８人で２回チェックしたんですけど…」 爆問・太田「聞いた！映っちゃったんだよね」",
+    "url": "https://news.yahoo.co.jp/articles/05329c5b2acb07661464e9de4ed5afc2414a3ae0",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -3334,6 +3344,136 @@
     "title": "【ガールズグランプリ2026予想】“絶対女王”か、牙城崩壊か プロ予想家の「最終結論」が続々解禁/競輪予想・ウマい車券 | 競輪ニュース - netkeirin（ネットケイリン）",
     "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50929",
     "source": "netkeiba"
+   }
+  ]
+ },
+ {
+  "title": "田中みな実",
+  "traffic": 500,
+  "started": "2026-12-29T08:30:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": [
+   {
+    "title": "亀梨和也&田中みな実 第1子誕生",
+    "url": "https://news.yahoo.co.jp/pickup/6608061",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "田中みな実が出産報告 2026年、出産報告した芸能人まとめ 新垣結衣、川口春奈、みちょぱ、ニコル、こじはる… 【一覧】",
+    "url": "https://www.oricon.co.jp/news/2503232/full/",
+    "source": "ORICON"
+   },
+   {
+    "title": "田中みな実が第1子出産、夫は亀梨和也「少しずつ母親にしてもらっている」 (2026年12月29日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33182081/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "大雪",
+  "traffic": 5000,
+  "started": "2026-12-29T08:30:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": []
+ },
+ {
+  "title": "紅白司会",
+  "traffic": 1000,
+  "started": "2026-12-29T08:30:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": [
+   {
+    "title": "＜特別企画＞ 玉置浩二亡き盟友への思いを込めて 「カリント工場の煙突の上に」弾き語りで披露",
+    "url": "https://www.nhk.or.jp/kouhaku/topics77/topics_261228-1.html",
+    "source": "NHK"
+   },
+   {
+    "title": "玉置浩二、紅白出場 亡き盟友・須藤晃さんに捧げる「カリント工場の煙突の上に」（vois ヴォイス）",
+    "url": "https://news.yahoo.co.jp/articles/44b76238d6a9f3c6e462add57d3bf8d51d7fae1d",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "アドマイヤズーム",
+  "traffic": 200,
+  "started": "2026-12-29T08:10:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": [
+   {
+    "title": "【注目馬動向】有馬記念に参戦したスティンガーグラスとアドマイヤテラの友道勢２頭は天皇賞・春が目標（馬トク報知）",
+    "url": "https://news.yahoo.co.jp/articles/95274b8f650a29474e9d72698cec206b58b9294d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "マイルCS16着アドマイヤズームは２・21フェブラリーＳへ／有力馬情報",
+    "url": "https://www.nikkansports.com/keiba/news/202612290000991.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "紅白出場歌手",
+  "traffic": 200,
+  "started": "2026-12-29T08:10:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": [
+   {
+    "title": "「紅白演歌終わりの始まり」 白組ついにゼロに透ける国民的番組の限界…NHKがすがる「新しい懐メロ」という苦肉の策",
+    "url": "https://news.yahoo.co.jp/articles/4c26eba9d51c8de7b7fcbbfb576f1c51cbdeab90",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "紅白は政治に似ている？モナキ、ピンク・レディー…現役世代は手薄か",
+    "url": "https://www.asahi.com/articles/ASVDS1VKNVDSUCVL03ZM.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "♪ああ演歌 紅白歌合戦から消えゆく昭和 悲歌の土壌は令和にも",
+    "url": "https://mainichi.jp/articles/20261222/k00/00m/200/339000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "孤独のグルメ 年末",
+  "traffic": 100,
+  "started": "2026-12-29T08:10:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": [
+   {
+    "title": "「さすがに見飽きた…」年末年始特番ランキング》1位は「歴史的な使命は終わった」の辛辣声も（週刊女性PRIME",
+    "url": "https://news.yahoo.co.jp/articles/d5de415d4a0a0760e536725f1f0e5fe6cd408a9f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「国宝」初放送、「孤独のグルメ」大晦日SP、「VIVANT スペシャルエディション」など年末年始特番/配信情報",
+    "url": "https://av.watch.impress.co.jp/docs/topic/2167375.html",
+    "source": "Impress Watch"
+   },
+   {
+    "title": "年末年始オススメお笑い番組はこれだけある！ 大みそかは民放各局がお祭り騒ぎ",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkangendai/entertainment/nikkangendai-1276070",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "篠ノ井線",
+  "traffic": 100,
+  "started": "2026-12-29T08:10:00Z",
+  "seen": "2026-12-29T08:46:45Z",
+  "news": [
+   {
+    "title": "【JR篠ノ井線】運転見合わせていた塩尻駅〜松本駅間は上下線で再開 停電の影響 JR東日本 29日午前7時15分発表",
+    "url": "https://news.yahoo.co.jp/articles/aeeb598b572993063379bccfc599d650f1a93ff2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【JR篠ノ井線】塩尻駅～松本駅間の上下線で運転見合わせ 村井駅で変電設備の火災 停電が発生 JR東日本「再開の見通し立たず」 篠ノ井線・松本駅～長野駅間と中央東線・塩尻駅～小淵沢駅間で一部列車に遅れ",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3189144?display=1",
+    "source": "TBS"
    }
   ]
  }
