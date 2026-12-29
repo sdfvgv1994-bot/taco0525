@@ -1563,7 +1563,7 @@
   "title": "石橋静河",
   "traffic": 500,
   "started": "2026-12-29T02:30:00Z",
-  "seen": "2026-12-29T02:46:58Z",
+  "seen": "2026-12-29T03:17:55Z",
   "news": [
    {
     "title": "『ブラッサム』石橋静河が圧倒された宇野千代の生き様「ポジティブさと同じだけの暗闇」",
@@ -1581,7 +1581,7 @@
   "title": "教員",
   "traffic": 500,
   "started": "2026-12-29T02:30:00Z",
-  "seen": "2026-12-29T02:46:58Z",
+  "seen": "2026-12-29T03:17:55Z",
   "news": [
    {
     "title": "「他に移動手段が無かった」生徒乗せ約16㎞を4往復半…高校教員の懲戒処分にSNSは「重すぎる」 県教委への追加取材で見えた事実【後編】",
@@ -1741,6 +1741,160 @@
     "title": "JR千葉駅で人身事故 運転再開",
     "url": "https://topics.smt.docomo.ne.jp/article/rescuenow/nation/rescuenow-00000019721109",
     "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "予讃線",
+  "traffic": 500,
+  "started": "2026-12-29T02:50:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "【速報】高松市鬼無町の踏切で列車と車が衝突 トラックか 高松～坂出間の列車の運転見合わせ（KSB瀬戸内海放送）",
+    "url": "https://news.yahoo.co.jp/articles/765e2f0d98a975b3f49843f503141fb39f7867ba",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【速報】特急「いしづち8号」と車が接触 JR予讃線・高松～坂出で運転見合わせ「マリンライナー」19号～28号「いしづち」5・7・10・12号が一部区間で運休【29日午前10時25分現在】 | 岡山・香川のニュース | 天気 | RSK山陽放送 (1ページ)",
+    "url": "https://newsdig.tbs.co.jp/articles/rsk/3189241?display=1",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "スポーツブル",
+  "traffic": 1000,
+  "started": "2026-12-29T02:50:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "山本智大選手から高校生へ応援コメントが到着🌸【春高バレー2027】",
+    "url": "https://topics.smt.docomo.ne.jp/article/sportsbull/sports/sportsbull-2482644",
+    "source": "d menu"
+   },
+   {
+    "title": "甲斐優斗選手から高校生へ応援コメントが到着【春高バレー2027】",
+    "url": "http://www.excite.co.jp/news/article/sportsbull_2482640/",
+    "source": "Excite"
+   }
+  ]
+ },
+ {
+  "title": "静岡学園 サッカー",
+  "traffic": 100,
+  "started": "2026-12-29T02:50:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "【高校サッカー選手権】静岡学園、前橋育英、帝京などが登場 全国高校サッカー選手権は29日に1回戦15試合を実施",
+    "url": "https://news.yahoo.co.jp/articles/717c8b4ba592d5832c1cb8d46be7f73368eb954b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【高校サッカー】帰ってきた背番号10 静岡学園MF松永悠輝「力を証明したい」／連載",
+    "url": "https://www.nikkansports.com/m/soccer/news/202612270001210_m.html?mode=all",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "東京大賞展",
+  "traffic": 100,
+  "started": "2026-12-29T02:50:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "【松山弘平コラム】有馬記念はゲートが決まるかどうか…ロブチェンの力信じて頑張る 東京大賞典挑むアウトレンジは追い切りでの硬さどこまで戻るか",
+    "url": "https://www.chunichi.co.jp/article/1358675",
+    "source": "中日新聞"
+   },
+   {
+    "title": "【有馬記念】ロブチェン6着 好位伸びきれず 杉山晴師「やはり距離が長いかな」",
+    "url": "https://keiba.sponichi.co.jp/news/20261227s00004048431000c",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "ジョコビッチ",
+  "traffic": 100,
+  "started": "2026-12-29T02:50:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "ジョコビッチ 世界1位破り決勝進出、ストレート勝ちで超高額賞金大会V王手＜男子テニス＞（tennis365.net）",
+    "url": "https://news.yahoo.co.jp/articles/c70806ce5cdd7e8bb552d47520fc90df50657d01",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "安住紳一郎",
+  "traffic": 1000,
+  "started": "2026-12-29T02:40:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "安住紳一郎アナ、総合司会務める「ＴＨＥ ＴＩＭＥ，」欠席 宇賀神メグアナが「理由」を説明（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/204c67797932205c8277e670a3c7c1b0cbd3d778",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「ＴＨＥ ＴＩＭＥ，」番組誕生から５年間レギュラー出演のピアニストが卒業 宇賀神メグアナ「毎週、私達がパワーをいただいた」",
+    "url": "https://www.daily.co.jp/gossip/2026/12/29/0021183364.shtml",
+    "source": "Daily Sports"
+   },
+   {
+    "title": "安住紳一郎アナ、総合司会務める「ＴＨＥ ＴＩＭＥ，」欠席 宇賀神メグアナが「理由」を説明",
+    "url": "https://www.yomiuri.co.jp/culture/hochi/20261229064-OHT1T51005/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "阪急人身事故",
+  "traffic": 200,
+  "started": "2026-12-29T02:40:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "【速報】阪急京都線・千里線 全線で運転見合わせ 茨木市駅で人身事故",
+    "url": "https://news.yahoo.co.jp/articles/83a8e45f16f03c002e07a68e9971541f40e49f8f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【運転見合わせ】阪急京都線・茨木市駅で人身事故、京都河原町―大阪梅田駅間と千里線・北千里―天神橋筋六丁目駅間で運転見合わせ",
+    "url": "https://www.yomiuri.co.jp/local/kansai/incident/20261229-GYO1T00069/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "阪急京都本線で人身事故 運転見合わせ（レスキューナウニュース）",
+    "url": "https://news.yahoo.co.jp/articles/f87956e43cb2056dab2213a58b3c4aa3c52d6950",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "阿部寛",
+  "traffic": 5000,
+  "started": "2026-12-29T02:30:00Z",
+  "seen": "2026-12-29T03:17:55Z",
+  "news": [
+   {
+    "title": "「VIVANT」興収146億 堺雅人「続きをやるなら、早めに言って欲しい」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612280001684.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "『VIVANT』続編に言及【堺雅人】「体を鍛えて頑張ります」「続編やるなら早めに言って」1人3役以上も「やれと言われたら多分やる」（TBS NEWS DIG Powered by JNN）",
+    "url": "https://news.yahoo.co.jp/articles/904293e72c93a2c97a7e193ad32042f60f6c55a8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「正直微妙でした」 VIVANT おおとろさんの映画レビュー（感想・評価）",
+    "url": "https://eiga.com/movie/107341/review/07376963/",
+    "source": "映画.com"
    }
   ]
  }
