@@ -661,9 +661,9 @@
  },
  {
   "title": "southampton vs west ham",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T19:40:00Z",
-  "seen": "2026-12-29T20:02:31Z",
+  "seen": "2026-12-29T20:32:10Z",
   "news": [
    {
     "title": "Southampton vs West Ham United: Championship stats & head-to-head",
@@ -771,6 +771,130 @@
     "title": "Everton vs Manchester City live updates: Latest team news as Donnarumma, Barry dropped for Premier League match",
     "url": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
     "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "benfica vs sporting",
+  "traffic": 500,
+  "started": "2026-12-29T20:10:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": []
+ },
+ {
+  "title": "usc vs wisconsin",
+  "traffic": 200,
+  "started": "2026-12-29T20:10:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": [
+   {
+    "title": "USC women's basketball begins a four-game mini-season",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/usc-womens-basketball-begins-four-133537855.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "How to watch No. 4 USC vs. Wisconsin: TV, live stream info, storylines for Tuesday’s game",
+    "url": "https://www.nbcsports.com/womens-college-basketball/news/how-to-watch-no-4-usc-vs-wisconsin-tv-live-stream-info-storylines-for-tuesdays-game",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "washington supreme court",
+  "traffic": 200,
+  "started": "2026-12-29T20:10:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": [
+   {
+    "title": "Washington Supreme Court commissioner denies emergency bid to keep males out of girls' sports",
+    "url": "https://www.foxnews.com/outkick-sports/washington-supreme-court-commissioner-denies-emergency-bid-keep-males-out-girls-sports",
+    "source": "Fox News"
+   },
+   {
+    "title": "WA Judge Blocks Voter-Approved Girls' Sports Initiative + SCOTUS May Enter WA Transgender Dispute",
+    "url": "https://www.yahoo.com/news/videos/wa-judge-blocks-voter-approved-213259855.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "barry cutler",
+  "traffic": 5000,
+  "started": "2026-12-29T20:00:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": [
+   {
+    "title": "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "‘Days of Our Lives’ and ‘Seinfeld’ Actor Barry Cutler Dies at 79",
+    "url": "https://people.com/barry-cutler-the-parrot-man-on-days-of-our-lives-dies-at-79-12427799",
+    "source": "People"
+   },
+   {
+    "title": "‘Seinfeld’ and ‘Days of Our Lives’ actor Barry Cutler dies at 79",
+    "url": "https://ew.com/barry-cutler-dead-seinfeld-days-of-our-lives-actor-79-12428069",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "championship",
+  "traffic": 500,
+  "started": "2026-12-29T20:00:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": [
+   {
+    "title": "PDC World Darts last 16: Beau Greaves v Rob Cross, Luke Littler v Cor Dekker – live",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+    "source": "衛報"
+   },
+   {
+    "title": "World Darts Championship LIVE: Updates, scores as Beau Greaves, Luke Littler take to the stage",
+    "url": "https://www.espn.com/darts/story/_/id/50910525/world-darts-championship-live-luke-littler-beau-greaves-fourth-round",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "x2 roller coaster tear down",
+  "traffic": 200,
+  "started": "2026-12-29T20:00:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": [
+   {
+    "title": "Six Flags failed to notify regulators of severe injuries linked to world-famous roller coaster",
+    "url": "https://www.cnn.com/2026/12/22/us/six-flags-failed-disclose-injuries-x2-invs-vis",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "gerónimo rulli",
+  "traffic": 500,
+  "started": "2026-12-29T19:50:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": []
+ },
+ {
+  "title": "pl",
+  "traffic": 500,
+  "started": "2026-12-29T19:50:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": []
+ },
+ {
+  "title": "ps plus january 2027",
+  "traffic": 2000,
+  "started": "2026-12-29T19:50:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": [
+   {
+    "title": "When Will Sony Reveal The January 2027 PlayStation Plus Free Games?",
+    "url": "https://www.forbes.com/sites/erikkain/2026/12/29/playstation-plus-free-games-january-2027-reveal-date-rumors-predictions-and-more/",
+    "source": "富比士"
    }
   ]
  }

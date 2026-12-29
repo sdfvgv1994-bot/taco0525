@@ -1,9 +1,9 @@
 [
  {
   "title": "パンチ",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-29T16:20:00Z",
-  "seen": "2026-12-29T20:02:31Z",
+  "seen": "2026-12-29T20:32:10Z",
   "news": [
    {
     "title": "パンチくんの銅像設置へ 市川市動植物園 2月に市役所でお別れ会、動画など公開",
@@ -28,7 +28,7 @@
   "title": "中村ゆり",
   "traffic": 200,
   "started": "2026-12-29T17:50:00Z",
-  "seen": "2026-12-29T20:02:31Z",
+  "seen": "2026-12-29T20:32:10Z",
   "news": [
    {
     "title": "2026年下期》美輪明宏さん・中村ゆりさん…鬼籍に入った日本のカルチャー・スポーツ界のスターたち（週刊女性PRIME",
@@ -84,14 +84,20 @@
   "title": "トッテナム 対 ブライトン",
   "traffic": 2000,
   "started": "2026-12-29T18:50:00Z",
-  "seen": "2026-12-29T20:02:31Z",
-  "news": []
+  "seen": "2026-12-29T20:32:10Z",
+  "news": [
+   {
+    "title": "トッテナムvsブライトン スタメン発表",
+    "url": "https://news.livedoor.com/article/detail/33184699/",
+    "source": "livedoor"
+   }
+  ]
  },
  {
   "title": "ブライトン",
   "traffic": 200,
   "started": "2026-12-29T19:10:00Z",
-  "seen": "2026-12-29T20:02:31Z",
+  "seen": "2026-12-29T20:32:10Z",
   "news": [
    {
     "title": "「本当にうれしかった」三笘薫、約7か月ぶりのチーム練習復帰に守護神も歓喜 指揮官は回復に手応え「小さな一歩を積み重ねている」（CoCoKARAnext）",
@@ -102,21 +108,26 @@
     "title": "ブライトン三笘薫はベンチ外でアウェーのフラム戦を欠場 ５月に左太もも裏を痛めて手術",
     "url": "https://www.nikkansports.com/soccer/world/news/202612260002146.html",
     "source": "日刊體育"
+   },
+   {
+    "title": "「一人の人間として支えたい」練習復帰した三笘薫へのブライトン指揮官の愛に溢れる言葉に反響!「ヒュルツェラー、理想の上司すぎる」「監督の言葉に泣く」（サッカー批評Web）",
+    "url": "https://news.yahoo.co.jp/articles/ea0aa8233f0d8772aa5d24659ba24b2a230e76a6",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "ハル 対 リーズ u",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T19:00:00Z",
-  "seen": "2026-12-29T20:02:31Z",
+  "seen": "2026-12-29T20:32:10Z",
   "news": []
  },
  {
   "title": "プレミアリーグ",
   "traffic": 1000,
   "started": "2026-12-29T19:50:00Z",
-  "seen": "2026-12-29T20:02:31Z",
+  "seen": "2026-12-29T20:32:10Z",
   "news": [
    {
     "title": "鈴木彩艶の“後釜”が「当たりだった」 移籍当初は苦戦も…現地評価「スズキの足跡を辿っている」（FOOTBALL ZONE）",
@@ -127,7 +138,19 @@
     "title": "「またしても上々の一日」GK鈴木彩艶、３試合連続完封「セットプレーのプレッシャーもしっかり対処」現地メディア軒並み高採点",
     "url": "https://topics.smt.docomo.ne.jp/article/thedigestweb/sports/thedigestweb-124580?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
     "source": "d menu"
+   },
+   {
+    "title": "「またしても上々の一日」GK鈴木彩艶、３試合連続完封「セットプレーのプレッシャーもしっかり対処」現地メディア軒並み高採点",
+    "url": "https://topics.smt.docomo.ne.jp/article/thedigestweb/sports/thedigestweb-124580?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2",
+    "source": "d menu"
    }
   ]
+ },
+ {
+  "title": "premier league",
+  "traffic": 100,
+  "started": "2026-12-29T20:20:00Z",
+  "seen": "2026-12-29T20:32:10Z",
+  "news": []
  }
 ]
