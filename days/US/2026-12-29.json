@@ -3132,9 +3132,9 @@
  },
  {
   "title": "南大碎尸案",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T08:50:00Z",
-  "seen": "2026-12-29T10:32:43Z",
+  "seen": "2026-12-29T11:02:18Z",
   "news": []
  },
  {
@@ -3182,14 +3182,85 @@
   "title": "lake tahoe weather",
   "traffic": 1000,
   "started": "2026-12-29T09:20:00Z",
-  "seen": "2026-12-29T10:32:43Z",
+  "seen": "2026-12-29T11:02:18Z",
   "news": []
  },
  {
   "title": "mona kimura",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T08:50:00Z",
-  "seen": "2026-12-29T10:32:43Z",
+  "seen": "2026-12-29T11:02:18Z",
+  "news": []
+ },
+ {
+  "title": "kt tunstall",
+  "traffic": 200,
+  "started": "2026-12-29T10:50:00Z",
+  "seen": "2026-12-29T11:02:18Z",
+  "news": []
+ },
+ {
+  "title": "cramer urges buying tech stock",
+  "traffic": 5000,
+  "started": "2026-12-29T10:30:00Z",
+  "seen": "2026-12-29T11:02:18Z",
+  "news": [
+   {
+    "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-major-tech-040700907.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Lightning Round: SoFi is trading like every other bank right now, says Jim Cramer",
+    "url": "https://www.cnbc.com/video/2026/12/22/lightning-round-sofi-is-trading-like-every-other-bank-right-now-says-jim-cramer.html",
+    "source": "CNBC"
+   }
+  ]
+ },
+ {
+  "title": "va",
+  "traffic": 500,
+  "started": "2026-12-29T10:30:00Z",
+  "seen": "2026-12-29T11:02:18Z",
+  "news": []
+ },
+ {
+  "title": "zoo",
+  "traffic": 100,
+  "started": "2026-12-29T10:20:00Z",
+  "seen": "2026-12-29T11:02:18Z",
+  "news": []
+ },
+ {
+  "title": "polymarket",
+  "traffic": 100,
+  "started": "2026-12-29T10:20:00Z",
+  "seen": "2026-12-29T11:02:18Z",
+  "news": [
+   {
+    "title": "Polymarket bets placed before US strikes on Cuba, report says",
+    "url": "https://www.reuters.com/legal/government/polymarket-bets-preceded-cuba-strikes-report-says-2026-12-28/",
+    "source": "路透"
+   },
+   {
+    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "source": "NPR"
+   }
+  ]
+ },
+ {
+  "title": "the diplomat",
+  "traffic": 100,
+  "started": "2026-12-29T10:10:00Z",
+  "seen": "2026-12-29T11:02:18Z",
+  "news": []
+ },
+ {
+  "title": "石油",
+  "traffic": 100,
+  "started": "2026-12-29T09:20:00Z",
+  "seen": "2026-12-29T11:02:18Z",
   "news": []
  }
 ]
