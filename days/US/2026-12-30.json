@@ -1,9 +1,9 @@
 [
  {
   "title": "mike waltz",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T16:10:00Z",
-  "seen": "2026-12-29T16:32:10Z",
+  "seen": "2026-12-29T17:02:21Z",
   "news": [
    {
     "title": "Opinion | Trump’s Strikes on Cuba Are a Cold War Trap",
@@ -14,6 +14,11 @@
     "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
     "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
     "source": "NPR"
+   },
+   {
+    "title": "Trump will need to ‘make the argument’ for next steps with Cuba: Kimberley Strassel",
+    "url": "https://www.foxnews.com/video/6410264114112",
+    "source": "Fox News"
    }
   ]
  },
@@ -21,7 +26,70 @@
   "title": "south africa vs india",
   "traffic": 1000,
   "started": "2026-12-29T16:00:00Z",
-  "seen": "2026-12-29T16:32:10Z",
+  "seen": "2026-12-29T17:02:21Z",
+  "news": []
+ },
+ {
+  "title": "bowl game schedule",
+  "traffic": 500,
+  "started": "2026-12-29T16:40:00Z",
+  "seen": "2026-12-29T17:02:21Z",
+  "news": [
+   {
+    "title": "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
+    "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+    "source": "ESPN"
+   },
+   {
+    "title": "Tom Fornelli's College Football Playoff betting guide: Quarterfinal picks for Miami-Utah, Georgia-BYU, more",
+    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-picks-predictions-odds-quarterfinal-round-betting-guide/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Gio Lopez outduels Arch Manning, Wake advances in oddly specific CFP quarterfinal predictions - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7894908/2026/12/29/college-football-predictions-playoff-wake-forest-texas/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "virginia vs clemson prediction",
+  "traffic": 200,
+  "started": "2026-12-29T16:40:00Z",
+  "seen": "2026-12-29T17:02:21Z",
+  "news": [
+   {
+    "title": "Full ACC Basketball Preview: Virginia a Clear Contender",
+    "url": "https://www.si.com/college/virginia/full-acc-basketball-preview-virginia-a-clear-contender-01mapyew4s5k",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "rachael ray",
+  "traffic": 500,
+  "started": "2026-12-29T16:30:00Z",
+  "seen": "2026-12-29T17:02:21Z",
+  "news": [
+   {
+    "title": "'Teary' Rachael Ray shares personal message in emotional new video — fans send support",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/teary-rachael-ray-shares-personal-191352241.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "harry potter series actor recast",
+  "traffic": 200,
+  "started": "2026-12-29T16:30:00Z",
+  "seen": "2026-12-29T17:02:21Z",
+  "news": []
+ },
+ {
+  "title": "ricky morton",
+  "traffic": 1000,
+  "started": "2026-12-29T16:20:00Z",
+  "seen": "2026-12-29T17:02:21Z",
   "news": []
  }
 ]
