@@ -776,10 +776,16 @@
  },
  {
   "title": "benfica vs sporting",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-29T20:10:00Z",
-  "seen": "2026-12-29T21:01:58Z",
-  "news": []
+  "seen": "2026-12-29T21:32:07Z",
+  "news": [
+   {
+    "title": "How to watch Benfica vs Sporting: Live streams, TV channels & kick-off time for Primeira Liga 2026/27 fixture",
+    "url": "https://www.techradar.com/entertainment/football/watch-benfica-vs-sporting-primeira-liga-2026-27-free",
+    "source": "TechRadar"
+   }
+  ]
  },
  {
   "title": "usc vs wisconsin",
@@ -905,14 +911,24 @@
  },
  {
   "title": "elon musk spacex nvidia deal",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T20:40:00Z",
-  "seen": "2026-12-29T21:01:58Z",
+  "seen": "2026-12-29T21:32:07Z",
   "news": [
    {
     "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+    "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Inside Elon Musk’s Relationship With Jensen Huang",
+    "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+    "source": "紐約時報"
    }
   ]
  },
@@ -920,7 +936,7 @@
   "title": "nfl week 18 scheduling challenges",
   "traffic": 200,
   "started": "2026-12-29T20:40:00Z",
-  "seen": "2026-12-29T21:01:58Z",
+  "seen": "2026-12-29T21:32:07Z",
   "news": [
    {
     "title": "The NFL has a potential Week 18 mess, and it could become a regular occurrence",
@@ -938,7 +954,7 @@
   "title": "popular donut chain closes stores",
   "traffic": 500,
   "started": "2026-12-29T20:30:00Z",
-  "seen": "2026-12-29T21:01:58Z",
+  "seen": "2026-12-29T21:32:07Z",
   "news": [
    {
     "title": "Popular donut chain closes all stores after 14 years",
@@ -949,16 +965,72 @@
  },
  {
   "title": "donnie walsh lived life fullest",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T20:20:00Z",
-  "seen": "2026-12-29T21:01:58Z",
+  "seen": "2026-12-29T21:32:07Z",
   "news": []
  },
  {
   "title": "dartmouth basketball",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T20:20:00Z",
-  "seen": "2026-12-29T21:01:58Z",
+  "seen": "2026-12-29T21:32:07Z",
+  "news": []
+ },
+ {
+  "title": "francesca eastwood",
+  "traffic": 2000,
+  "started": "2026-12-29T21:00:00Z",
+  "seen": "2026-12-29T21:32:07Z",
+  "news": [
+   {
+    "title": "'The best dad in the world': Clint Eastwood's kids remember the man behind the Hollywood legend in personal tributes",
+    "url": "https://www.yahoo.com/entertainment/celebrity/article/the-best-dad-in-the-world-clint-eastwoods-kids-remember-the-man-behind-the-hollywood-legend-in-personal-tributes-182348524.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+    "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
+    "url": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "alexandr wang",
+  "traffic": 500,
+  "started": "2026-12-29T20:50:00Z",
+  "seen": "2026-12-29T21:32:07Z",
+  "news": [
+   {
+    "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+    "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "avengers doomsday 2027 theater version",
+  "traffic": 500,
+  "started": "2026-12-29T20:50:00Z",
+  "seen": "2026-12-29T21:32:07Z",
+  "news": [
+   {
+    "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive)",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
+    "source": "好萊塢報導者"
+   }
+  ]
+ },
+ {
+  "title": "benfica",
+  "traffic": 500,
+  "started": "2026-12-29T20:50:00Z",
+  "seen": "2026-12-29T21:32:07Z",
   "news": []
  }
 ]
