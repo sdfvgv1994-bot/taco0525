@@ -1440,7 +1440,7 @@
   "title": "成長津貼",
   "traffic": 2000,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T09:17:55Z",
+  "seen": "2026-12-29T09:55:54Z",
   "news": [
    {
     "title": "成長津貼預計1/1開放申請！從出生領到18歲「共108萬」，領取資格、何時發放一次看",
@@ -1513,14 +1513,14 @@
   "title": "味全龍小龍女權喜原等4人離隊的最新消息與動向",
   "traffic": 500,
   "started": "2026-12-29T08:00:00Z",
-  "seen": "2026-12-29T09:17:55Z",
+  "seen": "2026-12-29T09:55:54Z",
   "news": []
  },
  {
   "title": "門票",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T08:30:00Z",
-  "seen": "2026-12-29T09:17:55Z",
+  "seen": "2026-12-29T09:55:54Z",
   "news": []
  },
  {
@@ -1534,7 +1534,7 @@
   "title": "tncap",
   "traffic": 200,
   "started": "2026-12-29T08:20:00Z",
-  "seen": "2026-12-29T09:17:55Z",
+  "seen": "2026-12-29T09:55:54Z",
   "news": [
    {
     "title": "台灣撞擊測試「3新車結果出爐」！瑞典坦克Volvo爆冷只拿4顆星",
@@ -1555,6 +1555,11 @@
     "title": "新車安全評等3車型 CX-5、BRIA五星",
     "url": "https://news.pchome.com.tw/living/awakening/20261229/index-17985334914369243009.html",
     "source": "PChome新聞"
+   },
+   {
+    "title": "TNCAP 第四季 3 款車撞擊測試成績：Fonxtron BRIA 五星、Volvo XC40 四星",
+    "url": "https://auto.ltn.com.tw/news/33830",
+    "source": "自由時報"
    }
   ]
  },
@@ -1562,7 +1567,7 @@
   "title": "台股大漲904點收復月線重返38,774點,受惠費城半導體收紅及三大法人買超的最新盤勢分析",
   "traffic": 200,
   "started": "2026-12-29T08:10:00Z",
-  "seen": "2026-12-29T09:17:55Z",
+  "seen": "2026-12-29T09:55:54Z",
   "news": [
    {
     "title": "台股狂飆904點！郭哲榮揭元月行情「點名11檔飆股」：補漲才剛開始",
@@ -1593,9 +1598,96 @@
  },
  {
   "title": "葉詠捷",
-  "traffic": 100,
+  "traffic": 500,
   "started": "2026-12-29T08:50:00Z",
-  "seen": "2026-12-29T09:17:55Z",
+  "seen": "2026-12-29T09:55:54Z",
   "news": []
+ },
+ {
+  "title": "信用卡",
+  "traffic": 100,
+  "started": "2026-12-29T09:40:00Z",
+  "seen": "2026-12-29T09:55:54Z",
+  "news": [
+   {
+    "title": "金管會祭銀行4大禁令 信用卡等6大業務納管",
+    "url": "https://tw.news.yahoo.com/%E9%87%91%E7%AE%A1%E6%9C%83%E7%A5%AD%E9%8A%80%E8%A1%8C4%E5%A4%A7%E7%A6%81%E4%BB%A4-%E4%BF%A1%E7%94%A8%E5%8D%A1%E7%AD%896%E5%A4%A7%E6%A5%AD%E5%8B%99%E7%B4%8D%E7%AE%A1-205644322.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "理專A錢、行員勾詐團 問題行員不能再靠離職「洗白」了",
+    "url": "https://udn.com/news/story/7239/9967295",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "翁章梁",
+  "traffic": 100,
+  "started": "2026-12-29T09:10:00Z",
+  "seen": "2026-12-29T09:55:54Z",
+  "news": [
+   {
+    "title": "民進黨立委證實了！嘉縣綠營達共識 一致推薦他投入海區立委補選",
+    "url": "https://tw.news.yahoo.com/%E6%B0%91%E9%80%B2%E9%BB%A8%E7%AB%8B%E5%A7%94%E8%AD%89%E5%AF%A6%E4%BA%86-%E5%98%89%E7%B8%A3%E7%B6%A0%E7%87%9F%E9%81%94%E5%85%B1%E8%AD%98-%E8%87%B4%E6%8E%A8%E8%96%A6%E4%BB%96%E6%8A%95%E5%85%A5%E6%B5%B7%E5%8D%80%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8-035826372.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "嘉縣市立委補選 藍綠最強戰將黃敏惠、翁章梁備戰新政治舞台",
+    "url": "https://udn.com/news/story/125103/9965651",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "蔡易餘嘉義立委遺缺 民進黨地方聯合聲明籲黨中央徵召翁章梁",
+    "url": "https://www.storm.mg/article/11195007",
+    "source": "風傳媒"
+   }
+  ]
+ },
+ {
+  "title": "高閔琳",
+  "traffic": 200,
+  "started": "2026-12-29T09:00:00Z",
+  "seen": "2026-12-29T09:55:54Z",
+  "news": [
+   {
+    "title": "高雄市立委補選賴瑞隆：尊重黨主席徵召| 地方",
+    "url": "https://www.cna.com.tw/news/aloc/202612290140.aspx",
+    "source": "中央社"
+   },
+   {
+    "title": "高閔琳接棒前鎮、小港、旗津立委補選？賴瑞隆：尊重賴清德主席徵召",
+    "url": "https://newtalk.tw/news/view/2026-12-29/1079207",
+    "source": "新頭殼"
+   },
+   {
+    "title": "高閔琳空降立委補選 藍酸：新潮流一把抓、菊系復辟",
+    "url": "https://www.chinatimes.com/realtimenews/20261229003855-260407",
+    "source": "中時"
+   }
+  ]
+ },
+ {
+  "title": "00406a 配息未入帳",
+  "traffic": 5000,
+  "started": "2026-12-29T08:40:00Z",
+  "seen": "2026-12-29T09:55:54Z",
+  "news": [
+   {
+    "title": "00406A配息延遲 傳合庫連線異常？入帳規則一次看",
+    "url": "https://tw.news.yahoo.com/00406a%E9%85%8D%E6%81%AF%E5%BB%B6%E9%81%B2-%E5%82%B3%E9%80%A3%E7%B7%9A%E7%95%B0%E5%B8%B8-%E5%85%A5%E5%B8%B3%E8%A6%8F%E5%89%87-%E6%AC%A1%E7%9C%8B-060900049.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "00406A配息延遲！股民苦等到下午4點 哀怨「小確幸也沒收」",
+    "url": "https://finance.ettoday.net/news/3296613",
+    "source": "ETtoday"
+   },
+   {
+    "title": "獨家／78萬人苦等？00406A領息卡關配息延遲 合庫證實：因1事延誤",
+    "url": "https://inews.setn.com/news/1963493",
+    "source": "三立"
+   }
+  ]
  }
 ]
