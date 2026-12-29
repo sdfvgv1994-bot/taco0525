@@ -286,7 +286,7 @@
   "title": "デカキン 東京大賞典",
   "traffic": 1000,
   "started": "2026-12-29T21:20:00Z",
-  "seen": "2026-12-29T21:32:07Z",
+  "seen": "2026-12-29T22:02:12Z",
   "news": [
    {
     "title": "【東京大賞典】デカキンの快進撃が止まらない！有馬記念1893万円的中からわずか2日…今度は単勝24.2倍を仕留める",
@@ -304,11 +304,16 @@
   "title": "ヘロニモ・ルジ",
   "traffic": 100,
   "started": "2026-12-29T21:20:00Z",
-  "seen": "2026-12-29T21:32:07Z",
+  "seen": "2026-12-29T22:02:12Z",
   "news": [
    {
     "title": "「歴史上で最も過大評価されている」「クレイジーだ」衝撃ミス連発のイタリア代表GK、セリエA王者へ移籍の可能性が急浮上！伊大手紙の報道にネット騒然「世界トップ20にも入らない」「町を出歩けないぞ」（SOCCER DIGEST Web）",
     "url": "https://news.yahoo.co.jp/articles/ca1f388f6c6766a239c9458d952f48b0df62fd5a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "マンC守護神にまさかの先発落ち！ 直近2試合連続で失点に絡んだドンナルンマがベンチスタート",
+    "url": "https://news.yahoo.co.jp/articles/316ab1d739d00ee4c4704757b99d4e3724fa1682",
     "source": "Yahoo!ニュース"
    }
   ]
@@ -317,7 +322,7 @@
   "title": "渋滞情報",
   "traffic": 1000,
   "started": "2026-12-29T21:20:00Z",
-  "seen": "2026-12-29T21:32:07Z",
+  "seen": "2026-12-29T22:02:12Z",
   "news": [
    {
     "title": "【大雪】神戸淡路鳴門道・阪和道・関空自動車道で通行止め（２６日午後６時半時点）",
@@ -435,5 +440,115 @@
     "source": "共同通信"
    }
   ]
+ },
+ {
+  "title": "北海道新聞",
+  "traffic": 200,
+  "started": "2026-12-29T21:50:00Z",
+  "seen": "2026-12-29T22:02:12Z",
+  "news": [
+   {
+    "title": "春高バレー有望選手＆チーム紹介〝飛べ〟 ③金蘭会V2へ鍵握るスーパー1年生・杉本蓮、パワフルなスパイクが武器「絶対日本一を取りたい」（サンケイスポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/f133ce93de4373ae2b9ff390cd69df36382b0707",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "細田学園 パワーと安定感を増して上位狙う 定山主将「一体感のあるチームを引っ張る」 春の高校バレー 埼玉の出場校（下）女子",
+    "url": "https://www.sankei.com/article/20261229-6Y56Q24JWVK73IS75CCRQ6DASQ/?outputType=asynd",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "読売ジャイアンツ",
+  "traffic": 200,
+  "started": "2026-12-29T21:40:00Z",
+  "seen": "2026-12-29T22:02:12Z",
+  "news": [
+   {
+    "title": "巨人ドラ1・織田翔希、高級ブランド着用に思わぬ波紋 「野球以外で目立たない方がいい」と巨人OB（J-CASTニュース）",
+    "url": "https://news.yahoo.co.jp/articles/b7ff4f25e5c2e6e681d2d40b270e801763854713",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "巨人にドラフト1位で入団した織田翔希 高級ブランド着用で波紋 (2026年12月29日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33182097/",
+    "source": "livedoor"
+   },
+   {
+    "title": "巨人・織田翔希のメジャー挑戦はいつ？ 大谷、朗希は5年、山本由伸は7年… 巨人が抱える「ポス容認のタイミング」という難題",
+    "url": "https://dot.asahi.com/articles/-/300536?page=1",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "ディズニーシー 車椅子",
+  "traffic": 1000,
+  "started": "2026-12-29T21:40:00Z",
+  "seen": "2026-12-29T22:02:12Z",
+  "news": [
+   {
+    "title": "ディズニーシーの車いすユーザー「四つん這い」動画が波紋 拡散動画に運営会社が説明（J-CASTニュース）",
+    "url": "https://news.yahoo.co.jp/articles/010c9bda9ed24d4bc0c855a0a3524b82012093da",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "トッテナム",
+  "traffic": 100,
+  "started": "2026-12-29T21:40:00Z",
+  "seen": "2026-12-29T22:02:12Z",
+  "news": [
+   {
+    "title": "トッテナム日本人は「今後数年で世界最高に」 2027年注目すべき5人に英選出「試合を読む力もある」（FOOTBALL ZONE）",
+    "url": "https://news.yahoo.co.jp/articles/72d5dd2d0e4132922a47088ae2bfbd30799cf5b3",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "自衛隊員",
+  "traffic": 2000,
+  "started": "2026-12-29T21:30:00Z",
+  "seen": "2026-12-29T22:02:12Z",
+  "news": [
+   {
+    "title": "「私的訓練」死亡、陸自ＯＢ「訓練目的で手加減もしていた」…鞭など使用認めるも傷害容疑は否認",
+    "url": "https://www.yomiuri.co.jp/national/incident/20261230-GYT1T00065/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "陸自幹部リンチ死事件〉「レンジャーにも落ちてるし、格闘技の指導試験にも落ちてます」新井容疑者は「閉所戦闘同好会」の代表を務め、装備品に数十万円も（集英社オンライン",
+    "url": "https://news.yahoo.co.jp/articles/9dbdf11e73479d1e711f254d6185760005a0a79e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "高速道路渋滞",
+  "traffic": 1000,
+  "started": "2026-12-29T21:30:00Z",
+  "seen": "2026-12-29T22:02:12Z",
+  "news": [
+   {
+    "title": "年末の帰省ラッシュ続く 高速道路はきょう下りピーク（テレビ朝日系（ANN））",
+    "url": "https://news.yahoo.co.jp/articles/6ebf0ac7527480496ca2fc53bfa18fb6eb4f6677",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【12月30日(水)】九州道の宮原SA付近で最大15キロ予想 九州内の高速道路 年末年始の渋滞予測 NEXCO西日本",
+    "url": "https://www.fnn.jp/articles/-/1180610",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "モーニング",
+  "traffic": 100,
+  "started": "2026-12-29T21:30:00Z",
+  "seen": "2026-12-29T22:02:12Z",
+  "news": []
  }
 ]
