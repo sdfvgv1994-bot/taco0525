@@ -3,7 +3,7 @@
   "title": "パンチ",
   "traffic": 1000,
   "started": "2026-12-29T16:20:00Z",
-  "seen": "2026-12-29T17:32:11Z",
+  "seen": "2026-12-29T18:02:10Z",
   "news": [
    {
     "title": "パンチくんの銅像設置へ 市川市動植物園 2月に市役所でお別れ会、動画など公開",
@@ -23,5 +23,28 @@
   "started": "2026-12-29T17:00:00Z",
   "seen": "2026-12-29T17:32:11Z",
   "news": []
+ },
+ {
+  "title": "中村ゆり",
+  "traffic": 200,
+  "started": "2026-12-29T17:50:00Z",
+  "seen": "2026-12-29T18:02:10Z",
+  "news": [
+   {
+    "title": "2026年下期》美輪明宏さん・中村ゆりさん…鬼籍に入った日本のカルチャー・スポーツ界のスターたち（週刊女性PRIME",
+    "url": "https://news.yahoo.co.jp/articles/a121952163565fb6daaeed1c5b25c239d73d292d?page=2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【2026年】亡くなった主な芸能人・著名人＜訃報一覧＞",
+    "url": "https://www.oricon.co.jp/special/77042/",
+    "source": "ORICON"
+   },
+   {
+    "title": "テレビや音楽の世界で活躍 久米宏さん、美輪明宏さん、菅原洋一さんら2026年1月～6月の訃報を振り返る【データ箱】",
+    "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900207342.html",
+    "source": "朝日電視台"
+   }
+  ]
  }
 ]
