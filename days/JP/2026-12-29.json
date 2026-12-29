@@ -3047,7 +3047,7 @@
   "title": "赤西仁 キテレツ",
   "traffic": 1000,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": [
    {
     "title": "「KEY TO LIT」名付け親は赤西仁",
@@ -3068,9 +3068,9 @@
  },
  {
   "title": "エバン・フィリップス",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T07:20:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": [
    {
     "title": "【ドジャース】ベッツがＦＡ移籍フィリップスの第一印象激白「正直たいしたことない投手だと…」（東スポWEB）",
@@ -3086,10 +3086,16 @@
  },
  {
   "title": "アンメット",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T07:20:00Z",
-  "seen": "2026-12-29T07:47:04Z",
-  "news": []
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "ミヤビ（杉咲花）＆三瓶先生（若葉竜也）の尊い2ショットも！「アンメット」続編場面写真：フォトギャラリー",
+    "url": "https://www.cinematoday.jp/gallery/E0029635",
+    "source": "Cinema Today"
+   }
+  ]
  },
  {
   "title": "小関裕太",
@@ -3218,6 +3224,116 @@
     "title": "【高知】準重賞連勝を狙うマッコトムーディが主役 工藤厩舎のアントルシャとトサノミラクルが逆転を狙う／満天星特別",
     "url": "https://news.infoseek.co.jp/article/nikkansports_202612270000548/",
     "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "韓国総合株価指数",
+  "traffic": 500,
+  "started": "2026-12-29T08:00:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "今年の韓国株、外国人売り越しトップ5が個人買い越しトップ5に（朝鮮日報日本語版）",
+    "url": "https://news.yahoo.co.jp/articles/1481ddf5a676092ce80a506955a689bb515e9928",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "韓国株29日 反発 米半導体株高が波及 機関投資家と海外勢は売り",
+    "url": "https://www.nikkei.com/article/DGXZQOFL2913E0Z21C26A2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "テレビ番組",
+  "traffic": 100,
+  "started": "2026-12-29T08:00:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": []
+ },
+ {
+  "title": "真空ジェシカ 川北",
+  "traffic": 10000,
+  "started": "2026-12-29T07:50:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "東京０３飯塚悟志、メンバー２人に猛クレーム「お笑いおろそかにしている」 角田晃広は俳優業で大忙しも、豊本明長は「普通に…」とバッサリ（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/447754e0f34b0c4b04954ff4b4744efa986343a8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "木村拓哉→きむらバンドへの贈り物に仰天！爆笑問題・太田「あの服もらったのお前!?」",
+    "url": "https://post.tv-asahi.co.jp/post-932640/",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "住之江競艇",
+  "traffic": 1000,
+  "started": "2026-12-29T07:50:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "【BOATRACE】住之江クイーンズクライマックス 守屋美穂が2回戦は抽選で1枠！ 遠藤エミは整備でパワー急上昇！",
+    "url": "https://sports.yahoo.co.jp/official/detail/2026122900017-spnaviow",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "【ボートレース】１回戦４着の川野芽唯「全部の足が良くない」も２回戦抽選で再び１枠／住之江QC",
+    "url": "https://www.nikkansports.com/public_race/news/202612280002142.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "宝くじロト6当選番号",
+  "traffic": 5000,
+  "started": "2026-12-29T07:40:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "数字選択式宝くじ「ロト6」、5日間で1等5本が発生 1億408万4000円2本&8108万5300円3本【売場詳細あり】",
+    "url": "https://www.oricon.co.jp/news/2502419/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "アベマ",
+  "traffic": 200,
+  "started": "2026-12-29T07:40:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "VTuberグループ「にじさんじ」と新年をお祝い！「アベマでにじさんじ！新春SP 2027」元日の1月1日（金）に開催決定！重大発表も！VTuber9名が集結する新春特番を90分間独占無料生放送",
+    "url": "https://www.oricon.co.jp/pressrelease/3155832/",
+    "source": "ORICON"
+   },
+   {
+    "title": "「にじさんじ」新春特番がABEMAで元日に無料生放送！石神のぞみ・加賀美ハヤトらライバー9名が集結",
+    "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000693469/",
+    "source": "Excite"
+   }
+  ]
+ },
+ {
+  "title": "ガールズ競輪グランプリ",
+  "traffic": 2000,
+  "started": "2026-12-29T07:30:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "【競輪】佐藤水菜は負けない！２年連続年間グランプリスラム達成～ガールズグランプリ２０２６（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/b29593ffcdd7cee1d45500e98dde0a6539e526b5",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【ガールズグランプリ2026予想】“絶対女王”か、牙城崩壊か プロ予想家の「最終結論」が続々解禁/競輪予想・ウマい車券 | 競輪ニュース - netkeirin（ネットケイリン）",
+    "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50929",
+    "source": "netkeiba"
    }
   ]
  }

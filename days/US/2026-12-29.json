@@ -2933,7 +2933,7 @@
   "title": "blue",
   "traffic": 500,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": [
    {
     "title": "Popular donut chain closes all stores after 14 years",
@@ -2946,7 +2946,7 @@
   "title": "ali larter",
   "traffic": 100,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": [
    {
     "title": "Landman Season 3 First-Look Photos Show Tommy Norris’ Return",
@@ -2957,16 +2957,16 @@
  },
  {
   "title": "sf weather",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": []
  },
  {
   "title": "tom felton",
   "traffic": 100,
   "started": "2026-12-29T07:20:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": [
    {
     "title": "Draco Malfoy gets a stylish makeover in HBO's 'Harry Potter' series",
@@ -2979,14 +2979,14 @@
   "title": "el chapo",
   "traffic": 100,
   "started": "2026-12-29T07:20:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": []
  },
  {
   "title": "2026 movies",
   "traffic": 100,
   "started": "2026-12-29T07:20:00Z",
-  "seen": "2026-12-29T07:47:04Z",
+  "seen": "2026-12-29T08:17:17Z",
   "news": [
    {
     "title": "The best films of 2026 … you might not have seen",
@@ -3042,5 +3042,56 @@
   "started": "2026-12-29T06:50:00Z",
   "seen": "2026-12-29T07:47:04Z",
   "news": []
+ },
+ {
+  "title": "seahawks playoff picture after lions",
+  "traffic": 100,
+  "started": "2026-12-29T08:00:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": []
+ },
+ {
+  "title": "sofia vergara",
+  "traffic": 100,
+  "started": "2026-12-29T07:50:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "Sofía Vergara’s Backless Floral Maxi Meets Zoey Deutch’s Black Minidress",
+    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-backless-floral-maxi-061725899.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "mlb lockout",
+  "traffic": 100,
+  "started": "2026-12-29T07:50:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "Blake Snell Reveals True Feelings Over Tarik Skubal’s Departure",
+    "url": "https://sports.yahoo.com/mlb/articles/blake-snell-reveals-true-feelings-044527356.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "mark ruffalo",
+  "traffic": 100,
+  "started": "2026-12-29T07:40:00Z",
+  "seen": "2026-12-29T08:17:17Z",
+  "news": [
+   {
+    "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+    "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+    "source": "NPR"
+   },
+   {
+    "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+    "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+    "source": "紐約時報"
+   }
+  ]
  }
 ]
