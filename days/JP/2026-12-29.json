@@ -2233,9 +2233,9 @@
  },
  {
   "title": "千葉市事件",
-  "traffic": 5000,
+  "traffic": 10000,
   "started": "2026-12-29T04:30:00Z",
-  "seen": "2026-12-29T04:46:48Z",
+  "seen": "2026-12-29T05:17:27Z",
   "news": [
    {
     "title": "民家で4人死亡、心中か 浴槽に練炭 千葉（時事通信）",
@@ -2246,6 +2246,11 @@
     "title": "千葉・中央区の住宅の浴室で子どもの男女含む4人の遺体",
     "url": "https://news.tv-asahi.co.jp/news_society/articles/000558663.html",
     "source": "朝日電視台"
+   },
+   {
+    "title": "千葉市の民家に子ども含む4人の遺体、住人か 服着たまま浴室で発見 [千葉県]",
+    "url": "https://www.asahi.com/sp/articles/photo/AS20261229000580.html",
+    "source": "朝日新聞"
    }
   ]
  },
@@ -2369,5 +2374,124 @@
     "source": "d menu"
    }
   ]
+ },
+ {
+  "title": "vivant 映画",
+  "traffic": 5000,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "『VIVANT』は映画で“原点回帰”を果たした 3年越しに浮かび上がった「敵か味方か」の本質（リアルサウンド）",
+    "url": "https://news.yahoo.co.jp/articles/f025d35d754d5baf36bedc05dfc6d23808d6d5d8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "堺雅人、阿部寛を“オッサン”呼びに戸惑い「おっさんがおっさんに『おっさん』と言うんですよ？」",
+    "url": "https://www.sankei.com/article/20261228-GE5EK27BYZMWTPYEVFWJRKM6UU/?outputType=theme_oriconnews",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "シックス キングス スラム",
+  "traffic": 1000,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "ジョコビッチ 世界1位破り決勝進出、ストレート勝ちで超高額賞金大会V王手＜男子テニス＞（tennis365.net）",
+    "url": "https://news.yahoo.co.jp/articles/c70806ce5cdd7e8bb552d47520fc90df50657d01",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "アクティビスト",
+  "traffic": 100,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "「トイレの会社」に半導体の値札は付いているか――アクティビストが「隠れた稼ぎ頭」を見抜く解像度の高い“思考回路”（Finasee）",
+    "url": "https://news.yahoo.co.jp/articles/9a77f898b520c18222be56149ac0d11f5798e158",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "旧村上ファンド系、ヤマダＨＤ株を買い増し 17.48％（ロイター）",
+    "url": "https://news.yahoo.co.jp/articles/4ef3c537d70bd48857d7941dc821e2ed6bc8f26d",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "日大藤沢 サッカー",
+  "traffic": 100,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "えっ二度見した！元日本代表・中村憲剛とそっくりの息子が国立に 目元や長い前髪…父を彷彿させる日大藤沢の主将に騒然 全国高校サッカー選手権（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/921bbf5a3f3f762cc177981c9e81aef230a8f994",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "二階堂ふみ",
+  "traffic": 2000,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "カズレーザー＆二階堂の結婚式 ブーケを手にした意外な人物 (2026年12月25日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33152883/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "ニコン",
+  "traffic": 200,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
+ },
+ {
+  "title": "王毅",
+  "traffic": 1000,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
+ },
+ {
+  "title": "ウィンターカップ 2026",
+  "traffic": 5000,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "「なぜ勝てるのか」他チームが驚くチームづくり 部員4人から東海大福岡を初Vへ導いた宮﨑優介監督の流儀【ウインターカップ・女子】（西スポWEB OTTO!）",
+    "url": "https://news.yahoo.co.jp/articles/745242a7d40b5052f676291c1ba2a3b2c40a9091",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "福岡県勢女子20年ぶりV 1強→低迷→群雄割拠へ 〝復権〟実現させた「チーム福岡」のレベルアップ【ウインターカップ・女子】",
+    "url": "https://news.yahoo.co.jp/articles/5675904767c04cc4659bb915ec0cfdd13acee6b1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "就任時は部員4人 日本一の東海大福岡、原点はほこりまみれの体育館 [福岡県]",
+    "url": "https://www.asahi.com/articles/ASVDX35GXVDXPTQP00FM.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "香川照之",
+  "traffic": 500,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
  }
 ]

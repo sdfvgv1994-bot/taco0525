@@ -2394,7 +2394,7 @@
   "title": "anthony edwards",
   "traffic": 2000,
   "started": "2026-12-29T04:30:00Z",
-  "seen": "2026-12-29T04:46:48Z",
+  "seen": "2026-12-29T05:17:27Z",
   "news": [
    {
     "title": "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
@@ -2412,7 +2412,7 @@
   "title": "incarnate word cardinals men's basketball vs arizona wildcats men's basketball",
   "traffic": 500,
   "started": "2026-12-29T04:30:00Z",
-  "seen": "2026-12-29T04:46:48Z",
+  "seen": "2026-12-29T05:17:27Z",
   "news": [
    {
     "title": "Derek Dixon leads No. 11 Arizona in 91-61 rout of Incarnate Word",
@@ -2523,6 +2523,108 @@
     "title": "NFL Week 17 early odds: Bears' line shifts against Lions, Patriots home underdogs after demoralizing loss",
     "url": "https://www.cbssports.com/nfl/news/nfl-week-17-early-odds-bears-lions-patriots-broncos/",
     "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "geraldo rivera",
+  "traffic": 200,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "Geraldo Rivera: Cuba's fragile, but regime has proven resilient over the years",
+    "url": "https://www.yahoo.com/news/videos/geraldo-rivera-cubas-fragile-regime-221536898.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "spider man brand new day netflix",
+  "traffic": 200,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "‘Spider-Man: Brand New Day’ Extended Cut New On Netflix This Week After Short Theatrical Run",
+    "url": "https://www.forbes.com/sites/timlammers/2026/12/28/spider-man-brand-new-day-extended-cut-new-on-netflix-this-week-after-short-theatrical-run/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "nate bargatze",
+  "traffic": 200,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
+ },
+ {
+  "title": "powerball winning numbers",
+  "traffic": 1000,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "Powerball results for Dec. 28: Did anyone win $128M?",
+    "url": "https://www.usatoday.com/story/money/lottery/2026/12/28/powerball-winning-numbers-december-28-2026-jackpot/93396307007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "minnesota timberwolves",
+  "traffic": 1000,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
+ },
+ {
+  "title": "nikola jokic",
+  "traffic": 500,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "Nuggets 125-102 Pacers (Dec 27, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910203",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "rudy gobert",
+  "traffic": 500,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "Rudy Gobert ascends for the slam!",
+    "url": "https://www.nba.com/watch/video/rudy-gobert-ascends-for-the-slam-45",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "nuggets",
+  "traffic": 10000,
+  "started": "2026-12-29T04:30:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "Sources -- Nuggets granting veteran DeMar DeRozan his release",
+    "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
+    "source": "ESPN"
+   },
+   {
+    "title": "Analyst absolutely buries DeMar DeRozan after Nuggets exit",
+    "url": "https://sports.yahoo.com/nba/articles/analyst-absolutely-buries-demar-derozan-041745040.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "DeMar DeRozan Reportedly Apologized to Nuggets Players, Coaches Before Release from Contract",
+    "url": "https://bleacherreport.com/articles/25549894-demar-derozan-reportedly-apologized-nuggets-players-coaches-release-contract",
+    "source": "Bleacher Report"
    }
   ]
  }

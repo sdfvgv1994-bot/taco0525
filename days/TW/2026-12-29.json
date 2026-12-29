@@ -942,14 +942,14 @@
   "title": "00406a",
   "traffic": 1000,
   "started": "2026-12-29T04:30:00Z",
-  "seen": "2026-12-29T04:46:48Z",
+  "seen": "2026-12-29T05:17:27Z",
   "news": []
  },
  {
   "title": "玖壹壹",
   "traffic": 200,
   "started": "2026-12-29T04:30:00Z",
-  "seen": "2026-12-29T04:46:48Z",
+  "seen": "2026-12-29T05:17:27Z",
   "news": [
    {
     "title": "玖壹壹爆心結！健志造型師太太傳報價過高、帳目不清 春風、洋蔥不滿質疑",
@@ -972,7 +972,7 @@
   "title": "諾瓦克·喬科維奇",
   "traffic": 100,
   "started": "2026-12-29T04:30:00Z",
-  "seen": "2026-12-29T04:46:48Z",
+  "seen": "2026-12-29T05:17:27Z",
   "news": [
    {
     "title": "六王滿貫》捍衛Zverev世界第一資格 Djokovic呼籲結束爭論",
@@ -987,6 +987,16 @@
    {
     "title": "六王大滿貫4強出爐！喬科維奇強碰新科球王 艾卡拉茲拚近2億獎金",
     "url": "https://www.nownews.com/news/6904220",
+    "source": "NOWnews"
+   },
+   {
+    "title": "網球》艾卡拉茲爆冷不敵遞補黑馬 六王大滿貫連3屆爭冠夢碎",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5686374",
+    "source": "自由時報"
+   },
+   {
+    "title": "喬科維奇2:0擊敗世界球王茲維列夫 生涯首度挺進六王大滿貫決賽",
+    "url": "https://www.nownews.com/news/6904405",
     "source": "NOWnews"
    }
   ]
@@ -1004,5 +1014,113 @@
   "started": "2026-12-29T03:30:00Z",
   "seen": "2026-12-29T04:46:48Z",
   "news": []
+ },
+ {
+  "title": "風險",
+  "traffic": 100,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
+ },
+ {
+  "title": "傑登·麥克丹尼爾斯",
+  "traffic": 100,
+  "started": "2026-12-29T05:00:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
+ },
+ {
+  "title": "黃金",
+  "traffic": 500,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "聯準會升息空間逐漸受限 黃金或重啟多頭行情",
+    "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF%E7%A9%BA%E9%96%93%E9%80%90%E6%BC%B8%E5%8F%97%E9%99%90-%E9%BB%83%E9%87%91%E6%88%96%E9%87%8D%E5%95%9F%E5%A4%9A%E9%A0%AD%E8%A1%8C%E6%83%85-021700227.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "黃金大跌！2027「挑戰價」曝光",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5686476",
+    "source": "自由時報"
+   },
+   {
+    "title": "黃金雖然遭遇挫折 但多頭趨勢尚未結束",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e889f6b9-2d50-42d1-aae5-df779f98f7ea",
+    "source": "MoneyDJ"
+   }
+  ]
+ },
+ {
+  "title": "麥可·貝瑞",
+  "traffic": 100,
+  "started": "2026-12-29T04:50:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "江國中｜《大賣空》本尊不玩輝達了？改買它！大股東「鎖碼」11檔強勢股- 證券",
+    "url": "https://www.ctee.com.tw/news/20261228700515-430205",
+    "source": "工商時報"
+   },
+   {
+    "title": "大空頭貝瑞買入博通，稱輝達主導地位正在消退| 美股",
+    "url": "https://hao.cnyes.com/post/284435",
+    "source": "鉅亨網"
+   }
+  ]
+ },
+ {
+  "title": "鐵路警察",
+  "traffic": 200,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "高鐵台中站計程車違規攬客 鐵警今年已開罰138件",
+    "url": "https://udn.com/news/story/7315/9968290",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "婦人搭自強號拒絕補腳踏車的票怒駁「憑什麼」鐵警派3站7警力戒護| 社會萬象| 社會",
+    "url": "https://udn.com/news/story/7320/9967742",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "攜帶折疊腳踏車！35歲女搭自強號拒補票 7鐵警隨車戒護再送辦",
+    "url": "https://tw.news.yahoo.com/%E6%94%9C%E5%B8%B6%E6%8A%98%E7%96%8A%E8%85%B3%E8%B8%8F%E8%BB%8A-35%E6%AD%B2%E5%A5%B3%E6%90%AD%E8%87%AA%E5%BC%B7%E8%99%9F%E6%8B%92%E8%A3%9C%E7%A5%A8-7%E9%90%B5%E8%AD%A6%E9%9A%A8%E8%BB%8A%E6%88%92%E8%AD%B7%E5%86%8D%E9%80%81%E8%BE%A6-023400818.html",
+    "source": "Yahoo新聞"
+   }
+  ]
+ },
+ {
+  "title": "911",
+  "traffic": 100,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": []
+ },
+ {
+  "title": "台股封關日",
+  "traffic": 100,
+  "started": "2026-12-29T04:40:00Z",
+  "seen": "2026-12-29T05:17:27Z",
+  "news": [
+   {
+    "title": "2027台股元旦休市幾天？1/4開盤、封關交割日與台指期夜盤時間一次看",
+    "url": "https://news.tvbs.com.tw/money/4071579",
+    "source": "TVBS"
+   },
+   {
+    "title": "【2026年最新】2026年12月25日(五)台灣行憲紀念日，休市1天〉",
+    "url": "https://hao.cnyes.com/post/283748",
+    "source": "鉅亨網"
+   },
+   {
+    "title": "2026股市封關日》韓股提早收工、美股跨年夜照常交易！台股何時休市、2027 開紅盤時間一次看",
+    "url": "https://www.storm.mg/article/11192852",
+    "source": "風傳媒"
+   }
+  ]
  }
 ]
