@@ -2642,21 +2642,21 @@
   "title": "森口澄士",
   "traffic": 200,
   "started": "2026-12-29T06:00:00Z",
-  "seen": "2026-12-29T06:13:03Z",
+  "seen": "2026-12-29T06:46:52Z",
   "news": []
  },
  {
   "title": "河合郁人",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2026-12-29T05:50:00Z",
-  "seen": "2026-12-29T06:13:03Z",
+  "seen": "2026-12-29T06:46:52Z",
   "news": []
  },
  {
   "title": "須田亜香里",
   "traffic": 200,
   "started": "2026-12-29T05:50:00Z",
-  "seen": "2026-12-29T06:13:03Z",
+  "seen": "2026-12-29T06:46:52Z",
   "news": [
    {
     "title": "須田亜香里、背中の布がない大胆コーデに「ぜーんぶかわいい！」「前は当然！後ろもいい」（スポーツ報知）",
@@ -2671,6 +2671,16 @@
    {
     "title": "「脇破れてますよ」35歳元SKEタレント、“わき腹穴あきワンピ”が話題「前は当然！後ろもいい」「衣装がマジ眼福」",
     "url": "https://topics.smt.docomo.ne.jp/article/chuspo/entertainment/chuspo-1359331",
+    "source": "d menu"
+   },
+   {
+    "title": "「脇破れてますよ」35歳元SKEタレント、“わき腹穴あきワンピ”が話題「前は当然！後ろもいい」「衣装がマジ眼福」（中日スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/4a46e03d0b71032640a304387af9c3152ab954c7",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "須田亜香里、背中の布がない大胆コーデに「ぜーんぶかわいい！」「前は当然！後ろもいい」",
+    "url": "https://topics.smt.docomo.ne.jp/article/hochi/entertainment/hochi-20261228-OHT1T51189",
     "source": "d menu"
    }
   ]
@@ -2764,6 +2774,109 @@
   "traffic": 500,
   "started": "2026-12-29T05:40:00Z",
   "seen": "2026-12-29T06:13:03Z",
+  "news": []
+ },
+ {
+  "title": "和田アキ子 ミセス",
+  "traffic": 10000,
+  "started": "2026-12-29T06:30:00Z",
+  "seen": "2026-12-29T06:46:52Z",
+  "news": [
+   {
+    "title": "和田アキ子 超人気バンドを「半端じゃなく聴かせるの」大絶賛 リハ「ふーん」も本番に衝撃「すげえわ」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/8fbd4ac243b83bc16062c39ef301f955cbc5635e",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "和田アキ子 テレビ本番中に突然の涙 ミセス若井「ごめんなさい」に「違う…」",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261229-202612290000437",
+    "source": "d menu"
+   },
+   {
+    "title": "和田アキ子「もう、さぶいぼ」 鳥肌が立った大物歌手が自宅で披露した“割り箸マイク”の歌声",
+    "url": "https://www.nikkansports.com/entertainment/news/202612290000336.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "両角速",
+  "traffic": 100,
+  "started": "2026-12-29T06:30:00Z",
+  "seen": "2026-12-29T06:46:52Z",
+  "news": [
+   {
+    "title": "なぜ名将・両角速（60歳）は東海大監督を電撃退任したのか？「本当に年をとった」定年まであと5年でバトンタッチ…大迫傑の恩師が明かした“引き際”（Number Web）",
+    "url": "https://news.yahoo.co.jp/articles/c7098753cb257256609bdff642753b11599cf06c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【箱根駅伝】東海大学 注目ランナーを渡邉結衣アナが全力紹介！｜新監督で新たな歴史を！",
+    "url": "https://news.ntv.co.jp/category/sports/f300dab8534b4592bce5d466e4be278b",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "nuggets vs timberwolves",
+  "traffic": 100,
+  "started": "2026-12-29T06:30:00Z",
+  "seen": "2026-12-29T06:46:52Z",
+  "news": []
+ },
+ {
+  "title": "箱根駅伝",
+  "traffic": 1000,
+  "started": "2026-12-29T06:20:00Z",
+  "seen": "2026-12-29T06:46:52Z",
+  "news": [
+   {
+    "title": "箱根駅伝の区間エントリーで「補欠」だった選手を、前回の結果と並べると……青学大の黒田朝日さんら「5人」が区間賞（LIMO）",
+    "url": "https://news.yahoo.co.jp/articles/8be877e5882089d283f3256b034eab711653b17b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「箱根駅伝出場を逃したらクビ」青学大・原晋監督が“崖っぷち”から名将になるまで…「悲壮感あった」元主将が語る予選会の“絶望”「十数秒足りない」（小堀隆司）",
+    "url": "https://number.bunshun.jp/articles/-/873264?page=1",
+    "source": "文春"
+   },
+   {
+    "title": "「自分たちが青学の代表としてチームを勝たせる」青山学院大・中村海斗主将 メンバー外による“箱根0区”で刺激受ける",
+    "url": "https://news.ntv.co.jp/category/sports/9a43839bbcc74915a9e11716536595af",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "g1",
+  "traffic": 200,
+  "started": "2026-12-29T06:20:00Z",
+  "seen": "2026-12-29T06:46:52Z",
+  "news": []
+ },
+ {
+  "title": "亀田温心",
+  "traffic": 1000,
+  "started": "2026-12-29T06:10:00Z",
+  "seen": "2026-12-29T06:46:52Z",
+  "news": [
+   {
+    "title": "２５歳の亀田温心騎手が引退決断の理由を率直に明かす「どんどん乗り鞍も減って…」 今後は競馬サークルを離れる予定",
+    "url": "https://news.yahoo.co.jp/articles/f7ae6b94e01603d36c401c55f1e1253d01a4519d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "31日付で引退の亀田温心騎手が心境を語る 「これ以上やっていても上がることがないかな」「（今後は）馬は乗らないつもりです」",
+    "url": "https://www.sanspo.com/race/article/general/20261229-I4EHP33D65I45HDEKINXPZ44SY/",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "black clover episode 13",
+  "traffic": 100,
+  "started": "2026-12-29T06:10:00Z",
+  "seen": "2026-12-29T06:46:52Z",
   "news": []
  }
 ]
