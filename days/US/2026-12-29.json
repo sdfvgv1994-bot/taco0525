@@ -3398,9 +3398,9 @@
  },
  {
   "title": "steve gleason",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T12:20:00Z",
-  "seen": "2026-12-29T12:32:21Z",
+  "seen": "2026-12-29T13:02:31Z",
   "news": [
    {
     "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
@@ -3416,9 +3416,9 @@
  },
  {
   "title": "bronco sport carbon monoxide risk",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T12:10:00Z",
-  "seen": "2026-12-29T12:32:21Z",
+  "seen": "2026-12-29T13:02:31Z",
   "news": [
    {
     "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
@@ -3558,6 +3558,124 @@
     "title": "Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar",
     "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
     "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "nvidia stock forecast 2027",
+  "traffic": 500,
+  "started": "2026-12-29T12:40:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": [
+   {
+    "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+    "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Should You Buy Nvidia Stock Before Jan. 5?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-jan-5-113701448.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "svetlana kuznetsova",
+  "traffic": 100,
+  "started": "2026-12-29T12:40:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": []
+ },
+ {
+  "title": "ryan seacrest",
+  "traffic": 500,
+  "started": "2026-12-29T12:30:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": [
+   {
+    "title": "Ryan Seacrest Shares Personal Family Moment Alongside New Year’s Resolution",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/ryan-seacrest-shares-personal-family-072614443.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "10 year treasury yield",
+  "traffic": 100,
+  "started": "2026-12-29T12:30:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": [
+   {
+    "title": "Treasury yields rise as investors await Fed Minutes",
+    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+    "source": "彭博"
+   },
+   {
+    "title": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
+    "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "equifax credit score settlement",
+  "traffic": 100,
+  "started": "2026-12-29T12:20:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": [
+   {
+    "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+    "url": "https://apnews.com/article/equifax-credit-score-settlement-claim-8c9ae52223a6cb254bf40a6d9e91370a",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "flight",
+  "traffic": 2000,
+  "started": "2026-12-29T12:20:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": [
+   {
+    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+    "source": "CNBC"
+   }
+  ]
+ },
+ {
+  "title": "weather miami",
+  "traffic": 200,
+  "started": "2026-12-29T12:20:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": [
+   {
+    "title": "South Florida to see cool Tuesday afternoon after chilly start to the day",
+    "url": "https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-29-2026/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "pop tart bowl 2026",
+  "traffic": 100,
+  "started": "2026-12-29T12:20:00Z",
+  "seen": "2026-12-29T13:02:31Z",
+  "news": [
+   {
+    "title": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
+    "url": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
+    "source": "ESPN"
+   },
+   {
+    "title": "Three Last-Minute Clemson vs. Oklahoma State Pop-Tarts Bowl Predictions",
+    "url": "https://sports.yahoo.com/college-football/articles/three-last-minute-clemson-vs-120004360.html",
+    "source": "Yahoo"
    }
   ]
  }
