@@ -2944,9 +2944,9 @@
  },
  {
   "title": "ali larter",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T07:30:00Z",
-  "seen": "2026-12-29T08:46:45Z",
+  "seen": "2026-12-29T09:17:55Z",
   "news": [
    {
     "title": "Landman Season 3 First-Look Photos Show Tommy Norris’ Return",
@@ -3047,14 +3047,14 @@
   "title": "seahawks playoff picture after lions",
   "traffic": 100,
   "started": "2026-12-29T08:00:00Z",
-  "seen": "2026-12-29T08:46:45Z",
+  "seen": "2026-12-29T09:17:55Z",
   "news": []
  },
  {
   "title": "sofia vergara",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T07:50:00Z",
-  "seen": "2026-12-29T08:46:45Z",
+  "seen": "2026-12-29T09:17:55Z",
   "news": [
    {
     "title": "Sofía Vergara’s Backless Floral Maxi Meets Zoey Deutch’s Black Minidress",
@@ -3072,7 +3072,7 @@
   "title": "mlb lockout",
   "traffic": 100,
   "started": "2026-12-29T07:50:00Z",
-  "seen": "2026-12-29T08:46:45Z",
+  "seen": "2026-12-29T09:17:55Z",
   "news": [
    {
     "title": "Blake Snell Reveals True Feelings Over Tarik Skubal’s Departure",
@@ -3085,7 +3085,7 @@
   "title": "mark ruffalo",
   "traffic": 100,
   "started": "2026-12-29T07:40:00Z",
-  "seen": "2026-12-29T08:46:45Z",
+  "seen": "2026-12-29T09:17:55Z",
   "news": [
    {
     "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
@@ -3101,16 +3101,22 @@
  },
  {
   "title": "joseph zada",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-29T08:30:00Z",
-  "seen": "2026-12-29T08:46:45Z",
-  "news": []
+  "seen": "2026-12-29T09:17:55Z",
+  "news": [
+   {
+    "title": "‘Hunger Games: Sunrise On The Reaping’ Crosses $580 Million At Box Office As Film Arrives On Digital",
+    "url": "https://www.forbes.com/sites/timlammers/2026/12/28/hunger-games-sunrise-on-the-reaping-crosses-580-million-at-box-office-as-film-arrives-on-digital/",
+    "source": "富比士"
+   }
+  ]
  },
  {
   "title": "daredevil",
   "traffic": 100,
   "started": "2026-12-29T08:10:00Z",
-  "seen": "2026-12-29T08:46:45Z",
+  "seen": "2026-12-29T09:17:55Z",
   "news": [
    {
     "title": "Spider-Man 5 Gets Great Insider Update Involving Daredevil’s Role & New MCU Costume",
@@ -3121,6 +3127,38 @@
     "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
     "url": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
     "source": "Polygon"
+   }
+  ]
+ },
+ {
+  "title": "南大碎尸案",
+  "traffic": 200,
+  "started": "2026-12-29T08:50:00Z",
+  "seen": "2026-12-29T09:17:55Z",
+  "news": []
+ },
+ {
+  "title": "snowfall",
+  "traffic": 100,
+  "started": "2026-12-29T08:50:00Z",
+  "seen": "2026-12-29T09:17:55Z",
+  "news": []
+ },
+ {
+  "title": "blueface",
+  "traffic": 100,
+  "started": "2026-12-29T08:40:00Z",
+  "seen": "2026-12-29T09:17:55Z",
+  "news": [
+   {
+    "title": "Blueface's Baby Mama Nevaeh Trashes His GF Ashley’s Belongings On Live Stream",
+    "url": "https://www.tmz.com/2026/12/28/blueface-nevaeh-fights-over-ashley-nic/",
+    "source": "TMZ"
+   },
+   {
+    "title": "Blueface’s Baby Mama Trashes Ashley Nic’s Stuff Over ‘Talking Sh*t’",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/blueface-baby-mama-trashes-ashley-183009702.html",
+    "source": "Yahoo"
    }
   ]
  }
