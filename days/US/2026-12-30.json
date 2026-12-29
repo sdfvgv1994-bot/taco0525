@@ -107,7 +107,7 @@
   "title": "wrexham vs blackburn rovers",
   "traffic": 2000,
   "started": "2026-12-29T17:10:00Z",
-  "seen": "2026-12-29T18:02:10Z",
+  "seen": "2026-12-29T18:32:37Z",
   "news": [
    {
     "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
@@ -118,9 +118,9 @@
  },
  {
   "title": "george kittle on kyle shanahan",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-29T17:10:00Z",
-  "seen": "2026-12-29T18:02:10Z",
+  "seen": "2026-12-29T18:32:37Z",
   "news": [
    {
     "title": "49ers star's wife critical of officiating in team's loss to Chiefs",
@@ -136,6 +136,11 @@
     "title": "Kyle Shanahan defends decision not to try to score before halftime",
     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-defends-decision-not-to-try-to-score-before-halftime",
     "source": "NBC Sports"
+   },
+   {
+    "title": "“NFL is Dying Week By Week With This Rigged Trash”: Fans Have Had Enough of Officials After More Drama in 49ers and Chiefs Game",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-dying-week-week-rigged-075703384.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -143,7 +148,7 @@
   "title": "virginia vs clemson",
   "traffic": 5000,
   "started": "2026-12-29T17:00:00Z",
-  "seen": "2026-12-29T18:02:10Z",
+  "seen": "2026-12-29T18:32:37Z",
   "news": [
    {
     "title": "Full ACC Basketball Preview: Virginia a Clear Contender",
@@ -216,7 +221,7 @@
   "title": "bryson dechambeau",
   "traffic": 200,
   "started": "2026-12-29T17:30:00Z",
-  "seen": "2026-12-29T18:02:10Z",
+  "seen": "2026-12-29T18:32:37Z",
   "news": [
    {
     "title": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
@@ -229,7 +234,7 @@
   "title": "ken anderson",
   "traffic": 2000,
   "started": "2026-12-29T17:20:00Z",
-  "seen": "2026-12-29T18:02:10Z",
+  "seen": "2026-12-29T18:32:37Z",
   "news": [
    {
     "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
@@ -240,6 +245,75 @@
     "title": "Hall of Fame announces final 13 player candidates for Class of 2027",
     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hall-of-fame-announces-final-13-player-candidates-for-class-of-2027",
     "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "east carolina vs south carolina",
+  "traffic": 10000,
+  "started": "2026-12-29T18:00:00Z",
+  "seen": "2026-12-29T18:32:37Z",
+  "news": [
+   {
+    "title": "South Carolina-East Carolina odds, picks, start time: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+    "url": "https://www.cbssports.com/college-football/news/south-carolina-east-carolina-odds-picks-start-time-use-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "iowa vs illinois",
+  "traffic": 2000,
+  "started": "2026-12-29T18:00:00Z",
+  "seen": "2026-12-29T18:32:37Z",
+  "news": []
+ },
+ {
+  "title": "nba all star voting",
+  "traffic": 500,
+  "started": "2026-12-29T18:00:00Z",
+  "seen": "2026-12-29T18:32:37Z",
+  "news": [
+   {
+    "title": "NBA All-Star Game: Victor Wembanyama, Giannis Antetokounmpo lead the way in first round of fan voting",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-all-star-game-victor-wembanyama-giannis-antetokounmpo-lead-the-way-in-first-round-of-fan-voting-181258860.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+    "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "pablo lyle",
+  "traffic": 200,
+  "started": "2026-12-29T18:00:00Z",
+  "seen": "2026-12-29T18:32:37Z",
+  "news": [
+   {
+    "title": "Famosos ARV: Pablo Lyle quedaría bajo custodia de ICE y Arturo Carmona celebra Navidad con su nieta",
+    "url": "https://es-us.vida-estilo.yahoo.com/famosos-arv-pablo-lyle-quedar%C3%ADa-224130096.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "is drew mestemaker playing today",
+  "traffic": 1000,
+  "started": "2026-12-29T17:50:00Z",
+  "seen": "2026-12-29T18:32:37Z",
+  "news": [
+   {
+    "title": "Will Drew Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/29/drew-mestemaker-oklahoma-state-pop-tarts-bowl-status-nfl-draft/93401726007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Drew Mestemaker embracing coaching role for Oklahoma State football in Pop-Tarts Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-embracing-coaching-role-112021474.html",
+    "source": "Yahoo"
    }
   ]
  }
