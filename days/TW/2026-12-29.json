@@ -497,7 +497,7 @@
   "title": "咖啡優惠",
   "traffic": 2000,
   "started": "2026-12-29T00:50:00Z",
-  "seen": "2026-12-29T01:46:55Z",
+  "seen": "2026-12-29T02:17:31Z",
   "news": [
    {
     "title": "跨年咖啡買30送30！7-11美式拿鐵買7送7 全家拿鐵39元1杯就特價",
@@ -515,14 +515,14 @@
   "title": "playstation 5",
   "traffic": 100,
   "started": "2026-12-29T00:50:00Z",
-  "seen": "2026-12-29T01:46:55Z",
+  "seen": "2026-12-29T02:17:31Z",
   "news": []
  },
  {
   "title": "胃癌",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-29T00:40:00Z",
-  "seen": "2026-12-29T01:46:55Z",
+  "seen": "2026-12-29T02:17:31Z",
   "news": [
    {
     "title": "反覆胃痛解黑便別大意 兩男未感染幽門桿菌 聯新國際醫院檢出胃癌",
@@ -558,21 +558,21 @@
   "title": "請告訴我關於陳沂評論實況主茶茶爆料包養8年內幕的最新消息。",
   "traffic": 200,
   "started": "2026-12-29T01:20:00Z",
-  "seen": "2026-12-29T01:46:55Z",
+  "seen": "2026-12-29T02:17:31Z",
   "news": []
  },
  {
   "title": "環球晶",
   "traffic": 200,
   "started": "2026-12-29T01:20:00Z",
-  "seen": "2026-12-29T01:46:55Z",
+  "seen": "2026-12-29T02:17:31Z",
   "news": []
  },
  {
   "title": "蔡明忠",
   "traffic": 100,
   "started": "2026-12-29T01:20:00Z",
-  "seen": "2026-12-29T01:46:55Z",
+  "seen": "2026-12-29T02:17:31Z",
   "news": [
    {
     "title": "愛爾達轉播戰2》蔡明忠從養球隊到搶球迷 MyVideo TV開闢新戰場",
@@ -588,9 +588,9 @@
  },
  {
   "title": "太陽對勇士",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-29T01:10:00Z",
-  "seen": "2026-12-29T01:46:55Z",
+  "seen": "2026-12-29T02:17:31Z",
   "news": [
    {
     "title": "NBA／柯瑞右膝傷勢不樂觀？專家分析恐重演上季「骨挫傷」噩夢",
@@ -606,6 +606,69 @@
     "title": "Curry負傷奪23分 Lendeborg領軍率隊捍衛主場",
     "url": "https://www.sportsv.net/articles/130002",
     "source": "運動視界"
+   },
+   {
+    "title": "NBA》虛驚一場！Curry右膝MRI檢查結果出爐 灣區球迷總算能喘口氣",
+    "url": "https://tw.sports.yahoo.com/news/nba-%E8%99%9B%E9%A9%9A-%E5%A0%B4-curry%E5%8F%B3%E8%86%9Dmri%E6%AA%A2%E6%9F%A5%E7%B5%90%E6%9E%9C%E5%87%BA%E7%88%90-%E7%81%A3%E5%8D%80%E7%90%83%E8%BF%B7%E7%B8%BD%E7%AE%97%E8%83%BD%E5%96%98%E5%8F%A3%E6%B0%A3-013039065.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "又傷了！柯瑞爭年度個人獎項危機 確定本季第14場缺賽",
+    "url": "https://sports.ettoday.net/news/3296281",
+    "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "2464",
+  "traffic": 500,
+  "started": "2026-12-29T02:00:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": []
+ },
+ {
+  "title": "英國王室",
+  "traffic": 100,
+  "started": "2026-12-29T01:50:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "喬治王子13歲身高直逼老爸紳士穿搭被熱搜！10年前過節卻穿短褲吃拐杖糖小時候不穿長褲背後有內幕",
+    "url": "https://www.elle.com/tw/fashion/celeb-style/g74800060/reason-young-prince-george-keeps-wearing-shorts-1798427163/",
+    "source": "ELLE"
+   },
+   {
+    "title": "英國國王偷打瞌睡？查爾斯遭8歲孫抓包 唇語專家揭王室逗趣對話",
+    "url": "https://news.tvbs.com.tw/world/4071462",
+    "source": "TVBS"
+   },
+   {
+    "title": "英國王室歡度聖誕連續第8年獨缺哈利梅根| 世界萬象| 全球",
+    "url": "https://udn.com/news/story/6812/9963243?from=udn-catehotnews_ch2",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "line 綁定電話號碼",
+  "traffic": 100,
+  "started": "2026-12-29T00:40:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "LINE、Gmail重大變動！明年1月起多項功能退場 用戶注意4大期限",
+    "url": "https://tw.news.yahoo.com/line-gmail%E9%87%8D%E5%A4%A7%E8%AE%8A%E5%8B%95-%E6%98%8E%E5%B9%B41%E6%9C%88%E8%B5%B7%E5%A4%9A%E9%A0%85%E5%8A%9F%E8%83%BD%E9%80%80%E5%A0%B4-%E7%94%A8%E6%88%B6%E6%B3%A8%E6%84%8F4%E5%A4%A7%E6%9C%9F%E9%99%90-065141019.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "LINE刪帳倒數4天！沒門號綁Apple或Google能保住帳號？官方回應了",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5686018",
+    "source": "自由時報"
+   },
+   {
+    "title": "LINE帳號停用倒數3天！僅綁定FB用戶注意，電話號碼綁定、沒門號解法一次看",
+    "url": "https://www.elle.com/tw/life/hot-news/g74798131/line-account-1231/",
+    "source": "ELLE"
    }
   ]
  }

@@ -1761,5 +1761,142 @@
     "source": "USA Today"
    }
   ]
+ },
+ {
+  "title": "chris hubbard",
+  "traffic": 1000,
+  "started": "2026-12-29T02:00:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": []
+ },
+ {
+  "title": "devin white",
+  "traffic": 1000,
+  "started": "2026-12-29T02:00:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "Devin White’s 2026 Rise From Depth Player to Trusted Team Leader",
+    "url": "https://sports.yahoo.com/nfl/articles/devin-white-2026-rise-depth-193020257.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "uiw vs arizona",
+  "traffic": 200,
+  "started": "2026-12-29T02:00:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "Incarnate Word vs. Arizona (Dec 28, 2026) Live Score",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909749",
+    "source": "ESPN"
+   },
+   {
+    "title": "Why Stephen A. is worried about Miami's national title chances",
+    "url": "http://www.espn.com/video/clip/_/id/50848968",
+    "source": "ESPN"
+   },
+   {
+    "title": "Gardner-Webb vs. Kentucky (Dec 28, 2026) Live Score",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911400",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "lions coach",
+  "traffic": 200,
+  "started": "2026-12-29T02:00:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "Dan Campbell and Wife Holly — All About the Lions Head Coach's Relationship",
+    "url": "https://www.si.com/onsi/athlete-lifestyle/dan-campbell-wife-holly-all-about-the-lions-head-coachs-relationship",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "Dan Campbell locker-room speech celebrates 'unbelievable' Lions win",
+    "url": "https://sports.yahoo.com/nfl/articles/dan-campbell-locker-room-speech-142718101.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Best bets and top prop plays for Monday night's Giants-Lions game",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50676191/nfl-week-16-odds-giants-lions-betting-preview-props",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "derrick white",
+  "traffic": 200,
+  "started": "2026-12-29T02:00:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "Celtics Derrick White explains dip in blocked shots this season",
+    "url": "https://sports.yahoo.com/nba/articles/celtics-derrick-white-explains-dip-224433803.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+    "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "jameson williams",
+  "traffic": 5000,
+  "started": "2026-12-29T01:50:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+    "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "veterans bill signed by trump",
+  "traffic": 1000,
+  "started": "2026-12-29T01:50:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+    "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "paul george",
+  "traffic": 500,
+  "started": "2026-12-29T01:50:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": []
+ },
+ {
+  "title": "detroit clutch",
+  "traffic": 500,
+  "started": "2026-12-29T01:50:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": []
+ },
+ {
+  "title": "roxanne perez",
+  "traffic": 2000,
+  "started": "2026-12-29T01:50:00Z",
+  "seen": "2026-12-29T02:17:31Z",
+  "news": [
+   {
+    "title": "WWE Raw Winners, Live Grades, Reaction and Highlights From 2026 Finale",
+    "url": "https://bleacherreport.com/articles/25549975-wwe-raw-winners-live-grades-reaction-and-highlights-2026-finale",
+    "source": "Bleacher Report"
+   }
+  ]
  }
 ]
