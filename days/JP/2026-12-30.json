@@ -553,9 +553,9 @@
  },
  {
   "title": "角田裕毅",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T22:20:00Z",
-  "seen": "2026-12-29T22:32:02Z",
+  "seen": "2026-12-29T23:02:15Z",
   "news": [
    {
     "title": "【Ｆ１】角田裕毅Ｆ１復帰に「日中関係が影響」か 注目される中国メーカー・吉利汽車＆BYDの動向（東スポWEB）",
@@ -573,7 +573,7 @@
   "title": "音山繋太",
   "traffic": 2000,
   "started": "2026-12-29T22:20:00Z",
-  "seen": "2026-12-29T22:32:02Z",
+  "seen": "2026-12-29T23:02:15Z",
   "news": [
    {
     "title": "3連覇の夢散っても輝き色あせず スター軍団の中で献身貫いた福岡大大濠の永善元希主将 恩師が送る未来へのエール【ウインターカップ・男子】（西スポWEB OTTO!）",
@@ -584,15 +584,36 @@
     "title": "「大濠に勝つことがすべてだった」 中部大第一のラストミーティング [愛知県]",
     "url": "https://www.asahi.com/articles/ASVDY439MVDYUTQP01SM.html",
     "source": "朝日新聞"
+   },
+   {
+    "title": "「大濠に勝つことがすべてだった」 中部大第一のラストミーティング（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/9d8451a01ffeb180a017f29698df1b3f2bf08176",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "山口達也",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-29T22:10:00Z",
-  "seen": "2026-12-29T22:32:02Z",
-  "news": []
+  "seen": "2026-12-29T23:02:15Z",
+  "news": [
+   {
+    "title": "元TOKIO山口達也、オートバイ飲酒運転事故で「死んじゃえばいいと思った」同時に発した初めてのSOS「助けて」アルコール依存と闘う人へ（テレビ高知）",
+    "url": "https://news.yahoo.co.jp/articles/650122d332c25ce65e3148fc1d5f12e12865d668",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "画像・写真 | 【めおと日和】ラストで本田響矢“瀧昌”が手にする新聞に…さらなる“隠された言葉”に気づくドラマファンが続出「うおぉぉ～!!」「これは泣く～」「伏線回収になるのね」 4枚目",
+    "url": "https://www.oricon.co.jp/news/2502685/photo/4/",
+    "source": "ORICON"
+   },
+   {
+    "title": "元TOKIO・山口達也さん（54）、最新ショットに反響「やっぱりカッコいいなー」「挑戦している姿を見て刺激されています！」",
+    "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900207646.html",
+    "source": "朝日電視台"
+   }
+  ]
  },
  {
   "title": "luup",
@@ -616,7 +637,7 @@
   "title": "フィラデルフィア半導体株指数",
   "traffic": 200,
   "started": "2026-12-29T22:10:00Z",
-  "seen": "2026-12-29T22:32:02Z",
+  "seen": "2026-12-29T23:02:15Z",
   "news": [
    {
     "title": "米半導体株、24年ぶりの乱高下 AI投資に揺れぬアナログ半導体に脚光",
@@ -687,5 +708,97 @@
   "started": "2026-12-29T22:00:00Z",
   "seen": "2026-12-29T22:32:02Z",
   "news": []
+ },
+ {
+  "title": "anthony davis",
+  "traffic": 100,
+  "started": "2026-12-29T22:50:00Z",
+  "seen": "2026-12-29T23:02:15Z",
+  "news": []
+ },
+ {
+  "title": "岩田絵里奈",
+  "traffic": 500,
+  "started": "2026-12-29T22:40:00Z",
+  "seen": "2026-12-29T23:02:15Z",
+  "news": [
+   {
+    "title": "森香澄に岩田絵里奈... 局アナ出身の俳優がドラマで重宝がられる理由（FRIDAY）",
+    "url": "https://news.yahoo.co.jp/articles/b58895e8fe92cbc5966d7cb49cf0ae9be739c5d1",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "グッドモーニング",
+  "traffic": 100,
+  "started": "2026-12-29T22:40:00Z",
+  "seen": "2026-12-29T23:02:15Z",
+  "news": [
+   {
+    "title": "人気お天気お姉さん27歳、ピンクのニット×スカート姿が「スタイル抜群」「ナイス」 初カレンダーも話題（クランクイン！）",
+    "url": "https://news.yahoo.co.jp/articles/5cb2dc74b4ba3902785dc2132c562b65e9cd3fa0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "人気お天気お姉さん・今井春花27歳、“スタイル維持”の秘訣とは？ 自身初のカレンダーでは「堂々と撮影に向き合えました」",
+    "url": "https://www.crank-in.net/interview/196334/1",
+    "source": "Crank-in!"
+   },
+   {
+    "title": "「めちゃデカイ」「立派」気象予報士の今井春花さん、年末の「特別な」ショットに反響",
+    "url": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202612270001110-1.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "杉山アナウンサー",
+  "traffic": 200,
+  "started": "2026-12-29T22:30:00Z",
+  "seen": "2026-12-29T23:02:15Z",
+  "news": [
+   {
+    "title": "TBS・江藤愛アナ、2026年“やり残したこと”「実家に…」【THE TIME，オフショ】（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/0a60ebfe424f731b6c51b6fbdc5ef0c0a34bea39",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "松丸友紀",
+  "traffic": 200,
+  "started": "2026-12-29T22:30:00Z",
+  "seen": "2026-12-29T23:02:15Z",
+  "news": [
+   {
+    "title": "「大物女優感」元テレ東・松丸友紀アナ、上品なガウン姿が美しい！「可愛いが過ぎます」「セレブ感がありますね」（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/f65f5351a8df4bc29f1d4c0ef54b82970f23a420",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "鳥居かほり",
+  "traffic": 100,
+  "started": "2026-12-29T22:20:00Z",
+  "seen": "2026-12-29T23:02:15Z",
+  "news": [
+   {
+    "title": "61歳の鳥居かほり 3日前に「手術」と告白 病名明かし「次の日の午前中から」現在の体調明かす（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/5b867a9d5dec180e46449820534adf264f3524cb",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "鳥居かほりインスタグラム（＠kaori.torii0313）から",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/29/gazo/20261229s10041000401000p.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "61歳女優、病室からスッピンで人工股関節の手術報告、超速退院 バラエティーでも人気→共演アナと結婚、離婚",
+    "url": "https://topics.smt.docomo.ne.jp/article/yorozoonews/entertainment/yorozoonews-17172272",
+    "source": "d menu"
+   }
+  ]
  }
 ]
