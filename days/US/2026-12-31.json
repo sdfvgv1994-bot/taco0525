@@ -57,21 +57,32 @@
   "title": "michael schumacher",
   "traffic": 200,
   "started": "2026-12-30T16:40:00Z",
-  "seen": "2026-12-30T17:02:19Z",
+  "seen": "2026-12-30T17:30:12Z",
   "news": []
  },
  {
   "title": "meghan markle news",
   "traffic": 200,
   "started": "2026-12-30T16:40:00Z",
-  "seen": "2026-12-30T17:02:19Z",
-  "news": []
+  "seen": "2026-12-30T17:30:12Z",
+  "news": [
+   {
+    "title": "Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’",
+    "url": "https://people.com/meghan-markle-had-zero-chill-meeting-james-taylor-12356275",
+    "source": "People"
+   },
+   {
+    "title": "Meghan Markle reveals which singer made her completely lose her cool",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/meghan-markle-reveals-singer-made-150747681.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "six kings slam",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T16:30:00Z",
-  "seen": "2026-12-30T17:02:19Z",
+  "seen": "2026-12-30T17:30:12Z",
   "news": [
    {
     "title": "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final",
@@ -96,5 +107,105 @@
   "started": "2026-12-30T16:10:00Z",
   "seen": "2026-12-30T17:02:19Z",
   "news": []
+ },
+ {
+  "title": "lily rose depp",
+  "traffic": 1000,
+  "started": "2026-12-30T17:10:00Z",
+  "seen": "2026-12-30T17:30:12Z",
+  "news": [
+   {
+    "title": "‘Werwulf’ audiences flee theaters over horror film’s grisly scenes: ‘I could not stomach it’",
+    "url": "https://pagesix.com/2026/12/30/entertainment/werwulf-audiences-flee-theaters-over-horror-films-grisly-scenes/",
+    "source": "Page Six"
+   },
+   {
+    "title": "‘Evil Film’: Werwulf Viewers Debate if Movie Should’ve Gotten NC-17 Rating for NSFW Content",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/evil-film-werwulf-viewers-debate-003050821.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "How Robert Eggers Mixes Horror With History in ‘Werwulf’",
+    "url": "https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "toledo vs michigan",
+  "traffic": 2000,
+  "started": "2026-12-30T17:00:00Z",
+  "seen": "2026-12-30T17:30:12Z",
+  "news": []
+ },
+ {
+  "title": "briggs cherry",
+  "traffic": 2000,
+  "started": "2026-12-30T16:50:00Z",
+  "seen": "2026-12-30T17:30:12Z",
+  "news": [
+   {
+    "title": "NFL Week 16 Quick Outs: Seahawks QB Sam Darnold has rediscovered his form",
+    "url": "https://www.nytimes.com/athletic/7897042/2026/12/30/nfl-week-16-quick-outs-darnold-seahawks/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+    "url": "https://www.espn.com/nfl/story/_/id/50882023/rams-seahawks-christmas-playoffs-darnold-jsn-stafford",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "kate middleton ring stack change",
+  "traffic": 1000,
+  "started": "2026-12-30T16:50:00Z",
+  "seen": "2026-12-30T17:30:12Z",
+  "news": [
+   {
+    "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+    "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "carlos alcaraz",
+  "traffic": 200,
+  "started": "2026-12-30T16:50:00Z",
+  "seen": "2026-12-30T17:30:12Z",
+  "news": [
+   {
+    "title": "“They’re Both Going To Get Booed” – Fans In Disbelief Watching Carlos Alcaraz & Alexander Zverev Practice Ahead of Six Kings Slam Clash",
+    "url": "https://sports.yahoo.com/tennis/articles/both-going-booed-fans-disbelief-095850363.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "sheryl lee ralph",
+  "traffic": 200,
+  "started": "2026-12-30T16:50:00Z",
+  "seen": "2026-12-30T17:30:12Z",
+  "news": [
+   {
+    "title": "Sheryl Lee Ralph Is 70! See the Emmy Award-Winning Actress’ Life and Career in Photos",
+    "url": "https://people.com/sheryl-lee-ralph-life-in-photos-12428194",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "wilmerhale",
+  "traffic": 200,
+  "started": "2026-12-30T16:40:00Z",
+  "seen": "2026-12-30T17:30:12Z",
+  "news": [
+   {
+    "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+    "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+    "source": "紐約時報"
+   }
+  ]
  }
 ]
