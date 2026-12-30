@@ -1241,7 +1241,7 @@
   "title": "錦織圭",
   "traffic": 500,
   "started": "2026-12-30T00:50:00Z",
-  "seen": "2026-12-30T01:03:14Z",
+  "seen": "2026-12-30T01:32:26Z",
   "news": [
    {
     "title": "錦織圭 期待の選手を実名告白「日本人っぽくないメンタル」「かなりいけると思う」＜男子テニス＞（tennis365.net）",
@@ -1259,21 +1259,21 @@
   "title": "ホーネッツ 対 マジック",
   "traffic": 100,
   "started": "2026-12-30T00:50:00Z",
-  "seen": "2026-12-30T01:03:14Z",
+  "seen": "2026-12-30T01:32:26Z",
   "news": []
  },
  {
   "title": "生野区火事",
   "traffic": 100,
   "started": "2026-12-30T00:50:00Z",
-  "seen": "2026-12-30T01:03:14Z",
+  "seen": "2026-12-30T01:32:26Z",
   "news": []
  },
  {
   "title": "2026",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T00:40:00Z",
-  "seen": "2026-12-30T01:03:14Z",
+  "seen": "2026-12-30T01:32:26Z",
   "news": []
  },
  {
@@ -1346,6 +1346,82 @@
    {
     "title": "【 ALS闘病 】声優・津久井教生さん クリスマスに赤ワイン「ホロ酔いの感覚になりました」【ニャンちゅう】",
     "url": "https://news.yahoo.co.jp/articles/967b5e2bca1037259e7a76ea690b7346ae53aa16",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "グーグル gemini",
+  "traffic": 200,
+  "started": "2026-12-30T01:20:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査",
+    "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "AI「ジェミニ」のコード流出 サイバー攻撃で 米グーグル（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/fbeb0a5ffed92670485ce07a35720d79ace1346f",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "林玉書",
+  "traffic": 200,
+  "started": "2026-12-30T01:20:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": []
+ },
+ {
+  "title": "オッズパーク",
+  "traffic": 2000,
+  "started": "2026-12-30T01:20:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": []
+ },
+ {
+  "title": "ハーゲンダッツ",
+  "traffic": 500,
+  "started": "2026-12-30T01:10:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "【イオン福袋】毎年人気のハーゲンダッツを開封レポ！約2割お得でフタが飛び出す仕掛け付きです！（jsc） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/b50ca878fce6b070fc0db987b3093a7bc318304b",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "広陵高等学校",
+  "traffic": 100,
+  "started": "2026-12-30T01:10:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "【独占】暴力問題で広陵高校を“排除”された中井元監督は今… 甲子園準優勝の元キャプテン「やっぱ中井ってすげえなと言われる場所を」 【広島発】",
+    "url": "https://www.fnn.jp/articles/-/1176424",
+    "source": "FNN"
+   },
+   {
+    "title": "【独占】暴力問題で広陵高校を“排除”された中井元監督は今… 甲子園準優勝の元キャプテン「やっぱ中井ってすげえなと言われる場所を」 【広島発】（FNNプライムオンライン）",
+    "url": "https://news.yahoo.co.jp/articles/16c6bf84261de4576633e81b7db66e7dcf0bd904?page=2",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ららぽーと豊洲",
+  "traffic": 100,
+  "started": "2026-12-30T01:00:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "【猿田彦珈琲の福袋2027】限定トート＆耐熱グラスマグ付きで15種類のドリップバッグを飲み比べ！冬にぴったりのギフトも登場",
+    "url": "https://news.yahoo.co.jp/articles/fd164a9bf4d3d1078cf59a8f133d5365d631d888",
     "source": "Yahoo!ニュース"
    }
   ]

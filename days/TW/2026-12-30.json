@@ -600,14 +600,14 @@
   "title": "跨年與元旦連假的台灣最新天氣預報及冷氣團影響",
   "traffic": 5000,
   "started": "2026-12-30T00:50:00Z",
-  "seen": "2026-12-30T01:03:14Z",
+  "seen": "2026-12-30T01:32:26Z",
   "news": []
  },
  {
   "title": "台中跨年",
   "traffic": 200,
   "started": "2026-12-30T00:50:00Z",
-  "seen": "2026-12-30T01:03:14Z",
+  "seen": "2026-12-30T01:32:26Z",
   "news": [
    {
     "title": "1888發煙火迎2027 水湳跨年周邊道路明起封閉",
@@ -620,7 +620,7 @@
   "title": "獨行俠對熱火",
   "traffic": 200,
   "started": "2026-12-30T00:40:00Z",
-  "seen": "2026-12-30T01:03:14Z",
+  "seen": "2026-12-30T01:32:26Z",
   "news": [
    {
     "title": "「旗子哥」率獨行俠主場迎戰熱火拚5連勝 今日賽事預告與轉播",
@@ -696,6 +696,125 @@
     "title": "NBA／Jared McCain 本月場均轟下 20.2 分扛起雷霆！總教練憶低潮盛讚：「他絲毫沒有動搖！」",
     "url": "https://www.juksy.com/article/161415",
     "source": "JUKSY"
+   }
+  ]
+ },
+ {
+  "title": "戰鬥機",
+  "traffic": 200,
+  "started": "2026-12-30T01:20:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "台灣空軍2架駐美F-16戰機土桑機場碰撞 機體受損、人員均安",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%A9%BA%E8%BB%8D2%E6%9E%B6%E9%A7%90%E7%BE%8Ef-16%E6%88%B0%E6%A9%9F%E5%9C%9F%E6%A1%91%E6%A9%9F%E5%A0%B4%E7%A2%B0%E6%92%9E-%E6%A9%9F%E9%AB%94%E5%8F%97%E6%90%8D%E3%80%81%E4%BA%BA%E5%93%A1%E5%9D%87%E5%AE%89-003537210.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "空軍證實2架駐美F-16戰機地面碰撞 機體受損人員均安【更新】",
+    "url": "https://www.cna.com.tw/news/aipl/202612300021.aspx",
+    "source": "中央社"
+   }
+  ]
+ },
+ {
+  "title": "育兒假",
+  "traffic": 200,
+  "started": "2026-12-30T01:20:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "2027元旦新制一次看 育兒留停放寬、最低工資調漲至3萬900元",
+    "url": "https://www.cna.com.tw/news/ahel/202612285002.aspx",
+    "source": "中央社"
+   },
+   {
+    "title": "2027年16大利多一次看！普發1萬入帳 最低工資、育兒津貼加碼",
+    "url": "https://www.ettoday.net/news/20261230/3296885.htm",
+    "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "新自強號出軌初判廢水箱脫落,交通部設立專案小組與緊急通話鈕無聲的最新調查進展為何",
+  "traffic": 200,
+  "started": "2026-12-30T01:10:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": []
+ },
+ {
+  "title": "聯陽",
+  "traffic": 100,
+  "started": "2026-12-30T01:10:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": []
+ },
+ {
+  "title": "sk海力士",
+  "traffic": 100,
+  "started": "2026-12-30T01:10:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "韓股KOSPI年漲幅從翻倍縮至22%！晶片雙雄高點回落50% 光通訊、資安與韓妝股大漲",
+    "url": "https://tw.stock.yahoo.com/news/%E9%9F%93%E8%82%A1kospi%E5%B9%B4%E6%BC%B2%E5%B9%85%E5%BE%9E%E7%BF%BB%E5%80%8D%E7%B8%AE%E8%87%B322-%E6%99%B6%E7%89%87%E9%9B%99%E9%9B%84%E9%AB%98%E9%BB%9E%E5%9B%9E%E8%90%BD50-%E5%85%89%E9%80%9A%E8%A8%8A-%E8%B3%87%E5%AE%89%E8%88%87%E9%9F%93%E5%A6%9D%E8%82%A1%E5%A4%A7%E6%BC%B2-033110346.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "韓股經歷前所未見起伏 彭博：成AI警世故事",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5686471",
+    "source": "自由時報"
+   },
+   {
+    "title": "邁威爾科技、谷歌、甲骨文美股盤後走低",
+    "url": "https://news.cnyes.com/news/id/6708680",
+    "source": "鉅亨網"
+   }
+  ]
+ },
+ {
+  "title": "0 18 歲成長津貼",
+  "traffic": 2000,
+  "started": "2026-12-30T01:00:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "兒少成長津貼「每月5000元」元旦申請！0至18歲資格、領取方式曝",
+    "url": "https://www.nownews.com/news/6904416",
+    "source": "NOWnews"
+   },
+   {
+    "title": "卓揆掛保證！農曆年前可領一萬 國會審查完畢即發成長津貼5千",
+    "url": "https://tw.stock.yahoo.com/news/%E5%8D%93%E6%8F%86%E6%8E%9B%E4%BF%9D%E8%AD%89-%E8%BE%B2%E6%9B%86%E5%B9%B4%E5%89%8D%E5%8F%AF%E9%A0%98-%E8%90%AC-%E5%9C%8B%E6%9C%83%E5%AF%A9%E6%9F%A5%E5%AE%8C%E7%95%A2%E5%8D%B3%E7%99%BC%E6%88%90%E9%95%B7%E6%B4%A5%E8%B2%BC5%E5%8D%83-031308481.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "成長津貼預計1/1開放申請！從出生領到18歲「共108萬」，領取資格、何時發放一次看",
+    "url": "https://www.bnext.com.tw/article/93679/growth-allowance-2027-application",
+    "source": "數位時代"
+   }
+  ]
+ },
+ {
+  "title": "許舒博",
+  "traffic": 100,
+  "started": "2026-12-30T01:00:00Z",
+  "seen": "2026-12-30T01:32:26Z",
+  "news": [
+   {
+    "title": "駁公器私用為妻輔選 許舒博：我反而是私器公用",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687304",
+    "source": "自由時報"
+   },
+   {
+    "title": "商總改選掀波瀾 許舒博：我沒要選，不必針對我",
+    "url": "https://udn.com/news/story/7238/9967863",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "商總監事告發公器私用許舒博：莫須有指控| NOW政治",
+    "url": "https://www.nownews.com/video/14025",
+    "source": "NOWnews"
    }
   ]
  }
