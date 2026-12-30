@@ -3584,7 +3584,7 @@
   "title": "power outages sacramento",
   "traffic": 200,
   "started": "2026-12-30T11:20:00Z",
-  "seen": "2026-12-30T11:32:45Z",
+  "seen": "2026-12-30T12:02:17Z",
   "news": [
    {
     "title": "California utility giant issues urgent warning as monster storm barrels in",
@@ -3597,7 +3597,7 @@
   "title": "nathan fillion",
   "traffic": 2000,
   "started": "2026-12-30T11:20:00Z",
-  "seen": "2026-12-30T11:32:45Z",
+  "seen": "2026-12-30T12:02:17Z",
   "news": [
    {
     "title": "'The Rookie North's Jay Ellis Talks Playing Black TV Cop In 2027, More",
@@ -3608,6 +3608,11 @@
     "title": "‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)",
     "url": "https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831",
     "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Nathan Fillion’s Rookie Spinoff Crossover & Further Franchise Returns Get New Details From Star",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/nathan-fillion-rookie-spinoff-crossover-230021467.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3615,7 +3620,7 @@
   "title": "kick",
   "traffic": 1000,
   "started": "2026-12-30T11:10:00Z",
-  "seen": "2026-12-30T11:32:45Z",
+  "seen": "2026-12-30T12:02:17Z",
   "news": [
    {
     "title": "Cassy Joy Garcia shares budget-friendly, high-protein recipes",
@@ -3628,7 +3633,7 @@
   "title": "mongolian buddhist leader",
   "traffic": 1000,
   "started": "2026-12-30T11:00:00Z",
-  "seen": "2026-12-30T11:32:45Z",
+  "seen": "2026-12-30T12:02:17Z",
   "news": [
    {
     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -3644,6 +3649,11 @@
     "title": "China urges Mongolia to heed its views on Dalai Lama",
     "url": "https://www.reuters.com/world/china/china-urges-mongolia-heed-its-views-dalai-lama-2026-12-29/",
     "source": "路透"
+   },
+   {
+    "title": "Boy, 11, becomes Mongolia’s new Tibetan Buddhist leader",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6095361/boy-11-becomes-mongolias-new-tibetan-buddhist-leader",
+    "source": "NPR"
    }
   ]
  },
@@ -3651,7 +3661,7 @@
   "title": "anthony hill jr",
   "traffic": 100,
   "started": "2026-12-30T11:00:00Z",
-  "seen": "2026-12-30T11:32:45Z",
+  "seen": "2026-12-30T12:02:17Z",
   "news": [
    {
     "title": "Titans’ Anthony Hill got a concussion check after following instruction to jump offside",
@@ -3667,6 +3677,69 @@
     "title": "Tennessee Titans linebacker stood in Raiders quarterback's spot in scary scene during Week 16 game",
     "url": "https://www.foxnews.com/outkick-sports/tennessee-titans-linebacker-stood-raiders-quarterback-spot-scary-scene-week-16-game",
     "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "погода",
+  "traffic": 200,
+  "started": "2026-12-30T11:40:00Z",
+  "seen": "2026-12-30T12:02:17Z",
+  "news": []
+ },
+ {
+  "title": "katie timmerman shooting",
+  "traffic": 100,
+  "started": "2026-12-30T11:40:00Z",
+  "seen": "2026-12-30T12:02:17Z",
+  "news": []
+ },
+ {
+  "title": "philomena lee",
+  "traffic": 100,
+  "started": "2026-12-30T11:30:00Z",
+  "seen": "2026-12-30T12:02:17Z",
+  "news": [
+   {
+    "title": "Philomena Lee: Adoption rights campaigner dies aged 93",
+    "url": "https://www.bbc.com/news/articles/cme33450xl04o",
+    "source": "BBC"
+   },
+   {
+    "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "dominique wilkins",
+  "traffic": 100,
+  "started": "2026-12-30T11:10:00Z",
+  "seen": "2026-12-30T12:02:17Z",
+  "news": [
+   {
+    "title": "NBA legend Dominique Wilkins files for divorce as things turn messy over alleged $170K withdrawal",
+    "url": "https://nypost.com/2026/12/29/sports/nba-icon-dominique-wilkins-files-for-divorce-as-things-turn-messy/",
+    "source": "紐約郵報"
+   },
+   {
+    "title": "Ex-NBA Star Dominique Wilkins Files For Divorce, Claims Estranged Wife Withdrew $170K From Bank",
+    "url": "https://www.tmz.com/2026/12/29/dominique-wilkins-files-for-divorce/",
+    "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "ali larter",
+  "traffic": 100,
+  "started": "2026-12-30T11:10:00Z",
+  "seen": "2026-12-30T12:02:17Z",
+  "news": [
+   {
+    "title": "Ali Larter On How Landman’s Angela Norris Made Her Bolder",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ali-larter-landman-angela-norris-164046375.html",
+    "source": "Yahoo"
    }
   ]
  }
