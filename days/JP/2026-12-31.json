@@ -658,9 +658,9 @@
  },
  {
   "title": "野球コーチ",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T22:50:00Z",
-  "seen": "2026-12-30T23:02:19Z",
+  "seen": "2026-12-30T23:32:17Z",
   "news": [
    {
     "title": "中日のコーチ就任打診に「はぁ？」 理由は端的…「自由がない」、消えた野球への情熱（Full-Count）",
@@ -671,6 +671,11 @@
     "title": "中日のコーチ就任打診に「はぁ？」 理由は端的…「自由がない」、消えた野球への情熱",
     "url": "https://news.livedoor.com/article/detail/33191287/",
     "source": "livedoor"
+   },
+   {
+    "title": "中日のコーチ就任打診に「はぁ？」 理由は端的…「自由がない」、消えた野球への情熱",
+    "url": "https://full-count.jp/2026/12/31/post2065502/",
+    "source": "Full-Count"
    }
   ]
  },
@@ -678,7 +683,7 @@
   "title": "thứ hạng của man utd gặp sunderland",
   "traffic": 200,
   "started": "2026-12-30T22:50:00Z",
-  "seen": "2026-12-30T23:02:19Z",
+  "seen": "2026-12-30T23:32:17Z",
   "news": []
  },
  {
@@ -741,6 +746,165 @@
     "title": "【通行止め解除】常磐道 山元IC〜新地IC（上り）（tbc東北放送）",
     "url": "https://news.yahoo.co.jp/articles/3f0aa11033efe110fc25a550f2cc402a3f391e6b",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "宝くじ 当選番号",
+  "traffic": 200,
+  "started": "2026-12-30T23:20:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "ロト6（LOTO6）よく出る数字…過去の当選番号から分析 月曜日、木曜日別も",
+    "url": "https://www.47news.jp/15454205.html",
+    "source": "共同通信"
+   },
+   {
+    "title": "数字選択式宝くじ「ロト6」、5日間で1等5本が発生 1億408万4000円2本&8108万5300円3本【売場詳細あり】",
+    "url": "https://www.oricon.co.jp/news/2502419/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "日本レコード大賞特別国際音楽賞",
+  "traffic": 2000,
+  "started": "2026-12-30T23:20:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "Number_iが特別国際音楽賞を受賞、平野紫耀プロデュースの「3XL」は「大人の方も楽しめる青春の曲」【第68回 輝く！日本レコード大賞】",
+    "url": "https://natalie.mu/music/news/705527",
+    "source": "音樂娜塔莉"
+   },
+   {
+    "title": "Number_i、レコ大で特別国際音楽賞 安住紳一郎アナ「3XLって服だと大きいですよね…」（サンケイスポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/aa3c547a36e61fd7a67a793241a773c7aa30e086",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "Number_iの画像・写真 | 【レコ大】Number_i、特別国際音楽賞に輝く 平野紫耀「甘酸っぱくかわいらしい曲になった」 1枚目",
+    "url": "https://www.oricon.co.jp/prof/921488/photo/p0202612300346917001798635510001/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "佐藤龍之介",
+  "traffic": 2000,
+  "started": "2026-12-30T23:10:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "「ついに」「無双するんじゃないか」年末の日本、欧州から飛び込んできた“公式発表”にネット反響「日本の宝」「マジで頑張ってほしい」（SOCCER DIGEST Web）",
+    "url": "https://news.yahoo.co.jp/articles/fa40b2a8f7f60e597b34bc64bec11f58f5085236",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "サッカー:佐藤龍之介、スペイン2部・エルデンセへ バレンシアから期限付きで",
+    "url": "https://www.nikkei.com/article/DGXZQODH302UH0Q6A231C2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "大谷翔平",
+  "traffic": 2000,
+  "started": "2026-12-30T23:00:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "【ドジャース】「大谷翔平がメキシコリーグ電撃参戦」球団公式ＳＮＳが発表の怪（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/a283736422ec3882cdf02b009617b699def1cc51",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「大谷翔平と契約しました」「大谷翔平と補強選手契約をしました」中南米の“エープリルフール”にチームやリーグがこぞって“公式発表”",
+    "url": "https://www.chunichi.co.jp/article/1359991",
+    "source": "中日新聞"
+   },
+   {
+    "title": "大谷翔平がメキシカンリーグ球団と契約？公式Ｘでフェイクニュースを投稿したその理由とは",
+    "url": "https://www.nikkansports.com/baseball/mlb/photonews/photonews_nsInc_202612300000193-1.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "読売新聞",
+  "traffic": 500,
+  "started": "2026-12-30T23:00:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "車3台絡む事故 4歳含む3人が死亡",
+    "url": "https://news.yahoo.co.jp/pickup/6608254",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "新潟市の県道で３台が絡む事故、４歳女児含む３人死亡１人重傷",
+    "url": "https://www.yomiuri.co.jp/national/incident/20261231-GYT1T00076/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "ドラえもん",
+  "traffic": 200,
+  "started": "2026-12-30T23:00:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "＜大みそかだよ！ドラえもん＞藤子・F・不二雄の“ひみつ道具メモ”から初アニメ化 「出入口チョーク」で世界中を大冒険",
+    "url": "https://news.yahoo.co.jp/articles/4138489203e23bee69a4defecbe012410cd82a63",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「ドラえもん」大みそかSPで放送「出入口チョーク」の場面カット公開",
+    "url": "https://natalie.mu/comic/news/705516",
+    "source": "音樂娜塔莉"
+   },
+   {
+    "title": "『ドラえもん』“ひみつ道具メモ”初アニメ化 藤子・F・不二雄さんが書き残した物語…「おばあちゃんのおもいで」含め31日放送",
+    "url": "https://www.oricon.co.jp/news/2502849/photo/4/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "世帯",
+  "traffic": 100,
+  "started": "2026-12-30T23:00:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "二人以上の世帯のうち貯蓄4000万円以上は、10年で12.1％から15.2％に増加。貯蓄100万円未満の世帯は11.1％からどう変わった？（LIMO）",
+    "url": "https://news.yahoo.co.jp/articles/bb15de25c4b6ccd49bbc0c9b89f34bcbd9728500",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「貯蓄が1000万円を超えた！」平均と中央値は何歳代から？年代別に見る。働く世帯の「1か月の手取り金額」も（LIMO）",
+    "url": "https://news.yahoo.co.jp/articles/c43ae5b6841e9181c55b5420e7a5e177fce71b96",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "rizapグループ",
+  "traffic": 100,
+  "started": "2026-12-30T23:00:00Z",
+  "seen": "2026-12-30T23:32:17Z",
+  "news": [
+   {
+    "title": "RIZAPグループ＜2928＞、住宅建築・不動産事業のネクストホールディングスを子会社化",
+    "url": "https://topics.smt.docomo.ne.jp/article/maonline/business/maonline-20261230a",
+    "source": "d menu"
+   },
+   {
+    "title": "RIZAPグループ＜2928＞、一級級建築士事務所の中山眞琴アーキテクツなど2社を子会社化",
+    "url": "http://www.excite.co.jp/news/article/maonline_20261230b/",
+    "source": "Excite"
    }
   ]
  }
