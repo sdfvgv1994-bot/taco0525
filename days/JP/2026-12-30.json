@@ -2146,9 +2146,9 @@
  },
  {
   "title": "笠松競馬",
-  "traffic": 500,
+  "traffic": 2000,
   "started": "2026-12-30T04:50:00Z",
-  "seen": "2026-12-30T05:02:46Z",
+  "seen": "2026-12-30T05:32:21Z",
   "news": [
    {
     "title": "【笠松競馬】大井所属・横川怜央の期間限定騎乗が来年3月末まで延長（スポニチアネックス）",
@@ -2161,7 +2161,7 @@
   "title": "平成ノブシコブシ",
   "traffic": 200,
   "started": "2026-12-30T04:50:00Z",
-  "seen": "2026-12-30T05:02:46Z",
+  "seen": "2026-12-30T05:32:21Z",
   "news": [
    {
     "title": "ちゃんぴおんず「結構やった感はある」来年のM－1出場に言及「あんな景色見てさ、これ以上…」（日刊スポーツ）",
@@ -2177,14 +2177,19 @@
     "title": "意気込みの“滅ポーズ”を決めるM!LKの（左から）山中柔太朗、塩﨑太智、佐野勇斗、吉田仁人、曽野舜太（撮影・松永 柊斗）",
     "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/29/gazo/20261229s10041000358000p.html",
     "source": "體育日本"
+   },
+   {
+    "title": "ちゃんぴおんず M-1で“伝説”になるはずだった 2本目のネタ決めた瞬間の心境＆来年の出場に言及（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/83a154eb28fa683deecbfe5d5b2ee46ae004ad31",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "高市内閣支持率",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T04:40:00Z",
-  "seen": "2026-12-30T05:02:46Z",
+  "seen": "2026-12-30T05:32:21Z",
   "news": [
    {
     "title": "年明け「奇襲」に成功した高市首相 圧勝が政策実現の追い風 自民内に火種も影響限定的か 政治回顧2026",
@@ -2207,7 +2212,7 @@
   "title": "紅白歌手",
   "traffic": 2000,
   "started": "2026-12-30T04:40:00Z",
-  "seen": "2026-12-30T05:02:46Z",
+  "seen": "2026-12-30T05:32:21Z",
   "news": [
    {
     "title": "《NHK紅白》中島みゆき、L'Arc-en-Ciel、小林旭…“久しぶりの復活組”が増加 「中高年狙い」路線ににじむ、先細りへの不安",
@@ -2316,6 +2321,97 @@
     "title": "オリコンニュース：ヒロミ、7ヶ月にわたる“究極の和の邸宅作り”に幕 完成披露の見届け人は、妻・松本伊代と山里亮太",
     "url": "https://mainichi.jp/articles/20261229/orc/00m/200/003000c",
     "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "アンメット",
+  "traffic": 2000,
+  "started": "2026-12-30T05:20:00Z",
+  "seen": "2026-12-30T05:32:21Z",
+  "news": [
+   {
+    "title": "杉咲花＞主演ドラマ「アンメット」 きょうから一挙再放送 来年1月期に続編を放送（毎日キレイ）",
+    "url": "https://news.yahoo.co.jp/articles/ac5b3fa512893e3544fadaff9a98ad80f9d59462",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "nvidia",
+  "traffic": 500,
+  "started": "2026-12-30T05:10:00Z",
+  "seen": "2026-12-30T05:32:21Z",
+  "news": []
+ },
+ {
+  "title": "空港",
+  "traffic": 200,
+  "started": "2026-12-30T05:10:00Z",
+  "seen": "2026-12-30T05:32:21Z",
+  "news": []
+ },
+ {
+  "title": "サンマルク",
+  "traffic": 100,
+  "started": "2026-12-30T05:10:00Z",
+  "seen": "2026-12-30T05:32:21Z",
+  "news": [
+   {
+    "title": "「サンマルク」熊本県宇城市で小麦を自社生産、初収穫してパン作る…知事「地震で被災した農家の希望に」（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/9504617ea1940b7df048e485ffc25c70af426763",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "サンマルクホールディングスが宇城産小麦のパンと義援金を県に贈る【熊本】",
+    "url": "https://www.fnn.jp/articles/-/1180720",
+    "source": "FNN"
+   },
+   {
+    "title": "自社生産小麦を初めて使用したパンを寄贈",
+    "url": "https://news.infoseek.co.jp/article/prtimes_000000083_000075032/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "笠松競馬場",
+  "traffic": 2000,
+  "started": "2026-12-30T05:00:00Z",
+  "seen": "2026-12-30T05:32:21Z",
+  "news": [
+   {
+    "title": "地方競馬、外国人厩務員が急増 人手不足で全体の2割、インド人多く（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/23645cb95972d839d77edc9b2f0b3e8322bc96b8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "オグリキャップの故郷の危機 救ったのはインド人、頼りの「即戦力」 [岐阜県]",
+    "url": "https://www.asahi.com/articles/ASVDS2TXZVDSOIPE004M.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "ケンドーコバヤシ",
+  "traffic": 200,
+  "started": "2026-12-30T04:50:00Z",
+  "seen": "2026-12-30T05:32:21Z",
+  "news": [
+   {
+    "title": "ケンコバ 豪快キャプテンを救う？“新説”披露「史上最低って言いますけどね、ほんまの史上最低は」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/305b2c38ccada5ab82e55c964ba03f580e87111d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ケンコバ「M-1」人気コンビの奮闘を絶賛「ギアを間違えるぐらい上げないと勝てないと思ったんやろな」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/28/kiji/20261228s00041000111000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "ケンコバ 豪快キャプテンを救う？“新説”披露「史上最低って言いますけどね、ほんまの史上最低は」",
+    "url": "https://news.livedoor.com/article/detail/33186743/",
+    "source": "livedoor"
    }
   ]
  }
