@@ -721,9 +721,9 @@
  },
  {
   "title": "capitals vs islanders",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-30T20:10:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:02:37Z",
   "news": [
    {
     "title": "NY Islanders' Matchup Against Red Hot Washington Capitals Will Be Important",
@@ -734,9 +734,9 @@
  },
  {
   "title": "izzi stricker",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T20:10:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:02:37Z",
   "news": [
    {
     "title": "Weeks after playing with dad Steve at PNC, Izzi Stricker steps away from golf",
@@ -749,21 +749,21 @@
   "title": "bruno fernandes",
   "traffic": 200,
   "started": "2026-12-30T20:10:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:02:37Z",
   "news": []
  },
  {
   "title": "boston university basketball",
   "traffic": 200,
   "started": "2026-12-30T20:10:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:02:37Z",
   "news": []
  },
  {
   "title": "epl table",
   "traffic": 1000,
   "started": "2026-12-30T20:00:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:02:37Z",
   "news": [
    {
     "title": "Capital gains beckon for Arsenal in Premier League's festive fixture pile-up",
@@ -776,7 +776,7 @@
   "title": "rangers vs dundee",
   "traffic": 200,
   "started": "2026-12-30T20:00:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:02:37Z",
   "news": [
    {
     "title": "Rangers vs Dundee LIVE - Scottish Premiership radio, text updates, team news, analysis, reaction & stats",
@@ -789,7 +789,7 @@
   "title": "dundee utd vs celtic",
   "traffic": 200,
   "started": "2026-12-30T20:00:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:02:37Z",
   "news": [
    {
     "title": "Dundee United vs Celtic LIVE - Scottish Premiership radio, text updates, team news, analysis, reaction & stats",
@@ -816,5 +816,64 @@
   "started": "2026-12-30T19:50:00Z",
   "seen": "2026-12-30T20:32:43Z",
   "news": []
+ },
+ {
+  "title": "nfl news",
+  "traffic": 1000,
+  "started": "2026-12-30T20:30:00Z",
+  "seen": "2026-12-30T21:02:37Z",
+  "news": [
+   {
+    "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Defenses for Week 17",
+    "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-defenses-for-week-17",
+    "source": "NFL"
+   },
+   {
+    "title": "Fantasy football Week 17 bold predictions: Power up for title push",
+    "url": "https://www.usatoday.com/story/sports/fantasy/football/2026/12/30/fantasy-football-week-17-bold-predictions-2026/93424458007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Fantasy football rankings for Week 17: D/ST",
+    "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902984/nfl-fantasy-football-rankings-2026-dst-defense",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "epl scores",
+  "traffic": 500,
+  "started": "2026-12-30T20:10:00Z",
+  "seen": "2026-12-30T21:02:37Z",
+  "news": [
+   {
+    "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+    "source": "衛報"
+   },
+   {
+    "title": "Premier League live scores: Latest updates as Fernandes penalty saved for Man Utd, Arsenal lead from behind",
+    "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/n9tzCloE1ny0/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "pedro pascal film flop",
+  "traffic": 2000,
+  "started": "2026-12-30T19:50:00Z",
+  "seen": "2026-12-30T21:02:37Z",
+  "news": [
+   {
+    "title": "Pedro Pascal Claps Back at Haters Mocking His Recent Box Office Flop",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/pedro-pascal-behemoth-box-office-criticism-1236787514/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "Pedro Pascal had a perfectly sassy retort to an Instagram troll",
+    "url": "https://ftw.usatoday.com/story/entertainment/pop-culture/2026/12/30/pedro-pascal-behemoth-instagram-troll/93421666007/",
+    "source": "USA Today"
+   }
+  ]
  }
 ]
