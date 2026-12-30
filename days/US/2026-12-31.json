@@ -995,7 +995,7 @@
   "title": "byd company",
   "traffic": 2000,
   "started": "2026-12-30T21:40:00Z",
-  "seen": "2026-12-30T22:02:09Z",
+  "seen": "2026-12-30T22:32:21Z",
   "news": [
    {
     "title": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes",
@@ -1008,7 +1008,7 @@
   "title": "navy basketball",
   "traffic": 200,
   "started": "2026-12-30T21:40:00Z",
-  "seen": "2026-12-30T22:02:09Z",
+  "seen": "2026-12-30T22:32:21Z",
   "news": [
    {
     "title": "Navy Midshipmen vs. Lafayette Leopards: Game Highlights",
@@ -1019,9 +1019,9 @@
  },
  {
   "title": "busy philipps",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T21:30:00Z",
-  "seen": "2026-12-30T22:02:09Z",
+  "seen": "2026-12-30T22:32:21Z",
   "news": [
    {
     "title": "Busy Philipps brain tumor diagnosis came after 'rambling' Epstein files rant",
@@ -1065,6 +1065,105 @@
     "title": "Warriors Announce Injury Report vs. Rockets After Anthony Davis Trade",
     "url": "https://sports.yahoo.com/nba/articles/warriors-announce-injury-report-vs-164347544.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "dow jones industrial average",
+  "traffic": 5000,
+  "started": "2026-12-30T22:10:00Z",
+  "seen": "2026-12-30T22:32:21Z",
+  "news": [
+   {
+    "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+    "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "morgan rogers",
+  "traffic": 200,
+  "started": "2026-12-30T22:10:00Z",
+  "seen": "2026-12-30T22:32:21Z",
+  "news": [
+   {
+    "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+    "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "x-men",
+  "traffic": 1000,
+  "started": "2026-12-30T22:00:00Z",
+  "seen": "2026-12-30T22:32:21Z",
+  "news": [
+   {
+    "title": "MCU X-Men Movie Will Reportedly Feature Beast and Gambit, But Don't Expect Channing Tatum to Return",
+    "url": "https://www.ign.com/articles/mcu-x-men-movie-will-reportedly-feature-beast-and-gambit-but-dont-expect-channing-tatum-to-return",
+    "source": "IGN"
+   }
+  ]
+ },
+ {
+  "title": "cantante",
+  "traffic": 500,
+  "started": "2026-12-30T21:50:00Z",
+  "seen": "2026-12-30T22:32:21Z",
+  "news": []
+ },
+ {
+  "title": "federico chiesa",
+  "traffic": 500,
+  "started": "2026-12-30T21:50:00Z",
+  "seen": "2026-12-30T22:32:21Z",
+  "news": []
+ },
+ {
+  "title": "amelia gray",
+  "traffic": 2000,
+  "started": "2026-12-30T21:50:00Z",
+  "seen": "2026-12-30T22:32:21Z",
+  "news": [
+   {
+    "title": "Lisa Rinna and Harry Hamlin’s Younger Daughter Amelia Is Engaged to Guess Heir Nicolai Marciano",
+    "url": "https://people.com/lisa-rinna-and-harry-hamlin-younger-daughter-amelia-is-engaged-12431605",
+    "source": "People"
+   },
+   {
+    "title": "Amelia Gray Hamlin reveals surprise engagement to fashion heir boyfriend: ‘I’m the luckiest girl in the world’",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/amelia-gray-hamlin-reveals-surprise-210712543.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Lisa Rinna's Daughter Amelia Gray Hamlin Engaged",
+    "url": "https://www.tmz.com/2026/12/30/amelia-gray-hamlin-engaged-to-nicolai-marciano/",
+    "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "texas vs wake forest",
+  "traffic": 200,
+  "started": "2026-12-30T21:40:00Z",
+  "seen": "2026-12-30T22:32:21Z",
+  "news": [
+   {
+    "title": "Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl",
+    "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-prediction-picks-odds-rose-bowl-cfp-quarterfinal-2026/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Favorite 'Dogs: Back Wake Forest In Rose Bowl, Jets To Upset Vikings",
+    "url": "https://www.foxsports.com/stories/college-football/favorite-dogs-back-wake-forest-rose-bowl-jets-upset-vikings",
+    "source": "FOX Sports"
    }
   ]
  }
