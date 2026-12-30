@@ -1352,9 +1352,9 @@
  },
  {
   "title": "グーグル gemini",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-30T01:20:00Z",
-  "seen": "2026-12-30T01:32:26Z",
+  "seen": "2026-12-30T02:02:45Z",
   "news": [
    {
     "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査",
@@ -1365,6 +1365,16 @@
     "title": "AI「ジェミニ」のコード流出 サイバー攻撃で 米グーグル（時事通信）",
     "url": "https://news.yahoo.co.jp/articles/fbeb0a5ffed92670485ce07a35720d79ace1346f",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など（Impress Watch）",
+    "url": "https://news.yahoo.co.jp/articles/e68d9f7e773f1d10d96fa2c9292ff05e5f1696f1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "日本市場、グーグルにハッカー侵入でAI関連株下落へ－円は弱含み",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3190270?display=1",
+    "source": "TBS"
    }
   ]
  },
@@ -1372,7 +1382,7 @@
   "title": "林玉書",
   "traffic": 200,
   "started": "2026-12-30T01:20:00Z",
-  "seen": "2026-12-30T01:32:26Z",
+  "seen": "2026-12-30T02:02:45Z",
   "news": []
  },
  {
@@ -1425,5 +1435,105 @@
     "source": "Yahoo!ニュース"
    }
   ]
+ },
+ {
+  "title": "習近平",
+  "traffic": 1000,
+  "started": "2026-12-30T01:50:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": [
+   {
+    "title": "そんなに怖いのか、習近平...中国最高指導者が手放せない「マイボトル」の謎（ニューズウィーク日本版）",
+    "url": "https://news.yahoo.co.jp/articles/9e35a41dac6cf96e57917361c66869ffd0f4a116",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「よく気づいたね」トランプ氏と習近平氏、会議中の“手元の違い”が話題に…⇨ 日本のものでは？との憶測も（BuzzFeed Japan）",
+    "url": "https://topics.smt.docomo.ne.jp/article/buzzfeed/world/buzzfeed-8154457",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "アメリカ横断ウルトラクイズ",
+  "traffic": 200,
+  "started": "2026-12-30T01:50:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": []
+ },
+ {
+  "title": "石原良純",
+  "traffic": 200,
+  "started": "2026-12-30T01:50:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": [
+   {
+    "title": "石原良純「残りをどうやって過ごすか」“良純世代”が65歳「終わりがあるよな」／連載２",
+    "url": "https://www.nikkansports.com/entertainment/news/202612270000266.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "石原良純「兄貴、石原伸晃は芸能人になる必要はない」テレ朝「ザワつく！大晦日」／連載３（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/dc5dda62c306a7f3f1d73addf81bf3e2e33ddfe1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "石原良純 兄・伸晃氏のタレント活動に本音とテレビ愛を語る (2026年12月30日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33185877/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "日本維新の会",
+  "traffic": 200,
+  "started": "2026-12-30T01:40:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": []
+ },
+ {
+  "title": "西村博之",
+  "traffic": 200,
+  "started": "2026-12-30T01:40:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": []
+ },
+ {
+  "title": "高校ラグビー花園",
+  "traffic": 100,
+  "started": "2026-12-30T01:40:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": [
+   {
+    "title": "【高校ラグビー】シード校が登場 4連覇狙う桐蔭学園は183得点の石見智翠館と激突（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/27d40979edcff3dfd857572896f35e637261b255",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "王者・桐蔭学園が初戦突破 石見智翠館を降す 全国高校ラグビー",
+    "url": "https://mainichi.jp/articles/20261230/k00/00m/050/014000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "田口真彩",
+  "traffic": 5000,
+  "started": "2026-12-30T01:30:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": [
+   {
+    "title": "田口真彩／渡辺勇大ペアが全日本２連覇！今大会、圧巻のオールストレート勝ち【全日本バドミントン】（THE DIGEST）",
+    "url": "https://news.yahoo.co.jp/articles/6cffd038d8598fed2bc1f952ad10a07a74a4f139",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "netflix",
+  "traffic": 500,
+  "started": "2026-12-30T01:30:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": []
  }
 ]

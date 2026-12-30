@@ -701,9 +701,9 @@
  },
  {
   "title": "戰鬥機",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T01:20:00Z",
-  "seen": "2026-12-30T01:32:26Z",
+  "seen": "2026-12-30T02:02:45Z",
   "news": [
    {
     "title": "台灣空軍2架駐美F-16戰機土桑機場碰撞 機體受損、人員均安",
@@ -714,6 +714,11 @@
     "title": "空軍證實2架駐美F-16戰機地面碰撞 機體受損人員均安【更新】",
     "url": "https://www.cna.com.tw/news/aipl/202612300021.aspx",
     "source": "中央社"
+   },
+   {
+    "title": "空軍證實：兩架駐美F-16碰撞機體受損 肇因美方調查中",
+    "url": "https://udn.com/news/story/10930/9969991",
+    "source": "聯合新聞網"
    }
   ]
  },
@@ -721,7 +726,7 @@
   "title": "育兒假",
   "traffic": 200,
   "started": "2026-12-30T01:20:00Z",
-  "seen": "2026-12-30T01:32:26Z",
+  "seen": "2026-12-30T02:02:45Z",
   "news": [
    {
     "title": "2027元旦新制一次看 育兒留停放寬、最低工資調漲至3萬900元",
@@ -732,6 +737,11 @@
     "title": "2027年16大利多一次看！普發1萬入帳 最低工資、育兒津貼加碼",
     "url": "https://www.ettoday.net/news/20261230/3296885.htm",
     "source": "ETtoday"
+   },
+   {
+    "title": "新竹縣2027元旦新制一次看 最低工資3萬900元、產假延長至14週",
+    "url": "https://news.pchome.com.tw/society/hoomedia/20261229/index-79850502108099344002.html",
+    "source": "PChome新聞"
    }
   ]
  },
@@ -739,14 +749,14 @@
   "title": "新自強號出軌初判廢水箱脫落,交通部設立專案小組與緊急通話鈕無聲的最新調查進展為何",
   "traffic": 200,
   "started": "2026-12-30T01:10:00Z",
-  "seen": "2026-12-30T01:32:26Z",
+  "seen": "2026-12-30T02:02:45Z",
   "news": []
  },
  {
   "title": "聯陽",
   "traffic": 100,
   "started": "2026-12-30T01:10:00Z",
-  "seen": "2026-12-30T01:32:26Z",
+  "seen": "2026-12-30T02:02:45Z",
   "news": []
  },
  {
@@ -815,6 +825,76 @@
     "title": "商總監事告發公器私用許舒博：莫須有指控| NOW政治",
     "url": "https://www.nownews.com/video/14025",
     "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "請告訴我川普拒簽美國晶片管制法案以及其相關言論的最新消息。",
+  "traffic": 1000,
+  "started": "2026-12-30T01:50:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": []
+ },
+ {
+  "title": "楊雅筑",
+  "traffic": 100,
+  "started": "2026-12-30T01:50:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": [
+   {
+    "title": "電到億萬富三代／楊雅筑爆新戀情！搭上億萬小開祝鏘博 私帳曬照捲三角習題",
+    "url": "https://tw.news.yahoo.com/%E9%9B%BB%E5%88%B0%E5%84%84%E8%90%AC%E5%AF%8C%E4%B8%89%E4%BB%A3-%E6%A5%8A%E9%9B%85%E7%AD%91%E7%88%86%E6%96%B0%E6%88%80%E6%83%85-%E6%90%AD%E4%B8%8A%E5%84%84%E8%90%AC%E5%B0%8F%E9%96%8B%E7%A5%9D%E9%8F%98%E5%8D%9A-%E7%A7%81%E5%B8%B3%E6%9B%AC%E7%85%A7%E6%8D%B2%E4%B8%89%E8%A7%92%E7%BF%92%E9%A1%8C-222859310.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "楊雅筑狂電億萬富三代 被爆捲入祝鏘博情愛糾葛",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5687436",
+    "source": "自由時報"
+   },
+   {
+    "title": "電到億萬富三代2／祝鏘博推掉《冒險王》主持爆紅機會 弟弟是夜店玩咖被封「台北種馬」",
+    "url": "https://www.mirrormedia.mg/story/20261229ent012",
+    "source": "鏡週刊"
+   }
+  ]
+ },
+ {
+  "title": "3704",
+  "traffic": 100,
+  "started": "2026-12-30T01:40:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": []
+ },
+ {
+  "title": "中華資安",
+  "traffic": 500,
+  "started": "2026-12-30T01:30:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": []
+ },
+ {
+  "title": "中美晶",
+  "traffic": 100,
+  "started": "2026-12-30T01:30:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": [
+   {
+    "title": "焦點股》中美晶：太陽能發光 法人喊目標價235元",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687537",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "波若威",
+  "traffic": 100,
+  "started": "2026-12-30T01:20:00Z",
+  "seen": "2026-12-30T02:02:45Z",
+  "news": [
+   {
+    "title": "輝達Rubin引爆CPO商機！「這大廠」後年EPS衝18.6元 目標價衝破550元",
+    "url": "https://inews.setn.com/news/1956354",
+    "source": "三立"
    }
   ]
  }
