@@ -5162,16 +5162,16 @@
  },
  {
   "title": "new year's eve",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T15:20:00Z",
-  "seen": "2026-12-30T15:32:00Z",
+  "seen": "2026-12-30T16:02:35Z",
   "news": []
  },
  {
   "title": "坂本勇人",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T15:20:00Z",
-  "seen": "2026-12-30T15:32:00Z",
+  "seen": "2026-12-30T16:02:35Z",
   "news": [
    {
     "title": "【巨人】丸佳浩が歴代１０傑入り目前の大記録 衰え知らずの選球眼 プロ２０年目の記録ラッシュなるか",
@@ -5187,14 +5187,24 @@
     "title": "【巨人】丸佳浩が歴代１０傑入り目前の大記録 衰え知らずの選球眼 プロ２０年目の記録ラッシュなるか",
     "url": "https://news.yahoo.co.jp/articles/f456283b7db3dbefb040f92822e936c0909e863b/comments",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "巨人一筋20年、坂本勇人の2026年に密着した ドキュメンタリー番組 「プロ20歳 坂本勇人 〜歓喜と苦悩の2026年に密着〜」 12月30日(水)23時59分から地上波日本テレビで放送",
+    "url": "https://www.ntv.co.jp/baseball/articles/34tzry9ew98lysvqjv.html",
+    "source": "日本電視台"
+   },
+   {
+    "title": "「辞めたほうがいいのかな」巨人・坂本勇人が明かしたプロ20年目の葛藤と変わらぬ思い",
+    "url": "https://www.sankei.com/article/20261229-3QZJWEQHF5KQXDJSGCBDF3ZS7U/?outputType=asynd",
+    "source": "產經新聞"
    }
   ]
  },
  {
   "title": "令和ロマンの娯楽がたり",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T15:20:00Z",
-  "seen": "2026-12-30T15:32:00Z",
+  "seen": "2026-12-30T16:02:35Z",
   "news": [
    {
     "title": "令和ロマン、蓮見翔の“お笑い流行ってない”発言を徹底議論 2026年の流行の共通点も分析＜令和ロマンの娯楽がたり＞",
@@ -5205,6 +5215,21 @@
     "title": "ドパガキ、フレネミー、スクイーズ… TaiTanらが2026年流行の共通点を探る「令和ロマンの娯楽がたり」今夜放送（コメントあり）",
     "url": "https://natalie.mu/music/news/705139",
     "source": "音樂娜塔莉"
+   },
+   {
+    "title": "ドパガキ、フレネミー、スクイーズ… TaiTanらが2026年流行の共通点を探る「令和ロマンの娯楽がたり」今夜放送（音楽ナタリー）",
+    "url": "https://news.yahoo.co.jp/articles/92e086cc748bb6226f53475c8cbeef807627e111",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「令和ロマンの娯楽がたり」今夜放送 ヤッホイ泉、蓮見、ジャンボ、加納、永野ら出演",
+    "url": "https://natalie.mu/owarai/news/705437",
+    "source": "音樂娜塔莉"
+   },
+   {
+    "title": "令和ロマン、蓮見翔の“お笑い流行ってない”発言を徹底議論 2026年の流行の共通点も分析＜令和ロマンの娯楽がたり",
+    "url": "https://thetv.jp/news/detail/1473300/",
+    "source": "WEB The Television"
    }
   ]
  },
@@ -5212,7 +5237,7 @@
   "title": "田村淳",
   "traffic": 100,
   "started": "2026-12-30T15:20:00Z",
-  "seen": "2026-12-30T15:32:00Z",
+  "seen": "2026-12-30T16:02:35Z",
   "news": [
    {
     "title": "ついに娘から「パパキモい」と…田村淳、家族に見せた〝きわどい格好〟が話題「二度見した」「顔が全てを物語ってる」「幸せと楽しさが溢れてる」の声（西スポWEB OTTO!）",
@@ -5230,7 +5255,7 @@
   "title": "サカナクション",
   "traffic": 1000,
   "started": "2026-12-30T15:10:00Z",
-  "seen": "2026-12-30T15:32:00Z",
+  "seen": "2026-12-30T16:02:35Z",
   "news": [
    {
     "title": "サカナクション『夜の踊り子』、モナキ、King ＆ Prince『Theater』、=LOVE『絶対アイドル辞めないで』バズからヒットに導いた“仕掛け人”が明かす裏側（めざましmedia）",
@@ -5246,6 +5271,11 @@
     "title": "サカナクション、紅白でも披露する「夜の踊り子」のMVメイキング映像公開（動画あり）",
     "url": "https://natalie.mu/music/news/705222",
     "source": "音樂娜塔莉"
+   },
+   {
+    "title": "サカナクション、14年の時を経てリバイバルヒット「夜の踊り子」 貴重なMVメイキング映像を公開",
+    "url": "https://www.sankei.com/article/20261229-K25IJO65S5MURN43VI3NRG65BM/?outputType=theme_oriconnews",
+    "source": "產經新聞"
    }
   ]
  },
@@ -5253,7 +5283,7 @@
   "title": "長谷川あかり",
   "traffic": 2000,
   "started": "2026-12-30T15:10:00Z",
-  "seen": "2026-12-30T15:32:00Z",
+  "seen": "2026-12-30T16:02:35Z",
   "news": [
    {
     "title": "anan AWARD 2026＜ライフスタイル部門＞ 長谷川あかり ── 食の価値観を軽やかにアップデートし続ける",
@@ -5346,6 +5376,72 @@
     "title": "サカナクション・山口一郎 〜Night Fishing Radio〜",
     "url": "https://www.nhk.jp/p/nf-radio/rs/X76L524JX1/episode/re/H62NX3C6WA/",
     "source": "NHK"
+   }
+  ]
+ },
+ {
+  "title": "リフォーム",
+  "traffic": 100,
+  "started": "2026-12-30T15:50:00Z",
+  "seen": "2026-12-30T16:02:35Z",
+  "news": [
+   {
+    "title": "オリコンニュース：500万円以上のリフォーム利用者おすすめ、最新フルリフォームランキング総合1位は？",
+    "url": "https://mainichi.jp/articles/20261230/orc/00m/200/037000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "利用者おすすめの「フルリフォーム」とは？（画像はイメージ)",
+    "url": "https://www.sankei.com/article/20261230-XETYLUKUYJKVRB4FGA56NU5MLY/photo/E3ZKI4TVBNNWHKSRTUHNA7OTKY/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "カウントダウンライブ",
+  "traffic": 100,
+  "started": "2026-12-30T15:40:00Z",
+  "seen": "2026-12-30T16:02:35Z",
+  "news": [
+   {
+    "title": "【開催まであと2日】大晦日は新宿三丁目で、もっと自由な年越しを。入場無料・ミュージックチャージなしのカウントダウンナイトを12月31日に開催！",
+    "url": "http://www.excite.co.jp/news/article/Atpress_663245/",
+    "source": "Excite"
+   },
+   {
+    "title": "年末年始に行きたい！東京都内で12月29日～1月3日に開催のおすすめイベント5選",
+    "url": "https://news.livedoor.com/article/detail/33172431/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "跨年夜",
+  "traffic": 500,
+  "started": "2026-12-30T15:30:00Z",
+  "seen": "2026-12-30T16:02:35Z",
+  "news": []
+ },
+ {
+  "title": "レーシングドライバー",
+  "traffic": 100,
+  "started": "2026-12-30T15:30:00Z",
+  "seen": "2026-12-30T16:02:35Z",
+  "news": [
+   {
+    "title": "30歳元グラドル レーシングドライバーと結婚 第1子妊娠も発表「大切な人と新しい人生を」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/f42a548de33841df0133e1736eb39881504f3478",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "元グラドル渕上ひかるが結婚＆第1子妊娠 お相手はレーシングドライバー",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261230-0277",
+    "source": "d menu"
+   },
+   {
+    "title": "30歳元グラドル レーシングドライバーと結婚 第1子妊娠も発表「大切な人と新しい人生を」",
+    "url": "https://news.livedoor.com/article/detail/33189572/",
+    "source": "livedoor"
    }
   ]
  }
