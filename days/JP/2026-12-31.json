@@ -3,21 +3,21 @@
   "title": "堂林翔太",
   "traffic": 100,
   "started": "2026-12-30T16:00:00Z",
-  "seen": "2026-12-30T18:32:22Z",
+  "seen": "2026-12-30T19:02:16Z",
   "news": []
  },
  {
   "title": "새해 전야",
   "traffic": 200,
   "started": "2026-12-30T16:40:00Z",
-  "seen": "2026-12-30T18:32:22Z",
+  "seen": "2026-12-30T19:02:16Z",
   "news": []
  },
  {
   "title": "ヴィニシウス",
   "traffic": 100,
   "started": "2026-12-30T16:30:00Z",
-  "seen": "2026-12-30T18:32:22Z",
+  "seen": "2026-12-30T19:02:16Z",
   "news": [
    {
     "title": "ヴィニシウスに冷ややかな視線 …スペイン紙読者投票で「1月売却」77％、残留を支持したのはわずか4％…",
@@ -35,7 +35,7 @@
   "title": "中村ゆり",
   "traffic": 5000,
   "started": "2026-12-30T17:10:00Z",
-  "seen": "2026-12-30T18:32:22Z",
+  "seen": "2026-12-30T19:02:16Z",
   "news": [
    {
     "title": "エンタメ界・2026年に亡くなった方々＞巨匠の死去に世界の映画ファンが涙（クランクイン！）",
@@ -56,9 +56,9 @@
  },
  {
   "title": "不適切にもほどがある",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T17:30:00Z",
-  "seen": "2026-12-30T18:32:22Z",
+  "seen": "2026-12-30T19:02:16Z",
   "news": [
    {
     "title": "不適切にもほどがある！＞きょう深夜から一挙放送 阿部サダヲ×宮藤官九郎のヒット作（MANTANWEB）",
@@ -76,7 +76,7 @@
   "title": "大谷翔平メキシコリーグ",
   "traffic": 2000,
   "started": "2026-12-30T18:10:00Z",
-  "seen": "2026-12-30T18:32:22Z",
+  "seen": "2026-12-30T19:02:16Z",
   "news": [
    {
     "title": "【ドジャース】「大谷翔平がメキシコリーグ電撃参戦」球団公式ＳＮＳが発表の怪（東スポWEB）",
@@ -99,7 +99,7 @@
   "title": "ミサイル",
   "traffic": 200,
   "started": "2026-12-30T18:10:00Z",
-  "seen": "2026-12-30T18:32:22Z",
+  "seen": "2026-12-30T19:02:16Z",
   "news": [
    {
     "title": "ロシアが停戦前に攻撃激化、キーウに弾道ミサイル 捕虜350人ずつ交換",
@@ -110,6 +110,65 @@
     "title": "ロシア、年末停戦前にウクライナ波状攻撃 各地で大規模停電（ロイター）",
     "url": "https://news.yahoo.co.jp/articles/565cba5eb5d35027e7ab8ccdb40812ccd90eca78",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "大晦日テレビ",
+  "traffic": 5000,
+  "started": "2026-12-30T18:50:00Z",
+  "seen": "2026-12-30T19:02:16Z",
+  "news": [
+   {
+    "title": "「さすがに見飽きた…」年末年始特番ランキング》1位は「歴史的な使命は終わった」の辛辣声も（週刊女性PRIME",
+    "url": "https://news.yahoo.co.jp/articles/d5de415d4a0a0760e536725f1f0e5fe6cd408a9f?page=2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「国宝」初放送、「孤独のグルメ」大晦日SP、「VIVANT スペシャルエディション」など年末年始特番/配信情報",
+    "url": "https://av.watch.impress.co.jp/docs/topic/2167375.html",
+    "source": "Impress Watch"
+   }
+  ]
+ },
+ {
+  "title": "九条の大罪映画",
+  "traffic": 100,
+  "started": "2026-12-30T18:30:00Z",
+  "seen": "2026-12-30T19:02:16Z",
+  "news": [
+   {
+    "title": "【年末年始に見たい】映画ライターのおすすめ「Netflix作品ベスト10」見応えありの日本ドラマを厳選！（All About）",
+    "url": "https://news.yahoo.co.jp/articles/a5ea12dcc955b712c394d44e0ddac1623d21529b?page=2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "Netflix《2026年ヒットランキング》で日本大躍進…『地面師たち』超え1位は？ \"世界で最も観られた\"のは日本の大ヒット作",
+    "url": "https://toyokeizai.net/articles/-/968633?page=2",
+    "source": "東洋經濟"
+   },
+   {
+    "title": "独占インタビュー Netflix坂本和隆氏「業界全体をビルドアップしたい」",
+    "url": "https://xtrend.nikkei.com/atcl/contents/18/00934/00020/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "梶原雄太",
+  "traffic": 100,
+  "started": "2026-12-30T17:50:00Z",
+  "seen": "2026-12-30T19:02:16Z",
+  "news": [
+   {
+    "title": "カジサックに「抗議声明」 有名実業家が“収録中の行動”クレーム「再発防止を強く求めます」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/aa3c97a6c3b15c5ed7be6e077447fee702c1d3d9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【櫻井健太】カジサックが切り抜きのせいにせず謝罪した理由！2800万回拡散された先入観の罠 (2026年12月23日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33136939/",
+    "source": "livedoor"
    }
   ]
  }
