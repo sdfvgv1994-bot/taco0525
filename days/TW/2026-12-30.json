@@ -1555,14 +1555,14 @@
   "title": "2609",
   "traffic": 100,
   "started": "2026-12-30T06:50:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": []
  },
  {
   "title": "黃敏惠",
   "traffic": 5000,
   "started": "2026-12-30T06:40:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": [
    {
     "title": "讚劉方慈「學養俱佳、才貌雙全」 王世堅：是很好的刺客",
@@ -1578,6 +1578,16 @@
     "title": "民進黨徵召劉方慈有陰謀？賴士葆質疑：恐為鞏固這人地位",
     "url": "https://www.nownews.com/news/6904814",
     "source": "NOWnews"
+   },
+   {
+    "title": "鄭麗文「踩小黃鞋」被蔣萬安燒到！他：坐等各種解讀",
+    "url": "https://tw.news.yahoo.com/%E9%84%AD%E9%BA%97%E6%96%87-%E8%B8%A9%E5%B0%8F%E9%BB%83%E9%9E%8B-%E8%A2%AB%E8%94%A3%E8%90%AC%E5%AE%89%E7%87%92%E5%88%B0-%E4%BB%96-%E5%9D%90%E7%AD%89%E5%90%84%E7%A8%AE%E8%A7%A3%E8%AE%80-053958941.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "冷眼集／立委補選戰⋯綠白已起跑 藍還在找選手",
+    "url": "https://udn.com/news/story/125103/9969657",
+    "source": "聯合新聞網"
    }
   ]
  },
@@ -1585,14 +1595,14 @@
   "title": "鸿茅药酒",
   "traffic": 100,
   "started": "2026-12-30T06:40:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": []
  },
  {
   "title": "2317",
   "traffic": 200,
   "started": "2026-12-30T06:40:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": []
  },
  {
@@ -1614,6 +1624,75 @@
   "traffic": 100,
   "started": "2026-12-30T06:30:00Z",
   "seen": "2026-12-30T07:03:07Z",
+  "news": []
+ },
+ {
+  "title": "饒慶鈴",
+  "traffic": 100,
+  "started": "2026-12-30T07:20:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": []
+ },
+ {
+  "title": "iu 演唱會台北",
+  "traffic": 200,
+  "started": "2026-12-30T07:20:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "IU大巨蛋搶票倒數！全場實名制 限定實體票卡曝光",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5687768",
+    "source": "自由時報"
+   },
+   {
+    "title": "IU演唱會1/17開賣！台北場售票時間資訊/票價座位圖/會員優先購/ 實名制規範一次看",
+    "url": "https://www.storm.mg/lifestyle/11195917",
+    "source": "風傳媒"
+   },
+   {
+    "title": "IU出道18年首攻大巨蛋！全場實名制票價曝光 推「限定票卡」太寵粉",
+    "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4072688",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "堂本光一",
+  "traffic": 200,
+  "started": "2026-12-30T07:10:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": []
+ },
+ {
+  "title": "淡水煙火",
+  "traffic": 200,
+  "started": "2026-12-30T07:10:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "2027新北跨年煙火懶人包！淡江大橋首秀、13分14秒跨河煙火時間、最佳觀賞點、交通攻略一次看",
+    "url": "https://news.ebc.net.tw/news/living/588317",
+    "source": "東森"
+   },
+   {
+    "title": "淡水1314跨年煙火「北堤沙灘不開放」 觀賞地點、交管一次看",
+    "url": "https://travel.ettoday.net/article/3297101.htm",
+    "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "告訴我摩根士丹利對台積電先進製程漲價、今年營收預估及目標價的最新報告內容",
+  "traffic": 200,
+  "started": "2026-12-30T07:00:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": []
+ },
+ {
+  "title": "6443",
+  "traffic": 100,
+  "started": "2026-12-30T07:00:00Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": []
  }
 ]

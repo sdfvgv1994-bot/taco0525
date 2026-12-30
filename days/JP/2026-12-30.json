@@ -2685,9 +2685,9 @@
  },
  {
   "title": "偽造",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T06:50:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": [
    {
     "title": "WSJ日本版：中国の偽造品対策が一転、今度は「摘発者」が標的に",
@@ -2800,6 +2800,137 @@
     "title": "YGエンタ統括PD、恒例の年末発表を見送り…新グループのデビュー準備に没頭「作業室から出る暇もない」",
     "url": "https://news.livedoor.com/article/detail/33123014/",
     "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "高橋遥人",
+  "traffic": 100,
+  "started": "2026-12-30T07:20:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "【阪神】ドラ４相羽寛太、ユニホーム姿披露「活躍する準備を」新たな戦闘服で軽快に動く",
+    "url": "https://www.nikkansports.com/baseball/news/202612290001718.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "有馬温泉記念",
+  "traffic": 100,
+  "started": "2026-12-30T07:20:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "有馬記念も東京大賞典も終わった、でも…！ 競馬ファンの視線は尼崎へ「むしろコッチ」“大レースっぽい”一戦に注目",
+    "url": "https://news.yahoo.co.jp/articles/282ea3b77a51e65618edd4aec6a5151b3a67003b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【記事全文】【園田競馬 30日発走 有馬温泉特別】ハイラブレジェンド 52キロで巻き返す",
+    "url": "https://www.sponichi.co.jp/gamble/news/2026/12/29/articles/20261229s00004049156000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "disney+",
+  "traffic": 100,
+  "started": "2026-12-30T07:20:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": []
+ },
+ {
+  "title": "サッカー",
+  "traffic": 2000,
+  "started": "2026-12-30T07:10:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "「完全にアマチュアレベル」痛恨ミスの日本代表GKを現地解説者が糾弾「グローブに石鹸でも塗っていたのではないか」",
+    "url": "https://news.yahoo.co.jp/articles/ff529d2587e2dc25c4513d59852d3d2b57d41035",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "大野雄大",
+  "traffic": 200,
+  "started": "2026-12-30T07:10:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "中日・大野、ベテランの意地 解説陣「あっぱれ」（ベースボールキング）",
+    "url": "https://news.yahoo.co.jp/articles/164412374264627b896d25797497521bdbcac3a6",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "中日・大野雄大、中部運動記者クラブの今年の最優秀選手に 4年ぶり規定投球回到達の左腕、来季は「3年連続での2桁勝利」誓う：中日スポーツ・東京中日スポーツ",
+    "url": "https://www.chunichi.co.jp/article/1359022",
+    "source": "中日新聞"
+   }
+  ]
+ },
+ {
+  "title": "サム・アルトマン",
+  "traffic": 100,
+  "started": "2026-12-30T07:10:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "「AIによる終末の日」が来るのか…アルトマン氏に続きAI開発者も地下シェルター（朝鮮日報日本語版）",
+    "url": "https://news.yahoo.co.jp/articles/3d57640a6ee503a92bdcc7eadfa2203241a36a4f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「チェルノブイリ級のAI災害がくる」…多額投じて要塞築くAI界の大物たち",
+    "url": "https://topics.smt.docomo.ne.jp/article/japanesejoins/world/japanesejoins-359639",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "対艦誘導弾",
+  "traffic": 100,
+  "started": "2026-12-30T07:10:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "海外製の安価な長射程ミサイル、取得費計上見送り 8月に米「バラクーダ」例示、国産開発に351億円（高橋浩祐） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/0ecc6a5c2749773f47f91da33c5104b376424407",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "topix",
+  "traffic": 500,
+  "started": "2026-12-30T07:00:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "TOPIX先物：30日寄り付き＝3.5ポイント安、3968.5ポイント",
+    "url": "https://news.livedoor.com/article/detail/33185908/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "石橋守",
+  "traffic": 200,
+  "started": "2026-12-30T07:00:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": [
+   {
+    "title": "有馬記念12着メイショウタバルは来年も現役続行、次走は「オーナーと相談して…」石橋師（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/425fb888670e420713633ce65c18b4f6ed1a52b9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "武豊「距離はちょっと長い…」 有馬記念でメイショウタバルのハイペース逃げ…レース回顧「悔いはない」",
+    "url": "https://www.sponichi.co.jp/gamble/news/2026/12/29/articles/20261229s00004000053000c.html",
+    "source": "體育日本"
    }
   ]
  }

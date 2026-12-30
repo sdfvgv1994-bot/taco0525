@@ -3128,14 +3128,14 @@
   "title": "louisville vs auburn prediction",
   "traffic": 2000,
   "started": "2026-12-30T06:10:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": []
  },
  {
   "title": "rebecca ferguson",
   "traffic": 200,
   "started": "2026-12-30T06:10:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": [
    {
     "title": "One of Apple TV’s Most-Watched Sci-Fi Series Officially Ends in 2027",
@@ -3146,9 +3146,9 @@
  },
  {
   "title": "ryan gosling movies",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T06:10:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": [
    {
     "title": "'Project Hail Mary' Script: Read The Screenplay By Drew Goddard",
@@ -3161,7 +3161,7 @@
   "title": "lakers schedule",
   "traffic": 1000,
   "started": "2026-12-30T06:00:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": [
    {
     "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
@@ -3191,7 +3191,7 @@
   "title": "fresno weather",
   "traffic": 100,
   "started": "2026-12-30T06:40:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": [
    {
     "title": "Zoo animals hunker down as powerful storm batters Bay Area",
@@ -3209,7 +3209,7 @@
   "title": "lakers standings",
   "traffic": 1000,
   "started": "2026-12-30T06:30:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": [
    {
     "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
@@ -3227,14 +3227,14 @@
   "title": "a24",
   "traffic": 200,
   "started": "2026-12-30T06:30:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": []
  },
  {
   "title": "sfgate",
   "traffic": 100,
   "started": "2026-12-30T06:20:00Z",
-  "seen": "2026-12-30T07:03:07Z",
+  "seen": "2026-12-30T07:32:24Z",
   "news": []
  },
  {
@@ -3249,5 +3249,19 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "911",
+  "traffic": 100,
+  "started": "2026-12-30T07:00:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": []
+ },
+ {
+  "title": "countdown nye",
+  "traffic": 100,
+  "started": "2026-12-30T06:50:00Z",
+  "seen": "2026-12-30T07:32:24Z",
+  "news": []
  }
 ]
