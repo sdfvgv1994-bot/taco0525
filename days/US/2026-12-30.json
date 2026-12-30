@@ -3252,9 +3252,9 @@
  },
  {
   "title": "911",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T07:00:00Z",
-  "seen": "2026-12-30T07:59:42Z",
+  "seen": "2026-12-30T08:32:41Z",
   "news": []
  },
  {
@@ -3268,35 +3268,41 @@
   "title": "miles teller",
   "traffic": 100,
   "started": "2026-12-30T07:40:00Z",
-  "seen": "2026-12-30T07:59:42Z",
+  "seen": "2026-12-30T08:32:41Z",
   "news": []
  },
  {
   "title": "stable ronaldo",
   "traffic": 100,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T07:59:42Z",
+  "seen": "2026-12-30T08:32:41Z",
   "news": []
  },
  {
   "title": "vin diesel",
   "traffic": 100,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T07:59:42Z",
-  "news": []
+  "seen": "2026-12-30T08:32:41Z",
+  "news": [
+   {
+    "title": "Vin Diesel's R-Rated Sci-Fi Action Trilogy Gears Up for New Streaming Home",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/vin-diesels-r-rated-sci-140012520.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "ubisoft",
   "traffic": 100,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T07:59:42Z",
+  "seen": "2026-12-30T08:32:41Z",
   "news": []
  },
  {
   "title": "wendy's",
   "traffic": 2000,
   "started": "2026-12-30T07:20:00Z",
-  "seen": "2026-12-30T07:59:42Z",
+  "seen": "2026-12-30T08:32:41Z",
   "news": [
    {
     "title": "Wendy’s Broke Up With One of Its Biggest Franchisees. Now It’s Keeping Over 163 of the Restaurants: ‘This is Our Dave’s Way Strategy’",
@@ -3309,7 +3315,7 @@
   "title": "malin akerman",
   "traffic": 200,
   "started": "2026-12-30T07:20:00Z",
-  "seen": "2026-12-30T07:59:42Z",
+  "seen": "2026-12-30T08:32:41Z",
   "news": [
    {
     "title": "Cancelled CBS Sitcom Overtakes Netflix’s ‘The Hunting Wives’ on Streaming",
@@ -3328,6 +3334,33 @@
     "title": "California utility giant issues urgent warning as monster storm barrels in",
     "url": "https://www.yahoo.com/news/weather-news/articles/california-utility-giant-issues-urgent-195512013.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "lol",
+  "traffic": 100,
+  "started": "2026-12-30T08:10:00Z",
+  "seen": "2026-12-30T08:32:41Z",
+  "news": []
+ },
+ {
+  "title": "nicki minaj",
+  "traffic": 100,
+  "started": "2026-12-30T08:00:00Z",
+  "seen": "2026-12-30T08:32:41Z",
+  "news": []
+ },
+ {
+  "title": "sfo",
+  "traffic": 100,
+  "started": "2026-12-30T07:50:00Z",
+  "seen": "2026-12-30T08:32:41Z",
+  "news": [
+   {
+    "title": "San Francisco airport expects hours-long delays, some cancellations for in-bound flights",
+    "url": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/",
+    "source": "CBS News"
    }
   ]
  }
