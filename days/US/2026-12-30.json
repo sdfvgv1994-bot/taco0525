@@ -4348,9 +4348,9 @@
  },
  {
   "title": "meghan markle",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T14:30:00Z",
-  "seen": "2026-12-30T15:02:11Z",
+  "seen": "2026-12-30T15:32:00Z",
   "news": [
    {
     "title": "Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’",
@@ -4361,6 +4361,11 @@
     "title": "Prince William and Kate Middleton send clear message about rift with Prince Harry and Meghan Markle in 2026 wrap-up video",
     "url": "https://pagesix.com/2026/12/30/royal-family/prince-william-and-kate-middleton-send-clear-message-about-rift-with-prince-harry-and-meghan-markle-in-2026-wrap-up-video/",
     "source": "Page Six"
+   },
+   {
+    "title": "Prince William and Kate Middleton send clear message about rift with Prince Harry and Meghan Markle in 2026 wrap-up video",
+    "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-kate-middleton-send-142556573.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -4368,7 +4373,7 @@
   "title": "apple tv sci-fi series axed",
   "traffic": 200,
   "started": "2026-12-30T14:30:00Z",
-  "seen": "2026-12-30T15:02:11Z",
+  "seen": "2026-12-30T15:32:00Z",
   "news": [
    {
     "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
@@ -4381,7 +4386,7 @@
   "title": "crwd stock",
   "traffic": 1000,
   "started": "2026-12-30T14:30:00Z",
-  "seen": "2026-12-30T15:02:11Z",
+  "seen": "2026-12-30T15:32:00Z",
   "news": [
    {
     "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
@@ -4397,6 +4402,11 @@
     "title": "Google is the latest victim of a cyberattack",
     "url": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
     "source": "華盛頓郵報"
+   },
+   {
+    "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+    "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+    "source": "紐約時報"
    }
   ]
  },
@@ -4404,7 +4414,7 @@
   "title": "panw stock",
   "traffic": 200,
   "started": "2026-12-30T14:30:00Z",
-  "seen": "2026-12-30T15:02:11Z",
+  "seen": "2026-12-30T15:32:00Z",
   "news": [
    {
     "title": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
@@ -4417,7 +4427,7 @@
   "title": "minnesota",
   "traffic": 200,
   "started": "2026-12-30T14:30:00Z",
-  "seen": "2026-12-30T15:02:11Z",
+  "seen": "2026-12-30T15:32:00Z",
   "news": [
    {
     "title": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
@@ -4430,7 +4440,7 @@
   "title": "andy kim",
   "traffic": 500,
   "started": "2026-12-30T14:20:00Z",
-  "seen": "2026-12-30T15:02:11Z",
+  "seen": "2026-12-30T15:32:00Z",
   "news": []
  },
  {
@@ -4439,5 +4449,67 @@
   "started": "2026-12-30T14:20:00Z",
   "seen": "2026-12-30T15:02:11Z",
   "news": []
+ },
+ {
+  "title": "ina garten",
+  "traffic": 200,
+  "started": "2026-12-30T15:10:00Z",
+  "seen": "2026-12-30T15:32:00Z",
+  "news": [
+   {
+    "title": "Ina Garten swears by this $24 olive oil — and it's finally back on Amazon",
+    "url": "https://www.foxnews.com/deals/olio-santo-lucini-olive-oil-amazon",
+    "source": "Fox News"
+   },
+   {
+    "title": "Chicken Salad Goes From Good To Great When You Follow Ina Garten's Rule For Giving The Meat 'More Flavor'",
+    "url": "https://www.yahoo.com/lifestyle/food-drink/articles/chicken-salad-goes-good-great-022500458.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "pltr",
+  "traffic": 200,
+  "started": "2026-12-30T15:00:00Z",
+  "seen": "2026-12-30T15:32:00Z",
+  "news": [
+   {
+    "title": "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/short-getting-close-says-michael-164831198.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "fed minutes",
+  "traffic": 200,
+  "started": "2026-12-30T15:00:00Z",
+  "seen": "2026-12-30T15:32:00Z",
+  "news": [
+   {
+    "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
+    "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
+    "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "pltr stock",
+  "traffic": 500,
+  "started": "2026-12-30T14:50:00Z",
+  "seen": "2026-12-30T15:32:00Z",
+  "news": [
+   {
+    "title": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
+    "url": "https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
