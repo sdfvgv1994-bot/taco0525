@@ -3368,7 +3368,7 @@
   "title": "ronda rousey",
   "traffic": 200,
   "started": "2026-12-30T08:40:00Z",
-  "seen": "2026-12-30T10:03:02Z",
+  "seen": "2026-12-30T10:32:01Z",
   "news": [
    {
     "title": "Ronda Rousey is Pregnant, Reveals She’s Expecting Baby No 3 on Red Carpet at Chris Jai Alex’s IRONCREW Season III Showcase",
@@ -3394,21 +3394,27 @@
   "title": "brisbane bullets",
   "traffic": 200,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:03:02Z",
-  "news": []
+  "seen": "2026-12-30T10:32:01Z",
+  "news": [
+   {
+    "title": "Cairns Taipans vs. Brisbane Bullets",
+    "url": "https://www.nba.com/watch/video/e0022690418e1001516-taipans-bullets-122726-nbl-full-game",
+    "source": "NBA"
+   }
+  ]
  },
  {
   "title": "南大碎尸案",
   "traffic": 200,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:03:02Z",
+  "seen": "2026-12-30T10:32:01Z",
   "news": []
  },
  {
   "title": "defense rankings week 17",
   "traffic": 1000,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:03:02Z",
+  "seen": "2026-12-30T10:32:01Z",
   "news": [
    {
     "title": "Fantasy football rankings for Week 17: Quarterback",
@@ -3424,6 +3430,11 @@
     "title": "Week 17 Start ’Em, Sit ’Em Quarterbacks",
     "url": "https://www.si.com/fantasy/week-17-start-em-sit-em-quarterbacks",
     "source": "運動畫刊"
+   },
+   {
+    "title": "Getting Defensive: 49ers, Vikings lead Week 17 defense rankings for fantasy championships",
+    "url": "https://www.nbcsports.com/fantasy/football/news/getting-defensive-49ers-vikings-lead-week-17-defense-rankings-for-fantasy-championships",
+    "source": "NBC Sports"
    }
   ]
  },
@@ -3438,7 +3449,7 @@
   "title": "princess kate",
   "traffic": 200,
   "started": "2026-12-30T09:40:00Z",
-  "seen": "2026-12-30T10:03:02Z",
+  "seen": "2026-12-30T10:32:01Z",
   "news": [
    {
     "title": "This Is the Ugly Truth About Kate’s Viral Moment: Royal Guru",
@@ -3456,7 +3467,7 @@
   "title": "jena sims",
   "traffic": 100,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:03:02Z",
+  "seen": "2026-12-30T10:32:01Z",
   "news": [
    {
     "title": "Jena Sims would like you to focus on her bikini birthday, Diletta Leotta takes blowtorch to Maldives & goals",
@@ -3467,6 +3478,62 @@
     "title": "Jena Sims stuns in bikini photos from birthday bash alongside husband Brooks Koepka",
     "url": "https://nypost.com/2026/12/29/sports/brooks-koepkas-model-wife-jena-sims-stuns-in-bikini-photos-from-birthday-bash/",
     "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "dina ruiz",
+  "traffic": 100,
+  "started": "2026-12-30T10:10:00Z",
+  "seen": "2026-12-30T10:32:01Z",
+  "news": [
+   {
+    "title": "Dina Ruiz Reflects on Her ‘Magical’ Marriage to Clint Eastwood After His Passing",
+    "url": "https://people.com/dina-ruiz-reflects-on-magical-marriage-clint-eastwood-after-his-passing-12429774",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "snowfall",
+  "traffic": 100,
+  "started": "2026-12-30T09:50:00Z",
+  "seen": "2026-12-30T10:32:01Z",
+  "news": [
+   {
+    "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+    "url": "https://apnews.com/article/kashmir-india-snowfall-665b5a3b9b8c999fbb7c8959f043aba4",
+    "source": "美聯社"
+   },
+   {
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "url": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+    "source": "BBC"
+   },
+   {
+    "title": "Seven killed in heavy snowfall in Indian Kashmir",
+    "url": "https://www.cnn.com/2026/12/26/asia/india-kashmir-deaths-snow-intl",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "石油",
+  "traffic": 100,
+  "started": "2026-12-30T09:20:00Z",
+  "seen": "2026-12-30T10:32:01Z",
+  "news": []
+ },
+ {
+  "title": "furious",
+  "traffic": 100,
+  "started": "2026-12-30T09:00:00Z",
+  "seen": "2026-12-30T10:32:01Z",
+  "news": [
+   {
+    "title": "Robert Downey Jr. recalls being furious over Gwyneth Paltrow’s towering heels on the “Iron Man” set",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/robert-downey-jr-recalls-being-170000937.html",
+    "source": "Yahoo"
    }
   ]
  }
