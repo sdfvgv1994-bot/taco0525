@@ -922,9 +922,9 @@
  },
  {
   "title": "頭份",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T02:50:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": [
    {
     "title": "苗栗頭份男子陳屍社區花圃 身上多處刀傷 警封鎖現場調查",
@@ -940,6 +940,16 @@
     "title": "頭份兇殺死者身分曝！21歲男大生家門前遭砍死 昨深夜與家人在家",
     "url": "https://www.chinatimes.com/realtimenews/20261230001675-260402",
     "source": "中時"
+   },
+   {
+    "title": "影/苗栗割頸斷腳筋兇案最新！死者為21歲科大學生",
+    "url": "https://tw.news.yahoo.com/%E5%BD%B1-%E8%8B%97%E6%A0%97%E5%89%B2%E9%A0%B8%E6%96%B7%E8%85%B3%E7%AD%8B%E5%85%87%E6%A1%88%E6%9C%80%E6%96%B0-%E6%AD%BB%E8%80%85%E7%82%BA21%E6%AD%B2%E7%A7%91%E5%A4%A7%E5%AD%B8%E7%94%9F-022647219.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "21歲男大生全身血陳屍家門 同住祖父心碎",
+    "url": "https://www.mirrormedia.mg/external/setn_1963818",
+    "source": "鏡週刊"
    }
   ]
  },
@@ -947,7 +957,7 @@
   "title": "嚴陳莉蓮",
   "traffic": 100,
   "started": "2026-12-30T02:50:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": [
    {
     "title": "一個裕隆拚贏面1／接班8年面臨轉型邁入下半場 嚴陳莉蓮拔擢3大將關鍵一次看",
@@ -958,6 +968,11 @@
     "title": "市占衰退讓危機感加劇 活化產線取代整併 裕隆集團三公司換帥 拆解嚴陳變革大計",
     "url": "https://www.businesstoday.com.tw/article/category/183016/post/202612230017/",
     "source": "今周刊"
+   },
+   {
+    "title": "一個「裕隆」集結3命令 嚴陳莉蓮一字訣打破框架",
+    "url": "https://finance.ettoday.net/news/3296851",
+    "source": "ETtoday"
    }
   ]
  },
@@ -965,28 +980,28 @@
   "title": "特斯拉model y",
   "traffic": 100,
   "started": "2026-12-30T02:50:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": []
  },
  {
   "title": "湖人對火箭",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T02:40:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": []
  },
  {
   "title": "南山人壽",
   "traffic": 200,
   "started": "2026-12-30T02:40:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": []
  },
  {
   "title": "疫苗",
   "traffic": 100,
   "started": "2026-12-30T02:40:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": [
    {
     "title": "莫德納打贏專利上訴！新冠專利戰翻盤 政府承包商身分擋下13億美元追加賠償",
@@ -1032,7 +1047,7 @@
   "title": "拓荒者對籃網",
   "traffic": 200,
   "started": "2026-12-30T02:30:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": [
    {
     "title": "NBA／里拉德獲聯盟醫療小組正式放行 缺席14場後對籃網復出",
@@ -1048,6 +1063,11 @@
     "title": "NBA／排除血栓 里拉德今天歸隊開心喊「與兄弟並肩作戰」",
     "url": "https://udn.com/news/story/7002/9970087",
     "source": "聯合新聞網"
+   },
+   {
+    "title": "NBA／里拉德 Damian Lillard 排除血栓疑慮獲准復出！缺陣14場後重返拓荒者戰籃網！",
+    "url": "https://www.juksy.com/article/161937",
+    "source": "JUKSY"
    }
   ]
  },
@@ -1055,7 +1075,7 @@
   "title": "血糖",
   "traffic": 100,
   "started": "2026-12-30T02:30:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": [
    {
     "title": "最新超級食物！「它」能降35%餐後血糖、解便秘、還助眠",
@@ -1066,6 +1086,41 @@
     "title": "30歲前就埋下心肌梗塞禍根 「血糖調節異常」害風險增5成",
     "url": "https://health.ettoday.net/news/3296938",
     "source": "ETtoday"
+   },
+   {
+    "title": "不是收縮or舒張壓！「1血壓數字」害心梗、中風：沒三高也中",
+    "url": "https://health.setn.com/news/1963877",
+    "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "桑提·亞爾達瑪",
+  "traffic": 100,
+  "started": "2026-12-30T03:20:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": []
+ },
+ {
+  "title": "祝鏘博",
+  "traffic": 200,
+  "started": "2026-12-30T02:40:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": [
+   {
+    "title": "楊雅筑傳新戀情惹三角風波！富三代前任抓包情侶裝崩潰| 藝人動態",
+    "url": "https://stars.udn.com/star/story/10089/9969981",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "電到億萬富三代／楊雅筑爆新戀情！搭上億萬小開祝鏘博 私帳曬照捲三角習題",
+    "url": "https://tw.news.yahoo.com/%E9%9B%BB%E5%88%B0%E5%84%84%E8%90%AC%E5%AF%8C%E4%B8%89%E4%BB%A3-%E6%A5%8A%E9%9B%85%E7%AD%91%E7%88%86%E6%96%B0%E6%88%80%E6%83%85-%E6%90%AD%E4%B8%8A%E5%84%84%E8%90%AC%E5%B0%8F%E9%96%8B%E7%A5%9D%E9%8F%98%E5%8D%9A-%E7%A7%81%E5%B8%B3%E6%9B%AC%E7%85%A7%E6%8D%B2%E4%B8%89%E8%A7%92%E7%BF%92%E9%A1%8C-222859310.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "楊雅筑狂電億萬富三代 被爆捲入祝鏘博情愛糾葛",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5687436",
+    "source": "自由時報"
    }
   ]
  }

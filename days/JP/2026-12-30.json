@@ -1659,9 +1659,9 @@
  },
  {
   "title": "高崎線",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T02:50:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": [
    {
     "title": "男性重傷…ホームでふらつき線路に転落、電車にはねられる JR高崎線の駅で朝8時前 運転士が気付きブレーキも間に合わず 男性は会社員、左足と頭を負傷 最大1時間2分の遅れ、1万3千人に影響（埼玉新聞）",
@@ -1677,9 +1677,9 @@
  },
  {
   "title": "支持率",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T02:50:00Z",
-  "seen": "2026-12-30T03:02:26Z",
+  "seen": "2026-12-30T03:32:58Z",
   "news": []
  },
  {
@@ -1803,5 +1803,111 @@
   "started": "2026-12-30T02:40:00Z",
   "seen": "2026-12-30T03:02:26Z",
   "news": []
+ },
+ {
+  "title": "琉球ゴールデンキングス",
+  "traffic": 500,
+  "started": "2026-12-30T03:20:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": [
+   {
+    "title": "琉球ゴールデンキングスに新たな戦力、カナダ代表にも選出されたウイングプレーヤーのコービー・マキューエンが加入",
+    "url": "https://news.yahoo.co.jp/articles/ce305990d07fd1126f95b59a9de10bc0dbd863b8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "プレスリリース：#7 コービー・マキューエン選手 契約のご報告（PR TIMES）",
+    "url": "https://mainichi.jp/articles/20261229/pr2/00m/020/197000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "五十嵐カノア",
+  "traffic": 100,
+  "started": "2026-12-30T03:10:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": [
+   {
+    "title": "スチュアート・ケネディーが大会中に五十嵐カノアを放り投げた！？",
+    "url": "https://topics.smt.docomo.ne.jp/article/surfnews/sports/surfnews-2026-12-29_POSTID104708",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "山内晶大",
+  "traffic": 500,
+  "started": "2026-12-30T03:00:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": []
+ },
+ {
+  "title": "exo-cbx",
+  "traffic": 500,
+  "started": "2026-12-30T03:00:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": []
+ },
+ {
+  "title": "サンリオピューロランド",
+  "traffic": 500,
+  "started": "2026-12-30T03:00:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": [
+   {
+    "title": "ピューロランドがV字回復 背景",
+    "url": "https://news.yahoo.co.jp/pickup/6608137",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "少子化時代にサンリオピューロランドが快進撃 赤字続きから「来場者79万人→155万人」の大逆転",
+    "url": "https://topics.smt.docomo.ne.jp/article/encount/entertainment/encount-1122239?fm=latestnews",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "キングス 対 シクサーズ",
+  "traffic": 200,
+  "started": "2026-12-30T03:00:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": []
+ },
+ {
+  "title": "久保井朝美",
+  "traffic": 100,
+  "started": "2026-12-30T03:00:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": [
+   {
+    "title": "久保井朝美予報士「親友・赤木野々花アナウンサーと久しぶりの共演です」（写真・画像 1/1）",
+    "url": "https://www.sanspo.com/article/20261228-PYNQ5KTIARGG7MJLZ7PPPWYQCQ/photo/F4D6O24GOBJILAYHTOUENRQ5TI/",
+    "source": "產經體育"
+   },
+   {
+    "title": "【紅白】きゃりーぱみゅぱみゅ、母になってから初めての出場「ママ、頑張っているよっていう姿をお届けできたら」（写真・画像 1/1）",
+    "url": "https://www.sanspo.com/article/20261229-6MEJLOZW7NBPJJZDURPTMORHRE/photo/PR5FQTS2HBPYTN4QD2AJGLIW5M/",
+    "source": "產經體育"
+   },
+   {
+    "title": "久保井朝美予報士「親友・赤木野々花アナウンサーと久しぶりの共演です」",
+    "url": "https://www.sanspo.com/article/20261228-PYNQ5KTIARGG7MJLZ7PPPWYQCQ/",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "能登半島地震",
+  "traffic": 100,
+  "started": "2026-12-30T03:00:00Z",
+  "seen": "2026-12-30T03:32:58Z",
+  "news": [
+   {
+    "title": "原発30km圏の全半壊1.4万件 能登",
+    "url": "https://news.yahoo.co.jp/pickup/6608148",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]
