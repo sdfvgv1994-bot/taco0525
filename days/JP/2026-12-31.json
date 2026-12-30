@@ -536,20 +536,25 @@
   "title": "スペースx",
   "traffic": 100,
   "started": "2026-12-30T22:20:00Z",
-  "seen": "2026-12-30T22:32:21Z",
+  "seen": "2026-12-30T23:02:19Z",
   "news": [
    {
     "title": "スペースＸ、アンソロピックのＡＩを秘密裏に利用 「Ｇｒｏｋ」学習に＝報道",
     "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261231003",
     "source": "d menu"
+   },
+   {
+    "title": "米スペースXが「蒸留」 アンソロAIを秘密裏に 報道（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/c83cffbbffc9814de56b3864bb6e1396fa28d21f",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "モーニング",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T22:20:00Z",
-  "seen": "2026-12-30T22:32:21Z",
+  "seen": "2026-12-30T23:02:19Z",
   "news": []
  },
  {
@@ -561,14 +566,19 @@
  },
  {
   "title": "ダウ平均株価",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T22:10:00Z",
-  "seen": "2026-12-30T22:32:21Z",
+  "seen": "2026-12-30T23:02:19Z",
   "news": [
    {
     "title": "NYダウ、続落し493ドル安 半導体・大型ハイテクの一角に売り",
     "url": "https://www.nikkei.com/article/DGXZQOFL3101S0R31C26A2000000/",
     "source": "日經"
+   },
+   {
+    "title": "NY株3日続落493ドル安 AI懸念、節目5万ドル割れ（共同通信）",
+    "url": "https://news.yahoo.co.jp/articles/6d50b4c2452bcbe39f6a7df177a34d128b9e1c0b?source=rss",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -643,6 +653,94 @@
     "title": "初詣はどこに行く？〈2027年 新春お出かけガイド〉（上）",
     "url": "https://topics.smt.docomo.ne.jp/article/tokyo/region/tokyo-538098?page=2",
     "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "野球コーチ",
+  "traffic": 500,
+  "started": "2026-12-30T22:50:00Z",
+  "seen": "2026-12-30T23:02:19Z",
+  "news": [
+   {
+    "title": "中日のコーチ就任打診に「はぁ？」 理由は端的…「自由がない」、消えた野球への情熱（Full-Count）",
+    "url": "https://news.yahoo.co.jp/articles/5c5471086c5d7c75e7bdda05b5148bcca4c43bfb",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "中日のコーチ就任打診に「はぁ？」 理由は端的…「自由がない」、消えた野球への情熱",
+    "url": "https://news.livedoor.com/article/detail/33191287/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "thứ hạng của man utd gặp sunderland",
+  "traffic": 200,
+  "started": "2026-12-30T22:50:00Z",
+  "seen": "2026-12-30T23:02:19Z",
+  "news": []
+ },
+ {
+  "title": "萩尾匡也",
+  "traffic": 200,
+  "started": "2026-12-30T22:40:00Z",
+  "seen": "2026-12-30T23:02:19Z",
+  "news": [
+   {
+    "title": "自由契約でも巨人残留を選択 高橋由伸ヘッドコーチから萩尾匡也への力強い言葉（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/e6898f7e5c28fc79e389f76dfde3b409651f5a8c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【YouTube】由伸ヘッドが水井Ｄに厳しいツッコミ！？ トークイベントの舞台裏にカメラが初潜入【号外報知】",
+    "url": "https://hochi.news/articles/20261227-OHT1T51022.html",
+    "source": "體育報知"
+   }
+  ]
+ },
+ {
+  "title": "朝マックメニュー",
+  "traffic": 200,
+  "started": "2026-12-30T22:40:00Z",
+  "seen": "2026-12-30T23:02:19Z",
+  "news": [
+   {
+    "title": "香港で「朝マック」体験！ 日本にはないご当地メニューも (2026年12月29日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33181443/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "母親",
+  "traffic": 200,
+  "started": "2026-12-30T22:30:00Z",
+  "seen": "2026-12-30T23:02:19Z",
+  "news": []
+ },
+ {
+  "title": "草津白根山",
+  "traffic": 100,
+  "started": "2026-12-30T22:20:00Z",
+  "seen": "2026-12-30T23:02:19Z",
+  "news": []
+ },
+ {
+  "title": "常磐道通行止め",
+  "traffic": 100,
+  "started": "2026-12-30T22:20:00Z",
+  "seen": "2026-12-30T23:02:19Z",
+  "news": [
+   {
+    "title": "【通行止め】常磐道 山元IC～新地IC（上り）事故のため",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3189126?display=1",
+    "source": "TBS"
+   },
+   {
+    "title": "【通行止め解除】常磐道 山元IC〜新地IC（上り）（tbc東北放送）",
+    "url": "https://news.yahoo.co.jp/articles/3f0aa11033efe110fc25a550f2cc402a3f391e6b",
+    "source": "Yahoo!ニュース"
    }
   ]
  }
