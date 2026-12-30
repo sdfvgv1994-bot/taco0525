@@ -2408,14 +2408,14 @@
   "title": "makhi hughes",
   "traffic": 500,
   "started": "2026-12-30T03:10:00Z",
-  "seen": "2026-12-30T03:32:58Z",
+  "seen": "2026-12-30T04:02:28Z",
   "news": []
  },
  {
   "title": "jared mccain",
   "traffic": 500,
   "started": "2026-12-30T03:10:00Z",
-  "seen": "2026-12-30T03:32:58Z",
+  "seen": "2026-12-30T04:02:28Z",
   "news": [
    {
     "title": "Fantasy Basketball Risers: Brandin Podziemski, Jared McCain among players trending up",
@@ -2431,9 +2431,9 @@
  },
  {
   "title": "samford vs alabama",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-30T03:10:00Z",
-  "seen": "2026-12-30T03:32:58Z",
+  "seen": "2026-12-30T04:02:28Z",
   "news": [
    {
     "title": "Samford at Alabama Basketball: Game Central Rundown",
@@ -2444,14 +2444,19 @@
  },
  {
   "title": "tim hardaway jr",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-30T03:10:00Z",
-  "seen": "2026-12-30T03:32:58Z",
+  "seen": "2026-12-30T04:02:28Z",
   "news": [
    {
     "title": "Best bets and top prop plays for Rams-Seahawks on Christmas Day",
     "url": "https://www.espn.com/espn/betting/story/_/id/50871581/nfl-week-16-odds-rams-seahawks-christmas-preview-bets",
     "source": "ESPN"
+   },
+   {
+    "title": "Portland Trail Blazers Encouraged To Target 34-Year-Old Sharpshooter",
+    "url": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-encouraged-target-170140577.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -2472,7 +2477,7 @@
   "title": "vanderbilt basketball",
   "traffic": 200,
   "started": "2026-12-30T03:10:00Z",
-  "seen": "2026-12-30T03:32:58Z",
+  "seen": "2026-12-30T04:02:28Z",
   "news": [
    {
     "title": "Vanderbilt Basketball Beats Alcorn State to Finish Undefeated in Nonconference Play",
@@ -2482,6 +2487,11 @@
    {
     "title": "Game 14: Alcorn State Braves at Vanderbilt Commodores – Open Game Thread",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-14-alcorn-state-braves-003000786.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "No. 8 Vanderbilt stays unbeaten with a 106-71 win over Alcorn State",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-8-vanderbilt-stays-unbeaten-032233837.html",
     "source": "Yahoo"
    }
   ]
@@ -2549,6 +2559,86 @@
     "title": "This baby hippo can't be 'Poppy's little brother' forever. Help name him",
     "url": "https://www.usatoday.com/story/pets-animals/wildlife/2026/12/29/baby-hippo-name-poppy-richmond-zoo/93411556007/",
     "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "seth rogen",
+  "traffic": 200,
+  "started": "2026-12-30T03:40:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "Joyce Carol Oates Body Shames Seth Rogen for Some Reason: “Thoroughly Unattractive”",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "Seth Rogen’s Mom Gets Into X Spat With Famous Writer Who Branded Her Son ‘Thoroughly Unattractive’",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/seth-rogen-mom-gets-x-030302505.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Seth Rogen’s mom slams best-selling author who called him ‘thoroughly unattractive’",
+    "url": "https://ew.com/seth-rogen-mom-slams-author-for-calling-him-thoroughly-unattractive-12428731",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "haaland",
+  "traffic": 1000,
+  "started": "2026-12-30T03:30:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+    "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "carter bryant",
+  "traffic": 500,
+  "started": "2026-12-30T03:20:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "Carter Bryant skies for big dunk",
+    "url": "http://www.espn.com/video/clip/_/id/50897041/carter-bryant-skies-big-dunk",
+    "source": "ESPN"
+   },
+   {
+    "title": "Carter Bryant scores career-high 21 points",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/carter-bryant-scores-career-high-21-points",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "san francisco weather",
+  "traffic": 1000,
+  "started": "2026-12-30T03:20:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "San Francisco residents encouraged to stay home as storm sweeps through Bay Area",
+    "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-storm-sweeps-through-bay-area/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "ralph fiennes",
+  "traffic": 200,
+  "started": "2026-12-30T03:10:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+    "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+    "source": "Deadline"
    }
   ]
  }

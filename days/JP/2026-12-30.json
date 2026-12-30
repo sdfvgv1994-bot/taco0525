@@ -1806,9 +1806,9 @@
  },
  {
   "title": "琉球ゴールデンキングス",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T03:20:00Z",
-  "seen": "2026-12-30T03:32:58Z",
+  "seen": "2026-12-30T04:02:28Z",
   "news": [
    {
     "title": "琉球ゴールデンキングスに新たな戦力、カナダ代表にも選出されたウイングプレーヤーのコービー・マキューエンが加入",
@@ -1826,7 +1826,7 @@
   "title": "五十嵐カノア",
   "traffic": 100,
   "started": "2026-12-30T03:10:00Z",
-  "seen": "2026-12-30T03:32:58Z",
+  "seen": "2026-12-30T04:02:28Z",
   "news": [
    {
     "title": "スチュアート・ケネディーが大会中に五十嵐カノアを放り投げた！？",
@@ -1907,6 +1907,112 @@
     "title": "原発30km圏の全半壊1.4万件 能登",
     "url": "https://news.yahoo.co.jp/pickup/6608148",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ファジアーノ岡山",
+  "traffic": 200,
+  "started": "2026-12-30T03:50:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "岡山、韓国代表DFチョ・ヒョンテクの完全移籍加入を発表「フィジカル的な良さがある」（サッカーキング）",
+    "url": "https://news.yahoo.co.jp/articles/3cf89e72284bbbff90d8f7f61f05dd28a09c3cca",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "投手",
+  "traffic": 100,
+  "started": "2026-12-30T03:50:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": []
+ },
+ {
+  "title": "ハスラー",
+  "traffic": 100,
+  "started": "2026-12-30T03:50:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": []
+ },
+ {
+  "title": "クーパー・フラッグ",
+  "traffic": 200,
+  "started": "2026-12-30T03:40:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": []
+ },
+ {
+  "title": "大晦日 テレビ",
+  "traffic": 100,
+  "started": "2026-12-30T03:40:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "孤独のグルメ、大晦日スペシャルで初の佐賀ロケ どぶろっくも出演 [佐賀県]",
+    "url": "https://www.asahi.com/articles/ASVDW4DVHVDWTTHB003M.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "成田悠輔",
+  "traffic": 200,
+  "started": "2026-12-30T03:30:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "「誰も評価してくれないから、自分で解説を書いた」筒井康隆が明かす、沈黙された「問題作」とは？〈成田悠輔対談〉",
+    "url": "https://news.yahoo.co.jp/articles/37394322ad7fd07526e723eed5ada41c27673757",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【2026年】「ショックだった熱愛報道」ランキング！3位椎名林檎＆成田悠輔、2位池江璃花子＆萩野公介を抑えた1位は？",
+    "url": "https://news.yahoo.co.jp/articles/0c5b627bee0bca3482b30cc162d66a16516ec67a",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "メッシ",
+  "traffic": 200,
+  "started": "2026-12-30T03:30:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "「僕やメッシはもうすぐ表舞台から去るけど、その次はエンバペたちが偉大な選手になるんだ」C・ロナウドの思い｜ラ・リーガ",
+    "url": "https://news.yahoo.co.jp/articles/a5c412c0f1ce66f2f1b4fc2d776cd4ef6c0d514d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「このままの調子を続ければ、難なくバロンドールを獲得できる」…C・ロナウドが後輩エンバペにエール",
+    "url": "https://www.soccer-king.jp/news/world/esp/20261229/2244290.html",
+    "source": "Soccer King"
+   }
+  ]
+ },
+ {
+  "title": "竹内洋輔",
+  "traffic": 100,
+  "started": "2026-12-30T03:30:00Z",
+  "seen": "2026-12-30T04:02:28Z",
+  "news": [
+   {
+    "title": "世界ランク1位・千葉百音が補欠に回る衝撃 中井亜美、島田麻央、住吉りをん選出に露メディアも注目「難しい判断を迫られている」（CoCoKARAnext）",
+    "url": "https://news.yahoo.co.jp/articles/bf8464f8ea9ffcb2947d5208c053afaee943c394",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "フィギュア、りかしんが驚く「チャンスと試練」 条件付きの世界切符",
+    "url": "https://www.asahi.com/articles/ASVDX3HL8VDXPTQP00LM.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "立川志らく「日本シリーズに行けなかったタイガースみたい」 千葉百音の世界フィギュア落選に私見",
+    "url": "https://www.sanspo.com/article/20261229-UNIKV2AFYREVXBW4D33TU6II5Y/",
+    "source": "產經體育"
    }
   ]
  }
