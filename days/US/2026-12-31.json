@@ -559,5 +559,164 @@
   "started": "2026-12-30T18:50:00Z",
   "seen": "2026-12-30T19:32:23Z",
   "news": []
+ },
+ {
+  "title": "man u",
+  "traffic": 1000,
+  "started": "2026-12-30T19:40:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+    "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "guantánamo",
+  "traffic": 200,
+  "started": "2026-12-30T19:40:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "What Is the Guantánamo Bay Base in Cuba?",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay",
+    "url": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "transfer portal 2027",
+  "traffic": 200,
+  "started": "2026-12-30T19:40:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Former Indiana QB Recruit Enters Transfer Portal From SEC",
+    "url": "https://sports.yahoo.com/college-football/articles/former-indiana-qb-recruit-enters-172907692.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jonah jackson",
+  "traffic": 200,
+  "started": "2026-12-30T19:40:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Ben Johnson Updates 3 Bears Injuries Ahead of Detroit Lions Showdown",
+    "url": "https://sports.yahoo.com/nfl/articles/ben-johnson-updates-3-bears-184000788.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Ben Johnson shares injury updates on key Bears starters in Week 17",
+    "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/30/chicago-bears-injury-updates-kyle-monangai-jonah-jackson/93414662007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "epl",
+  "traffic": 5000,
+  "started": "2026-12-30T19:30:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+    "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "premier league schedule",
+  "traffic": 2000,
+  "started": "2026-12-30T19:30:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Premier League: Rashford gives Man Utd early lead, Arsenal visit Fulham, Brentford lead",
+    "url": "https://www.bbc.com/sport/football/live/c34gn2wljzwdt",
+    "source": "BBC"
+   },
+   {
+    "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+    "source": "衛報"
+   },
+   {
+    "title": "Premier League live scores: Latest updates with Manchester United, Arsenal and Liverpool in action - The Athletic",
+    "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/n9tzCloE1ny0/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "marcus rashford",
+  "traffic": 500,
+  "started": "2026-12-30T19:30:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
+    "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
+    "source": "ESPN"
+   },
+   {
+    "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
+    "url": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "What Should Man Utd Do With Marcus Rashford in January?",
+    "url": "https://www.si.com/soccer/what-man-utd-do-marcus-rashford-january",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "aston villa vs liverpool",
+  "traffic": 5000,
+  "started": "2026-12-30T19:20:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+    "source": "BBC"
+   },
+   {
+    "title": "Aston Villa vs Liverpool live updates: Can Reds end 2026 on a high, or will Villa keep climbing?",
+    "url": "https://www.nbcsports.com/soccer/live/aston-villa-vs-liverpool-live-updates-can-reds-end-2026-on-a-high-or-will-villa-keep-climbing",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "ipswich town vs chelsea",
+  "traffic": 5000,
+  "started": "2026-12-30T19:20:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": [
+   {
+    "title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "2028 honda crv",
+  "traffic": 2000,
+  "started": "2026-12-30T19:20:00Z",
+  "seen": "2026-12-30T20:02:35Z",
+  "news": []
  }
 ]
