@@ -3392,5 +3392,194 @@
   "started": "2026-12-30T08:30:00Z",
   "seen": "2026-12-30T09:02:18Z",
   "news": []
+ },
+ {
+  "title": "ワタシは雨、",
+  "traffic": 200,
+  "started": "2026-12-30T09:20:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "アイドルグループのリーダーが急逝、死去当日にXにポスト 悲しみ広がる「急すぎるって」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/250ccd7e578885f6685edd12a186c09a4c184a11",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "アイドル月神酒りつさん、18日に死去「笑って別れた直後」の出来事にメンバー悲痛の声",
+    "url": "https://www.nikkansports.com/entertainment/news/202612260000587.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "紅白歌合戦 2026",
+  "traffic": 2000,
+  "started": "2026-12-30T09:10:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "オープニング企画 『こえていこう、歌とともに。』SPメドレー",
+    "url": "https://www.nhk.or.jp/kouhaku/topics77/topics_20261223-1.html",
+    "source": "NHK"
+   },
+   {
+    "title": "NHK紅白歌合戦、31日開催 ピンク・レディーら出場（共同通信）",
+    "url": "https://news.yahoo.co.jp/articles/36066d26e27fdb03e0060857cee00374102d29c2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白リハ】２年連続大トリのミセス、会いたい人明かす「音楽業界でいろんな伝説を作られた方」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612290002223.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "バカリズム",
+  "traffic": 1000,
+  "started": "2026-12-30T09:10:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "バカリズムとのコラボにネット衝撃…深夜の特番キャストに「豪華!!（爆笑）」「無駄遣いw」「映像がカオス」の声（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/dab59992b379acc3183e60c75d7d519e61466b8b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【マジ歌】東京03角田晃広、来年4月にテレ東で主演ドラマ「やらせてもらうことに…」",
+    "url": "https://www.asahi.com/and/entertainment/17172480",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "【マジ歌】後藤輝基「ジェッタシー」でまさかの“豪華コラボ”「わざわざ来てくれたよ」",
+    "url": "https://www.oricon.co.jp/news/2503228/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "出川哲朗",
+  "traffic": 5000,
+  "started": "2026-12-30T09:10:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "『県民スター栄誉賞』神奈川で井上尚弥ら大物が続々圏外に疑問の声…4万7000人調査で浮き彫りになった、視聴者とのズレ",
+    "url": "https://news.yahoo.co.jp/articles/9e1b032a1ce9ae89b85fa116cd13f290792c879c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "菊池雄星、人生初のバラエティー番組出演で岩手出身ＭＬＢカルテット結成を宣言「来年は麟太郎も入れて４人で出たい」",
+    "url": "https://www.yomiuri.co.jp/culture/hochi/20261229064-OHT1T51288/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "「大谷翔平はスターで菊池雄星はヒーロー」岩手県民がそう語るワケ 日テレ番組で",
+    "url": "https://www.tokyo-sports.co.jp/articles/-/414898",
+    "source": "東京體育"
+   }
+  ]
+ },
+ {
+  "title": "ジャンボたかお",
+  "traffic": 100,
+  "started": "2026-12-30T09:10:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "ジャンボたかお 超大物からの寵愛「芸人さんなんですか？」の初対面から「愛してる…！」まで好感度爆上げ（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/1b284ead7dd7eef13dca82e6ba61625541b20f2c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "和田アキ子「全てが好き！」と大絶賛した芸人とは？両親にも笑顔で「大好きです！」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/25/kiji/20261225s00041000279000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "ジャンボたかお 大物タレントの寵愛を告白「芸人さんなんですか？」の初対面から「ジャンボ愛してる…！」まで好感度爆上げ",
+    "url": "https://www.daily.co.jp/gossip/2026/12/30/0021186780.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "チベット仏教",
+  "traffic": 100,
+  "started": "2026-12-30T09:10:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "【動画】チベット仏教活仏が即位、モンゴル最高権威 ダライ・ラマ14世が認定で中国反発も",
+    "url": "https://www.sankei.com/article/20261229-LTMGXAL3XRPQZOQO5Z4FVEHIRM/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "モナキ",
+  "traffic": 10000,
+  "started": "2026-12-30T09:00:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "「他の3人は“宇宙人”やけど、普通の男の子」年収4桁、離婚歴、戦隊俳優…個性豊かな「モナキ」の中で“最後の1人”に選ばれたメンバーとは？ | 紅白歌合戦の「いま」と「むかし」",
+    "url": "https://bunshun.jp/articles/-/95201",
+    "source": "文春"
+   },
+   {
+    "title": "「言うてもうた」純烈とモナキの仕掛け人、酒井一圭が明かす熱狂戦略",
+    "url": "https://news.yahoo.co.jp/pickup/6608119",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "純烈とプロレス 芸能界で生きるリング体験、自伝出版の酒井一圭「順風満帆が怖い」「モナキもいずれは…」",
+    "url": "https://www.daily.co.jp/gossip/subculture/2026/12/30/0021185785.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "吉村崇",
+  "traffic": 200,
+  "started": "2026-12-30T09:00:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": []
+ },
+ {
+  "title": "とろサーモン久保田",
+  "traffic": 200,
+  "started": "2026-12-30T09:00:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "とろサーモン・久保田かずのぶ、念願の企画がＢＳよしもとで実現 “アラフォー”芸人で「ラケットサークル部」結成（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/c9fa17cdd7039d69dc387d944daa3ce8bea9a0cd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "とろサーモン久保田念願のソフトテニス特番、マユリカ阪本や男ブラ平井が部活のように練習",
+    "url": "https://natalie.mu/owarai/news/705221",
+    "source": "音樂娜塔莉"
+   }
+  ]
+ },
+ {
+  "title": "いのちの党",
+  "traffic": 200,
+  "started": "2026-12-30T09:00:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "「いのちの党」６人中５人が離党届、山本代表は受理せぬ意向…全員比例選出「離党なら議員辞職すべきだ」",
+    "url": "https://news.yahoo.co.jp/articles/721c67cb76d675e80b810121238e9f6b419e1c53",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "いのちの党国会議員が代表一人に 全参院議員が離党届の異常事態",
+    "url": "https://mainichi.jp/articles/20261225/k00/00m/010/364000c",
+    "source": "每日新聞"
+   }
+  ]
  }
 ]

@@ -3268,7 +3268,7 @@
   "title": "miles teller",
   "traffic": 200,
   "started": "2026-12-30T07:40:00Z",
-  "seen": "2026-12-30T09:02:18Z",
+  "seen": "2026-12-30T09:32:49Z",
   "news": []
  },
  {
@@ -3341,21 +3341,21 @@
   "title": "lol",
   "traffic": 100,
   "started": "2026-12-30T08:10:00Z",
-  "seen": "2026-12-30T09:02:18Z",
+  "seen": "2026-12-30T09:32:49Z",
   "news": []
  },
  {
   "title": "nicki minaj",
   "traffic": 100,
   "started": "2026-12-30T08:00:00Z",
-  "seen": "2026-12-30T09:02:18Z",
+  "seen": "2026-12-30T09:32:49Z",
   "news": []
  },
  {
   "title": "sfo",
   "traffic": 100,
   "started": "2026-12-30T07:50:00Z",
-  "seen": "2026-12-30T09:02:18Z",
+  "seen": "2026-12-30T09:32:49Z",
   "news": [
    {
     "title": "San Francisco airport expects hours-long delays, some cancellations for in-bound flights",
@@ -3368,7 +3368,7 @@
   "title": "ronda rousey",
   "traffic": 100,
   "started": "2026-12-30T08:40:00Z",
-  "seen": "2026-12-30T09:02:18Z",
+  "seen": "2026-12-30T09:32:49Z",
   "news": [
    {
     "title": "Ronda Rousey is Pregnant, Reveals She’s Expecting Baby No 3 on Red Carpet at Chris Jai Alex’s IRONCREW Season III Showcase",
@@ -3381,7 +3381,7 @@
   "title": "blueface",
   "traffic": 100,
   "started": "2026-12-30T08:40:00Z",
-  "seen": "2026-12-30T09:02:18Z",
+  "seen": "2026-12-30T09:32:49Z",
   "news": [
    {
     "title": "Blueface's Baby Mama Admits to Pooping on His Porch",
@@ -3389,5 +3389,49 @@
     "source": "TMZ"
    }
   ]
+ },
+ {
+  "title": "brisbane bullets",
+  "traffic": 200,
+  "started": "2026-12-30T08:50:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": []
+ },
+ {
+  "title": "南大碎尸案",
+  "traffic": 100,
+  "started": "2026-12-30T08:50:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": []
+ },
+ {
+  "title": "defense rankings week 17",
+  "traffic": 1000,
+  "started": "2026-12-30T08:50:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": [
+   {
+    "title": "Fantasy football rankings for Week 17: Quarterback",
+    "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902406/nfl-fantasy-football-rankings-2026-qb-quarterback",
+    "source": "ESPN"
+   },
+   {
+    "title": "Fantasy football Week 17 waiver wire: Potential starters and pickups to block your opponent",
+    "url": "https://www.nytimes.com/athletic/7894710/2026/12/29/fantasy-football-waiver-wire-week-17-potential-starters-and-ways-to-block-your-opponent/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Week 17 Start ’Em, Sit ’Em Quarterbacks",
+    "url": "https://www.si.com/fantasy/week-17-start-em-sit-em-quarterbacks",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "flash flooding bay area",
+  "traffic": 5000,
+  "started": "2026-12-30T07:30:00Z",
+  "seen": "2026-12-30T09:32:49Z",
+  "news": []
  }
 ]
