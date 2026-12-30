@@ -3449,7 +3449,7 @@
   "title": "princess kate",
   "traffic": 200,
   "started": "2026-12-30T09:40:00Z",
-  "seen": "2026-12-30T11:02:17Z",
+  "seen": "2026-12-30T11:32:45Z",
   "news": [
    {
     "title": "This Is the Ugly Truth About Kate’s Viral Moment: Royal Guru",
@@ -3483,9 +3483,9 @@
  },
  {
   "title": "dina ruiz",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T10:10:00Z",
-  "seen": "2026-12-30T11:02:17Z",
+  "seen": "2026-12-30T11:32:45Z",
   "news": [
    {
     "title": "Dina Ruiz Reflects on Her ‘Magical’ Marriage to Clint Eastwood After His Passing",
@@ -3501,6 +3501,11 @@
     "title": "Clint Eastwood's Ex-Wife Dina Ruiz Reflects On Their 'Fairytale' Marriage",
     "url": "https://www.yahoo.com/entertainment/videos/clint-eastwoods-ex-wife-dina-100000963.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-ex-wife-dina-074657212.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3508,7 +3513,7 @@
   "title": "snowfall",
   "traffic": 100,
   "started": "2026-12-30T09:50:00Z",
-  "seen": "2026-12-30T11:02:17Z",
+  "seen": "2026-12-30T11:32:45Z",
   "news": [
    {
     "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
@@ -3524,6 +3529,16 @@
     "title": "Seven killed in heavy snowfall in Indian Kashmir",
     "url": "https://www.cnn.com/2026/12/26/asia/india-kashmir-deaths-snow-intl",
     "source": "CNN"
+   },
+   {
+    "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+    "url": "https://www.bbc.com/news/videos/cqj9914kk88ko",
+    "source": "BBC"
+   },
+   {
+    "title": "Extreme snowfall kills at least nine in Kashmir region",
+    "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+    "source": "衛報"
    }
   ]
  },
@@ -3531,7 +3546,7 @@
   "title": "石油",
   "traffic": 100,
   "started": "2026-12-30T09:20:00Z",
-  "seen": "2026-12-30T11:02:17Z",
+  "seen": "2026-12-30T11:32:45Z",
   "news": []
  },
  {
@@ -3551,12 +3566,107 @@
   "title": "mortgage rates today",
   "traffic": 100,
   "started": "2026-12-30T09:30:00Z",
-  "seen": "2026-12-30T11:02:17Z",
+  "seen": "2026-12-30T11:32:45Z",
   "news": [
    {
     "title": "Homebuyers are cringing at a 7% interest rate, and their parents can’t relate. Why it’s so hard to afford a home now",
     "url": "https://finance.yahoo.com/real-estate/articles/homebuyers-cringing-7-interest-rate-111500877.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Mortgage Rates Today: December 30, 2026 – Rates Move Up",
+    "url": "https://www.forbes.com/advisor/mortgages/mortgage-rates-12-30-26/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "power outages sacramento",
+  "traffic": 200,
+  "started": "2026-12-30T11:20:00Z",
+  "seen": "2026-12-30T11:32:45Z",
+  "news": [
+   {
+    "title": "California utility giant issues urgent warning as monster storm barrels in",
+    "url": "https://www.yahoo.com/news/weather-news/articles/california-utility-giant-issues-urgent-195512013.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nathan fillion",
+  "traffic": 2000,
+  "started": "2026-12-30T11:20:00Z",
+  "seen": "2026-12-30T11:32:45Z",
+  "news": [
+   {
+    "title": "'The Rookie North's Jay Ellis Talks Playing Black TV Cop In 2027, More",
+    "url": "https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/",
+    "source": "Deadline"
+   },
+   {
+    "title": "‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)",
+    "url": "https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "kick",
+  "traffic": 1000,
+  "started": "2026-12-30T11:10:00Z",
+  "seen": "2026-12-30T11:32:45Z",
+  "news": [
+   {
+    "title": "Cassy Joy Garcia shares budget-friendly, high-protein recipes",
+    "url": "https://www.yahoo.com/news/videos/cassy-joy-garcia-shares-budget-131548513.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "mongolian buddhist leader",
+  "traffic": 1000,
+  "started": "2026-12-30T11:00:00Z",
+  "seen": "2026-12-30T11:32:45Z",
+  "news": [
+   {
+    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+    "url": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o",
+    "source": "BBC"
+   },
+   {
+    "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
+    "url": "https://www.nbcnews.com/world/asia/mongolia-enthrones-11-year-old-boy-new-spiritual-leader-china-rcna617025",
+    "source": "NBC News"
+   },
+   {
+    "title": "China urges Mongolia to heed its views on Dalai Lama",
+    "url": "https://www.reuters.com/world/china/china-urges-mongolia-heed-its-views-dalai-lama-2026-12-29/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "anthony hill jr",
+  "traffic": 100,
+  "started": "2026-12-30T11:00:00Z",
+  "seen": "2026-12-30T11:32:45Z",
+  "news": [
+   {
+    "title": "Titans’ Anthony Hill got a concussion check after following instruction to jump offside",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-anthony-hill-got-a-concussion-check-after-following-instruction-to-jump-offside",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "How Robert Saleh’s gamesmanship led to concussion check for Titans linebacker - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7894410/2026/12/28/titans-robert-saleh-anthony-hill-concussion-check/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Tennessee Titans linebacker stood in Raiders quarterback's spot in scary scene during Week 16 game",
+    "url": "https://www.foxnews.com/outkick-sports/tennessee-titans-linebacker-stood-raiders-quarterback-spot-scary-scene-week-16-game",
+    "source": "Fox News"
    }
   ]
  }
