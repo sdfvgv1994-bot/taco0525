@@ -4622,16 +4622,16 @@
  },
  {
   "title": "山田孝之",
-  "traffic": 500,
+  "traffic": 5000,
   "started": "2026-12-30T13:20:00Z",
-  "seen": "2026-12-30T13:32:19Z",
+  "seen": "2026-12-30T14:02:44Z",
   "news": []
  },
  {
   "title": "大井町",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T13:20:00Z",
-  "seen": "2026-12-30T13:32:19Z",
+  "seen": "2026-12-30T14:02:44Z",
   "news": [
    {
     "title": "【訃報】神奈川県大井町、熊沢清治町長が死去、５９歳 大動脈解離のため、１２月２２日に就任",
@@ -4644,7 +4644,7 @@
   "title": "千原ジュニア",
   "traffic": 200,
   "started": "2026-12-30T13:20:00Z",
-  "seen": "2026-12-30T13:32:19Z",
+  "seen": "2026-12-30T14:02:44Z",
   "news": [
    {
     "title": "セカンド王者・トット多田 １時間半すべり続けた悪夢 千原ジュニアから痛烈な一言「ごめん、言うわ」リベンジ宣言",
@@ -4796,6 +4796,142 @@
     "title": "グッチの社内会議流出 反発広がる",
     "url": "https://news.yahoo.co.jp/pickup/6608208",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "玉川徹",
+  "traffic": 1000,
+  "started": "2026-12-30T13:50:00Z",
+  "seen": "2026-12-30T14:02:44Z",
+  "news": [
+   {
+    "title": "共産・小池氏、キューバ政府に「心から連帯」 米攻撃巡り「情報収集するまでもなく」違法（産経新聞）",
+    "url": "https://news.yahoo.co.jp/articles/548a8fc710e60a45bdf3413b9123313d1f15f715",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "玉川徹氏 米国のキューバ攻撃巡る高市首相の対応に「巡り巡って、日本のためにはならない」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612290000447.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "かまいたち",
+  "traffic": 500,
+  "started": "2026-12-30T13:50:00Z",
+  "seen": "2026-12-30T14:02:44Z",
+  "news": [
+   {
+    "title": "「おまかせ話食 濱太郎」のワンシーン",
+    "url": "https://natalie.mu/owarai/gallery/news/705210/3061889",
+    "source": "音樂娜塔莉"
+   },
+   {
+    "title": "画像・写真 料理好きのかまいたち濱家・間宮祥太朗・森本慎太郎が、本気の創作料理でもてなす、1日限りの料理店＜おまかせ話食 濱太郎＞(3/3)",
+    "url": "https://thetv.jp/news/detail/1472698/19794489/",
+    "source": "WEB The Television"
+   }
+  ]
+ },
+ {
+  "title": "ケンコバ",
+  "traffic": 200,
+  "started": "2026-12-30T13:50:00Z",
+  "seen": "2026-12-30T14:02:44Z",
+  "news": [
+   {
+    "title": "ケンコバ 豪快キャプテンを救う？“新説”披露「史上最低って言いますけどね、ほんまの史上最低は」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/305b2c38ccada5ab82e55c964ba03f580e87111d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ケンコバ「M-1」人気コンビの奮闘を絶賛「ギアを間違えるぐらい上げないと勝てないと思ったんやろな」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/28/kiji/20261228s00041000111000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "ケンコバ 豪快キャプテンを救う？“新説”披露「史上最低って言いますけどね、ほんまの史上最低は」",
+    "url": "https://news.livedoor.com/article/detail/33186743/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "小籔千豊",
+  "traffic": 200,
+  "started": "2026-12-30T13:50:00Z",
+  "seen": "2026-12-30T14:02:44Z",
+  "news": [
+   {
+    "title": "小籔千豊 吉本退所で後輩に忠告「吉本ええ会社やから絶対に辞めたらアカンで！」（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/f91e366f5e96dc8ee56f4adc01724ae61fc99b32",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "小籔千豊「パートナーシップ契約なんで」吉本退社で来年の恒例年末特番出演どうなる!?自身の思い語る",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/30/kiji/20261230s00041000209000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "小籔千豊 吉本退所を報告 後輩に「絶対辞めたらアカン」 (2026年12月30日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33190120/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "紅白歌合戦 リハーサル",
+  "traffic": 2000,
+  "started": "2026-12-30T13:40:00Z",
+  "seen": "2026-12-30T14:02:44Z",
+  "news": [
+   {
+    "title": "【紅白】芦田愛菜、15年ぶり『マルモリ』リハーサルで痛恨ミス「本番は間違えないように」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/c377266efb3d3918b8207d6d9e87f44a1337f4b2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白リハ】司会の二宮和也 嵐メンバーから「すごいね」と祝福される 「翔ちゃんからは…」やりとり明かす",
+    "url": "https://hochi.news/articles/20261230-OHT1T51197.html",
+    "source": "體育報知"
+   },
+   {
+    "title": "【紅白リハ】『VIVANT』にまつわる演出に言及「お楽しみに」",
+    "url": "https://www.oricon.co.jp/news/2503458/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "秋元強真",
+  "traffic": 100,
+  "started": "2026-12-30T13:40:00Z",
+  "seen": "2026-12-30T14:02:44Z",
+  "news": [
+   {
+    "title": "【RIZIN】シェイドゥラエフ、”岩のような筋肉”で計量パス！「身体、彫刻か！？」秋元強真にも「デカくなった」の声（イーファイト）",
+    "url": "https://news.yahoo.co.jp/articles/b7077c1b6b1e0ec79fa3bcfd2463c97f8f61b5b0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "画像・写真 | 東貴博、妻・安めぐみ＆娘2人との家族4ショット公開「ヤバいね 顔がデレデレ」 2枚目",
+    "url": "https://www.oricon.co.jp/news/2503206/photo/2/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "ビンゴ5 当選番号",
+  "traffic": 200,
+  "started": "2026-12-30T13:30:00Z",
+  "seen": "2026-12-30T14:02:44Z",
+  "news": [
+   {
+    "title": "第503回ビンゴ5の当選番号、抽選結果（2026年12月30日）",
+    "url": "https://www.47news.jp/15454295.html",
+    "source": "共同通信"
    }
   ]
  }
