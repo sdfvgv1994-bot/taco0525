@@ -302,14 +302,14 @@
   "title": "chizaram ezenwata",
   "traffic": 200,
   "started": "2026-12-30T20:20:00Z",
-  "seen": "2026-12-30T21:02:37Z",
+  "seen": "2026-12-30T21:31:52Z",
   "news": []
  },
  {
   "title": "premier league",
   "traffic": 200,
   "started": "2026-12-30T20:00:00Z",
-  "seen": "2026-12-30T20:32:43Z",
+  "seen": "2026-12-30T21:31:52Z",
   "news": []
  },
  {
@@ -367,7 +367,7 @@
   "title": "金融資産",
   "traffic": 100,
   "started": "2026-12-30T20:40:00Z",
-  "seen": "2026-12-30T21:02:37Z",
+  "seen": "2026-12-30T21:31:52Z",
   "news": [
    {
     "title": "純金融資産5000万円以上1億円未満の「準富裕層」は何世帯に1世帯？2年で78万5000世帯増えて400万世帯台に。5つの階層の一覧表も（LIMO）",
@@ -375,5 +375,93 @@
     "source": "Yahoo!ニュース"
    }
   ]
+ },
+ {
+  "title": "湯浅京己",
+  "traffic": 100,
+  "started": "2026-12-30T21:20:00Z",
+  "seen": "2026-12-30T21:31:52Z",
+  "news": [
+   {
+    "title": "阪神 難病からの再起へ…湯浅京己の苦闘「顔が腫れて笑えない…」結婚も明かし来季へ「やれる姿を示す」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/145a23536195017f5bdfe2ed41cd83a5f57063b2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "阪神・湯浅が結婚していた 数え切れない「以心伝心」が起こるお似合い夫婦",
+    "url": "https://www.daily.co.jp/tigers/2026/12/31/0021187815.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "ゴルフ",
+  "traffic": 100,
+  "started": "2026-12-30T21:20:00Z",
+  "seen": "2026-12-30T21:31:52Z",
+  "news": [
+   {
+    "title": "女子ゴルフ・吉田鈴がオフに米国〝留学〟 22歳の冷静な「先行投資」とは（サンケイスポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/dba5f145f0d89e3243c0cf7e7cad9f0a3a919c01",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "playstation plus",
+  "traffic": 100,
+  "started": "2026-12-30T21:10:00Z",
+  "seen": "2026-12-30T21:31:52Z",
+  "news": []
+ },
+ {
+  "title": "佐川急便",
+  "traffic": 200,
+  "started": "2026-12-30T21:00:00Z",
+  "seen": "2026-12-30T21:31:52Z",
+  "news": [
+   {
+    "title": "佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に（ビジネス＋IT）",
+    "url": "https://news.yahoo.co.jp/articles/cbc3d4eb2c1282d3a57b5d916c25b9d452a39813",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "戦闘機",
+  "traffic": 500,
+  "started": "2026-12-30T21:00:00Z",
+  "seen": "2026-12-30T21:31:52Z",
+  "news": [
+   {
+    "title": "ロシア製対空ミサイル撤去 トルコ、米F35戦闘機調達へ配慮（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/91661998ba6f0ea053169a6459fc8b80fbecac75",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "トルコ、ロシア製ミサイルを国外へ搬出 F35調達に向け",
+    "url": "https://www.nikkei.com/article/DGXZQOCB302MK0Q6A231C2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "トルコ、ロシア製防空システムを国外移送 米戦闘機調達へ道",
+    "url": "https://news.infoseek.co.jp/topics/30reutersJAPAN_KBN3XZ0RW/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "man utd đấu với sunderland",
+  "traffic": 200,
+  "started": "2026-12-30T20:50:00Z",
+  "seen": "2026-12-30T21:31:52Z",
+  "news": []
+ },
+ {
+  "title": "liga inggris",
+  "traffic": 100,
+  "started": "2026-12-30T20:20:00Z",
+  "seen": "2026-12-30T21:31:52Z",
+  "news": []
  }
 ]
