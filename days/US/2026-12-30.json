@@ -3040,9 +3040,9 @@
  },
  {
   "title": "quentin grimes",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T05:40:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": [
    {
     "title": "Quentin Grimes drills the triple",
@@ -3135,7 +3135,7 @@
   "title": "rebecca ferguson",
   "traffic": 200,
   "started": "2026-12-30T06:10:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": [
    {
     "title": "One of Apple TV’s Most-Watched Sci-Fi Series Officially Ends in 2027",
@@ -3148,7 +3148,7 @@
   "title": "ryan gosling movies",
   "traffic": 100,
   "started": "2026-12-30T06:10:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": [
    {
     "title": "'Project Hail Mary' Script: Read The Screenplay By Drew Goddard",
@@ -3159,9 +3159,9 @@
  },
  {
   "title": "lakers schedule",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T06:00:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": [
    {
     "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
@@ -3184,7 +3184,70 @@
   "title": "aaron taylor johnson",
   "traffic": 2000,
   "started": "2026-12-30T05:50:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": []
+ },
+ {
+  "title": "fresno weather",
+  "traffic": 100,
+  "started": "2026-12-30T06:40:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "Zoo animals hunker down as powerful storm batters Bay Area",
+    "url": "https://nypost.com/2026/12/27/us-news/zoo-animals-huddle-for-shelter-as-powerful-storm-batters-bay-area/",
+    "source": "紐約郵報"
+   },
+   {
+    "title": "San Francisco Zoolights canceled Sunday due to weather",
+    "url": "https://www.yahoo.com/news/weather-news/articles/san-francisco-zoolights-canceled-sunday-174313789.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "lakers standings",
+  "traffic": 1000,
+  "started": "2026-12-30T06:30:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+    "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis",
+    "source": "ESPN"
+   },
+   {
+    "title": "Luka Doncic vs. Wemby MVP Race Addressed by NBA Execs and More on Giannis, Flagg, Top Contenders",
+    "url": "https://bleacherreport.com/articles/25550165-luka-doncic-vs-wemby-mvp-race-addressed-nba-execs-and-more-giannis-flagg-top-contenders",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "a24",
+  "traffic": 200,
+  "started": "2026-12-30T06:30:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": []
+ },
+ {
+  "title": "sfgate",
+  "traffic": 100,
+  "started": "2026-12-30T06:20:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": []
+ },
+ {
+  "title": "louisville football",
+  "traffic": 2000,
+  "started": "2026-12-30T05:50:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "How to watch Auburn football vs Louisville today | TV, streaming for Gator Bowl",
+    "url": "https://sports.yahoo.com/college-football/articles/watch-auburn-football-vs-louisville-060029882.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]

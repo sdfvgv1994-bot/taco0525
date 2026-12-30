@@ -2524,14 +2524,14 @@
   "title": "山本里菜",
   "traffic": 5000,
   "started": "2026-12-30T06:20:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": []
  },
  {
   "title": "ペットボトルキャップ",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-30T06:20:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": [
    {
     "title": "青いペットボトルキャップは捨てないで！ アイロンで5分加熱すると…… 「これはいいアイデア！」「発想が天才的！」【海外】（1/3） | ハンドメイド ねとらぼ",
@@ -2544,7 +2544,7 @@
   "title": "たむらけんじ",
   "traffic": 200,
   "started": "2026-12-30T06:20:00Z",
-  "seen": "2026-12-30T06:32:53Z",
+  "seen": "2026-12-30T07:03:07Z",
   "news": [
    {
     "title": "たむらけんじ 移住米国で子供誕生を発表「まさか双子が」 53歳、昨年9月に再婚「おもろい人生」（スポニチアネックス）",
@@ -2560,6 +2560,11 @@
     "title": "たむらけんじ 移住先の米国で双子を授かったと発表 (2026年12月30日掲載)",
     "url": "https://news.livedoor.com/topics/detail/33187589/",
     "source": "livedoor"
+   },
+   {
+    "title": "アメリカ在住たむけん53歳で双子の誕生を報告！前妻との間に子どもは3人",
+    "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900207801.html",
+    "source": "朝日電視台"
    }
   ]
  },
@@ -2677,5 +2682,125 @@
   "started": "2026-12-30T06:10:00Z",
   "seen": "2026-12-30T06:32:53Z",
   "news": []
+ },
+ {
+  "title": "偽造",
+  "traffic": 200,
+  "started": "2026-12-30T06:50:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "WSJ日本版：中国の偽造品対策が一転、今度は「摘発者」が標的に",
+    "url": "https://mainichi.jp/articles/20261230/wsj/00m/020/006000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "パンサー向井",
+  "traffic": 100,
+  "started": "2026-12-30T06:50:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "パンサー・向井 冠ラジオでまさかの事態！ 番組スタッフのミスに「聞いたことない!!」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/30/kiji/20261230s00041000175000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "パンサー・向井 冠ラジオでまさかの事態！ 番組スタッフのミスに「聞いたことない!!」",
+    "url": "https://news.infoseek.co.jp/article/sponichin_20261230_0178/",
+    "source": "Infoseek"
+   },
+   {
+    "title": "パンサー・向井 冠ラジオでまさかの事態！ 番組スタッフのミスに「聞いたことない!!」（スポニチ）",
+    "url": "https://mainichi.jp/articles/20261230/spp/sp0/006/193000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "有吉弘行",
+  "traffic": 1000,
+  "started": "2026-12-30T06:40:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": []
+ },
+ {
+  "title": "くら寿司",
+  "traffic": 1000,
+  "started": "2026-12-30T06:30:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "くら寿司「ちいかわ」騒動のその後、4億5400万円の巨額損失…不正に関わった従業員への対応を聞いた",
+    "url": "https://news.yahoo.co.jp/articles/1851264eb0c2d28a11a1c92e932b8d8034fd0b7d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "くら寿司「ちいかわ」騒動 不正に関わった従業員への対応を聞く (2026年12月30日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33186152/",
+    "source": "livedoor"
+   },
+   {
+    "title": "くら寿司、9月中止の「ちいかわ」コラボの抽選景品を変更...エプロン→食事券5000円に 理由は明かさず",
+    "url": "https://www.j-cast.com/photo/2026/12/25520097.html?num=2&in=news.yahoo.co.jp&utm_medium=provide&utm_source=yahoo_news&utm_campaign=news_520097&utm_content=textlink_new",
+    "source": "J-CAST"
+   }
+  ]
+ },
+ {
+  "title": "ねぶた祭り",
+  "traffic": 200,
+  "started": "2026-12-30T06:30:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "ねぶた祭で輩出したCO2をカーボン・オフセット 25団体に拡大（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/e812711d04bafb80bc1c3314ee266c782c8ff90f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "青森：[記者ノート] 囃子練習冬を熱く ：地域ニュース",
+    "url": "https://www.yomiuri.co.jp/local/aomori/news/20261222-GYTNT00001/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "「環境に配慮した祭として続いていくように」青森ねぶた祭で進む地球温暖化対策 ねぶた運行のために排出された二酸化炭素を実質ゼロにするため「カーボン・オフセット」実施",
+    "url": "https://newsdig.tbs.co.jp/articles/atv/3179344",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "bリーグ",
+  "traffic": 200,
+  "started": "2026-12-30T06:30:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "琉球ゴールデンキングスがケビン・ジョーンズとの契約を解除「再び沖縄でプレーする機会をいただけたことを大変嬉しく思います」",
+    "url": "https://news.yahoo.co.jp/articles/52e63d615621665eada64614e791197adeedf38b",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ヤン ヒョンソク",
+  "traffic": 200,
+  "started": "2026-12-30T06:30:00Z",
+  "seen": "2026-12-30T07:03:07Z",
+  "news": [
+   {
+    "title": "YG、新ボーイズグループ＆ガールズグループの同時デビューを予告！大胆な勝負へ（Kstyle）",
+    "url": "https://news.yahoo.co.jp/articles/fa2c7dddf14b523e37fec876b8a9d08fd0bf8712",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "YGエンタ統括PD、恒例の年末発表を見送り…新グループのデビュー準備に没頭「作業室から出る暇もない」",
+    "url": "https://news.livedoor.com/article/detail/33123014/",
+    "source": "livedoor"
+   }
+  ]
  }
 ]
