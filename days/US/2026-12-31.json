@@ -562,9 +562,9 @@
  },
  {
   "title": "man u",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-30T19:40:00Z",
-  "seen": "2026-12-30T20:02:35Z",
+  "seen": "2026-12-30T20:32:43Z",
   "news": [
    {
     "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
@@ -717,6 +717,104 @@
   "traffic": 2000,
   "started": "2026-12-30T19:20:00Z",
   "seen": "2026-12-30T20:02:35Z",
+  "news": []
+ },
+ {
+  "title": "capitals vs islanders",
+  "traffic": 1000,
+  "started": "2026-12-30T20:10:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "NY Islanders' Matchup Against Red Hot Washington Capitals Will Be Important",
+    "url": "https://sports.yahoo.com/nhl/articles/ny-islanders-matchup-against-red-153456645.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "izzi stricker",
+  "traffic": 200,
+  "started": "2026-12-30T20:10:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "Weeks after playing with dad Steve at PNC, Izzi Stricker steps away from golf",
+    "url": "https://sports.yahoo.com/golf/articles/weeks-playing-dad-steve-pnc-173044745.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bruno fernandes",
+  "traffic": 200,
+  "started": "2026-12-30T20:10:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": []
+ },
+ {
+  "title": "boston university basketball",
+  "traffic": 200,
+  "started": "2026-12-30T20:10:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": []
+ },
+ {
+  "title": "epl table",
+  "traffic": 1000,
+  "started": "2026-12-30T20:00:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "Capital gains beckon for Arsenal in Premier League's festive fixture pile-up",
+    "url": "https://www.reuters.com/sports/soccer/capital-gains-beckon-arsenal-premier-leagues-festive-fixture-pile-up-2026-12-24/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "rangers vs dundee",
+  "traffic": 200,
+  "started": "2026-12-30T20:00:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "Rangers vs Dundee LIVE - Scottish Premiership radio, text updates, team news, analysis, reaction & stats",
+    "url": "https://www.bbc.com/sport/football/live/cm0qq085dzj1t",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "dundee utd vs celtic",
+  "traffic": 200,
+  "started": "2026-12-30T20:00:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "Dundee United vs Celtic LIVE - Scottish Premiership radio, text updates, team news, analysis, reaction & stats",
+    "url": "https://www.bbc.com/sport/football/live/c65yy7kd3kv7t",
+    "source": "BBC"
+   },
+   {
+    "title": "Team’s Up – Forrest starts Jota and Hassan on bench",
+    "url": "https://sports.yahoo.com/soccer/articles/team-forrest-starts-jota-hassan-183600696.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "pl",
+  "traffic": 500,
+  "started": "2026-12-30T19:50:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": []
+ },
+ {
+  "title": "sam leavitt",
+  "traffic": 500,
+  "started": "2026-12-30T19:50:00Z",
+  "seen": "2026-12-30T20:32:43Z",
   "news": []
  }
 ]

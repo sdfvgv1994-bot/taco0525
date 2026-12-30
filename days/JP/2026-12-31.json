@@ -179,9 +179,9 @@
  },
  {
   "title": "フラム 対 アーセナル",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-30T19:00:00Z",
-  "seen": "2026-12-30T20:02:35Z",
+  "seen": "2026-12-30T20:32:43Z",
   "news": [
    {
     "title": "フルハムvsアーセナル スタメン発表",
@@ -239,7 +239,7 @@
   "title": "プレミアリーグ",
   "traffic": 2000,
   "started": "2026-12-30T19:50:00Z",
-  "seen": "2026-12-30T20:02:35Z",
+  "seen": "2026-12-30T20:32:43Z",
   "news": [
    {
     "title": "リーズがハルに5発完勝!! 田中碧は先発、連戦考慮とみられて早々に交代（ゲキサカ）",
@@ -255,30 +255,97 @@
  },
  {
   "title": "イプスウィッチ 対 チェルシー",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T19:50:00Z",
-  "seen": "2026-12-30T20:02:35Z",
-  "news": []
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "イプスウィッチvsチェルシー スタメン発表",
+    "url": "https://news.livedoor.com/article/detail/33190972/",
+    "source": "livedoor"
+   }
+  ]
  },
  {
   "title": "fulham vs arsenal",
   "traffic": 500,
   "started": "2026-12-30T19:40:00Z",
-  "seen": "2026-12-30T20:02:35Z",
+  "seen": "2026-12-30T20:32:43Z",
   "news": []
  },
  {
   "title": "プレミアリーグ 試合",
   "traffic": 100,
   "started": "2026-12-30T19:40:00Z",
-  "seen": "2026-12-30T20:02:35Z",
-  "news": []
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "アストン・ビラvsリバプール スタメン発表",
+    "url": "https://news.livedoor.com/article/detail/33190973/",
+    "source": "livedoor"
+   }
+  ]
  },
  {
   "title": "アストン・ビラ 対 リヴァプール",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T19:30:00Z",
-  "seen": "2026-12-30T20:02:35Z",
+  "seen": "2026-12-30T20:32:43Z",
   "news": []
+ },
+ {
+  "title": "chizaram ezenwata",
+  "traffic": 200,
+  "started": "2026-12-30T20:20:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": []
+ },
+ {
+  "title": "premier league",
+  "traffic": 200,
+  "started": "2026-12-30T20:00:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": []
+ },
+ {
+  "title": "熊沢清治町長",
+  "traffic": 2000,
+  "started": "2026-12-30T19:40:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "【訃報】神奈川県大井町、熊沢清治町長が死去、５９歳 大動脈解離のため、１２月２２日に就任",
+    "url": "https://news.yahoo.co.jp/pickup/6608233",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【訃報】神奈川県大井町、熊沢清治町長が死去、５９歳 大動脈解離のため、１２月２２日に就任",
+    "url": "https://topics.smt.docomo.ne.jp/article/kanagawa/region/kanagawa-20261230205000",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "石井琢朗",
+  "traffic": 100,
+  "started": "2026-12-30T19:20:00Z",
+  "seen": "2026-12-30T20:32:43Z",
+  "news": [
+   {
+    "title": "石井琢朗氏 来季の巨人首脳陣で重要なポイントになるコーチの名前「ベンチは締まる」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/61132b00dbd1f2eb949ed47ac7361485b244c590",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "上原浩治氏、巨人松井新監督１年目に期待「面白い来年になるんじゃないか」も課題を指摘",
+    "url": "https://www.nikkansports.com/baseball/photonews/photonews_nsInc_202612270000264-1.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "＜ロッテJr・巨人Jr＞優勝し、記念撮影で笑顔の巨人Jrの選手たち（撮影・須田 麻祐子）",
+    "url": "https://www.sponichi.co.jp/baseball/news/2026/12/30/gazo/20261230s10001173007000p.html",
+    "source": "體育日本"
+   }
+  ]
  }
 ]
