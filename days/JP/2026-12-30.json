@@ -1097,9 +1097,9 @@
  },
  {
   "title": "google gemini",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T00:20:00Z",
-  "seen": "2026-12-30T00:32:38Z",
+  "seen": "2026-12-30T01:03:14Z",
   "news": []
  },
  {
@@ -1236,5 +1236,118 @@
   "started": "2026-12-30T00:00:00Z",
   "seen": "2026-12-30T00:32:38Z",
   "news": []
+ },
+ {
+  "title": "錦織圭",
+  "traffic": 500,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "錦織圭 期待の選手を実名告白「日本人っぽくないメンタル」「かなりいけると思う」＜男子テニス＞（tennis365.net）",
+    "url": "https://news.yahoo.co.jp/articles/cc8b0fce8f61e0318e5747a885c1a37051c48ac9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ATPが公式サイトで今年引退したベストプレーヤー12人を特集。錦織圭を「日本およびアジアの先駆者」として大きく紹介！＜SMASH＞",
+    "url": "https://topics.smt.docomo.ne.jp/article/thedigestweb/sports/thedigestweb-124553",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "ホーネッツ 対 マジック",
+  "traffic": 100,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "生野区火事",
+  "traffic": 100,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "2026",
+  "traffic": 200,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "古賀塔子",
+  "traffic": 100,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "トッテナム日本人は「今後数年で世界最高に」 2027年注目すべき5人に英選出「試合を読む力もある」（FOOTBALL ZONE）",
+    "url": "https://news.yahoo.co.jp/articles/72d5dd2d0e4132922a47088ae2bfbd30799cf5b3",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "｢W杯でスターとなり得るだろう｣なでしこジャパンDF古賀塔子、英紙が選ぶ｢2027年に向けて知っておくべき選手｣5人に選出",
+    "url": "https://topics.smt.docomo.ne.jp/article/footballchannel/sports/footballchannel-1064752",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "規制",
+  "traffic": 100,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "スマホ位置情報、27年の法規制見送りへ 海外の事業者把握に壁",
+    "url": "https://www.nikkei.com/article/DGXZQOUA162WZ0W6A211C2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "高市首相、経済安保法改正「しっかりやる」 自民本部、重要情報保護で提言（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/6e452142bdcd5b75c51ea604374c57c2bdd95759",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "東北道渋滞",
+  "traffic": 100,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "【速報】東北道で渋滞…8キロメートル 事故が相次ぎ、通過に1時間以上（埼玉新聞）",
+    "url": "https://news.yahoo.co.jp/articles/4b92057b19228525ab2553939d1c22ac7b0797cd",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "粗品",
+  "traffic": 100,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "声優",
+  "traffic": 100,
+  "started": "2026-12-30T00:30:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "【 ALS闘病 】声優・津久井教生さん 年内最後の訪問入浴 “バスタオルが魔法の絨毯” に【ニャンちゅう】",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3189449",
+    "source": "TBS"
+   },
+   {
+    "title": "【 ALS闘病 】声優・津久井教生さん クリスマスに赤ワイン「ホロ酔いの感覚になりました」【ニャンちゅう】",
+    "url": "https://news.yahoo.co.jp/articles/967b5e2bca1037259e7a76ea690b7346ae53aa16",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]

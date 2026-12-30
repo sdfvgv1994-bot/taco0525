@@ -1783,5 +1783,114 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "harlan coben",
+  "traffic": 500,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "rutgers basketball",
+  "traffic": 500,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "Rutgers Basketball vs Delaware State Game Thread",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-basketball-vs-delaware-state-211500206.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ella purnell",
+  "traffic": 200,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "norman powell",
+  "traffic": 200,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "sidney crosby",
+  "traffic": 200,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "Wild Competing With Former Stanley Cup Champions For Malkin",
+    "url": "https://sports.yahoo.com/nhl/articles/wild-competing-former-stanley-cup-221021757.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "seth doege",
+  "traffic": 1000,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "marketwatch",
+  "traffic": 200,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish ‘death cross’ pattern",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump",
+    "source": "MarketWatch"
+   },
+   {
+    "title": "S&P 500, Dow Hit First ‘Death Cross’ Since Liberation Day",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/s-p-500-dow-hit-first-death-cross-since-liberation-day-z4R1NlfCDOjmZwMLQioC",
+    "source": "華爾街日報"
+   },
+   {
+    "title": "S&P 500 breaks below its 50-Day moving average: Is it time to buy?",
+    "url": "https://finance.yahoo.com/video/sp-500-breaks-below-its-50-day-moving-average-is-it-time-to-buy-151343532.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "illinois basketball game",
+  "traffic": 200,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "desmond bane",
+  "traffic": 500,
+  "started": "2026-12-30T00:30:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition",
+    "url": "https://www.espn.com/espn/story/_/id/50898970/orlando-magic-desmond-bane-nigerian-influence-nba-recognition",
+    "source": "ESPN"
+   },
+   {
+    "title": "Ex TCU Star Wants Nigerian Basketball Players to Receive More NBA Recognition",
+    "url": "https://sports.yahoo.com/nba/articles/ex-tcu-star-wants-nigerian-180032313.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "iowa state basketball",
+  "traffic": 500,
+  "started": "2026-12-30T00:30:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
  }
 ]

@@ -549,16 +549,16 @@
  },
  {
   "title": "灰熊對馬刺",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T00:20:00Z",
-  "seen": "2026-12-30T00:32:38Z",
+  "seen": "2026-12-30T01:03:14Z",
   "news": []
  },
  {
   "title": "蕭亞軒",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T00:20:00Z",
-  "seen": "2026-12-30T00:32:38Z",
+  "seen": "2026-12-30T01:03:14Z",
   "news": [
    {
     "title": "蕭亞軒傳投資失利 母留遺產分3億入不敷出",
@@ -574,6 +574,11 @@
     "title": "花光遺產弟金援／母留10億遺產分得3億多 蕭亞軒驚傳投資失利、金援男友花光了",
     "url": "https://www.mirrormedia.mg/story/20261229ent002",
     "source": "鏡週刊"
+   },
+   {
+    "title": "花光遺產弟金援2／當「鮮肉菩薩」傷心又破財 蕭亞軒2年5度手術飽受病痛苦",
+    "url": "https://www.mirrormedia.mg/story/20261229ent004",
+    "source": "鏡週刊"
    }
   ]
  },
@@ -588,7 +593,110 @@
   "title": "老鷹對公牛",
   "traffic": 200,
   "started": "2026-12-30T00:00:00Z",
-  "seen": "2026-12-30T00:32:38Z",
+  "seen": "2026-12-30T01:03:14Z",
   "news": []
+ },
+ {
+  "title": "跨年與元旦連假的台灣最新天氣預報及冷氣團影響",
+  "traffic": 5000,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "台中跨年",
+  "traffic": 200,
+  "started": "2026-12-30T00:50:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "1888發煙火迎2027 水湳跨年周邊道路明起封閉",
+    "url": "https://udn.com/news/story/7325/9967753",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "獨行俠對熱火",
+  "traffic": 200,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "「旗子哥」率獨行俠主場迎戰熱火拚5連勝 今日賽事預告與轉播",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5686962",
+    "source": "自由時報"
+   },
+   {
+    "title": "單手空中接力暴扣太狂！米勒吹響黃蜂反攻號角率黃蜂上演22分大逆轉",
+    "url": "https://tw.sports.yahoo.com/news/%E5%96%AE%E6%89%8B%E7%A9%BA%E4%B8%AD%E6%8E%A5%E5%8A%9B%E6%9A%B4%E6%89%A3%E5%A4%AA%E7%8B%82-%E7%B1%B3%E5%8B%92%E5%90%B9%E9%9F%BF%E9%BB%83%E8%9C%82%E5%8F%8D%E6%94%BB%E8%99%9F%E8%A7%92%E7%8E%87%E9%BB%83%E8%9C%82%E4%B8%8A%E6%BC%9422%E5%88%86%E5%A4%A7%E9%80%86%E8%BD%89-030619102.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "NBA／熱火苦吞三連敗！字母哥批全隊「鬥志不夠」：我們必須團結",
+    "url": "https://news.tvbs.com.tw/sports/nba/4071851",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "jordan poole",
+  "traffic": 100,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "王文華",
+  "traffic": 100,
+  "started": "2026-12-30T00:40:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "陶晶瑩酸王文華鐵證曝光 蔡康永看不下去勸誡",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5687442",
+    "source": "自由時報"
+   },
+   {
+    "title": "陶晶瑩「逼走王文華」畫面曝光 蔡康永看不下去勸誡",
+    "url": "https://www.ettoday.net/news/20261230/3296855.htm",
+    "source": "ETtoday"
+   },
+   {
+    "title": "陶晶瑩遭掀21年前舊怨 王文華搭檔主持2個月閃辭",
+    "url": "https://news.nextapple.com/entertainment/20261229/B273EA61DE6D7E8916D474DBD609D978",
+    "source": "壹蘋"
+   }
+  ]
+ },
+ {
+  "title": "google ai程式碼遭駭與美債殖利率突破5%導致美股下跌的最新消息是什麼?",
+  "traffic": 1000,
+  "started": "2026-12-30T00:30:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": []
+ },
+ {
+  "title": "雷霆對公鹿",
+  "traffic": 200,
+  "started": "2026-12-30T00:30:00Z",
+  "seen": "2026-12-30T01:03:14Z",
+  "news": [
+   {
+    "title": "沒斑馬馬刺照電老鷹 火箭遭殘陣雷霆欺",
+    "url": "https://tw.sports.yahoo.com/video/%E6%B2%92%E6%96%91%E9%A6%AC%E9%A6%AC%E5%88%BA%E7%85%A7%E9%9B%BB%E8%80%81%E9%B7%B9-%E7%81%AB%E7%AE%AD%E9%81%AD%E6%AE%98%E9%99%A3%E9%9B%B7%E9%9C%86%E6%AC%BA-084842687.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "從Nikola Topić抗癌奇蹟 讀懂NBA抗癌鬥士的苦難教育哲學",
+    "url": "https://www.sportsv.net/articles/130013",
+    "source": "運動視界"
+   },
+   {
+    "title": "NBA／Jared McCain 本月場均轟下 20.2 分扛起雷霆！總教練憶低潮盛讚：「他絲毫沒有動搖！」",
+    "url": "https://www.juksy.com/article/161415",
+    "source": "JUKSY"
+   }
+  ]
  }
 ]
