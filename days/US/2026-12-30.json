@@ -4221,7 +4221,7 @@
   "title": "denosh bennett",
   "traffic": 2000,
   "started": "2026-12-30T14:10:00Z",
-  "seen": "2026-12-30T14:32:03Z",
+  "seen": "2026-12-30T15:02:11Z",
   "news": [
    {
     "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
@@ -4232,13 +4232,18 @@
  },
  {
   "title": "estados unidos",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-30T14:10:00Z",
-  "seen": "2026-12-30T14:32:03Z",
+  "seen": "2026-12-30T15:02:11Z",
   "news": [
    {
     "title": "Resumen de noticias de la reunión de Trump con líderes latinoamericanos tras ataque a Cuba del 29 de diciembre de 2026",
     "url": "https://cnnespanol.cnn.com/2026/12/29/mundo/live-news/ataque-eeuu-cuba-vivo-trax",
+    "source": "CNN"
+   },
+   {
+    "title": "Trump invitó a sus aliados de América Latina a una cena en Florida. Solo algunos viajaron",
+    "url": "https://cnnespanol.cnn.com/2026/12/29/latinoamerica/trump-ausencias-escudo-americas-cuba-orix",
     "source": "CNN"
    }
   ]
@@ -4247,7 +4252,7 @@
   "title": "heyward reacts steelers culture talk",
   "traffic": 200,
   "started": "2026-12-30T14:10:00Z",
-  "seen": "2026-12-30T14:32:03Z",
+  "seen": "2026-12-30T15:02:11Z",
   "news": [
    {
     "title": "Steelers’ Mike McCarthy dances around culture questions raised by Jaylen Warren, DK Metcalf",
@@ -4340,5 +4345,99 @@
     "source": "華盛頓郵報"
    }
   ]
+ },
+ {
+  "title": "meghan markle",
+  "traffic": 200,
+  "started": "2026-12-30T14:30:00Z",
+  "seen": "2026-12-30T15:02:11Z",
+  "news": [
+   {
+    "title": "Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’",
+    "url": "https://people.com/meghan-markle-had-zero-chill-meeting-james-taylor-12356275",
+    "source": "People"
+   },
+   {
+    "title": "Prince William and Kate Middleton send clear message about rift with Prince Harry and Meghan Markle in 2026 wrap-up video",
+    "url": "https://pagesix.com/2026/12/30/royal-family/prince-william-and-kate-middleton-send-clear-message-about-rift-with-prince-harry-and-meghan-markle-in-2026-wrap-up-video/",
+    "source": "Page Six"
+   }
+  ]
+ },
+ {
+  "title": "apple tv sci-fi series axed",
+  "traffic": 200,
+  "started": "2026-12-30T14:30:00Z",
+  "seen": "2026-12-30T15:02:11Z",
+  "news": [
+   {
+    "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
+    "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
+    "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "crwd stock",
+  "traffic": 1000,
+  "started": "2026-12-30T14:30:00Z",
+  "seen": "2026-12-30T15:02:11Z",
+  "news": [
+   {
+    "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "source": "彭博"
+   },
+   {
+    "title": "What we know after Google AI code stolen in Christmas hack",
+    "url": "https://www.bbc.com/news/videos/c8e33q107pwlo",
+    "source": "BBC"
+   },
+   {
+    "title": "Google is the latest victim of a cyberattack",
+    "url": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
+    "source": "華盛頓郵報"
+   }
+  ]
+ },
+ {
+  "title": "panw stock",
+  "traffic": 200,
+  "started": "2026-12-30T14:30:00Z",
+  "seen": "2026-12-30T15:02:11Z",
+  "news": [
+   {
+    "title": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-stock-closes-above-123217742.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "minnesota",
+  "traffic": 200,
+  "started": "2026-12-30T14:30:00Z",
+  "seen": "2026-12-30T15:02:11Z",
+  "news": [
+   {
+    "title": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "andy kim",
+  "traffic": 500,
+  "started": "2026-12-30T14:20:00Z",
+  "seen": "2026-12-30T15:02:11Z",
+  "news": []
+ },
+ {
+  "title": "líder espiritual",
+  "traffic": 200,
+  "started": "2026-12-30T14:20:00Z",
+  "seen": "2026-12-30T15:02:11Z",
+  "news": []
  }
 ]
