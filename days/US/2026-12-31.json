@@ -112,7 +112,7 @@
   "title": "lily rose depp",
   "traffic": 1000,
   "started": "2026-12-30T17:10:00Z",
-  "seen": "2026-12-30T18:02:38Z",
+  "seen": "2026-12-30T18:32:22Z",
   "news": [
    {
     "title": "‘Werwulf’ audiences flee theaters over horror film’s grisly scenes: ‘I could not stomach it’",
@@ -128,6 +128,11 @@
     "title": "How Robert Eggers Mixes Horror With History in ‘Werwulf’",
     "url": "https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html",
     "source": "紐約時報"
+   },
+   {
+    "title": "The 25 best werewolf movies of all time, ranked",
+    "url": "https://ew.com/best-werewolf-movies-of-all-time-ranked-12424463",
+    "source": "Entertainment Weekly"
    }
   ]
  },
@@ -135,14 +140,14 @@
   "title": "toledo vs michigan",
   "traffic": 5000,
   "started": "2026-12-30T17:00:00Z",
-  "seen": "2026-12-30T18:02:38Z",
+  "seen": "2026-12-30T18:32:22Z",
   "news": []
  },
  {
   "title": "briggs cherry",
   "traffic": 2000,
   "started": "2026-12-30T16:50:00Z",
-  "seen": "2026-12-30T18:02:38Z",
+  "seen": "2026-12-30T18:32:22Z",
   "news": [
    {
     "title": "NFL Week 16 Quick Outs: Seahawks QB Sam Darnold has rediscovered his form",
@@ -165,7 +170,7 @@
   "title": "kate middleton ring stack change",
   "traffic": 2000,
   "started": "2026-12-30T16:50:00Z",
-  "seen": "2026-12-30T18:02:38Z",
+  "seen": "2026-12-30T18:32:22Z",
   "news": [
    {
     "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
@@ -222,7 +227,7 @@
   "title": "donald trump shield of the americas",
   "traffic": 2000,
   "started": "2026-12-30T17:40:00Z",
-  "seen": "2026-12-30T18:02:38Z",
+  "seen": "2026-12-30T18:32:22Z",
   "news": [
    {
     "title": "Trump defends airstrike on Havana, vows to secure a ‘free Cuba’ and says Rubio has delivered U.S. terms — follow live updates",
@@ -235,14 +240,20 @@
   "title": "eagles jalen hurts offseason future",
   "traffic": 200,
   "started": "2026-12-30T17:40:00Z",
-  "seen": "2026-12-30T18:02:38Z",
-  "news": []
+  "seen": "2026-12-30T18:32:22Z",
+  "news": [
+   {
+    "title": "Eagles Slotted at No. 5 in 2027 NFL Draft, and ESPN Says It's an Ideal Time to Target a QB",
+    "url": "https://sports.yahoo.com/nfl/articles/eagles-slotted-no-5-2027-145700849.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "dune 3 official release news",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T17:30:00Z",
-  "seen": "2026-12-30T18:02:38Z",
+  "seen": "2026-12-30T18:32:22Z",
   "news": [
    {
     "title": "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment",
@@ -253,6 +264,11 @@
     "title": "Dune: Part Three film to be released in China despite cancellation of premiere",
     "url": "https://www.bbc.com/news/articles/cvzeede52dldo",
     "source": "BBC"
+   },
+   {
+    "title": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
+    "url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
+    "source": "Variety"
    }
   ]
  },
@@ -260,7 +276,37 @@
   "title": "larry johnson ohio state",
   "traffic": 1000,
   "started": "2026-12-30T17:20:00Z",
-  "seen": "2026-12-30T18:02:38Z",
+  "seen": "2026-12-30T18:32:22Z",
   "news": []
+ },
+ {
+  "title": "next gen honda cr-v spy",
+  "traffic": 1000,
+  "started": "2026-12-30T18:00:00Z",
+  "seen": "2026-12-30T18:32:22Z",
+  "news": []
+ },
+ {
+  "title": "nato",
+  "traffic": 1000,
+  "started": "2026-12-30T17:50:00Z",
+  "seen": "2026-12-30T18:32:22Z",
+  "news": [
+   {
+    "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
+    "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
+    "source": "CBS News"
+   },
+   {
+    "title": "Cuba’s Military Was Once Feared. Now It Struggles Just to Get Fuel.",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
+    "url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015",
+    "source": "華爾街日報"
+   }
+  ]
  }
 ]
