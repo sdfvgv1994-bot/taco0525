@@ -1630,14 +1630,14 @@
   "title": "饒慶鈴",
   "traffic": 200,
   "started": "2026-12-30T07:20:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "iu 演唱會台北",
   "traffic": 200,
   "started": "2026-12-30T07:20:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": [
    {
     "title": "IU大巨蛋搶票倒數！全場實名制 限定實體票卡曝光",
@@ -1713,16 +1713,16 @@
  },
  {
   "title": "請告訴我關於紐約時報報導黃仁勳婚外情、新加坡女商人黃樂及megaspeed公司輝達伺服器交易與遭起訴的最新消息。",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-30T07:40:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "柯莉絲汀",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T07:40:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": [
    {
     "title": "政壇震撼彈！女網紅表態了 爭取代表白營選嘉義市立委補選",
@@ -1743,6 +1743,11 @@
     "title": "網紅柯莉絲汀宣布新動向 爭取民眾黨提名：理想無終點",
     "url": "https://ent.ltn.com.tw/news/breakingnews/5688070",
     "source": "自由時報"
+   },
+   {
+    "title": "柯莉絲汀爭取民眾黨提名戰嘉市立委補選 張啓楷：藍白合兩黨中央決定",
+    "url": "https://money.udn.com/money/story/7307/9971292",
+    "source": "聯合新聞網"
    }
   ]
  },
@@ -1755,9 +1760,9 @@
  },
  {
   "title": "劉品薇",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": [
    {
     "title": "劉方慈劉品薇2026跨年直播倒數 台派青年陪你迎接2027",
@@ -1778,22 +1783,64 @@
  },
  {
   "title": "cmoney",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "電腦病毒",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T07:50:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": [
    {
     "title": "LINE瘋傳稅務審查「恐怖ZIP檔」！老闆一按「整間公司中毒」 自救方法曝",
     "url": "https://tech.udn.com/tech/story/123154/9968017",
     "source": "聯合新聞網"
+   },
+   {
+    "title": "LINE收「稅務審查」別點！官方示警恐藏木馬",
+    "url": "https://tw.news.yahoo.com/line%E6%94%B6-%E7%A8%85%E5%8B%99%E5%AF%A9%E6%9F%A5-%E5%88%A5%E9%BB%9E-%E5%AE%98%E6%96%B9%E7%A4%BA%E8%AD%A6%E6%81%90%E8%97%8F%E6%9C%A8%E9%A6%AC-082838373.html",
+    "source": "Yahoo新聞"
    }
   ]
+ },
+ {
+  "title": "紅包",
+  "traffic": 1000,
+  "started": "2026-12-30T08:50:00Z",
+  "seen": "2026-12-30T09:02:18Z",
+  "news": []
+ },
+ {
+  "title": "江大成",
+  "traffic": 200,
+  "started": "2026-12-30T08:40:00Z",
+  "seen": "2026-12-30T09:02:18Z",
+  "news": [
+   {
+    "title": "恭喜！補教名師徐薇31歲學霸兒宣布閃婚辦婚宴 女方驚人背景曝",
+    "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E6%81%AD%E5%96%9C-%E8%A3%9C%E6%95%99%E5%90%8D%E5%B8%AB%E5%BE%90%E8%96%8731%E6%AD%B2%E5%AD%B8%E9%9C%B8%E5%85%92%E5%AE%A3%E5%B8%83%E9%96%83%E5%A9%9A%E8%BE%A6%E5%A9%9A%E5%AE%B4-%E5%A5%B3%E6%96%B9%E9%A9%9A%E4%BA%BA%E8%83%8C%E6%99%AF%E6%9B%9D-074200710.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "快訊／徐薇升格婆婆獨子娶台大學妹 豪砸200萬包萬豪30桌「不收禮金」",
+    "url": "https://stars.udn.com/star/story/10088/9971136",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "恭喜！補教名師徐薇升格婆婆 31歲學霸兒下週日迎娶超正台大學妹",
+    "url": "https://news.tvbs.com.tw/entertainment/variety/4072893",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "playstation 5",
+  "traffic": 100,
+  "started": "2026-12-30T08:30:00Z",
+  "seen": "2026-12-30T09:02:18Z",
+  "news": []
  }
 ]

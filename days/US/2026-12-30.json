@@ -3266,23 +3266,23 @@
  },
  {
   "title": "miles teller",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T07:40:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "stable ronaldo",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "vin diesel",
   "traffic": 100,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": [
    {
     "title": "Vin Diesel's R-Rated Sci-Fi Action Trilogy Gears Up for New Streaming Home",
@@ -3295,14 +3295,14 @@
   "title": "ubisoft",
   "traffic": 100,
   "started": "2026-12-30T07:30:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "wendy's",
   "traffic": 2000,
   "started": "2026-12-30T07:20:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": [
    {
     "title": "Wendy’s Broke Up With One of Its Biggest Franchisees. Now It’s Keeping Over 163 of the Restaurants: ‘This is Our Dave’s Way Strategy’",
@@ -3341,26 +3341,52 @@
   "title": "lol",
   "traffic": 100,
   "started": "2026-12-30T08:10:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "nicki minaj",
   "traffic": 100,
   "started": "2026-12-30T08:00:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": []
  },
  {
   "title": "sfo",
   "traffic": 100,
   "started": "2026-12-30T07:50:00Z",
-  "seen": "2026-12-30T08:32:41Z",
+  "seen": "2026-12-30T09:02:18Z",
   "news": [
    {
     "title": "San Francisco airport expects hours-long delays, some cancellations for in-bound flights",
     "url": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/",
     "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "ronda rousey",
+  "traffic": 100,
+  "started": "2026-12-30T08:40:00Z",
+  "seen": "2026-12-30T09:02:18Z",
+  "news": [
+   {
+    "title": "Ronda Rousey is Pregnant, Reveals She’s Expecting Baby No 3 on Red Carpet at Chris Jai Alex’s IRONCREW Season III Showcase",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/ronda-rousey-pregnant-reveals-she-055703943.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "blueface",
+  "traffic": 100,
+  "started": "2026-12-30T08:40:00Z",
+  "seen": "2026-12-30T09:02:18Z",
+  "news": [
+   {
+    "title": "Blueface's Baby Mama Admits to Pooping on His Porch",
+    "url": "https://www.tmz.com/2026/12/28/bluefaces-baby-mama-nevaeh-says-she-pooped-on-his-porch/",
+    "source": "TMZ"
    }
   ]
  }
