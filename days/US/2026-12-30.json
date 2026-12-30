@@ -3341,21 +3341,21 @@
   "title": "lol",
   "traffic": 100,
   "started": "2026-12-30T08:10:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": []
  },
  {
   "title": "nicki minaj",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T08:00:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": []
  },
  {
   "title": "sfo",
   "traffic": 100,
   "started": "2026-12-30T07:50:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": [
    {
     "title": "San Francisco airport expects hours-long delays, some cancellations for in-bound flights",
@@ -3366,9 +3366,9 @@
  },
  {
   "title": "ronda rousey",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T08:40:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": [
    {
     "title": "Ronda Rousey is Pregnant, Reveals She’s Expecting Baby No 3 on Red Carpet at Chris Jai Alex’s IRONCREW Season III Showcase",
@@ -3381,7 +3381,7 @@
   "title": "blueface",
   "traffic": 100,
   "started": "2026-12-30T08:40:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": [
    {
     "title": "Blueface's Baby Mama Admits to Pooping on His Porch",
@@ -3394,21 +3394,21 @@
   "title": "brisbane bullets",
   "traffic": 200,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": []
  },
  {
   "title": "南大碎尸案",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": []
  },
  {
   "title": "defense rankings week 17",
   "traffic": 1000,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": [
    {
     "title": "Fantasy football rankings for Week 17: Quarterback",
@@ -3433,5 +3433,41 @@
   "started": "2026-12-30T07:30:00Z",
   "seen": "2026-12-30T09:32:49Z",
   "news": []
+ },
+ {
+  "title": "princess kate",
+  "traffic": 200,
+  "started": "2026-12-30T09:40:00Z",
+  "seen": "2026-12-30T10:03:02Z",
+  "news": [
+   {
+    "title": "This Is the Ugly Truth About Kate’s Viral Moment: Royal Guru",
+    "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ugly-truth-kate-viral-moment-220822091.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Princess Kate’s Christmas Church Walk Spurs On Sussex Squad Criticisms",
+    "url": "https://www.newsweek.com/princess-kate-christmas-church-walk-sussex-squad-criticisms-12886347",
+    "source": "Newsweek"
+   }
+  ]
+ },
+ {
+  "title": "jena sims",
+  "traffic": 100,
+  "started": "2026-12-30T08:50:00Z",
+  "seen": "2026-12-30T10:03:02Z",
+  "news": [
+   {
+    "title": "Jena Sims would like you to focus on her bikini birthday, Diletta Leotta takes blowtorch to Maldives & goals",
+    "url": "https://www.foxnews.com/outkick-sports/jena-sims-focus-bikini-birthday-diletta-leotta-blowtorch-maldives-goals",
+    "source": "Fox News"
+   },
+   {
+    "title": "Jena Sims stuns in bikini photos from birthday bash alongside husband Brooks Koepka",
+    "url": "https://nypost.com/2026/12/29/sports/brooks-koepkas-model-wife-jena-sims-stuns-in-bikini-photos-from-birthday-bash/",
+    "source": "紐約郵報"
+   }
+  ]
  }
 ]

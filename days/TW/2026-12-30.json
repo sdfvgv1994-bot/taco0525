@@ -1810,14 +1810,14 @@
   "title": "紅包",
   "traffic": 1000,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": []
  },
  {
   "title": "江大成",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T08:40:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": [
    {
     "title": "恭喜！補教名師徐薇31歲學霸兒宣布閃婚辦婚宴 女方驚人背景曝",
@@ -1838,21 +1838,26 @@
     "title": "徐薇獨子江大成結婚了！砸200萬包下萬豪 新娘台大學霸身分曝光",
     "url": "https://www.nownews.com/news/6904912",
     "source": "NOWnews"
+   },
+   {
+    "title": "徐薇當婆婆了！豪砸200萬不收禮 台大媳背景超亮眼",
+    "url": "https://star.ettoday.net/news/3297300",
+    "source": "ETtoday"
    }
   ]
  },
  {
   "title": "playstation 5",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T08:30:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": []
  },
  {
   "title": "中信兄弟最新的戰力調整名單有哪些人,徐博瑋轉戰台鋼雄鷹的消息為何?",
   "traffic": 1000,
   "started": "2026-12-30T09:00:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": [
    {
     "title": "中職》2026年倒數第2天 兄弟釋出球員名單出爐",
@@ -1868,6 +1873,16 @@
     "title": "快訊／中信兄弟正式釋出5投手！簽回張志豪、鄭凱文等9人",
     "url": "https://sports.ettoday.net/news/3297263",
     "source": "ETtoday"
+   },
+   {
+    "title": "中職》殘酷！兄弟釋出5投 有人生涯不到1.5年、也有人才20歲",
+    "url": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E8%81%B7-%E6%AE%98%E9%85%B7-%E5%85%84%E5%BC%9F%E9%87%8B%E5%87%BA5%E6%8A%95-%E6%9C%89%E4%BA%BA%E7%94%9F%E6%B6%AF%E4%B8%8D%E5%88%B01-5%E5%B9%B4-090148101.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "中職》4年前選秀前7輪全選投手 兄弟該屆投手剩3人在陣",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5688176",
+    "source": "自由時報"
    }
   ]
  },
@@ -1875,7 +1890,7 @@
   "title": "日月光半導體",
   "traffic": 100,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T09:32:49Z",
+  "seen": "2026-12-30T10:03:02Z",
   "news": []
  },
  {
@@ -1884,5 +1899,89 @@
   "started": "2026-12-30T08:10:00Z",
   "seen": "2026-12-30T09:32:49Z",
   "news": []
+ },
+ {
+  "title": "權喜原離開味全龍小龍女的原因以及明年轉戰其他中職球隊的傳聞",
+  "traffic": 200,
+  "started": "2026-12-30T09:50:00Z",
+  "seen": "2026-12-30T10:03:02Z",
+  "news": [
+   {
+    "title": "權喜原疑被鬥走離開小龍女！李多慧突發自拍「嘴巴拉鍊關起來」",
+    "url": "https://tw.news.yahoo.com/%E6%AC%8A%E5%96%9C%E5%8E%9F%E7%96%91%E8%A2%AB%E9%AC%A5%E8%B5%B0%E9%9B%A2%E9%96%8B%E5%B0%8F%E9%BE%8D%E5%A5%B3-%E6%9D%8E%E5%A4%9A%E6%85%A7%E7%AA%81%E7%99%BC%E8%87%AA%E6%8B%8D-%E5%98%B4%E5%B7%B4%E6%8B%89%E9%8D%8A%E9%97%9C%E8%B5%B7%E4%BE%86-123938205.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "權喜原離隊、李多慧終於發文 IG選歌疑話中有話：偏偏我成了問題",
+    "url": "https://www.nownews.com/news/6904679",
+    "source": "NOWnews"
+   },
+   {
+    "title": "李多慧爆搶C位害權喜原偷哭？小龍女揭兩人真實互動 只看過她為「這事」落淚",
+    "url": "https://news.tvbs.com.tw/entertainment/variety/4072874",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "馬凱",
+  "traffic": 200,
+  "started": "2026-12-30T09:30:00Z",
+  "seen": "2026-12-30T10:03:02Z",
+  "news": []
+ },
+ {
+  "title": "甜品",
+  "traffic": 100,
+  "started": "2026-12-30T09:30:00Z",
+  "seen": "2026-12-30T10:03:02Z",
+  "news": [
+   {
+    "title": "曾表態支持「老人吃麻糬比賽」 花蓮甜點店疑改名市集擺攤繼續賣- 生活",
+    "url": "https://www.chinatimes.com/realtimenews/20261230001432-260405",
+    "source": "中時"
+   },
+   {
+    "title": "挺「老人吃麻糬比賽」被炎上抵制！花蓮甜點店疑改名繼續賣",
+    "url": "https://tw.news.yahoo.com/%E6%8C%BA-%E8%80%81%E4%BA%BA%E5%90%83%E9%BA%BB%E7%B3%AC%E6%AF%94%E8%B3%BD-%E8%A2%AB%E7%82%8E%E4%B8%8A%E6%8A%B5%E5%88%B6-%E8%8A%B1%E8%93%AE%E7%94%9C%E9%BB%9E%E5%BA%97%E7%96%91%E6%94%B9%E5%90%8D%E7%B9%BC%E7%BA%8C%E8%B3%A3-074100705.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "力挺「老人吃麻糬」遭抵制！甜聿家米甜品疑改名復出",
+    "url": "https://ctinews.com/news/items/pRnYPm2NxY",
+    "source": "中天"
+   }
+  ]
+ },
+ {
+  "title": "台南跨年",
+  "traffic": 200,
+  "started": "2026-12-30T09:30:00Z",
+  "seen": "2026-12-30T10:03:02Z",
+  "news": [
+   {
+    "title": "台南跨年交通攻略 接駁車、停車場、台鐵加班車一次看",
+    "url": "https://travel.ettoday.net/article/3296954.htm",
+    "source": "ETtoday"
+   },
+   {
+    "title": "跨年夜湧入大量人潮 永華市政中心周邊道路管制、停車資訊一次看",
+    "url": "https://today.line.me/tw/v3/article/Kwvr69R",
+    "source": "LINE TODAY"
+   }
+  ]
+ },
+ {
+  "title": "line 中毒",
+  "traffic": 1000,
+  "started": "2026-12-30T09:20:00Z",
+  "seen": "2026-12-30T10:03:02Z",
+  "news": [
+   {
+    "title": "LINE瘋傳稅務審查「恐怖ZIP檔」！老闆一按「整間公司中毒」 自救方法曝",
+    "url": "https://tech.udn.com/tech/story/123154/9968017",
+    "source": "聯合新聞網"
+   }
+  ]
  }
 ]
