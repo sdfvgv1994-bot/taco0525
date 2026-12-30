@@ -4521,14 +4521,19 @@
  },
  {
   "title": "louisville vs auburn",
-  "traffic": 50000,
+  "traffic": 100000,
   "started": "2026-12-30T15:30:00Z",
-  "seen": "2026-12-30T16:32:22Z",
+  "seen": "2026-12-30T17:02:19Z",
   "news": [
    {
     "title": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
     "url": "https://www.cbssports.com/betting/news/auburn-louisville-odds-prediction-time-2026-gator-bowl-picks-best-bets/",
     "source": "CBS Sports"
+   },
+   {
+    "title": "Gator Bowl Open Thread: Louisville vs. Auburn",
+    "url": "https://sports.yahoo.com/college-football/articles/gator-bowl-open-thread-louisville-162000971.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -4636,7 +4641,7 @@
   "title": "ben roethlisberger",
   "traffic": 5000,
   "started": "2026-12-30T15:50:00Z",
-  "seen": "2026-12-30T16:32:22Z",
+  "seen": "2026-12-30T17:02:19Z",
   "news": [
    {
     "title": "Ben Roethlisberger, Adrian Peterson among 13 players to advance in voting for Hall of Fame",
@@ -4654,7 +4659,7 @@
   "title": "vxus",
   "traffic": 200,
   "started": "2026-12-30T15:50:00Z",
-  "seen": "2026-12-30T16:32:22Z",
+  "seen": "2026-12-30T17:02:19Z",
   "news": []
  }
 ]
