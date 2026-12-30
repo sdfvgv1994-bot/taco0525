@@ -4514,16 +4514,16 @@
  },
  {
   "title": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-30T15:40:00Z",
-  "seen": "2026-12-30T16:02:35Z",
+  "seen": "2026-12-30T16:32:22Z",
   "news": []
  },
  {
   "title": "louisville vs auburn",
-  "traffic": 20000,
+  "traffic": 50000,
   "started": "2026-12-30T15:30:00Z",
-  "seen": "2026-12-30T16:02:35Z",
+  "seen": "2026-12-30T16:32:22Z",
   "news": [
    {
     "title": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
@@ -4536,18 +4536,23 @@
   "title": "nebraska football",
   "traffic": 500,
   "started": "2026-12-30T15:30:00Z",
-  "seen": "2026-12-30T16:02:35Z",
+  "seen": "2026-12-30T16:32:22Z",
   "news": []
  },
  {
   "title": "djt stock",
   "traffic": 200,
   "started": "2026-12-30T15:30:00Z",
-  "seen": "2026-12-30T16:02:35Z",
+  "seen": "2026-12-30T16:32:22Z",
   "news": [
    {
     "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
     "url": "https://finance.yahoo.com/markets/stocks/articles/president-donald-trumps-3-largest-072002912.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "How to Play Trump Media Stock as DJT Continues to Crash Despite Bitcoin’s Recovery",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/play-trump-media-stock-djt-170208863.html",
     "source": "Yahoo"
    }
   ]
@@ -4556,11 +4561,16 @@
   "title": "palantir stock",
   "traffic": 200,
   "started": "2026-12-30T15:30:00Z",
-  "seen": "2026-12-30T16:02:35Z",
+  "seen": "2026-12-30T16:32:22Z",
   "news": [
    {
     "title": "Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-alex-karp-refounded-company-054248224.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Prediction: Palantir’s Next Chapter Could Rewrite Its Wall Street Story",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-palantir-next-chapter-could-160429139.html",
     "source": "Yahoo"
    }
   ]
@@ -4621,5 +4631,30 @@
     "source": "CBS Sports"
    }
   ]
+ },
+ {
+  "title": "ben roethlisberger",
+  "traffic": 5000,
+  "started": "2026-12-30T15:50:00Z",
+  "seen": "2026-12-30T16:32:22Z",
+  "news": [
+   {
+    "title": "Ben Roethlisberger, Adrian Peterson among 13 players to advance in voting for Hall of Fame",
+    "url": "https://www.nfl.com/news/ben-roethlisberger-adrian-peterson-among-13-players-to-advance-in-voting-for-hall-of-fame",
+    "source": "NFL"
+   },
+   {
+    "title": "Does Eli Manning deserve to be in the Hall of Fame?",
+    "url": "https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "vxus",
+  "traffic": 200,
+  "started": "2026-12-30T15:50:00Z",
+  "seen": "2026-12-30T16:32:22Z",
+  "news": []
  }
 ]
