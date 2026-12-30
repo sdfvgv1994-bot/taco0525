@@ -311,27 +311,37 @@
  },
  {
   "title": "man utd vs sunderland",
-  "traffic": 5000,
+  "traffic": 20000,
   "started": "2026-12-30T18:40:00Z",
-  "seen": "2026-12-30T19:02:16Z",
+  "seen": "2026-12-30T19:32:23Z",
   "news": [
    {
     "title": "Man Utd vs. Sunderland—Preview, Predictions: Red Devils Aim to Build End of Year Momentum",
     "url": "https://www.si.com/soccer/man-utd-vs-sunderland-preview-predictions-premier-league-12-30-26",
     "source": "運動畫刊"
+   },
+   {
+    "title": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+    "source": "BBC"
    }
   ]
  },
  {
   "title": "fulham vs arsenal",
-  "traffic": 2000,
+  "traffic": 20000,
   "started": "2026-12-30T18:40:00Z",
-  "seen": "2026-12-30T19:02:16Z",
+  "seen": "2026-12-30T19:32:23Z",
   "news": [
    {
     "title": "Fulham vs Arsenal: Premier League preview, team news, stats & head-to-head",
     "url": "https://www.bbc.com/sport/football/live/cqj66z19e67gt",
     "source": "BBC"
+   },
+   {
+    "title": "Fulham vs. Arsenal—Preview, Predictions: Impossible to Look Past Statement Away Win",
+    "url": "https://www.si.com/soccer/fulham-vs-arsenal-preview-predictions-premier-league-12-30-26",
+    "source": "運動畫刊"
    }
   ]
  },
@@ -446,6 +456,108 @@
   "traffic": 200,
   "started": "2026-12-30T18:10:00Z",
   "seen": "2026-12-30T19:02:16Z",
+  "news": []
+ },
+ {
+  "title": "jesse legree",
+  "traffic": 1000,
+  "started": "2026-12-30T19:10:00Z",
+  "seen": "2026-12-30T19:32:23Z",
+  "news": [
+   {
+    "title": "Freshman of the Year Jesse Legree expected to leave Oregon State, enter transfer portal",
+    "url": "https://www.cbssports.com/college-football/news/freshman-of-the-year-jesse-legree-expected-to-leave-oregon-state-enter-transfer-portal/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Despite midseason re-signing announcement, star Oregon State WR Jesse Legree reportedly entering transfer portal",
+    "url": "https://sports.yahoo.com/college-football/breaking-news/article/despite-midseason-re-signing-announcement-star-oregon-state-wr-jesse-legree-reportedly-entering-transfer-portal-191322208.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nebraska basketball",
+  "traffic": 500,
+  "started": "2026-12-30T19:10:00Z",
+  "seen": "2026-12-30T19:32:23Z",
+  "news": []
+ },
+ {
+  "title": "student loan forgiveness news",
+  "traffic": 200,
+  "started": "2026-12-30T19:10:00Z",
+  "seen": "2026-12-30T19:32:23Z",
+  "news": [
+   {
+    "title": "Education Department Is Reinstating Forgiven Student Loans, Senators Warn",
+    "url": "https://www.forbes.com/sites/adamminsky/2026/12/30/education-department-is-reinstating-forgiven-student-loans-senators-warn/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "adenoviruses",
+  "traffic": 200,
+  "started": "2026-12-30T19:10:00Z",
+  "seen": "2026-12-30T19:32:23Z",
+  "news": [
+   {
+    "title": "Adenovirus: Your ‘mystery virus’ probably isn’t a mystery after all",
+    "url": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971",
+    "source": "NBC News"
+   },
+   {
+    "title": "Rates of respiratory viruses are high, but there's no \"mystery illness\" this winter, doctors say",
+    "url": "https://www.cbsnews.com/news/respiratory-virus-winter-mystery-illness/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "penn state vs kentucky",
+  "traffic": 50000,
+  "started": "2026-12-30T19:00:00Z",
+  "seen": "2026-12-30T19:32:23Z",
+  "news": [
+   {
+    "title": "Kentucky vs. Penn State game discussion and pregame reading",
+    "url": "https://sports.yahoo.com/college-football/articles/kentucky-vs-penn-state-game-190253027.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ezenwata",
+  "traffic": 20000,
+  "started": "2026-12-30T19:00:00Z",
+  "seen": "2026-12-30T19:32:23Z",
+  "news": [
+   {
+    "title": "Ipswich vs. Chelsea—Preview, Predictions: Blues to Finish the Year in Style",
+    "url": "https://www.si.com/soccer/ipswich-vs-chelsea-preview-predictions-premier-league-12-30-26",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "bowl game college football",
+  "traffic": 2000,
+  "started": "2026-12-30T19:00:00Z",
+  "seen": "2026-12-30T19:32:23Z",
+  "news": [
+   {
+    "title": "College football bowl game schedule today: CFP preview of Fiesta Bowl, two games on Dec. 30",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/30/what-college-football-bowl-games-are-today/93408490007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "heather thompson day",
+  "traffic": 200,
+  "started": "2026-12-30T18:50:00Z",
+  "seen": "2026-12-30T19:32:23Z",
   "news": []
  }
 ]
