@@ -2771,5 +2771,116 @@
     "source": "TODAY"
    }
   ]
+ },
+ {
+  "title": "brad keselowski",
+  "traffic": 200,
+  "started": "2026-12-30T04:40:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": [
+   {
+    "title": "Brad Keselowski’s 2027 Plans Put His Penske Past Back in the Spotlight",
+    "url": "https://sports.yahoo.com/nascar/articles/brad-keselowski-2027-plans-put-022742810.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "zach lavine",
+  "traffic": 200,
+  "started": "2026-12-30T04:40:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": []
+ },
+ {
+  "title": "california storms flooding",
+  "traffic": 2000,
+  "started": "2026-12-30T04:30:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": [
+   {
+    "title": "California storms: Flooding rain, feet of Sierra snow",
+    "url": "https://weather.com/2026/12/29/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow",
+    "source": "Weather Channel"
+   },
+   {
+    "title": "Soggy New Year: Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain Across L.A.",
+    "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+    "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "fred vanvleet",
+  "traffic": 200,
+  "started": "2026-12-30T04:30:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": [
+   {
+    "title": "Thunder crush Rockets as 17.5-point 'dogs in season's largest upset",
+    "url": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "darius acuff jr.",
+  "traffic": 200,
+  "started": "2026-12-30T04:30:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": [
+   {
+    "title": "Kings Rookie Acuff Jr. Praises Interim Coach Woodson",
+    "url": "https://sports.yahoo.com/nba/articles/kings-rookie-acuff-jr-praises-014204763.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "san jose weather",
+  "traffic": 200,
+  "started": "2026-12-30T04:30:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": []
+ },
+ {
+  "title": "wayne gretzky",
+  "traffic": 500,
+  "started": "2026-12-30T04:20:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": []
+ },
+ {
+  "title": "burt reynolds",
+  "traffic": 200,
+  "started": "2026-12-30T04:20:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": [
+   {
+    "title": "Burt Reynolds Said He and Clint Eastwood Were Fired on the Same Day. Even His Correction Was Years Off",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/burt-reynolds-said-clint-eastwood-231531341.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "diogenes vinicius",
+  "traffic": 200,
+  "started": "2026-12-30T04:20:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": []
+ },
+ {
+  "title": "sengun",
+  "traffic": 200,
+  "started": "2026-12-30T04:10:00Z",
+  "seen": "2026-12-30T05:02:46Z",
+  "news": [
+   {
+    "title": "Rockets’ Alperen Sengun Sends Clear Message Ahead of Lakers Game",
+    "url": "https://sports.yahoo.com/nba/articles/rockets-alperen-sengun-sends-clear-044356682.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
