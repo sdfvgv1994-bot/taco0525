@@ -2641,5 +2641,135 @@
     "source": "Deadline"
    }
   ]
+ },
+ {
+  "title": "magnus carlsen",
+  "traffic": 2000,
+  "started": "2026-12-30T04:10:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": []
+ },
+ {
+  "title": "zac efron",
+  "traffic": 500,
+  "started": "2026-12-30T04:00:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "Dylan Efron Posts Rare Family Photo with Zac Efron and Their Siblings Celebrating Christmas",
+    "url": "https://people.com/dylan-efron-shares-rare-family-pic-with-zac-efron-and-their-siblings-12427460",
+    "source": "People"
+   },
+   {
+    "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
+    "url": "https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/",
+    "source": "Deadline"
+   },
+   {
+    "title": "Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)",
+    "url": "https://ew.com/will-ferrell-zac-efron-judgment-day-first-look-12328053",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "alperen sengun",
+  "traffic": 200,
+  "started": "2026-12-30T04:00:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "Rockets’ Alperen Sengun Sends Clear Message Ahead of Lakers Game",
+    "url": "https://sports.yahoo.com/nba/articles/rockets-alperen-sengun-sends-clear-044356682.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "elle fanning",
+  "traffic": 200,
+  "started": "2026-12-30T04:00:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": []
+ },
+ {
+  "title": "mark ruffalo",
+  "traffic": 200,
+  "started": "2026-12-30T04:00:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+    "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+    "source": "NPR"
+   },
+   {
+    "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+    "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "connections hint dec 29",
+  "traffic": 200,
+  "started": "2026-12-30T04:00:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "NYT Connections Answers for December 29, 2026",
+    "url": "https://www.nytimes.com/2026/12/28/crosswords/connections-companion-1297.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Connections: Sports Edition today: Hints and answers for Dec. 29, 2026, puzzle No. 827",
+    "url": "https://www.nytimes.com/athletic/7895450/2026/12/29/connections-sports-edition-hints-answers-dec-29-2026/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "bradley basketball",
+  "traffic": 200,
+  "started": "2026-12-30T03:50:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": []
+ },
+ {
+  "title": "haaland new mexico",
+  "traffic": 200,
+  "started": "2026-12-30T03:50:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": []
+ },
+ {
+  "title": "pge power outage",
+  "traffic": 200,
+  "started": "2026-12-30T03:50:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": []
+ },
+ {
+  "title": "conan o'brien apologizes willem dafoe",
+  "traffic": 200,
+  "started": "2026-12-30T03:40:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
+    "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "Conan O’Brien apologizes to Willem Dafoe for creating a fake ‘beef’ between them: ‘I just doubled down on it’",
+    "url": "https://ew.com/conan-obrien-apologizes-willem-dafoe-creating-fake-feud-12428053",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Conan O’Brien Reveals He Made Up Fake Beef With Willem Dafoe",
+    "url": "https://www.today.com/video/conan-o-brien-reveals-he-made-up-fake-beef-with-willem-dafoe-276029509540",
+    "source": "TODAY"
+   }
+  ]
  }
 ]

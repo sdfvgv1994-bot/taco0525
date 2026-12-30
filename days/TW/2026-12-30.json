@@ -924,7 +924,7 @@
   "title": "頭份",
   "traffic": 1000,
   "started": "2026-12-30T02:50:00Z",
-  "seen": "2026-12-30T04:02:28Z",
+  "seen": "2026-12-30T04:32:14Z",
   "news": [
    {
     "title": "苗栗頭份男子陳屍社區花圃 身上多處刀傷 警封鎖現場調查",
@@ -985,7 +985,7 @@
   "title": "特斯拉model y",
   "traffic": 200,
   "started": "2026-12-30T02:50:00Z",
-  "seen": "2026-12-30T04:02:28Z",
+  "seen": "2026-12-30T04:32:14Z",
   "news": []
  },
  {
@@ -1103,7 +1103,7 @@
   "title": "桑提·亞爾達瑪",
   "traffic": 200,
   "started": "2026-12-30T03:20:00Z",
-  "seen": "2026-12-30T04:02:28Z",
+  "seen": "2026-12-30T04:32:14Z",
   "news": []
  },
  {
@@ -1133,7 +1133,7 @@
   "title": "退休金",
   "traffic": 200,
   "started": "2026-12-30T03:50:00Z",
-  "seen": "2026-12-30T04:02:28Z",
+  "seen": "2026-12-30T04:32:14Z",
   "news": [
    {
     "title": "繳了一輩子保費！退休金卻縮水 65歲男一查驚覺是30年前這件事害的",
@@ -1172,9 +1172,98 @@
  },
  {
   "title": "唐納·川普",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T03:30:00Z",
-  "seen": "2026-12-30T04:02:28Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": []
+ },
+ {
+  "title": "阮慕驊",
+  "traffic": 1000,
+  "started": "2026-12-30T04:20:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "104萬受益人爽翻！阮慕驊喊「這黑馬ETF」報酬率飆40%...比0050、006208更有料2027台股交戰守則曝光",
+    "url": "https://tw.stock.yahoo.com/news/104%E8%90%AC%E5%8F%97%E7%9B%8A%E4%BA%BA%E7%88%BD%E7%BF%BB-%E9%98%AE%E6%85%95%E9%A9%8A%E5%96%8A-%E9%80%99%E9%BB%91%E9%A6%ACetf-%E5%A0%B1%E9%85%AC%E7%8E%87%E9%A3%8640-%E6%AF%940050-011500294.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "台股全年漲30％散戶卻慘賠？阮慕驊揭「2大盲點」 點名009816狂賺40％勝過0050",
+    "url": "https://wantrich.chinatimes.com/news/20261230900004-420401",
+    "source": "中時"
+   },
+   {
+    "title": "國泰證期:明年台股上肥下瘦，台積電法說將成轉折",
+    "url": "https://www.moneydj.com/funddj/ya/yp050000.djhtm?a=e8371cc3-653f-48c1-b2ac-897bc1b97230",
+    "source": "MoneyDJ"
+   }
+  ]
+ },
+ {
+  "title": "台北跨年卡司",
+  "traffic": 200,
+  "started": "2026-12-30T04:10:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "2027跨年直播懶人包全台跨年晚會YouTube線上看| 全球中央",
+    "url": "https://www.cna.com.tw/news/newsworld/20261230n015.aspx",
+    "source": "中央社"
+   },
+   {
+    "title": "2027台北101跨年煙火懶人包！6分鐘煙火秀、最佳觀賞地點、跨年卡司一次看",
+    "url": "https://www.elle.com/tw/life/hot-news/g74808372/2027-101-fireworks/",
+    "source": "ELLE"
+   }
+  ]
+ },
+ {
+  "title": "惡意軟體",
+  "traffic": 100,
+  "started": "2026-12-30T04:10:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "蘋果裝置憑證漏洞可讓攻擊者冒充用戶，透過AirDrop發動零點擊攻擊",
+    "url": "https://www.ithome.com.tw/news/181763",
+    "source": "iThome"
+   },
+   {
+    "title": "iPhone若未更新點開網頁恐遭盜加密貨幣| 產經| 產經",
+    "url": "https://udn.com/news/story/6644/9970143",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "果粉快更新！蘋果證實「iPhone安全漏洞」已遭駭客攻擊",
+    "url": "https://fnc.ebc.net.tw/fncnews/headline/225344",
+    "source": "東森"
+   }
+  ]
+ },
+ {
+  "title": "桃園跨年",
+  "traffic": 100,
+  "started": "2026-12-30T04:10:00Z",
+  "seen": "2026-12-30T04:32:14Z",
+  "news": [
+   {
+    "title": "小鐘偕何妤玟、圓圓主持桃園跨年 曝尾牙春酒「接了20幾場」",
+    "url": "https://stars.udn.com/star/story/10092/9970552",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "安心亞唱跳炒熱桃園跨年 楊乃文率樂團重現經典歌",
+    "url": "https://ent.ltn.com.tw/news/paper/1784002",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "lakers vs rockets",
+  "traffic": 200,
+  "started": "2026-12-30T04:00:00Z",
+  "seen": "2026-12-30T04:32:14Z",
   "news": []
  }
 ]
