@@ -3191,7 +3191,7 @@
   "title": "fresno weather",
   "traffic": 100,
   "started": "2026-12-30T06:40:00Z",
-  "seen": "2026-12-30T07:32:24Z",
+  "seen": "2026-12-30T07:59:42Z",
   "news": [
    {
     "title": "Zoo animals hunker down as powerful storm batters Bay Area",
@@ -3254,14 +3254,81 @@
   "title": "911",
   "traffic": 100,
   "started": "2026-12-30T07:00:00Z",
-  "seen": "2026-12-30T07:32:24Z",
+  "seen": "2026-12-30T07:59:42Z",
   "news": []
  },
  {
   "title": "countdown nye",
   "traffic": 100,
   "started": "2026-12-30T06:50:00Z",
-  "seen": "2026-12-30T07:32:24Z",
+  "seen": "2026-12-30T07:59:42Z",
   "news": []
+ },
+ {
+  "title": "miles teller",
+  "traffic": 100,
+  "started": "2026-12-30T07:40:00Z",
+  "seen": "2026-12-30T07:59:42Z",
+  "news": []
+ },
+ {
+  "title": "stable ronaldo",
+  "traffic": 100,
+  "started": "2026-12-30T07:30:00Z",
+  "seen": "2026-12-30T07:59:42Z",
+  "news": []
+ },
+ {
+  "title": "vin diesel",
+  "traffic": 100,
+  "started": "2026-12-30T07:30:00Z",
+  "seen": "2026-12-30T07:59:42Z",
+  "news": []
+ },
+ {
+  "title": "ubisoft",
+  "traffic": 100,
+  "started": "2026-12-30T07:30:00Z",
+  "seen": "2026-12-30T07:59:42Z",
+  "news": []
+ },
+ {
+  "title": "wendy's",
+  "traffic": 2000,
+  "started": "2026-12-30T07:20:00Z",
+  "seen": "2026-12-30T07:59:42Z",
+  "news": [
+   {
+    "title": "Wendy’s Broke Up With One of Its Biggest Franchisees. Now It’s Keeping Over 163 of the Restaurants: ‘This is Our Dave’s Way Strategy’",
+    "url": "https://finance.yahoo.com/small-business/articles/wendy-broke-one-biggest-franchisees-182814553.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "malin akerman",
+  "traffic": 200,
+  "started": "2026-12-30T07:20:00Z",
+  "seen": "2026-12-30T07:59:42Z",
+  "news": [
+   {
+    "title": "Cancelled CBS Sitcom Overtakes Netflix’s ‘The Hunting Wives’ on Streaming",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/cancelled-cbs-sitcom-overtakes-netflix-230018538.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "smud power outage",
+  "traffic": 200,
+  "started": "2026-12-30T06:50:00Z",
+  "seen": "2026-12-30T07:59:42Z",
+  "news": [
+   {
+    "title": "California utility giant issues urgent warning as monster storm barrels in",
+    "url": "https://www.yahoo.com/news/weather-news/articles/california-utility-giant-issues-urgent-195512013.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
