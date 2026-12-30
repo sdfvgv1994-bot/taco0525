@@ -1438,9 +1438,9 @@
  },
  {
   "title": "習近平",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-30T01:50:00Z",
-  "seen": "2026-12-30T02:02:45Z",
+  "seen": "2026-12-30T02:30:30Z",
   "news": [
    {
     "title": "そんなに怖いのか、習近平...中国最高指導者が手放せない「マイボトル」の謎（ニューズウィーク日本版）",
@@ -1463,9 +1463,9 @@
  },
  {
   "title": "石原良純",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T01:50:00Z",
-  "seen": "2026-12-30T02:02:45Z",
+  "seen": "2026-12-30T02:30:30Z",
   "news": [
    {
     "title": "石原良純「残りをどうやって過ごすか」“良純世代”が65歳「終わりがあるよな」／連載２",
@@ -1534,6 +1534,127 @@
   "traffic": 500,
   "started": "2026-12-30T01:30:00Z",
   "seen": "2026-12-30T02:02:45Z",
+  "news": []
+ },
+ {
+  "title": "コロナワクチン",
+  "traffic": 200,
+  "started": "2026-12-30T02:20:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "新型コロナワクチン 接種から5年目の現在地 高齢者の接種率は92%→6% 健康被害の認定数は他のワクチン大きく上回る それでも国は｢重大な懸念はない｣",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3179844",
+    "source": "TBS"
+   },
+   {
+    "title": "現在も続く新型コロナワクチン「定期接種」高齢者の接種率 (2026年12月30日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33185537/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "タイラー・オースティン",
+  "traffic": 100,
+  "started": "2026-12-30T02:20:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "元DeNA大砲助っ人、日本復帰は見送り ヤ軍とマイナー契約…MLB昇格で年俸3.6億円と米報道（Full-Count）",
+    "url": "https://news.yahoo.co.jp/articles/2ced78da239d27671124b3eb882906b51c0363c9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "元DeNAオースティン、古巣ヤ軍とマイナー契約 NY紙報道…ロックアウトでも来日見送りへ",
+    "url": "https://full-count.jp/2026/12/30/post2065361/",
+    "source": "Full-Count"
+   },
+   {
+    "title": "元DeNAのオースティンが古巣ヤンキースとマイナー契約、メジャー昇格なら３.６億円",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkansports/sports/f-bb-tp2-261230-202612300000278",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "青森地震",
+  "traffic": 1000,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": []
+ },
+ {
+  "title": "マック メニュー",
+  "traffic": 2000,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "【マクドナルド】サイドサラダが2027年2月初旬から順次販売終了へ。カップ時代を振り返ってみた（あかし） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/fdebb41c41b95441f93cebdf27a746f759f502b1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "マックポーク再び販売終了へ 復活から11カ月で幕 サラダも順次終了",
+    "url": "https://news.tv-asahi.co.jp/news_economy/articles/000557263.html",
+    "source": "朝日電視台"
+   },
+   {
+    "title": "マクドナルド、一部メニュー見直し発表 「マックポーク」「倍マックポーク」「サイドサラダ」販売終了へ",
+    "url": "https://www.oricon.co.jp/news/2500330/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "石原伸晃",
+  "traffic": 100,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": []
+ },
+ {
+  "title": "iphone17",
+  "traffic": 500,
+  "started": "2026-12-30T02:00:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "auの「iPhone 17e（512GB）」がMNPで2年間47円に 2027年1月11日まで - ITmedia Mobile",
+    "url": "https://www.itmedia.co.jp/mobile/spv/2612/25/news094.html",
+    "source": "ITmedia"
+   },
+   {
+    "title": "au、iPhone 17e（512GB）が実質47円 Galaxy Z Flip8も値下げ（ケータイ Watch）",
+    "url": "https://news.yahoo.co.jp/articles/bd1428cf6de97c09bb71ed19d4855491e19831b9",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "浜名湖競艇",
+  "traffic": 100,
+  "started": "2026-12-30T02:00:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "【ボートレース】ドリーム勝利の深谷知博が仕上がり不満「直線も坪井さんの方が良さそう」浜名湖（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/c8a58afff71c39238ef5ce5b28f41d0a341b4c2d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【ボートレース】開幕戦１枠の村松将平は平凡機も感触良好「行き足は良さそう」／浜名湖",
+    "url": "https://www.nikkansports.com/public_race/news/202612280002096.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "exo",
+  "traffic": 200,
+  "started": "2026-12-30T01:50:00Z",
+  "seen": "2026-12-30T02:30:30Z",
   "news": []
  }
 ]

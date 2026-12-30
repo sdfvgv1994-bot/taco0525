@@ -2140,5 +2140,143 @@
   "started": "2026-12-30T01:20:00Z",
   "seen": "2026-12-30T02:02:45Z",
   "news": []
+ },
+ {
+  "title": "valero",
+  "traffic": 500,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "Valero Stock Just Topped a $100 Billion Market Cap in Its Best Year Since 2005. Time to Take Profits?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/valero-stock-just-topped-100-203224776.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "dante moore",
+  "traffic": 500,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "Oregon Football: Five things we want to see from Dante Moore in 2027",
+    "url": "https://duckswire.usatoday.com/story/sports/college/ducks/football/2026/12/27/oregon-football-five-things-want-see-from-dante-moore-2027/93352572007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Oregon Quarterback Dante Moore's 2027 Heisman Trophy Chances Turn Heads",
+    "url": "https://www.si.com/college/oregon/football/oregon-quarterback-dante-moore-2027-heisman-trophy-chances-turn-heads",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "ucla basketball",
+  "traffic": 200,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+    "url": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "maple leafs vs ducks",
+  "traffic": 200,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "How to watch Maple Leafs vs. Ducks: TV channel and streaming options for December 29",
+    "url": "https://www.nytimes.com/athletic/7896885/2026/12/29/maple-leafs-vs-ducks-stream-how-to-watch-dec-29/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "dakorien moore",
+  "traffic": 200,
+  "started": "2026-12-30T02:10:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "Oregon Ducks Coach Dan Lanning Makes One Thing Clear About Dakorien Moore",
+    "url": "https://www.si.com/college/oregon/football/oregon-ducks-coach-dan-lanning-dakorien-moore-makes-one-thing-clear",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "76ers vs kings",
+  "traffic": 5000,
+  "started": "2026-12-30T02:00:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "76ers rule out LeBron James (lower back) vs. Clippers",
+    "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
+    "source": "ESPN"
+   },
+   {
+    "title": "Sacramento Kings prepare to face the Philadelphia 76ers at Golden 1 Center",
+    "url": "https://www.yahoo.com/news/videos/sacramento-kings-prepare-face-philadelphia-005528928.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nets vs trail blazers",
+  "traffic": 2000,
+  "started": "2026-12-30T02:00:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": []
+ },
+ {
+  "title": "michelle randolph",
+  "traffic": 200,
+  "started": "2026-12-30T02:00:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "Glen Powell Joins Girlfriend Michelle Randolph’s Family for the Holidays in Rare Relationship Glimpse",
+    "url": "https://www.usmagazine.com/celebrity-news/news/glen-powell-michelle-randolph-spend-holidays-together/",
+    "source": "Us Weekly"
+   },
+   {
+    "title": "Glen Powell and Michelle Randolph Step Out for a Coffee Date Before Christmas",
+    "url": "https://www.yahoo.com/entertainment/articles/glen-powell-michelle-randolph-step-173056472.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "wyatt young",
+  "traffic": 200,
+  "started": "2026-12-30T02:00:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": []
+ },
+ {
+  "title": "pelle larsson",
+  "traffic": 200,
+  "started": "2026-12-30T02:00:00Z",
+  "seen": "2026-12-30T02:30:30Z",
+  "news": [
+   {
+    "title": "Heat's Pelle Larsson: Reaches double figures in points",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/heats-pelle-larsson-reaches-double-figures-in-points/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Heat’s Erik Spoelstra reveals lightbulb moment for Andrew Wiggins’ starting lineup replacement",
+    "url": "https://sports.yahoo.com/nba/articles/heat-erik-spoelstra-reveals-lightbulb-232519124.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
