@@ -2887,14 +2887,14 @@
   "title": "anthony mackie",
   "traffic": 500,
   "started": "2026-12-30T05:10:00Z",
-  "seen": "2026-12-30T05:32:21Z",
+  "seen": "2026-12-30T06:02:36Z",
   "news": []
  },
  {
   "title": "philly",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T05:10:00Z",
-  "seen": "2026-12-30T05:32:21Z",
+  "seen": "2026-12-30T06:02:36Z",
   "news": [
    {
     "title": "Community remembers Girard College basketball standout killed in Philadelphia on Christmas Eve",
@@ -2912,9 +2912,9 @@
  },
  {
   "title": "air force vs utah",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-30T05:10:00Z",
-  "seen": "2026-12-30T05:32:21Z",
+  "seen": "2026-12-30T06:02:36Z",
   "news": [
    {
     "title": "Air Force Falcons at Utah Utes odds, picks and predictions",
@@ -3017,6 +3017,100 @@
     "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
     "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/",
     "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "lakers score",
+  "traffic": 1000,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+    "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis",
+    "source": "ESPN"
+   },
+   {
+    "title": "Luka Doncic vs. Wemby MVP Race Addressed by NBA Execs and More on Giannis, Flagg, Top Contenders",
+    "url": "https://bleacherreport.com/articles/25550165-luka-doncic-vs-wemby-mvp-race-addressed-nba-execs-and-more-giannis-flagg-top-contenders",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "quentin grimes",
+  "traffic": 200,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "Quentin Grimes drills the triple",
+    "url": "https://www.nba.com/watch/video/quentin-grimes-drills-the-triple-3",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "sandro mamukelashvili",
+  "traffic": 200,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": []
+ },
+ {
+  "title": "my tsa precheck id",
+  "traffic": 200,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": []
+ },
+ {
+  "title": "mar a lago",
+  "traffic": 2000,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "Trump defends Cuba attack before Latin American group",
+    "url": "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "kobe bryant",
+  "traffic": 200,
+  "started": "2026-12-30T05:30:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "\"I don't even know what he's done\" - Kobe Bryant dismissed Jeremy Lin the night before he dropped 38 on his Lakers",
+    "url": "https://sports.yahoo.com/nba/articles/dont-even-know-hes-done-201100570.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Paul Pierce gets last laugh with Draymond Green after Anthony Davis trade - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7897421/2026/12/29/paul-pierce-draymond-green-warriors-celtics-anthony-davis-trade-farewell-tour/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Paul Pierce Trolls Draymond Green After Warriors' Anthony Davis Trade with Wizards",
+    "url": "https://bleacherreport.com/articles/25550343-paul-pierce-trolls-draymond-green-after-warriors-anthony-davis-trade-wizards",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "austin simmons",
+  "traffic": 200,
+  "started": "2026-12-30T05:20:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "Austin Simmons wins if Arch Manning, Darian Mensah skip the 2027 draft",
+    "url": "https://sports.yahoo.com/college-football/articles/austin-simmons-wins-arch-manning-230205788.html",
+    "source": "Yahoo"
    }
   ]
  }

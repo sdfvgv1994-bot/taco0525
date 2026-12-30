@@ -2328,7 +2328,7 @@
   "title": "アンメット",
   "traffic": 2000,
   "started": "2026-12-30T05:20:00Z",
-  "seen": "2026-12-30T05:32:21Z",
+  "seen": "2026-12-30T06:02:36Z",
   "news": [
    {
     "title": "杉咲花＞主演ドラマ「アンメット」 きょうから一挙再放送 来年1月期に続編を放送（毎日キレイ）",
@@ -2341,7 +2341,7 @@
   "title": "nvidia",
   "traffic": 500,
   "started": "2026-12-30T05:10:00Z",
-  "seen": "2026-12-30T05:32:21Z",
+  "seen": "2026-12-30T06:02:36Z",
   "news": []
  },
  {
@@ -2412,6 +2412,111 @@
     "title": "ケンコバ 豪快キャプテンを救う？“新説”披露「史上最低って言いますけどね、ほんまの史上最低は」",
     "url": "https://news.livedoor.com/article/detail/33186743/",
     "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "十勝毎日新聞",
+  "traffic": 200,
+  "started": "2026-12-30T05:50:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": []
+ },
+ {
+  "title": "meta",
+  "traffic": 100,
+  "started": "2026-12-30T05:50:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": []
+ },
+ {
+  "title": "ロナウジーニョ",
+  "traffic": 100,
+  "started": "2026-12-30T05:50:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": []
+ },
+ {
+  "title": "笹木勇一郎",
+  "traffic": 1000,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "【全文】同郷シンガー・ソングライター２人が電撃婚発表「愛してるぜ！」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/e0701544a6f0c7aa4cb6d3f1e3ca1fa078f5b5a3",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "歌手Ｒｉｈｗａが結婚を報告 お相手はシンガー・ソングライターの笹木勇一郎「笑顔と音楽に溢れた未来を」…「春風」がスマッシュヒット",
+    "url": "https://topics.smt.docomo.ne.jp/article/hochi/entertainment/hochi-20261230-OHT1T51019",
+    "source": "d menu"
+   },
+   {
+    "title": "Rihwaが笹木勇一郎との結婚を報告「笑顔と音楽に溢れたWonderfulな未来を」 (2026年12月30日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33186542/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "片山さつき",
+  "traffic": 500,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "「次期総理になってほしい」政治家ランキング》林芳正、小池百合子らを抑えた1位は「若い世代が頑張るべき」（週刊女性PRIME",
+    "url": "https://news.yahoo.co.jp/articles/48ad2bac1214773a03879d3747f473c06d33492b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "《「次期総理になってほしい」政治家ランキング》林芳正、小池百合子らを抑えた1位は「若い世代が頑張るべき」",
+    "url": "https://news.livedoor.com/topics/detail/33179785/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "小林麻央",
+  "traffic": 100,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": []
+ },
+ {
+  "title": "ヤン・ヒョンソク",
+  "traffic": 100,
+  "started": "2026-12-30T05:40:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "YG、新ボーイズグループ＆ガールズグループの同時デビューを予告！大胆な勝負へ（Kstyle）",
+    "url": "https://news.yahoo.co.jp/articles/fa2c7dddf14b523e37fec876b8a9d08fd0bf8712",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "YGエンタ統括PD、恒例の年末発表を見送り…新グループのデビュー準備に没頭「作業室から出る暇もない」",
+    "url": "https://news.livedoor.com/article/detail/33123014/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "青森県地震速報",
+  "traffic": 10000,
+  "started": "2026-12-30T05:20:00Z",
+  "seen": "2026-12-30T06:02:36Z",
+  "news": [
+   {
+    "title": "青森県で震度4 津波の心配なし",
+    "url": "https://news.yahoo.co.jp/pickup/6608144",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "東北新幹線 青森で震度4の地震 八戸～新青森間で一時運転見合わせ（2026年12月29日掲載）｜青森放送NEWS NNN",
+    "url": "https://news.ntv.co.jp/category/society/ra683c12a8bd874baa8132991dd3b901d0",
+    "source": "日本電視台"
    }
   ]
  }
