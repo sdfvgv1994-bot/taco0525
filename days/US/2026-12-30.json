@@ -3394,7 +3394,7 @@
   "title": "brisbane bullets",
   "traffic": 200,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": [
    {
     "title": "Cairns Taipans vs. Brisbane Bullets",
@@ -3407,14 +3407,14 @@
   "title": "南大碎尸案",
   "traffic": 200,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": []
  },
  {
   "title": "defense rankings week 17",
   "traffic": 1000,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": [
    {
     "title": "Fantasy football rankings for Week 17: Quarterback",
@@ -3449,7 +3449,7 @@
   "title": "princess kate",
   "traffic": 200,
   "started": "2026-12-30T09:40:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": [
    {
     "title": "This Is the Ugly Truth About Kate’s Viral Moment: Royal Guru",
@@ -3465,9 +3465,9 @@
  },
  {
   "title": "jena sims",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T08:50:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": [
    {
     "title": "Jena Sims would like you to focus on her bikini birthday, Diletta Leotta takes blowtorch to Maldives & goals",
@@ -3485,12 +3485,22 @@
   "title": "dina ruiz",
   "traffic": 100,
   "started": "2026-12-30T10:10:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": [
    {
     "title": "Dina Ruiz Reflects on Her ‘Magical’ Marriage to Clint Eastwood After His Passing",
     "url": "https://people.com/dina-ruiz-reflects-on-magical-marriage-clint-eastwood-after-his-passing-12429774",
     "source": "People"
+   },
+   {
+    "title": "Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dina-ruiz-tribute-marriage-ex-wife-1235685033/",
+    "source": "滾石"
+   },
+   {
+    "title": "Clint Eastwood's Ex-Wife Dina Ruiz Reflects On Their 'Fairytale' Marriage",
+    "url": "https://www.yahoo.com/entertainment/videos/clint-eastwoods-ex-wife-dina-100000963.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3498,7 +3508,7 @@
   "title": "snowfall",
   "traffic": 100,
   "started": "2026-12-30T09:50:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": [
    {
     "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
@@ -3521,18 +3531,31 @@
   "title": "石油",
   "traffic": 100,
   "started": "2026-12-30T09:20:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": []
  },
  {
   "title": "furious",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-30T09:00:00Z",
-  "seen": "2026-12-30T10:32:01Z",
+  "seen": "2026-12-30T11:02:17Z",
   "news": [
    {
     "title": "Robert Downey Jr. recalls being furious over Gwyneth Paltrow’s towering heels on the “Iron Man” set",
     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/robert-downey-jr-recalls-being-170000937.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "mortgage rates today",
+  "traffic": 100,
+  "started": "2026-12-30T09:30:00Z",
+  "seen": "2026-12-30T11:02:17Z",
+  "news": [
+   {
+    "title": "Homebuyers are cringing at a 7% interest rate, and their parents can’t relate. Why it’s so hard to afford a home now",
+    "url": "https://finance.yahoo.com/real-estate/articles/homebuyers-cringing-7-interest-rate-111500877.html",
     "source": "Yahoo"
    }
   ]
