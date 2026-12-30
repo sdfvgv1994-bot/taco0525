@@ -3684,21 +3684,32 @@
   "title": "погода",
   "traffic": 200,
   "started": "2026-12-30T11:40:00Z",
-  "seen": "2026-12-30T12:02:17Z",
+  "seen": "2026-12-30T12:32:04Z",
   "news": []
  },
  {
   "title": "katie timmerman shooting",
   "traffic": 100,
   "started": "2026-12-30T11:40:00Z",
-  "seen": "2026-12-30T12:02:17Z",
-  "news": []
+  "seen": "2026-12-30T12:32:04Z",
+  "news": [
+   {
+    "title": "New details emerge after Oregon police officer shoots and kills woman on her way home to Utah for Christmas",
+    "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+    "source": "CBS News"
+   },
+   {
+    "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
+    "source": "紐約時報"
+   }
+  ]
  },
  {
   "title": "philomena lee",
   "traffic": 100,
   "started": "2026-12-30T11:30:00Z",
-  "seen": "2026-12-30T12:02:17Z",
+  "seen": "2026-12-30T12:32:04Z",
   "news": [
    {
     "title": "Philomena Lee: Adoption rights campaigner dies aged 93",
@@ -3709,6 +3720,11 @@
     "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
     "source": "衛報"
+   },
+   {
+    "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+    "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html",
+    "source": "紐約時報"
    }
   ]
  },
@@ -3739,6 +3755,110 @@
    {
     "title": "Ali Larter On How Landman’s Angela Norris Made Her Bolder",
     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ali-larter-landman-angela-norris-164046375.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "people",
+  "traffic": 200,
+  "started": "2026-12-30T12:10:00Z",
+  "seen": "2026-12-30T12:32:04Z",
+  "news": [
+   {
+    "title": "Zach Bryan Is Expecting His First Baby with Wife Samantha Leonard: ‘Haven’t Stopped Smiling in Months’",
+    "url": "https://people.com/zach-bryan-expecting-first-baby-wife-samantha-leonard-12430103",
+    "source": "People"
+   },
+   {
+    "title": "Zach Bryan and Samantha Expecting First Child Just Before Their 1st Anniversary",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/zach-bryan-samantha-expecting-first-072741698.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "donner pass",
+  "traffic": 5000,
+  "started": "2026-12-30T12:10:00Z",
+  "seen": "2026-12-30T12:32:04Z",
+  "news": []
+ },
+ {
+  "title": "rose bowl weather",
+  "traffic": 500,
+  "started": "2026-12-30T12:10:00Z",
+  "seen": "2026-12-30T12:32:04Z",
+  "news": [
+   {
+    "title": "Rose Bowl organizers say safety top of mind with heavy rain expected for game",
+    "url": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rose Bowl forecast ‘soggy for kickoff and rainy for the game’ as atmospheric river looms - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7897770/2026/12/30/rose-bowl-forecast-rain-atmospheric-river-texas-wake-forest/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "College Football Playoff quarterfinal odds, picks: Best bets for Texas-Wake Forest",
+    "url": "https://sports.yahoo.com/college-football/betting/article/college-football-playoff-quarterfinal-odds-picks-best-bets-for-texas-wake-forest-222507120.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "fencing",
+  "traffic": 200,
+  "started": "2026-12-30T11:50:00Z",
+  "seen": "2026-12-30T12:32:04Z",
+  "news": [
+   {
+    "title": "‘We Really Wanted the Feeling of Having Swords Clash’ – How Capcom’s Swordplay Masters Used 160 Hours of Motion Capture Footage To Create Onimusha: Way of the Sword’s Hero",
+    "url": "https://www.ign.com/articles/we-really-wanted-the-feeling-of-having-swords-clash-how-capcoms-swordplay-masters-used-160-hours-of-motion-capture-footage-to-create-onimusha-way-of-the-swords-hero",
+    "source": "IGN"
+   },
+   {
+    "title": "Almost Feel Bad For The Genma",
+    "url": "https://tech.yahoo.com/videos/almost-feel-bad-genma-181000495.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jonathan haight",
+  "traffic": 2000,
+  "started": "2026-12-30T11:50:00Z",
+  "seen": "2026-12-30T12:32:04Z",
+  "news": []
+ },
+ {
+  "title": "sixers schedule",
+  "traffic": 1000,
+  "started": "2026-12-30T11:50:00Z",
+  "seen": "2026-12-30T12:32:04Z",
+  "news": [
+   {
+    "title": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+    "url": "https://www.espn.com/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings",
+    "source": "ESPN"
+   },
+   {
+    "title": "Sacramento Kings prepare to face the Philadelphia 76ers at Golden 1 Center",
+    "url": "https://www.yahoo.com/news/videos/sacramento-kings-prepare-face-philadelphia-005528928.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "penn state football",
+  "traffic": 2000,
+  "started": "2026-12-30T11:40:00Z",
+  "seen": "2026-12-30T12:32:04Z",
+  "news": [
+   {
+    "title": "Early Morning and Noon Game Open Thread",
+    "url": "https://sports.yahoo.com/college-football/articles/early-morning-noon-game-open-115200300.html",
     "source": "Yahoo"
    }
   ]
