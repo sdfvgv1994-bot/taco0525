@@ -4084,8 +4084,14 @@
   "title": "good morning america",
   "traffic": 200,
   "started": "2026-12-30T13:50:00Z",
-  "seen": "2026-12-30T14:02:44Z",
-  "news": []
+  "seen": "2026-12-30T14:32:03Z",
+  "news": [
+   {
+    "title": "Still need a New Year's Eve outfit? A Free People stylist shares 3 easy styling tricks",
+    "url": "https://www.usatoday.com/story/shopping/style/apparel/2026/12/29/free-people-stylist-easy-styling-tricks-new-years-eve/93399552007/",
+    "source": "USA Today"
+   }
+  ]
  },
  {
   "title": "secretary of state",
@@ -4210,5 +4216,129 @@
   "started": "2026-12-30T13:20:00Z",
   "seen": "2026-12-30T14:02:44Z",
   "news": []
+ },
+ {
+  "title": "denosh bennett",
+  "traffic": 2000,
+  "started": "2026-12-30T14:10:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": [
+   {
+    "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+    "url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
+    "source": "Variety"
+   }
+  ]
+ },
+ {
+  "title": "estados unidos",
+  "traffic": 1000,
+  "started": "2026-12-30T14:10:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": [
+   {
+    "title": "Resumen de noticias de la reunión de Trump con líderes latinoamericanos tras ataque a Cuba del 29 de diciembre de 2026",
+    "url": "https://cnnespanol.cnn.com/2026/12/29/mundo/live-news/ataque-eeuu-cuba-vivo-trax",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "heyward reacts steelers culture talk",
+  "traffic": 200,
+  "started": "2026-12-30T14:10:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": [
+   {
+    "title": "Steelers’ Mike McCarthy dances around culture questions raised by Jaylen Warren, DK Metcalf",
+    "url": "https://sports.yahoo.com/nfl/articles/steelers-mike-mccarthy-dances-around-221833748.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "mini crossword nyt",
+  "traffic": 200,
+  "started": "2026-12-30T14:10:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": []
+ },
+ {
+  "title": "debt crisis",
+  "traffic": 200,
+  "started": "2026-12-30T14:00:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": []
+ },
+ {
+  "title": "kering",
+  "traffic": 200,
+  "started": "2026-12-30T14:00:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": [
+   {
+    "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+    "url": "https://www.bbc.com/news/articles/c68jj04n48meo",
+    "source": "BBC"
+   },
+   {
+    "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "collin gosselin disputes kate",
+  "traffic": 200,
+  "started": "2026-12-30T14:00:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": [
+   {
+    "title": "Kate Gosselin Shares Rare Snap with 7 of Her 8 Kids as She Recaps How She Spent the Holidays",
+    "url": "https://people.com/kate-gosselin-shares-rare-snap-with-her-children-12427514",
+    "source": "People"
+   },
+   {
+    "title": "Furious Collin Gosselin accuses mom Kate of lying about Christmas reunion with siblings: ‘It’s damaging’",
+    "url": "https://pagesix.com/2026/12/29/celebrity-news/collin-gosselin-accuses-mom-kate-of-lying-about-christmas-reunion-with-siblings/",
+    "source": "Page Six"
+   },
+   {
+    "title": "Kate Gosselin Shares How She and 7 of Her 8 Kids Celebrated Christmas Without Son Collin Gosselin",
+    "url": "https://www.eonline.com/news/1439142/kate-gosselin-shares-photo-of-christmas-without-son-collin-gosselin",
+    "source": "E! News"
+   }
+  ]
+ },
+ {
+  "title": "connections hint today mashable",
+  "traffic": 200,
+  "started": "2026-12-30T14:00:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": []
+ },
+ {
+  "title": "google hacked",
+  "traffic": 500,
+  "started": "2026-12-30T13:50:00Z",
+  "seen": "2026-12-30T14:32:03Z",
+  "news": [
+   {
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+    "source": "BBC"
+   },
+   {
+    "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+    "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
+    "source": "PBS"
+   },
+   {
+    "title": "Google is the latest victim of a cyberattack",
+    "url": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
+    "source": "華盛頓郵報"
+   }
+  ]
  }
 ]
