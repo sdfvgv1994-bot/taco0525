@@ -3761,9 +3761,9 @@
  },
  {
   "title": "people",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-30T12:10:00Z",
-  "seen": "2026-12-30T12:32:04Z",
+  "seen": "2026-12-30T13:02:14Z",
   "news": [
    {
     "title": "Zach Bryan Is Expecting His First Baby with Wife Samantha Leonard: ‘Haven’t Stopped Smiling in Months’",
@@ -3774,6 +3774,16 @@
     "title": "Zach Bryan and Samantha Expecting First Child Just Before Their 1st Anniversary",
     "url": "https://www.yahoo.com/entertainment/celebrity/articles/zach-bryan-samantha-expecting-first-072741698.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "4 Celebrity Couples Who Celebrated 50 Years of Marriage in 2026",
+    "url": "https://people.com/celebrity-couples-50-years-married-in-2026-12406876",
+    "source": "People"
+   },
+   {
+    "title": "Zach Bryan announces wife Samantha is pregnant with their first child less than a year after wedding: ‘So immensely proud’",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/zach-bryan-announces-wife-samantha-121615301.html",
+    "source": "Yahoo"
    }
   ]
  },
@@ -3781,14 +3791,14 @@
   "title": "donner pass",
   "traffic": 5000,
   "started": "2026-12-30T12:10:00Z",
-  "seen": "2026-12-30T12:32:04Z",
+  "seen": "2026-12-30T13:02:14Z",
   "news": []
  },
  {
   "title": "rose bowl weather",
   "traffic": 500,
   "started": "2026-12-30T12:10:00Z",
-  "seen": "2026-12-30T12:32:04Z",
+  "seen": "2026-12-30T13:02:14Z",
   "news": [
    {
     "title": "Rose Bowl organizers say safety top of mind with heavy rain expected for game",
@@ -3860,6 +3870,84 @@
     "title": "Early Morning and Noon Game Open Thread",
     "url": "https://sports.yahoo.com/college-football/articles/early-morning-noon-game-open-115200300.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ryan smith",
+  "traffic": 1000,
+  "started": "2026-12-30T12:40:00Z",
+  "seen": "2026-12-30T13:02:14Z",
+  "news": [
+   {
+    "title": "Utah’s coolest sports owner is ready for his Winter Classic and Olympics spotlight",
+    "url": "https://www.cnn.com/2026/12/29/sport/utah-ryan-smith-nhl-olympics",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "tax break",
+  "traffic": 200,
+  "started": "2026-12-30T12:40:00Z",
+  "seen": "2026-12-30T13:02:14Z",
+  "news": []
+ },
+ {
+  "title": "fallout 4 secret ending",
+  "traffic": 200,
+  "started": "2026-12-30T12:30:00Z",
+  "seen": "2026-12-30T13:02:14Z",
+  "news": []
+ },
+ {
+  "title": "eva longoria",
+  "traffic": 100,
+  "started": "2026-12-30T12:30:00Z",
+  "seen": "2026-12-30T13:02:14Z",
+  "news": [
+   {
+    "title": "Eva Longoria reveals staggering amount of flights in 2026 — despite climate control activism",
+    "url": "https://pagesix.com/2026/12/24/celebrity-news/eva-longoria-reveals-staggering-amount-of-flights-in-2026-despite-climate-control-activism/",
+    "source": "Page Six"
+   }
+  ]
+ },
+ {
+  "title": "lindsay clancy",
+  "traffic": 200,
+  "started": "2026-12-30T12:20:00Z",
+  "seen": "2026-12-30T13:02:14Z",
+  "news": []
+ },
+ {
+  "title": "dylan dreyer",
+  "traffic": 200,
+  "started": "2026-12-30T12:20:00Z",
+  "seen": "2026-12-30T13:02:14Z",
+  "news": [
+   {
+    "title": "Dylan Dreyer on How Her Mom Helps Her Raise Her 3 Boys",
+    "url": "https://www.today.com/video/dylan-dreyer-on-raising-her-3-boys-with-help-from-her-mother-276028997647",
+    "source": "TODAY"
+   }
+  ]
+ },
+ {
+  "title": "justin trudeau",
+  "traffic": 100,
+  "started": "2026-12-30T12:20:00Z",
+  "seen": "2026-12-30T13:02:14Z",
+  "news": [
+   {
+    "title": "Katy Perry Takes Daughter Daisy Dove, 6, Sledding with Justin Trudeau as Trio Spends Christmas in Canada Together",
+    "url": "https://people.com/katy-perry-justin-trudeau-sled-daughter-daisy-dove-12428663",
+    "source": "People"
+   },
+   {
+    "title": "Exclusive | Katy Perry and Justin Trudeau eye big next step in romance: source",
+    "url": "https://pagesix.com/2026/12/28/celebrity-news/katy-perry-and-justin-trudeau-eye-big-next-step-in-romance-source/",
+    "source": "Page Six"
    }
   ]
  }
