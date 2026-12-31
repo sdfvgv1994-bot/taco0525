@@ -698,7 +698,7 @@
   "title": "sza",
   "traffic": 200,
   "started": "2026-12-31T19:40:00Z",
-  "seen": "2026-12-31T20:02:00Z",
+  "seen": "2026-12-31T20:32:24Z",
   "news": [
    {
     "title": "SZA and Travis Scott Drag Race in New ‘Low’ Music Video: ‘End of the Year, End of an Era’",
@@ -711,14 +711,14 @@
   "title": "john connolly fbi",
   "traffic": 200,
   "started": "2026-12-31T19:40:00Z",
-  "seen": "2026-12-31T20:02:00Z",
+  "seen": "2026-12-31T20:32:24Z",
   "news": []
  },
  {
   "title": "stock market futures",
   "traffic": 10000,
   "started": "2026-12-31T19:30:00Z",
-  "seen": "2026-12-31T20:02:00Z",
+  "seen": "2026-12-31T20:32:24Z",
   "news": [
    {
     "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
@@ -729,6 +729,16 @@
     "title": "Stocks drop as AI uncertainty mounts",
     "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
     "source": "路透"
+   },
+   {
+    "title": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026",
+    "source": "華爾街日報"
+   },
+   {
+    "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+    "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+    "source": "紐約時報"
    }
   ]
  },
@@ -793,6 +803,83 @@
   "traffic": 500,
   "started": "2026-12-31T19:20:00Z",
   "seen": "2026-12-31T20:02:00Z",
+  "news": []
+ },
+ {
+  "title": "tennessee vs texas a&m",
+  "traffic": 500,
+  "started": "2026-12-31T20:10:00Z",
+  "seen": "2026-12-31T20:32:24Z",
+  "news": []
+ },
+ {
+  "title": "brandon miller",
+  "traffic": 200,
+  "started": "2026-12-31T20:10:00Z",
+  "seen": "2026-12-31T20:32:24Z",
+  "news": []
+ },
+ {
+  "title": "dennis schroder",
+  "traffic": 200,
+  "started": "2026-12-31T20:10:00Z",
+  "seen": "2026-12-31T20:32:24Z",
+  "news": [
+   {
+    "title": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
+    "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-injury-coby-whites-022316635.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Hornets point guard Coby White expected to miss at least 2 weeks with groin strain",
+    "url": "https://www.nba.com/news/hornets-point-guard-coby-white-expected-to-miss-at-least-2-weeks-with-groin-strain",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "john daly",
+  "traffic": 200,
+  "started": "2026-12-31T20:10:00Z",
+  "seen": "2026-12-31T20:32:24Z",
+  "news": []
+ },
+ {
+  "title": "nuggets vs timberwolves",
+  "traffic": 5000,
+  "started": "2026-12-31T20:00:00Z",
+  "seen": "2026-12-31T20:32:24Z",
+  "news": [
+   {
+    "title": "Yahoo Perfect 5: Nikola Jokić and Jamal Murray lead my Nuggets-Timberwolves lineup for Thursday",
+    "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-nikola-jokic-and-jamal-murray-lead-my-nuggets-timberwolves-lineup-for-thursday-192651003.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Rudy Gobert, Jaden McDaniels and the Wolves continue magical hold over the Nuggets - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7895751/2026/12/29/rudy-gobert-jaden-mcdaniels-timberwolves-win-nuggets/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "jake renfro",
+  "traffic": 200,
+  "started": "2026-12-31T20:00:00Z",
+  "seen": "2026-12-31T20:32:24Z",
+  "news": [
+   {
+    "title": "Illinois center Jake Renfro to return with waiver for eighth season of eligibility in 2027",
+    "url": "https://sports.yahoo.com/college-football/articles/illinois-center-jake-renfro-return-190146188.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "joe keery",
+  "traffic": 200,
+  "started": "2026-12-31T20:00:00Z",
+  "seen": "2026-12-31T20:32:24Z",
   "news": []
  }
 ]
