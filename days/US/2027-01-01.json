@@ -349,16 +349,16 @@
  },
  {
   "title": "hurricanes vs red wings",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-31T18:10:00Z",
-  "seen": "2026-12-31T18:32:17Z",
+  "seen": "2026-12-31T18:59:07Z",
   "news": []
  },
  {
   "title": "canadiens vs lightning",
-  "traffic": 500,
+  "traffic": 2000,
   "started": "2026-12-31T18:10:00Z",
-  "seen": "2026-12-31T18:32:17Z",
+  "seen": "2026-12-31T18:59:07Z",
   "news": [
    {
     "title": "Game 42 – Canadiens vs. Lightning: Oh, We’re Halfway There",
@@ -369,9 +369,9 @@
  },
  {
   "title": "penguins vs senators",
-  "traffic": 500,
+  "traffic": 2000,
   "started": "2026-12-31T18:10:00Z",
-  "seen": "2026-12-31T18:32:17Z",
+  "seen": "2026-12-31T18:59:07Z",
   "news": []
  },
  {
@@ -426,6 +426,111 @@
    {
     "title": "Frager's Heater Continues as No. 20 Nebrasketball Stomps New Haven",
     "url": "https://www.si.com/college/nebraska/basketball/frager-s-heater-continues-as-no-20-nebrasketball-stomps-new-haven-2026",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "grayson allen",
+  "traffic": 200,
+  "started": "2026-12-31T18:40:00Z",
+  "seen": "2026-12-31T18:59:07Z",
+  "news": [
+   {
+    "title": "NFL Week 16 Quick Outs: Seahawks QB Sam Darnold has rediscovered his form",
+    "url": "https://www.nytimes.com/athletic/7897042/2026/12/30/nfl-week-16-quick-outs-darnold-seahawks/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+    "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "trump reflecting pool",
+  "traffic": 200,
+  "started": "2026-12-31T18:40:00Z",
+  "seen": "2026-12-31T18:59:07Z",
+  "news": [
+   {
+    "title": "How Trump’s golf club manager guided the flawed Reflecting Pool renovation",
+    "url": "https://www.washingtonpost.com/investigations/2026/12/31/how-trumps-golf-club-manager-guided-flawed-reflecting-pool-renovation/",
+    "source": "華盛頓郵報"
+   }
+  ]
+ },
+ {
+  "title": "grand theft auto vi likeness lawsuit",
+  "traffic": 500,
+  "started": "2026-12-31T18:30:00Z",
+  "seen": "2026-12-31T18:59:07Z",
+  "news": [
+   {
+    "title": "Actor sues Grand Theft Auto VI makers over Boobie Ike resemblance",
+    "url": "https://www.bbc.com/news/articles/cj3vv9nvnk5go",
+    "source": "BBC"
+   },
+   {
+    "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
+    "url": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/",
+    "source": "TMZ"
+   },
+   {
+    "title": "Broadway actor sues ‘GTA 6’ makers for allegedly using face for strip club owner without permission",
+    "url": "https://nypost.com/2026/12/29/business/broadway-actor-george-richardson-sues-gta-6-makers-for-allegedly-using-face-for-strip-club-owner-without-permission/",
+    "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "spurs game today",
+  "traffic": 200,
+  "started": "2026-12-31T18:30:00Z",
+  "seen": "2026-12-31T18:59:07Z",
+  "news": [
+   {
+    "title": "Game Recap: Spurs 123, Grizzlies 104 (Dec. 29)",
+    "url": "https://www.nba.com/watch/video/game-recap-spurs-123-grizzlies-104-dec-29",
+    "source": "NBA"
+   },
+   {
+    "title": "Spurs' Victor Wembanyama scores 29 points with 9 rebounds, 7 blocks in return from injury",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-scores-29-points-with-9-rebounds-7-blocks-in-return-from-injury-033843879.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "troy basketball",
+  "traffic": 200,
+  "started": "2026-12-31T18:30:00Z",
+  "seen": "2026-12-31T18:59:07Z",
+  "news": []
+ },
+ {
+  "title": "fireworks for new years near me",
+  "traffic": 1000,
+  "started": "2026-12-31T18:30:00Z",
+  "seen": "2026-12-31T18:59:07Z",
+  "news": [
+   {
+    "title": "Celebrate New Year’s Eve around D.C. with fireworks and free travel",
+    "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/celebrate-new-years-eve-around-dc-with-fireworks-free-travel/",
+    "source": "華盛頓郵報"
+   }
+  ]
+ },
+ {
+  "title": "naz reid",
+  "traffic": 200,
+  "started": "2026-12-31T18:20:00Z",
+  "seen": "2026-12-31T18:59:07Z",
+  "news": [
+   {
+    "title": "3 Ideal Trade Targets for Hornets As Surge Continues",
+    "url": "https://www.si.com/nba/hornets/onsi/3-ideal-trade-targets-for-hornets-as-surge-continues",
     "source": "運動畫刊"
    }
   ]
