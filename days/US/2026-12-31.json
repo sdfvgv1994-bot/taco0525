@@ -4187,9 +4187,9 @@
  },
  {
   "title": "jonathan bennett",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T13:40:00Z",
-  "seen": "2026-12-31T14:02:23Z",
+  "seen": "2026-12-31T14:32:05Z",
   "news": [
    {
     "title": "General Hospital’s Jonathan Bennett Teases Joe’s Past and Feelings for Lucas",
@@ -4202,14 +4202,14 @@
   "title": "tsa precheck id",
   "traffic": 500,
   "started": "2026-12-31T13:40:00Z",
-  "seen": "2026-12-31T14:02:23Z",
+  "seen": "2026-12-31T14:32:05Z",
   "news": []
  },
  {
   "title": "cyberattack",
   "traffic": 200,
   "started": "2026-12-31T13:40:00Z",
-  "seen": "2026-12-31T14:02:23Z",
+  "seen": "2026-12-31T14:32:05Z",
   "news": [
    {
     "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
@@ -4303,6 +4303,90 @@
     "title": "Capitals visit the Blue Jackets after Dubois' 2-goal game",
     "url": "https://www.foxsports.com/articles/nhl/capitals-visit-the-blue-jackets-after-dubois-2goal-game",
     "source": "FOX Sports"
+   }
+  ]
+ },
+ {
+  "title": "crime",
+  "traffic": 500,
+  "started": "2026-12-31T14:10:00Z",
+  "seen": "2026-12-31T14:32:05Z",
+  "news": [
+   {
+    "title": "America's historic homicide decline could change the fortunes of a generation",
+    "url": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026",
+    "source": "Axios"
+   },
+   {
+    "title": "A historic decline in crime continued in 2026. Trump wants credit.",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/31/historic-crime-decline-continued-2026-trump-wants-credit/",
+    "source": "華盛頓郵報"
+   }
+  ]
+ },
+ {
+  "title": "bryant wesco",
+  "traffic": 200,
+  "started": "2026-12-31T14:10:00Z",
+  "seen": "2026-12-31T14:32:05Z",
+  "news": [
+   {
+    "title": "Clemson WR Bryant Wesco plans to enter NCAA transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/clemson-wr-bryant-wesco-plans-135903059.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "sovereign trust guernsey pilot payout",
+  "traffic": 200,
+  "started": "2026-12-31T14:10:00Z",
+  "seen": "2026-12-31T14:32:05Z",
+  "news": [
+   {
+    "title": "Ex-pilot calls for apology after $15m judgement",
+    "url": "https://www.bbc.com/news/articles/c5vggwgzr2v1o",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "soap opera",
+  "traffic": 200,
+  "started": "2026-12-31T14:00:00Z",
+  "seen": "2026-12-31T14:32:05Z",
+  "news": [
+   {
+    "title": "General Hospital Spoilers Video: Emma Wants to Shut Down Digital Esme",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/general-hospital-spoilers-video-emma-120000593.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "kelly ripa",
+  "traffic": 200,
+  "started": "2026-12-31T14:00:00Z",
+  "seen": "2026-12-31T14:32:05Z",
+  "news": []
+ },
+ {
+  "title": "will compton",
+  "traffic": 200,
+  "started": "2026-12-31T13:50:00Z",
+  "seen": "2026-12-31T14:32:05Z",
+  "news": []
+ },
+ {
+  "title": "the price is right at night",
+  "traffic": 200,
+  "started": "2026-12-31T13:50:00Z",
+  "seen": "2026-12-31T14:32:05Z",
+  "news": [
+   {
+    "title": "‘The Price Is Right at Night’ to Host a Drew Carey Takeover",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/price-night-host-drew-carey-192900405.html",
+    "source": "Yahoo"
    }
   ]
  }
