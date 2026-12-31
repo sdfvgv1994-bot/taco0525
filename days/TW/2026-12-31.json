@@ -647,23 +647,39 @@
  },
  {
   "title": "環球晶",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T01:20:00Z",
-  "seen": "2026-12-31T01:32:19Z",
-  "news": []
+  "seen": "2026-12-31T02:02:40Z",
+  "news": [
+   {
+    "title": "盤中速報 - 環球晶(6488)股價拉至漲停，漲停價628.0元，成交7,958張",
+    "url": "https://m.cnyes.com/news/id/6709937",
+    "source": "鉅亨網"
+   },
+   {
+    "title": "台股「4檔矽晶圓」剛演漲停秀！環球晶明年產能幾乎賣光 網嘆：上面套牢還很多",
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1-4%E6%AA%94%E7%9F%BD%E6%99%B6%E5%9C%93-%E5%89%9B%E6%BC%94%E6%BC%B2%E5%81%9C%E7%A7%80-%E7%92%B0%E7%90%83%E6%99%B6%E6%98%8E%E5%B9%B4%E7%94%A2%E8%83%BD%E5%B9%BE%E4%B9%8E%E8%B3%A3%E5%85%89-%E7%B6%B2%E5%98%86-024000198.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "矽晶圓傳將漲價 帶動族群買氣旺！合晶連2日走高 單季每股僅賺0.12元",
+    "url": "https://inews.setn.com/news/1963838",
+    "source": "三立"
+   }
+  ]
  },
  {
   "title": "太陽對 76人",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T01:10:00Z",
-  "seen": "2026-12-31T01:32:19Z",
+  "seen": "2026-12-31T02:02:40Z",
   "news": []
  },
  {
   "title": "勞保局",
   "traffic": 200,
   "started": "2026-12-31T01:10:00Z",
-  "seen": "2026-12-31T01:32:19Z",
+  "seen": "2026-12-31T02:02:40Z",
   "news": [
    {
     "title": "年關缺錢！10萬元勞保紓困貸款逾14.5萬人申請 明年1月4日截止",
@@ -686,14 +702,14 @@
   "title": "中華資安",
   "traffic": 1000,
   "started": "2026-12-31T01:00:00Z",
-  "seen": "2026-12-31T01:32:19Z",
+  "seen": "2026-12-31T02:02:40Z",
   "news": []
  },
  {
   "title": "诺瓦克·德约科维奇",
   "traffic": 100,
   "started": "2026-12-31T01:00:00Z",
-  "seen": "2026-12-31T01:32:19Z",
+  "seen": "2026-12-31T02:02:40Z",
   "news": []
  },
  {
@@ -701,6 +717,68 @@
   "traffic": 500,
   "started": "2026-12-31T00:40:00Z",
   "seen": "2026-12-31T01:32:19Z",
+  "news": []
+ },
+ {
+  "title": "智邦",
+  "traffic": 500,
+  "started": "2026-12-31T01:50:00Z",
+  "seen": "2026-12-31T02:02:40Z",
+  "news": [
+   {
+    "title": "焦點股》智邦：美國黑名單除名 大漲135元開出",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5688608",
+    "source": "自由時報"
+   },
+   {
+    "title": "智邦出口管制誤植風波BIS一致同意移除名稱- 產業",
+    "url": "https://www.ctee.com.tw/news/20261231700631-430502",
+    "source": "工商時報"
+   },
+   {
+    "title": "BIS 移除智邦別名危機解除股價聞訊逆勢漲| 個股情報| 股市",
+    "url": "https://udn.com/news/story/7252/9972326",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "爵士對尼克",
+  "traffic": 200,
+  "started": "2026-12-31T01:40:00Z",
+  "seen": "2026-12-31T02:02:40Z",
+  "news": []
+ },
+ {
+  "title": "憲兵",
+  "traffic": 200,
+  "started": "2026-12-31T01:40:00Z",
+  "seen": "2026-12-31T02:02:40Z",
+  "news": []
+ },
+ {
+  "title": "水冷",
+  "traffic": 100,
+  "started": "2026-12-31T01:30:00Z",
+  "seen": "2026-12-31T02:02:40Z",
+  "news": [
+   {
+    "title": "明年ASIC營收貢獻有望超越GPU！「散熱大廠」11月營收年增71.32%創歷史新高VR200水冷產品拚放量",
+    "url": "https://tw.stock.yahoo.com/news/%E6%98%8E%E5%B9%B4asic%E7%87%9F%E6%94%B6%E8%B2%A2%E7%8D%BB%E6%9C%89%E6%9C%9B%E8%B6%85%E8%B6%8Agpu-%E6%95%A3%E7%86%B1%E5%A4%A7%E5%BB%A0-11%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E71-32-%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-232000822.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "AI晶片液冷2027年底拚全面普及奇鋐成長靠單價接棒，毛利率成關鍵| 優分析",
+    "url": "https://today.line.me/tw/v3/article/YarYaQN",
+    "source": "LINE TODAY"
+   }
+  ]
+ },
+ {
+  "title": "3029",
+  "traffic": 100,
+  "started": "2026-12-31T01:10:00Z",
+  "seen": "2026-12-31T02:02:40Z",
   "news": []
  }
 ]
