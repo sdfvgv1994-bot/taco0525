@@ -2236,5 +2236,131 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "jon bernthal",
+  "traffic": 1000,
+  "started": "2026-12-31T02:40:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "Netflix’s Best New Movie Has An Unsurprising 97% Rotten Tomatoes Audience Score",
+    "url": "https://www.forbes.com/sites/paultassi/2026/12/30/netflixs-best-new-movie-has-an-unsurprising-97-rotten-tomatoes-audience-score/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "chicago med",
+  "traffic": 200,
+  "started": "2026-12-31T02:40:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "NBC confirms Chicago Med, Fire and PD schedule plans ahead of their January returns",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/nbc-confirms-chicago-med-fire-145846988.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jesse jackson",
+  "traffic": 500,
+  "started": "2026-12-31T02:30:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": []
+ },
+ {
+  "title": "norman powell",
+  "traffic": 200,
+  "started": "2026-12-31T02:30:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "Norman Powell Nearly Had His Tracy McGrady Moment in Bulls' Crazy Finish with Hawks",
+    "url": "https://sports.yahoo.com/nba/articles/norman-powell-nearly-had-tracy-211456940.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Norman Powell scores the first bucket of the game",
+    "url": "https://www.nba.com/watch/video/norman-powell-scores-the-first-bucket-of-the-game-11",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "france",
+  "traffic": 200,
+  "started": "2026-12-31T02:30:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": []
+ },
+ {
+  "title": "matas buzelis",
+  "traffic": 200,
+  "started": "2026-12-31T02:30:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "Matas Buzelis throws down the alley-oop",
+    "url": "https://www.nba.com/watch/video/matas-buzelis-throws-down-the-alley-oop-6",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "uab basketball",
+  "traffic": 200,
+  "started": "2026-12-31T02:30:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": []
+ },
+ {
+  "title": "jack nicklaus",
+  "traffic": 2000,
+  "started": "2026-12-31T02:20:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": []
+ },
+ {
+  "title": "2027 movies",
+  "traffic": 1000,
+  "started": "2026-12-31T02:20:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "The 40 Most Anticipated Movies of 2027",
+    "url": "https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/",
+    "source": "TIME"
+   },
+   {
+    "title": "2027's Most Anticipated Movie Release Dates In Theaters And On Streaming",
+    "url": "https://deadline.com/lists/2027-movies-most-anticipated-release-dates/",
+    "source": "Deadline"
+   },
+   {
+    "title": "From ‘Narnia’ to ‘Spaceballs,’ here are 32 of the most anticipated movies of 2027",
+    "url": "https://apnews.com/article/most-anticipated-movies-2027-fd077e64a5659d9ed366eaf1bf3ea035",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "xavier restrepo",
+  "traffic": 500,
+  "started": "2026-12-31T02:20:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "Fantasy Football Week 16 Start ‘Em, Sit ‘Em: Xavier Restrepo vs. Elic Ayomanor",
+    "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-16-start-em-sit-em-xavier-restrepo-vs-elic-ayomanor",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "Titans' Xavier Restrepo: Drops TD pass in Week 16 loss",
+    "url": "https://www.cbssports.com/fantasy/football/news/titans-xavier-restrepo-drops-td-pass-in-week-16-loss/",
+    "source": "CBS Sports"
+   }
+  ]
  }
 ]

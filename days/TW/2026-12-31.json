@@ -723,7 +723,7 @@
   "title": "智邦",
   "traffic": 500,
   "started": "2026-12-31T01:50:00Z",
-  "seen": "2026-12-31T02:32:17Z",
+  "seen": "2026-12-31T03:02:45Z",
   "news": [
    {
     "title": "焦點股》智邦：美國黑名單除名 大漲135元開出",
@@ -744,28 +744,33 @@
     "title": "BIS 移除智邦別名 危機解除 股價聞訊逆勢漲",
     "url": "https://money.udn.com/money/story/5607/9972326",
     "source": "聯合新聞網"
+   },
+   {
+    "title": "智邦獲美BIS移出實體清單別名 跳空大漲鎖漲停",
+    "url": "https://finance.ettoday.net/news/3297624",
+    "source": "ETtoday"
    }
   ]
  },
  {
   "title": "爵士對尼克",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T01:40:00Z",
-  "seen": "2026-12-31T02:32:17Z",
+  "seen": "2026-12-31T03:02:45Z",
   "news": []
  },
  {
   "title": "憲兵",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T01:40:00Z",
-  "seen": "2026-12-31T02:32:17Z",
+  "seen": "2026-12-31T03:02:45Z",
   "news": []
  },
  {
   "title": "水冷",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T01:30:00Z",
-  "seen": "2026-12-31T02:32:17Z",
+  "seen": "2026-12-31T03:02:45Z",
   "news": [
    {
     "title": "明年ASIC營收貢獻有望超越GPU！「散熱大廠」11月營收年增71.32%創歷史新高VR200水冷產品拚放量",
@@ -788,16 +793,82 @@
  },
  {
   "title": "勇士對火箭",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-31T02:10:00Z",
-  "seen": "2026-12-31T02:32:17Z",
+  "seen": "2026-12-31T03:02:45Z",
   "news": []
  },
  {
   "title": "何欣純",
   "traffic": 200,
   "started": "2026-12-31T02:10:00Z",
-  "seen": "2026-12-31T02:32:17Z",
+  "seen": "2026-12-31T03:02:45Z",
   "news": []
+ },
+ {
+  "title": "謝盈盈",
+  "traffic": 200,
+  "started": "2026-12-31T02:50:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "謝金河女兒曬超樸素「清廉便當」 ！雲林人抗議：沒蔬菜",
+    "url": "https://tw.news.yahoo.com/%E8%AC%9D%E9%87%91%E6%B2%B3%E5%A5%B3%E5%85%92%E6%9B%AC%E8%B6%85%E6%A8%B8%E7%B4%A0-%E6%B8%85%E5%BB%89%E4%BE%BF%E7%95%B6-%E9%9B%B2%E6%9E%97%E4%BA%BA%E6%8A%97%E8%AD%B0-%E6%B2%92%E8%94%AC%E8%8F%9C-012300166.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "謝金河女兒謝盈盈曬「清廉便當」！雲林鄉親一看不忍了：我不接受",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688687",
+    "source": "自由時報"
+   },
+   {
+    "title": "謝金河女兒上任雲林文觀處長曬便當！鄉親見缺一物喊：我不接受| 雲嘉南| 地方",
+    "url": "https://udn.com/news/story/7326/9972258",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "安德魯·威金斯",
+  "traffic": 100,
+  "started": "2026-12-31T02:40:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": []
+ },
+ {
+  "title": "警察",
+  "traffic": 200,
+  "started": "2026-12-31T02:30:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "掃蕩赤色─他們經歷長達半年的警察鎮壓：《濟州島》選摘（4）",
+    "url": "https://www.storm.mg/article/11193496",
+    "source": "風傳媒"
+   },
+   {
+    "title": "濟州島：竹槍對鐵槍",
+    "url": "https://today.line.me/tw/v3/article/l2LjjDk",
+    "source": "LINE TODAY"
+   },
+   {
+    "title": "濟州島：反抗三八線",
+    "url": "https://tw.news.yahoo.com/%E6%BF%9F%E5%B7%9E%E5%B3%B6-%E5%8F%8D%E6%8A%97%E4%B8%89%E5%85%AB%E7%B7%9A-220000854.html",
+    "source": "Yahoo新聞"
+   }
+  ]
+ },
+ {
+  "title": "新年",
+  "traffic": 100,
+  "started": "2026-12-31T02:00:00Z",
+  "seen": "2026-12-31T03:02:45Z",
+  "news": [
+   {
+    "title": "LINE貼圖35組免費下載！跨年貼圖免加好友 早安圖新年快樂不用錢 | 3C車市",
+    "url": "https://www.nownews.com/news/6904636",
+    "source": "NOWnews"
+   }
+  ]
  }
 ]
