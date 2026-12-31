@@ -998,14 +998,14 @@
   "title": "撤職",
   "traffic": 200,
   "started": "2026-12-31T04:20:00Z",
-  "seen": "2026-12-31T04:32:26Z",
+  "seen": "2026-12-31T05:02:40Z",
   "news": []
  },
  {
   "title": "李多慧",
   "traffic": 1000,
   "started": "2026-12-31T04:10:00Z",
-  "seen": "2026-12-31T04:32:26Z",
+  "seen": "2026-12-31T05:02:40Z",
   "news": [
    {
     "title": "富邦「韓援六本柱」有譜？權喜原離隊發文 李珠珢、李雅英現身掀暴動",
@@ -1021,6 +1021,16 @@
     "title": "李多慧不忍了！罕見發長文「沒辦法就這樣讓事情過去」",
     "url": "https://stars.udn.com/star/story/10089/9971804",
     "source": "聯合新聞網"
+   },
+   {
+    "title": "李多慧發長文否認不實傳聞！隻字未提權喜原 心疼同事個資外流",
+    "url": "https://tw.news.yahoo.com/%E6%9D%8E%E5%A4%9A%E6%85%A7%E7%99%BC%E9%95%B7%E6%96%87%E5%90%A6%E8%AA%8D%E4%B8%8D%E5%AF%A6%E5%82%B3%E8%81%9E-%E9%9A%BB%E5%AD%97%E6%9C%AA%E6%8F%90%E6%AC%8A%E5%96%9C%E5%8E%9F-%E5%BF%83%E7%96%BC%E5%90%8C%E4%BA%8B%E5%80%8B%E8%B3%87%E5%A4%96%E6%B5%81-033400510.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "權喜原離隊「李雅英、李珠珢現身留言」 網求富邦收編：許願六本柱",
+    "url": "https://star.ettoday.net/news/3297378",
+    "source": "ETtoday"
    }
   ]
  },
@@ -1028,14 +1038,14 @@
   "title": "阿爾佩倫·申京",
   "traffic": 100,
   "started": "2026-12-31T04:10:00Z",
-  "seen": "2026-12-31T04:32:26Z",
+  "seen": "2026-12-31T05:02:40Z",
   "news": []
  },
  {
   "title": "少將",
   "traffic": 500,
   "started": "2026-12-31T04:00:00Z",
-  "seen": "2026-12-31T04:32:26Z",
+  "seen": "2026-12-31T05:02:40Z",
   "news": [
    {
     "title": "【內幕】陳水扁時代打破軍中倫理 曾有「少將局長」督導「中將院長」罕見布局",
@@ -1068,6 +1078,96 @@
   "traffic": 200,
   "started": "2026-12-31T03:50:00Z",
   "seen": "2026-12-31T04:32:26Z",
+  "news": []
+ },
+ {
+  "title": "散戶",
+  "traffic": 500,
+  "started": "2026-12-31T04:50:00Z",
+  "seen": "2026-12-31T05:02:40Z",
+  "news": [
+   {
+    "title": "台股211萬人消失！散戶曝慘況「都套在山頂」：連0050都套牢",
+    "url": "https://finance.ettoday.net/news/3297669",
+    "source": "ETtoday"
+   },
+   {
+    "title": "台股交易人數大減211萬！網曝散戶慘況：不是不玩、是沒錢玩| 股市要聞| 股市",
+    "url": "https://udn.com/news/story/7251/9971300",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "【股市急凍2】211萬散戶去哪了？分析師揭3殘酷真相：不是畢業就是套牢",
+    "url": "https://tw.stock.yahoo.com/news/%E3%80%90%E8%82%A1%E5%B8%82%E6%80%A5%E5%87%8D2%E3%80%91211%E8%90%AC%E6%95%A3%E6%88%B6%E5%8E%BB%E5%93%AA%E4%BA%86%EF%BC%9F%E5%88%86%E6%9E%90%E5%B8%AB%E6%8F%AD3%E6%AE%98%E9%85%B7%E7%9C%9F%E7%9B%B8%EF%BC%9A%E4%B8%8D%E6%98%AF%E7%95%A2%E6%A5%AD%E5%B0%B1%E6%98%AF%E5%A5%97%E7%89%A2-030116942.html",
+    "source": "Yahoo股市"
+   }
+  ]
+ },
+ {
+  "title": "吳子霏",
+  "traffic": 100,
+  "started": "2026-12-31T04:50:00Z",
+  "seen": "2026-12-31T05:02:40Z",
+  "news": [
+   {
+    "title": "獨家》吳子霏驚爆秘婚4個月！嫁190cm園藝設計師甜喊「遇見你此生有幸」",
+    "url": "https://www.chinatimes.com/realtimenews/20261231000944-260404",
+    "source": "中時"
+   },
+   {
+    "title": "吳子霏曬婚戒宣布結婚！低調當人妻近半年",
+    "url": "https://www.mirrormedia.mg/external/setn_1964524",
+    "source": "鏡週刊"
+   },
+   {
+    "title": "33歲吳子霏甜認當人妻！曝幸福心情：有屬於我的家",
+    "url": "https://tw.news.yahoo.com/33%E6%AD%B2%E5%90%B3%E5%AD%90%E9%9C%8F%E7%94%9C%E8%AA%8D%E7%95%B6%E4%BA%BA%E5%A6%BB-%E6%9B%9D%E5%B9%B8%E7%A6%8F%E5%BF%83%E6%83%85-%E6%9C%89%E5%B1%AC%E6%96%BC%E6%88%91%E7%9A%84%E5%AE%B6-043927471.html",
+    "source": "Yahoo新聞"
+   }
+  ]
+ },
+ {
+  "title": "德文·布克",
+  "traffic": 100,
+  "started": "2026-12-31T04:40:00Z",
+  "seen": "2026-12-31T05:02:40Z",
+  "news": []
+ },
+ {
+  "title": "花蓮跨年",
+  "traffic": 100,
+  "started": "2026-12-31T04:40:00Z",
+  "seen": "2026-12-31T05:02:40Z",
+  "news": [
+   {
+    "title": "2027花蓮跨年》溫流、巫啟賢開唱！演唱會卡司、煙火、交通一次看－活動旅遊全攻略",
+    "url": "https://www.businessweekly.com.tw/style/blog/3023889",
+    "source": "商周"
+   },
+   {
+    "title": "5566、溫流陪花蓮跨年！倒數施放高空煙火 周邊交通管制一次看",
+    "url": "https://travel.udn.com/travel/story/7160/9968343",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "溫流確定來台！空降花蓮跨年陪倒數 粉絲嗨翻了",
+    "url": "https://ent.ebc.net.tw/jp-kr/504977",
+    "source": "東森"
+   }
+  ]
+ },
+ {
+  "title": "超強聖嬰現象破紀錄對台灣冬季氣溫、西半部雨量與金馬濃霧的最新影響為何?",
+  "traffic": 500,
+  "started": "2026-12-31T04:30:00Z",
+  "seen": "2026-12-31T05:02:40Z",
+  "news": []
+ },
+ {
+  "title": "布蘭丁·波傑姆斯基",
+  "traffic": 200,
+  "started": "2026-12-31T04:20:00Z",
+  "seen": "2026-12-31T05:02:40Z",
   "news": []
  }
 ]
