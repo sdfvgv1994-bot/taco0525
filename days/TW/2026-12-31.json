@@ -2305,7 +2305,7 @@
   "title": "小龍女",
   "traffic": 2000,
   "started": "2026-12-31T12:50:00Z",
-  "seen": "2026-12-31T13:32:01Z",
+  "seen": "2026-12-31T14:02:23Z",
   "news": [
    {
     "title": "權喜原離隊掀不合疑雲！李多慧打破沉默 李珠珢李雅英留言受矚",
@@ -2321,14 +2321,19 @@
     "title": "遭問「有沒有欺負魚丸」？李多慧直接置頂 11萬網留言吃瓜",
     "url": "https://www.nownews.com/news/6905218",
     "source": "NOWnews"
+   },
+   {
+    "title": "沒提權喜原…李多慧長文發聲 拜託大家「一事」：我真的很心疼",
+    "url": "https://www.mnews.tw/story/mm-20261230edi081",
+    "source": "鏡新聞"
    }
   ]
  },
  {
   "title": "雞排",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T12:50:00Z",
-  "seen": "2026-12-31T13:32:01Z",
+  "seen": "2026-12-31T14:02:23Z",
   "news": [
    {
     "title": "7000份雞排、3000杯珍奶來了！ 郭哲榮全台22縣市發放 8字口號必喊",
@@ -2429,10 +2434,26 @@
  },
  {
   "title": "畢書盡",
-  "traffic": 5000,
+  "traffic": 10000,
   "started": "2026-12-31T12:50:00Z",
-  "seen": "2026-12-31T13:32:01Z",
-  "news": []
+  "seen": "2026-12-31T14:02:23Z",
+  "news": [
+   {
+    "title": "高雄跨年2027／夢時代、義大煙火！卡司出場順序、直播、交管整理",
+    "url": "https://www.nownews.com/news/6904937",
+    "source": "NOWnews"
+   },
+   {
+    "title": "義大跨年下午湧人潮 7分鐘無人機及999秒煙火今晚登場",
+    "url": "https://udn.com/news/story/7327/9973349",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "FLOW×TRASH 飆唱「GO!!!」 預告今夜炸裂高雄跨年",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5688720",
+    "source": "自由時報"
+   }
+  ]
  },
  {
   "title": "2026紅白",
@@ -2462,6 +2483,99 @@
     "title": "科技城拼留才競爭力！竹市友善職場分享會圓滿謝幕 助企業提前布局育兒新政",
     "url": "https://today.line.me/tw/v3/article/3NXma1P",
     "source": "LINE TODAY"
+   }
+  ]
+ },
+ {
+  "title": "全聯",
+  "traffic": 1000,
+  "started": "2026-12-31T13:40:00Z",
+  "seen": "2026-12-31T14:02:23Z",
+  "news": [
+   {
+    "title": "連鎖超市攜手銀行「跨業防詐」 業者揭門市客群逾半50歲易中招",
+    "url": "https://news.pts.org.tw/article/842421",
+    "source": "公視"
+   },
+   {
+    "title": "華泰銀行堅守金融防線凝聚跨界力量守護民眾資產- 商情",
+    "url": "https://www.ctee.com.tw/news/20261231700668-431201",
+    "source": "工商時報"
+   }
+  ]
+ },
+ {
+  "title": "桃園跨年主持人",
+  "traffic": 100,
+  "started": "2026-12-31T13:40:00Z",
+  "seen": "2026-12-31T14:02:23Z",
+  "news": [
+   {
+    "title": "一年狂飛186趟 女星零下20度穿薄衣拍MV凍到發紫",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5688906",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "李珠珢",
+  "traffic": 500,
+  "started": "2026-12-31T13:30:00Z",
+  "seen": "2026-12-31T14:02:23Z",
+  "news": []
+ },
+ {
+  "title": "鄭麗文",
+  "traffic": 200,
+  "started": "2026-12-31T13:30:00Z",
+  "seen": "2026-12-31T14:02:23Z",
+  "news": []
+ },
+ {
+  "title": "麋先生跨年",
+  "traffic": 100,
+  "started": "2026-12-31T13:30:00Z",
+  "seen": "2026-12-31T14:02:23Z",
+  "news": [
+   {
+    "title": "台北跨年／家家雙頰凹陷見骨 麋先生揭她「私下真實面」 預告做1事",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E8%B7%A8%E5%B9%B4-%E5%AE%B6%E5%AE%B6%E9%9B%99%E9%A0%B0%E5%87%B9%E9%99%B7%E8%A6%8B%E9%AA%A8-%E9%BA%8B%E5%85%88%E7%94%9F%E6%8F%AD%E5%A5%B9-%E7%A7%81%E4%B8%8B%E7%9C%9F%E5%AF%A6%E9%9D%A2-%E9%A0%90%E5%91%8A%E5%81%9A1%E4%BA%8B-125300073.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "家家暴瘦認不出！被公司放生近況曝光 「麋先生」喊話再合作",
+    "url": "https://news.tvbs.com.tw/entertainment/variety/4073602",
+    "source": "TVBS"
+   },
+   {
+    "title": "才離開14年老東家！家家突曬暴瘦近照 「雙頰凹陷」網認不得",
+    "url": "https://star.setn.com/news/1964456",
+    "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "新光銀行",
+  "traffic": 500,
+  "started": "2026-12-31T13:30:00Z",
+  "seen": "2026-12-31T14:02:23Z",
+  "news": []
+ },
+ {
+  "title": "高雄跨年主持人",
+  "traffic": 200,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T14:02:23Z",
+  "news": [
+   {
+    "title": "高雄跨年2027／夢時代、義大煙火！卡司出場順序、直播、交管整理",
+    "url": "https://www.nownews.com/news/6904937",
+    "source": "NOWnews"
+   },
+   {
+    "title": "義大跨年下午湧人潮 7分鐘無人機及999秒煙火今晚登場",
+    "url": "https://udn.com/news/story/7327/9973349",
+    "source": "聯合新聞網"
    }
   ]
  }
