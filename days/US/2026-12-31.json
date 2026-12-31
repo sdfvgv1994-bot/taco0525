@@ -4397,16 +4397,16 @@
  },
  {
   "title": "the town",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-31T14:40:00Z",
-  "seen": "2026-12-31T15:02:28Z",
+  "seen": "2026-12-31T15:32:08Z",
   "news": []
  },
  {
   "title": "cryptocurrency",
   "traffic": 200,
   "started": "2026-12-31T14:40:00Z",
-  "seen": "2026-12-31T15:02:28Z",
+  "seen": "2026-12-31T15:32:08Z",
   "news": [
    {
     "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
@@ -4433,5 +4433,106 @@
   "started": "2026-12-31T14:20:00Z",
   "seen": "2026-12-31T15:02:28Z",
   "news": []
+ },
+ {
+  "title": "covid news today",
+  "traffic": 200,
+  "started": "2026-12-31T15:10:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": [
+   {
+    "title": "Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks",
+    "url": "https://www.newsweek.com/maps-covid-flu-rsv-perijove-wave-peak-12894587",
+    "source": "Newsweek"
+   },
+   {
+    "title": "A ‘Tripledemic’ of Flu, COVID and RSV Is Spreading Across the US. Know These Signs, Experts Say",
+    "url": "https://www.today.com/health/cold-flu/tripledemic-flu-covid-rsv-cases-rise-holiday-travel-rcna616733",
+    "source": "TODAY"
+   },
+   {
+    "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
+    "url": "https://www.cbsnews.com/atlanta/news/doctors-warn-of-respiratory-virus-tripledemic-as-georgia-flu-deaths-reach-134-since-mid-october/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "what college football games are on today",
+  "traffic": 10000,
+  "started": "2026-12-31T15:10:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": [
+   {
+    "title": "College football bowl game predictions: Odds, spread, picks for Pop-Tarts, Holiday and more",
+    "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "jay leno",
+  "traffic": 200,
+  "started": "2026-12-31T15:10:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": []
+ },
+ {
+  "title": "al-kholood club - al-hazm",
+  "traffic": 200,
+  "started": "2026-12-31T15:00:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": []
+ },
+ {
+  "title": "doctor doom",
+  "traffic": 1000,
+  "started": "2026-12-31T14:50:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": [
+   {
+    "title": "Hollywood Minute: ‘Avengers: Doomsday’ directors’ commentary in theaters",
+    "url": "https://www.cnn.com/2026/12/31/entertainment/video/entertainment-showbiz-hollywood-minute-avengers-doomsday-directors-commentary-john-leguizamo-career-retrospective-odyssey",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "miniseries",
+  "traffic": 500,
+  "started": "2026-12-31T14:50:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": []
+ },
+ {
+  "title": "nfl new years eve game",
+  "traffic": 1000,
+  "started": "2026-12-31T14:50:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": [
+   {
+    "title": "Bengals can clinch AFC North, snap 3-year playoff drought",
+    "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
+    "source": "ESPN"
+   },
+   {
+    "title": "NFL Thursday Night Football preview: Bengals looking to wrap up AFC North title vs. Ravens",
+    "url": "https://sports.yahoo.com/nfl/article/nfl-thursday-night-football-preview-bengals-looking-to-wrap-up-afc-north-title-vs-ravens-143150189.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "gwen campbell",
+  "traffic": 200,
+  "started": "2026-12-31T14:50:00Z",
+  "seen": "2026-12-31T15:32:08Z",
+  "news": [
+   {
+    "title": "Former MLB star Alex Rodriguez's ex-financial advisor died following dispute with JPMorgan: report",
+    "url": "https://www.foxnews.com/outkick-sports/former-mlb-star-alex-rodriguez-ex-financial-dies-following-dispute-jpmorgon-report",
+    "source": "Fox News"
+   }
+  ]
  }
 ]
