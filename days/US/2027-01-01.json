@@ -1211,13 +1211,18 @@
  },
  {
   "title": "nets vs kings",
-  "traffic": 2000,
+  "traffic": 10000,
   "started": "2026-12-31T22:10:00Z",
-  "seen": "2026-12-31T22:31:52Z",
+  "seen": "2026-12-31T23:01:55Z",
   "news": [
    {
     "title": "Nets at Kings game preview: How to watch, injuries, starting lineups",
     "url": "https://sports.yahoo.com/nba/articles/nets-kings-game-preview-watch-150208300.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Preview: Nets look to close out 2026 on a strong note vs. Kings",
+    "url": "https://sports.yahoo.com/nba/articles/preview-nets-look-close-2026-201923408.html",
     "source": "Yahoo"
    }
   ]
@@ -1328,5 +1333,134 @@
     "source": "Newsweek"
    }
   ]
+ },
+ {
+  "title": "kris dunn",
+  "traffic": 200,
+  "started": "2026-12-31T22:40:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "DEN starts Murray, Dunn, Braun, Johnson, Jokić",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/den-starts-murray-dunn-braun-johnson-jokic",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "nancy mace lodging reimbursement report",
+  "traffic": 1000,
+  "started": "2026-12-31T22:30:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "Nancy Mace overcharged Congress for housing costs, ethics panel finds",
+    "url": "https://www.cnn.com/2026/12/31/politics/nancy-mace-congress-ethics-report",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "andrea bocelli",
+  "traffic": 500,
+  "started": "2026-12-31T22:30:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "Andrea Bocelli sued by rental guests over $500K burglary at Tuscan villa",
+    "url": "https://www.nbcnews.com/news/us-news/andrea-bocelli-sued-rental-guests-500k-burglary-tuscan-villa-rcna616952",
+    "source": "NBC News"
+   },
+   {
+    "title": "Andrea Bocelli sued over alleged $535K burglary at his Italian villa",
+    "url": "https://www.usatoday.com/story/entertainment/music/2026/12/31/andrea-bocelli-sued-italian-villa-guests-burglary/93437356007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Andrea Bocelli Sued After Guests Staying at His Tuscany Villa Claim They Were Robbed of Over $500,000 in Jewelry, Cash and Luxury Goods",
+    "url": "https://people.com/andrea-bocelli-italian-villa-guests-sue-singer-for-500000-over-alleged-burglary-12432707",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "jahmyr gibbs injury",
+  "traffic": 200,
+  "started": "2026-12-31T22:30:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+    "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "cleveland clinic anthem",
+  "traffic": 200,
+  "started": "2026-12-31T22:30:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": []
+ },
+ {
+  "title": "s&p 500",
+  "traffic": 5000,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Wall Street Ends Year on a Major Down Note",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/wall-street-ends-year-on-a-down-note-evening-briefing-americas",
+    "source": "彭博"
+   },
+   {
+    "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+    "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "john david baker",
+  "traffic": 1000,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "Funny money and broken promises. Cody Campbell on how Texas Tech lost Mack Leftwich to Ole Miss",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/29/texas-tech-cody-campbell-offensive-coordinator-mack-leftwich-mississippi/93410273007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Ole Miss hires Texas Tech OC Mack Leftwich for same role",
+    "url": "https://www.espn.com/college-football/story/_/id/50900883/sources-ole-miss-set-hire-texas-tech-mack-leftwich-oc",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "pete golding",
+  "traffic": 500,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": []
+ },
+ {
+  "title": "sam houston basketball",
+  "traffic": 200,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": []
  }
 ]

@@ -537,9 +537,9 @@
  },
  {
   "title": "マック",
-  "traffic": 5000,
+  "traffic": 10000,
   "started": "2026-12-31T22:20:00Z",
-  "seen": "2026-12-31T22:31:52Z",
+  "seen": "2026-12-31T23:01:55Z",
   "news": [
    {
     "title": "「超欲しい」『鬼滅』×マックの“激レア姿”グッズにファン歓喜 「当たる気がしない…」と悲鳴も（マグミクス）",
@@ -626,5 +626,135 @@
     "source": "Yahoo!ニュース"
    }
   ]
+ },
+ {
+  "title": "高橋尚子",
+  "traffic": 1000,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "年の瀬の女子駅伝で撮られた1枚に反響「めちゃくちゃ良い写真」 よく見ると…名城大1年生の姿に感動（THE ANSWER）",
+    "url": "https://news.yahoo.co.jp/articles/b5cc8eaa00118e44476b8e55d1c9bc32c560c9a4",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "gmo",
+  "traffic": 200,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "GMO攻撃 北朝鮮系の痕跡を確認",
+    "url": "https://news.yahoo.co.jp/pickup/6608240",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "吉田響",
+  "traffic": 100,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "【箱根駅伝】花の２区 激戦必至…早大・鈴木琉胤や留学生激突 国学院大の采配注目／全区間展望（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/b115c96be6c916194d70842d34d39f24a7a3d591",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【箱根駅伝】各校の『2区』最速記録は？ 前回は1時間5分台が新たに4人誕生…城西大・キムタイが区間記録 日本人トップの創価大・吉田響ら （2026年12月31日掲載）",
+    "url": "https://news.ntv.co.jp/category/sports/a7a9ee865d1a4f609671ad92432262be",
+    "source": "日本電視台"
+   },
+   {
+    "title": "［箱根駅伝］花の２区 流れつかめ 各校のエース集結",
+    "url": "https://www.yomiuri.co.jp/hakone-ekiden/news/20261231-GYT1T00298/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "his",
+  "traffic": 100,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": []
+ },
+ {
+  "title": "米子道通行止め",
+  "traffic": 1000,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "強い冬型で荒天予報の山陰 あす元日はＪＲ運休・見合わせ相次ぐ 米子道は通行止めの恐れ、高速バスも米子発着便中心に「ももたろうエクスプレス」「メリーバード号」など全便運休へ（日本海テレビ）",
+    "url": "https://news.yahoo.co.jp/articles/e2d3affcf553889d83caa11804cc19e9593f2c9e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "スター・ウォーズ",
+  "traffic": 200,
+  "started": "2026-12-31T22:40:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "「アメリカ横断ウルトラクイズ」と『スター・ウォーズ』“50周年”タッグが実現！国内1次予選にダース・ベイダーら電撃参戦＆50周年特別ポスタービジュアル解禁",
+    "url": "https://www.ntv.co.jp/ultraquiz/articles/5585m1yqus91l7y1fb13.html",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "九州自動車道",
+  "traffic": 200,
+  "started": "2026-12-31T22:40:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "【年末年始の渋滞予想】「帰りは早めに出たい…」1月2日・3日の上りに渋滞が集中、関越道で最大40kmの予測が出ています（Uターンの上りが混む日と時間帯）（LIMO）",
+    "url": "https://news.yahoo.co.jp/articles/a43d98149073f37e22b4d3fbbd8dbed5f68bc0e8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「年末年始最大の渋滞」ことしは「2日」 例年より早いピーク 通過に「最大3時間」も",
+    "url": "https://news.yahoo.co.jp/articles/078e1ad172daf89fd85b1240e8b541164061011a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "年末の帰省ラッシュ続く 高速道路はきょう下りピーク",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000558854.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "ナスダック100指数",
+  "traffic": 500,
+  "started": "2026-12-31T22:30:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": [
+   {
+    "title": "NY株、一時700ドル超安（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/be99acedbd91527ec89cb496cb426fd386662569",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "NY株、4年連続の上昇 AI警戒、相場変動激しく",
+    "url": "https://www.sankei.com/article/20270101-HAH6K3TO3BP6RP253GFCH6R5TU/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "새해 첫날",
+  "traffic": 500,
+  "started": "2026-12-31T22:30:00Z",
+  "seen": "2026-12-31T23:01:55Z",
+  "news": []
  }
 ]
