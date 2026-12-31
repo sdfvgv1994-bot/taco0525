@@ -247,7 +247,7 @@
   "title": "都丸紗也華ジャンボたかお",
   "traffic": 200,
   "started": "2026-12-31T20:20:00Z",
-  "seen": "2026-12-31T21:02:06Z",
+  "seen": "2026-12-31T21:31:53Z",
   "news": [
    {
     "title": "ジャンボたかお＆都丸紗也華 結婚！ グラビアアイドルと人気芸人が4年の交際実らせた（スポニチアネックス）",
@@ -300,7 +300,7 @@
   "title": "せっかくグルメ",
   "traffic": 200,
   "started": "2026-12-31T20:40:00Z",
-  "seen": "2026-12-31T21:02:06Z",
+  "seen": "2026-12-31T21:31:53Z",
   "news": [
    {
     "title": "M!LK塩﨑太智＆曽野舜太が冬のオーバーオール“双子コーデ”披露！「スカーフの位置までお揃いだ」「わんぱく衣装かわいい」「太智くんの髪型好き」（THE FIRST TIMES）",
@@ -313,14 +313,14 @@
   "title": "国仲涼子",
   "traffic": 500,
   "started": "2026-12-31T20:30:00Z",
-  "seen": "2026-12-31T21:02:06Z",
+  "seen": "2026-12-31T21:31:53Z",
   "news": []
  },
  {
   "title": "ウルブズ 対 ナゲッツ",
   "traffic": 2000,
   "started": "2026-12-31T20:30:00Z",
-  "seen": "2026-12-31T21:02:06Z",
+  "seen": "2026-12-31T21:31:53Z",
   "news": [
    {
     "title": "八村塁が体調不良で4戦連続の欠場へ…ナゲッツがウルブズ戦に向けたインジュリーレポートを更新（バスケットボールキング）",
@@ -331,6 +331,114 @@
     "title": "八村塁、体調不良で4試合連続欠場へ ナゲッツが発表 NBA",
     "url": "https://mainichi.jp/articles/20261231/kyd/00m/050/008000c",
     "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "実写",
+  "traffic": 5000,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T21:31:53Z",
+  "news": [
+   {
+    "title": "これは許せない…日本アニメの海外実写版、世紀の失敗作（3）原作ガン無視…ジャッキー流超アレンジの結果は…？",
+    "url": "https://news.yahoo.co.jp/articles/bf22b8bbb49fb2c09c66c3119dabb212950c459f",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "アナウンサー",
+  "traffic": 100,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T21:31:53Z",
+  "news": [
+   {
+    "title": "“身長170cm”美人アナウンサー、オフショルダートップス姿に反響「肌綺麗すぎます」「デコルテラインが美しい」（モデルプレス）",
+    "url": "https://news.yahoo.co.jp/articles/d955c71e2a2594345579845ffa519586ab5ee1fe",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【実際の投稿】スケスケやで」ABEMA・瀧山あかねアナ、肩出し“ぴたぴた”ニット姿にファン反応「鎖骨～～～」",
+    "url": "https://www.chunichi.co.jp/article/1360362",
+    "source": "中日新聞"
+   },
+   {
+    "title": "瀧山あかねアナ ボタンニット＆フリルスカート姿披露に「スタイル抜群」「100点満点 最高です」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/kiji/20261231s00041000083000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "シントトロイデン",
+  "traffic": 500,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T21:31:53Z",
+  "news": [
+   {
+    "title": "森保氏 シントトロイデン監督内定",
+    "url": "https://news.yahoo.co.jp/pickup/6608392",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "サッカー国際親善試合のパラグアイ戦に臨む森保監督＝11月17日、シンガポール（共同）",
+    "url": "https://www.sankei.com/article/20261231-WDSGCCKGGFLTPK6V3DLIDMXUVY/photo/NKU5QGNKWNOJRD6IK4J5CHAPNM/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "消費",
+  "traffic": 100,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T21:31:53Z",
+  "news": [
+   {
+    "title": "食品値上げ 来年1-4月に4919品目",
+    "url": "https://news.yahoo.co.jp/pickup/6608022",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "余録：国際情勢の悪化や物価高に…",
+    "url": "https://mainichi.jp/articles/20261231/ddm/001/070/083000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "箱根駅伝",
+  "traffic": 500,
+  "started": "2026-12-31T21:10:00Z",
+  "seen": "2026-12-31T21:31:53Z",
+  "news": [
+   {
+    "title": "【箱根駅伝】２０１０年度に早大を３冠に導いた渡辺康幸氏が第１０３回大会を占う「三羽ガラスは大迫傑が３人いるようなものです」",
+    "url": "https://news.yahoo.co.jp/articles/9a8dfa217f9b28b401a5e72339a619acff9aad80",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【箱根駅伝】1年を占うシード権争い 往路圏外から復路でシード圏内に入った大学は? 帝京大は3大会連続で逆転劇",
+    "url": "https://news.ntv.co.jp/category/sports/9a9ce77cf7aa439486aac45e278cd1c9",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "飲酒運転事故",
+  "traffic": 200,
+  "started": "2026-12-31T21:00:00Z",
+  "seen": "2026-12-31T21:31:53Z",
+  "news": [
+   {
+    "title": "熊谷9人死傷飲酒運転事故から18年〉結婚式からわずか1年で夫の両親を亡くし、双子の弟と妹には重い障害が…飲酒運転に壊された一家の人生（集英社オンライン",
+    "url": "https://news.yahoo.co.jp/articles/997b0b8b9db558dfae71b3ddf3a19384e72644cd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「私はあなたを一生許しませんし忘れません」仮釈放された加害者からの連絡は途絶え、命日に花もなく…〈熊谷9人死傷飲酒運転事故から18年〉 (2026年12月30日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33185948/",
+    "source": "livedoor"
    }
   ]
  }
