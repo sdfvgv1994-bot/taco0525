@@ -807,23 +807,29 @@
  },
  {
   "title": "tennessee vs texas a&m",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T20:10:00Z",
-  "seen": "2026-12-31T20:32:24Z",
+  "seen": "2026-12-31T21:02:06Z",
   "news": []
  },
  {
   "title": "brandon miller",
   "traffic": 200,
   "started": "2026-12-31T20:10:00Z",
-  "seen": "2026-12-31T20:32:24Z",
-  "news": []
+  "seen": "2026-12-31T21:02:06Z",
+  "news": [
+   {
+    "title": "It was Miller’s second Player of the Week honor of his career, with both coming since February.",
+    "url": "https://uk.sports.yahoo.com/news/miller-second-player-week-honor-203711354.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "dennis schroder",
   "traffic": 200,
   "started": "2026-12-31T20:10:00Z",
-  "seen": "2026-12-31T20:32:24Z",
+  "seen": "2026-12-31T21:02:06Z",
   "news": [
    {
     "title": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
@@ -841,7 +847,7 @@
   "title": "john daly",
   "traffic": 200,
   "started": "2026-12-31T20:10:00Z",
-  "seen": "2026-12-31T20:32:24Z",
+  "seen": "2026-12-31T21:02:06Z",
   "news": []
  },
  {
@@ -881,5 +887,102 @@
   "started": "2026-12-31T20:00:00Z",
   "seen": "2026-12-31T20:32:24Z",
   "news": []
+ },
+ {
+  "title": "cyber threats emergency virginia",
+  "traffic": 1000,
+  "started": "2026-12-31T20:40:00Z",
+  "seen": "2026-12-31T21:02:06Z",
+  "news": [
+   {
+    "title": "Virginia is the 5th state this month to declare a cyber emergency",
+    "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+    "source": "Axios"
+   },
+   {
+    "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+    "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-emergency-deploys-national-guard-over-cyberattacks/",
+    "source": "華盛頓郵報"
+   },
+   {
+    "title": "Virginia governor declares state of emergency over ‘escalating cyber threats’",
+    "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+    "source": "NBC News"
+   }
+  ]
+ },
+ {
+  "title": "wisconsin football",
+  "traffic": 200,
+  "started": "2026-12-31T20:40:00Z",
+  "seen": "2026-12-31T21:02:06Z",
+  "news": []
+ },
+ {
+  "title": "tyler herro",
+  "traffic": 200,
+  "started": "2026-12-31T20:40:00Z",
+  "seen": "2026-12-31T21:02:06Z",
+  "news": [
+   {
+    "title": "Highlights: Tyler Herro scores 21 points vs Thunder | 12.29.26",
+    "url": "https://www.nba.com/bucks/videos/highlights-tyler-herro-scores-21-points-vs-thunder-12-29-26",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "aurora forecast",
+  "traffic": 500,
+  "started": "2026-12-31T20:30:00Z",
+  "seen": "2026-12-31T21:02:06Z",
+  "news": [
+   {
+    "title": "Northern Lights Alert: 12 States May See Aurora Tonight As 2027 Begins",
+    "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/31/northern-lights-alert-12-states-may-see-aurora-tonight-as-2027-begins/",
+    "source": "富比士"
+   },
+   {
+    "title": "How to Watch the Northern Lights from 12 States on New Year’s Eve",
+    "url": "https://people.com/how-to-watch-the-northern-lights-on-new-years-eve-2026-12434000",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "carter bryant",
+  "traffic": 500,
+  "started": "2026-12-31T20:20:00Z",
+  "seen": "2026-12-31T21:02:06Z",
+  "news": [
+   {
+    "title": "Carter Bryant, Post‑Game vs Atlanta Hawks | 12/27/26",
+    "url": "https://www.nba.com/spurs/videos/carter-bryant-post-game-vs-atlanta-hawks-12-27-26",
+    "source": "NBA"
+   },
+   {
+    "title": "Carter Bryant stays hot with 18 points vs. Memphis",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/carter-bryant-stays-hot-with-18-points-vs-memphis",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "san francisco giants",
+  "traffic": 200,
+  "started": "2026-12-31T20:10:00Z",
+  "seen": "2026-12-31T21:02:06Z",
+  "news": [
+   {
+    "title": "Former Giants Top Prospect Hunter Bishop Makes Difficult Career Decision",
+    "url": "https://www.si.com/mlb/giants/onsi/former-giants-top-prospect-hunter-bishop-makes-difficult-career-decision",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "Former San Francisco Giants First Round Pick Announces Retirement",
+    "url": "https://sports.yahoo.com/mlb/articles/former-san-francisco-giants-first-140050126.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
