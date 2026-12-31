@@ -1682,9 +1682,9 @@
  },
  {
   "title": "竹北跨年",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T09:10:00Z",
-  "seen": "2026-12-31T09:32:30Z",
+  "seen": "2026-12-31T10:02:09Z",
   "news": [
    {
     "title": "新竹跨年2027／王齊麟、南珉貞卡司順序、直播轉播、煙火交通管制",
@@ -1707,23 +1707,23 @@
  },
  {
   "title": "mbc 歌謠大祭典",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T09:10:00Z",
-  "seen": "2026-12-31T09:32:30Z",
+  "seen": "2026-12-31T10:02:09Z",
   "news": []
  },
  {
   "title": "nhk",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T09:10:00Z",
-  "seen": "2026-12-31T09:32:30Z",
+  "seen": "2026-12-31T10:02:09Z",
   "news": []
  },
  {
   "title": "gucci",
   "traffic": 100,
   "started": "2026-12-31T09:10:00Z",
-  "seen": "2026-12-31T09:32:30Z",
+  "seen": "2026-12-31T10:02:09Z",
   "news": []
  },
  {
@@ -1745,5 +1745,111 @@
   "started": "2026-12-31T09:00:00Z",
   "seen": "2026-12-31T09:32:30Z",
   "news": []
+ },
+ {
+  "title": "吳克群",
+  "traffic": 500,
+  "started": "2026-12-31T09:50:00Z",
+  "seen": "2026-12-31T10:02:09Z",
+  "news": [
+   {
+    "title": "吳克群不退中國文聯恐挨罰！陸委會說話了",
+    "url": "https://tw.news.yahoo.com/%E5%90%B3%E5%85%8B%E7%BE%A4%E4%B8%8D%E9%80%80%E4%B8%AD%E5%9C%8B%E6%96%87%E8%81%AF%E6%81%90%E6%8C%A8%E7%BD%B0-%E9%99%B8%E5%A7%94%E6%9C%83%E8%AA%AA%E8%A9%B1%E4%BA%86-084750670.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "吳克群、明道「赴中踩紅線」出大事了！文化部震撼出手了 最終裁處進度曝光",
+    "url": "https://www.ftvnews.com.tw/news/detail/2026C31W0455",
+    "source": "民視"
+   },
+   {
+    "title": "吳克群跪迎老兵骨灰挨酸「膝蓋軟」 中國國台辦跳腳：傲慢、毫無人性",
+    "url": "https://star.setn.com/news/1963878",
+    "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "育兒津貼 2027",
+  "traffic": 100,
+  "started": "2026-12-31T09:50:00Z",
+  "seen": "2026-12-31T10:02:09Z",
+  "news": []
+ },
+ {
+  "title": "徐名駒",
+  "traffic": 100,
+  "started": "2026-12-31T09:40:00Z",
+  "seen": "2026-12-31T10:02:09Z",
+  "news": []
+ },
+ {
+  "title": "拿坡里優惠",
+  "traffic": 100,
+  "started": "2026-12-31T09:40:00Z",
+  "seen": "2026-12-31T10:02:09Z",
+  "news": [
+   {
+    "title": "跨年必勝客、漢堡王買一送一！麥當勞送大薯 9速食營業外送調整",
+    "url": "https://www.nownews.com/news/6905018",
+    "source": "NOWnews"
+   },
+   {
+    "title": "跨年吃爆！8大速食「炸雞買6送6」 雞塊、薯條買1送1再延長",
+    "url": "https://www.setn.com/news/1964163",
+    "source": "三立"
+   },
+   {
+    "title": "跨年速食優惠》麥當勞買一送一、肯德基蛋撻整盒送 披薩買大送大",
+    "url": "https://news.tvbs.com.tw/life/4073231",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "李多慧與權喜原傳出不合謠言,並發文呼籲停止肉搜同事個資的最新消息是什麼?",
+  "traffic": 1000,
+  "started": "2026-12-31T09:30:00Z",
+  "seen": "2026-12-31T10:02:09Z",
+  "news": [
+   {
+    "title": "李多慧被問「有沒有欺負魚丸」置頂留言 爆不合權喜原二度發聲",
+    "url": "https://star.ettoday.net/news/3297860",
+    "source": "ETtoday"
+   },
+   {
+    "title": "權喜原昔「擊敗李珠珢」私下卻是好友 發文告別味全龍「2大韓援女神」暖回應…富邦球迷嗨了",
+    "url": "https://tw.sports.yahoo.com/news/%E6%AC%8A%E5%96%9C%E5%8E%9F%E6%98%94-%E6%93%8A%E6%95%97%E6%9D%8E%E7%8F%A0%E7%8F%A2-%E7%A7%81%E4%B8%8B%E5%8D%BB%E6%98%AF%E5%A5%BD%E5%8F%8B-%E7%99%BC%E6%96%87%E5%91%8A%E5%88%A5%E5%91%B3%E5%85%A8%E9%BE%8D-2%E5%A4%A7%E9%9F%93%E6%8F%B4%E5%A5%B3%E7%A5%9E-082400633.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "李多慧被爆搶C位害權喜原哭！網翻昔互動影片 伸手拉人畫面曝",
+    "url": "https://news.tvbs.com.tw/entertainment/variety/4073426",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "六福村跨年",
+  "traffic": 100,
+  "started": "2026-12-31T09:30:00Z",
+  "seen": "2026-12-31T10:02:09Z",
+  "news": [
+   {
+    "title": "跨年白天氣溫回升！六福村3,000發煙火璀璨迎接2027",
+    "url": "https://www.cna.com.tw/business/chinese/454359",
+    "source": "中央社"
+   },
+   {
+    "title": "六福村超狂跨年！搭大怒神＆笑傲飛鷹高空倒數、必看3000發煙火秀，元旦優惠一次看",
+    "url": "https://supertaste.tvbs.com.tw/travel/363195",
+    "source": "TVBS"
+   },
+   {
+    "title": "新年第一站衝樂園！2027元旦連假優惠齊發，煙火、主題體驗與折扣全上陣",
+    "url": "https://travel.udn.com/travel/story/7934/9968191",
+    "source": "聯合新聞網"
+   }
+  ]
  }
 ]
