@@ -1748,9 +1748,9 @@
  },
  {
   "title": "吳克群",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T09:50:00Z",
-  "seen": "2026-12-31T10:32:23Z",
+  "seen": "2026-12-31T11:02:56Z",
   "news": [
    {
     "title": "吳克群不退中國文聯恐挨罰！陸委會說話了",
@@ -1783,7 +1783,7 @@
   "title": "育兒津貼 2027",
   "traffic": 100,
   "started": "2026-12-31T09:50:00Z",
-  "seen": "2026-12-31T10:32:23Z",
+  "seen": "2026-12-31T11:02:56Z",
   "news": []
  },
  {
@@ -1871,14 +1871,14 @@
   "title": "機捷",
   "traffic": 100,
   "started": "2026-12-31T10:10:00Z",
-  "seen": "2026-12-31T10:32:23Z",
+  "seen": "2026-12-31T11:02:56Z",
   "news": []
  },
  {
   "title": "麥當勞優惠",
   "traffic": 200,
   "started": "2026-12-31T10:00:00Z",
-  "seen": "2026-12-31T10:32:23Z",
+  "seen": "2026-12-31T11:02:56Z",
   "news": [
    {
     "title": "跨年必勝客、漢堡王買一送一！麥當勞送大薯 9速食營業外送調整",
@@ -1899,9 +1899,114 @@
  },
  {
   "title": "mbc",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T10:00:00Z",
-  "seen": "2026-12-31T10:32:23Z",
+  "seen": "2026-12-31T11:02:56Z",
   "news": []
+ },
+ {
+  "title": "周玉蔻",
+  "traffic": 200,
+  "started": "2026-12-31T10:30:00Z",
+  "seen": "2026-12-31T11:02:56Z",
+  "news": [
+   {
+    "title": "烏龍爆料張淑娟「滾床案」 周玉蔻遭求償2千萬！一審判決出爐",
+    "url": "https://udn.com/news/story/7321/9973554",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "遭周玉蔻蔡玉真亂爆「晶華滾床女主角」 張淑娟一審獲判賠300萬元",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5689183",
+    "source": "自由時報"
+   },
+   {
+    "title": "周玉蔻遭張淑娟求償2000萬元宣判了！台北地院判決賠300萬",
+    "url": "https://tw.news.yahoo.com/%E5%91%A8%E7%8E%89%E8%94%BB%E9%81%AD%E5%BC%B5%E6%B7%91%E5%A8%9F%E6%B1%82%E5%84%9F2000%E8%90%AC%E5%85%83%E5%AE%A3%E5%88%A4%E4%BA%86-%E5%8F%B0%E5%8C%97%E5%9C%B0%E9%99%A2%E5%88%A4%E6%B1%BA%E8%B3%A0300%E8%90%AC-093156943.html",
+    "source": "Yahoo新聞"
+   }
+  ]
+ },
+ {
+  "title": "跨年葡萄",
+  "traffic": 200,
+  "started": "2026-12-31T10:30:00Z",
+  "seen": "2026-12-31T11:02:56Z",
+  "news": [
+   {
+    "title": "躲在桌底吃葡萄真的能脫單？2027跨年「12顆葡萄許願法」完整攻略 連魏如萱都實測成功交到男友",
+    "url": "https://style.udn.com/style/story/8074/9970805",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "單身正妹卻沒人追？2027跨年桌下吃12顆葡萄脫單術！怎麼吃最快遇另一半？心理學揭交友盲點",
+    "url": "https://city.gvm.com.tw/article/140406",
+    "source": "遠見"
+   },
+   {
+    "title": "挑戰跨年傳說！沈伯洋1分鐘吃完12顆葡萄 網友「唯一擔心」",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688888",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "田中跨年",
+  "traffic": 100,
+  "started": "2026-12-31T10:30:00Z",
+  "seen": "2026-12-31T11:02:56Z",
+  "news": [
+   {
+    "title": "彰化跨年2027／兩場演唱會直播！彰化市＋田中卡司、節目表、交管",
+    "url": "https://www.nownews.com/news/6904989",
+    "source": "NOWnews"
+   },
+   {
+    "title": "彰化迎2027活動懶人包！神明陪跨年、女神迎元旦、千人路跑一次看",
+    "url": "https://tw.news.yahoo.com/%E5%BD%B0%E5%8C%96%E8%BF%8E2027%E6%B4%BB%E5%8B%95%E6%87%B6%E4%BA%BA%E5%8C%85-%E7%A5%9E%E6%98%8E%E9%99%AA%E8%B7%A8%E5%B9%B4-%E5%A5%B3%E7%A5%9E%E8%BF%8E%E5%85%83%E6%97%A6-%E5%8D%83%E4%BA%BA%E8%B7%AF%E8%B7%91-%E6%AC%A1%E7%9C%8B-090056318.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "大牛挑大梁！彰化出高鐵站 就可參加跨年演唱會",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5689007",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "市政府",
+  "traffic": 100,
+  "started": "2026-12-31T09:50:00Z",
+  "seen": "2026-12-31T11:02:56Z",
+  "news": [
+   {
+    "title": "陳亭妃新市府團隊拜會 邱莉莉提醒政策預算應事先充分溝通",
+    "url": "https://udn.com/news/story/7326/9971546",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "苗栗跨年",
+  "traffic": 100,
+  "started": "2026-12-31T09:50:00Z",
+  "seen": "2026-12-31T11:02:56Z",
+  "news": [
+   {
+    "title": "讓世界看見苗栗科技實力 台灣晉陞火箭點亮2027台灣燈會",
+    "url": "https://www.storm.mg/article/11195977",
+    "source": "風傳媒"
+   },
+   {
+    "title": "把火箭搬進燈會！2027苗栗燈會晉陞太空主題燈區亮相- 生活",
+    "url": "https://www.ctee.com.tw/news/20261230701412-431401",
+    "source": "工商時報"
+   },
+   {
+    "title": "燈還沒亮日本議員又來了 特地跨海來苗栗說聲謝謝",
+    "url": "https://tw.news.yahoo.com/%E7%87%88%E9%82%84%E6%B2%92%E4%BA%AE%E6%97%A5%E6%9C%AC%E8%AD%B0%E5%93%A1%E5%8F%88%E4%BE%86%E4%BA%86-%E7%89%B9%E5%9C%B0%E8%B7%A8%E6%B5%B7%E4%BE%86%E8%8B%97%E6%A0%97%E8%AA%AA%E8%81%B2%E8%AC%9D%E8%AC%9D-075737735.html",
+    "source": "Yahoo新聞"
+   }
+  ]
  }
 ]
