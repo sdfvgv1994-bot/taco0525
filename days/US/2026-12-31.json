@@ -3149,42 +3149,48 @@
   "title": "adam driver",
   "traffic": 500,
   "started": "2026-12-31T06:10:00Z",
-  "seen": "2026-12-31T07:02:43Z",
+  "seen": "2026-12-31T07:32:40Z",
   "news": []
  },
  {
   "title": "paul rudd",
   "traffic": 500,
   "started": "2026-12-31T06:10:00Z",
-  "seen": "2026-12-31T07:02:43Z",
+  "seen": "2026-12-31T07:32:40Z",
   "news": []
  },
  {
   "title": "hawaii women's basketball",
   "traffic": 200,
   "started": "2026-12-31T06:00:00Z",
-  "seen": "2026-12-31T07:02:43Z",
+  "seen": "2026-12-31T07:32:40Z",
   "news": []
  },
  {
   "title": "2026",
   "traffic": 200,
   "started": "2026-12-31T06:00:00Z",
-  "seen": "2026-12-31T07:02:43Z",
+  "seen": "2026-12-31T07:32:40Z",
   "news": []
  },
  {
   "title": "australian open",
   "traffic": 200,
   "started": "2026-12-31T06:40:00Z",
-  "seen": "2026-12-31T07:02:43Z",
-  "news": []
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "Alexander Zverev earning $1.5 million in Saudi Arabia wasn’t worth it for one key reason",
+    "url": "https://sports.yahoo.com/tennis/articles/alexander-zverev-earning-1-5-230000736.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "the office",
   "traffic": 200,
   "started": "2026-12-31T06:40:00Z",
-  "seen": "2026-12-31T07:02:43Z",
+  "seen": "2026-12-31T07:32:40Z",
   "news": [
    {
     "title": "The Office & Parks and Recreation Are Finally Getting a Crossover, But There’s a Twist",
@@ -3197,11 +3203,16 @@
   "title": "the rookie cast",
   "traffic": 100,
   "started": "2026-12-31T06:30:00Z",
-  "seen": "2026-12-31T07:02:43Z",
+  "seen": "2026-12-31T07:32:40Z",
   "news": [
    {
     "title": "Pete Davidson Returning as Pete Nolan in 'The Rookie' Season 9",
     "url": "https://www.yahoo.com/entertainment/tv/articles/pete-davidson-returning-pete-nolan-012048223.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Say Goodbye to 'Reacher,' ABC’s Action Smash Hit Officially Returns in 9 Days",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/goodbye-reacher-abc-action-smash-200020935.html",
     "source": "Yahoo"
    }
   ]
@@ -3228,5 +3239,32 @@
     "source": "Bleacher Report"
    }
   ]
+ },
+ {
+  "title": "새해 전야",
+  "traffic": 100,
+  "started": "2026-12-31T07:10:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": []
+ },
+ {
+  "title": "from tv series",
+  "traffic": 1000,
+  "started": "2026-12-31T07:00:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "Forget 'Landman,' Billy Bob Thornton's 4-Part Prime Thriller Has His Best Performance Since 'Fargo'",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/forget-landman-billy-bob-thorntons-190020510.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "san diego",
+  "traffic": 100,
+  "started": "2026-12-31T06:50:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": []
  }
 ]

@@ -3204,5 +3204,147 @@
     "source": "Daily Sports"
    }
   ]
+ },
+ {
+  "title": "住之江競艇",
+  "traffic": 5000,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "クイーンズクライマックス賞金女王決定戦 遠藤エミが大会最多V3と女子賞金新記録に挑戦",
+    "url": "https://sports.yahoo.co.jp/official/detail/2026123100022-spnaviow",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "【記事全文】【住之江ボート PG1クイーンズクライマックス】青木一訓の“超イイ値”は西橋奈未 自在に突き抜ける",
+    "url": "https://www.sponichi.co.jp/gamble/news/2026/12/30/articles/20261230s00053000326000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "オートレース",
+  "traffic": 2000,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "【川口オート SS王座決定戦】優勝戦進出の8人と枠が確定 黒川京介は縁のある「3」から挑戦（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/69460ed49ee2e5abd11c887eb60c0680606fa262",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【オートレース】森下輝ファイナリスト滑り込み「初の10周戦楽しんでいい年越しに」／川口SG",
+    "url": "https://www.nikkansports.com/public_race/photonews/photonews_nsInc_202612300001375-0.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【31日川口12R】本紙の見解＆選手コメント",
+    "url": "https://www.sanspo.com/race/article/general/20261231-T2Z4VO2FPRPCFANW2CR4PEWGFI/?outputType=theme_auto_graderace",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "ガソリン",
+  "traffic": 200,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": []
+ },
+ {
+  "title": "福島テレビ",
+  "traffic": 200,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "「年越しそば」に行列 物価高騰で“価格見直し”も 並盛り5年で“150円上昇”（テレビ朝日系（ANN））",
+    "url": "https://news.yahoo.co.jp/articles/b7bbe30d5c0f4ea5df1da90e7fef6b5779d085e7",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「今年よりもより楽しい1年に」この一年に思いを巡らせながら「年越しそば」味わう【岡山】",
+    "url": "https://newsdig.tbs.co.jp/articles/rsk/3191356?display=1",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "富澤 たけし",
+  "traffic": 100,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "伊達みきお、脳梗塞闘病中に届いた大御所歌手の気遣いに感激「出雲大社のお守りを…」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612280000635.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "サンド伊達、脳梗塞からロケ復帰で食欲全開に「身体のこと考えないと」視聴者から心配の声…共演者も「もうそれぐらいに」と制止",
+    "url": "https://news.yahoo.co.jp/articles/d118482c548041f6d8a3f07015914ea55e0eb194",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "大晦日電車",
+  "traffic": 100,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "広域八王子圏の鉄道など年末年始対応 中央線は大みそかに臨時列車を運行（みんなの経済新聞ネットワーク）",
+    "url": "https://news.yahoo.co.jp/articles/fcde9022507e7d45ca6b60c34c64879806c69b9b",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "芸能事務所",
+  "traffic": 2000,
+  "started": "2026-12-31T07:10:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": []
+ },
+ {
+  "title": "能登半島地震",
+  "traffic": 200,
+  "started": "2026-12-31T07:10:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "仮設入居なお１万２０００人（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/a204ff5ff38f790ec3ee6895e722570107e1cd78",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "祈りの日、迎える被災地 変わる姿と変わらぬ思い 能登半島地震3年",
+    "url": "https://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "笑ってはいけない",
+  "traffic": 100,
+  "started": "2026-12-31T07:10:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": [
+   {
+    "title": "『笑ってはいけない』が15年も愛された「理由」 復活願う人は“リアルな調査結果”も",
+    "url": "https://mdpr.jp/news/detail/4903006",
+    "source": "Modelpress"
+   }
+  ]
+ },
+ {
+  "title": "スポーツナビ",
+  "traffic": 200,
+  "started": "2026-12-31T07:10:00Z",
+  "seen": "2026-12-31T07:32:40Z",
+  "news": []
  }
 ]
