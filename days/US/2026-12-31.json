@@ -4031,5 +4031,158 @@
   "started": "2026-12-31T12:30:00Z",
   "seen": "2026-12-31T13:02:27Z",
   "news": []
+ },
+ {
+  "title": "bono",
+  "traffic": 1000,
+  "started": "2026-12-31T13:10:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": []
+ },
+ {
+  "title": "jeremy pruitt",
+  "traffic": 200,
+  "started": "2026-12-31T13:10:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "“LSU Is On the Verge of Imploding”: Analyst Spells Doom For ‘Thief’ Lane Kiffin’s Program Amid Jeremy Pruitt Pursuit Despite Show-Cause Penalty",
+    "url": "https://sports.yahoo.com/college-football/articles/lsu-verge-imploding-analyst-spells-140909657.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "new years eve images",
+  "traffic": 100,
+  "started": "2026-12-31T13:10:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "Mikaela Shiffrin claims record-extending 111th World Cup victory in Austria",
+    "url": "https://www.espn.com/olympics/skiing/story/_/id/50909526/mikaela-shiffrin-claims-111th-world-cup-victory-austria",
+    "source": "ESPN"
+   },
+   {
+    "title": "Shiffrin claims 111th World Cup victory in Austria while Haaser wins men’s super-G in Italy",
+    "url": "https://apnews.com/article/skiing-world-cup-slalom-shiffrin-superg-haaser-3537bd3ea20d1661ed771aeb807cf9cb",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "wnba",
+  "traffic": 200,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "Cathy Engelbert says ‘I don’t regret anything’ in work toward WNBA’s growth; more from exclusive interview",
+    "url": "https://www.nytimes.com/athletic/7892216/2026/12/29/cathy-engelbert-interview-takeaways-no-regrets/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Cathy Engelbert accuses 'The Athletic' of trying to create controversy in an interview that created none",
+    "url": "https://www.foxnews.com/outkick-sports/cathy-engelbert-accuses-athletic-trying-create-controversy-interview-created-none",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "1980s shopping mall closing january",
+  "traffic": 200,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "Golden Age 1980s mall is shutting down for good in January — & cutting prices before last day",
+    "url": "https://www.yahoo.com/news/articles/golden-age-1980s-mall-shutting-195706230.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "law",
+  "traffic": 200,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "url": "https://www.bbc.com/news/articles/cr622xg3x9z9o",
+    "source": "BBC"
+   },
+   {
+    "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+    "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+    "source": "美聯社"
+   },
+   {
+    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "marvel tribute to scarlett johansson",
+  "traffic": 100,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "Marvel Pays Tribute to Scarlett Johansson Following Avengers: Doomsday Reference, Years After Disney Lawsuit",
+    "url": "https://people.com/marvel-shares-viral-tribute-to-scarlett-johansson-after-avengers-doomsday-nod-5-years-after-disney-lawsuit-12431860",
+    "source": "People"
+   },
+   {
+    "title": "Marvel Shares Black Widow Video, Fans Demand Scarlett Johansson's Return",
+    "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
+    "source": "Variety"
+   }
+  ]
+ },
+ {
+  "title": "television show",
+  "traffic": 100,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "The 28 Most Anticipated TV Shows of 2027",
+    "url": "https://www.hollywoodreporter.com/lists/most-anticipated-tv-shows-2027/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "2027 TV Shows: Release Dates For Most-Anticipated New & Returning Series",
+    "url": "https://deadline.com/lists/most-anticipated-tv-shows-2027/",
+    "source": "Deadline"
+   },
+   {
+    "title": "The 25 best TV shows coming in 2027 — and how to stream them from anywhere",
+    "url": "https://www.techradar.com/entertainment/how-to-watch/the-25-best-tv-shows-coming-in-2027-and-how-to-stream-them-from-anywhere",
+    "source": "TechRadar"
+   }
+  ]
+ },
+ {
+  "title": "쿠바",
+  "traffic": 100,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": []
+ },
+ {
+  "title": "hogmanay",
+  "traffic": 100,
+  "started": "2026-12-31T13:00:00Z",
+  "seen": "2026-12-31T13:32:01Z",
+  "news": [
+   {
+    "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
+    "url": "https://www.bbc.com/news/articles/cqkgg8exx9p4o",
+    "source": "BBC"
+   }
+  ]
  }
 ]
