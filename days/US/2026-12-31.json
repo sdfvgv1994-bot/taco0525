@@ -3244,7 +3244,7 @@
   "title": "새해 전야",
   "traffic": 100,
   "started": "2026-12-31T07:10:00Z",
-  "seen": "2026-12-31T07:32:40Z",
+  "seen": "2026-12-31T08:02:34Z",
   "news": []
  },
  {
@@ -3266,5 +3266,141 @@
   "started": "2026-12-31T06:50:00Z",
   "seen": "2026-12-31T07:32:40Z",
   "news": []
+ },
+ {
+  "title": "surgeon",
+  "traffic": 500,
+  "started": "2026-12-31T07:40:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": []
+ },
+ {
+  "title": "lake tahoe snow storm",
+  "traffic": 200,
+  "started": "2026-12-31T07:30:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+    "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "bar",
+  "traffic": 200,
+  "started": "2026-12-31T07:30:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
+    "url": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "alix earle",
+  "traffic": 100,
+  "started": "2026-12-31T07:30:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "Alix Earle Teases ‘Fully’ Dissolving Her Lip Filler After First Session Left Her Feeling ‘So Good’",
+    "url": "https://people.com/alix-earle-reveals-why-she-dissolved-her-lip-filler-12424149",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "hotel",
+  "traffic": 2000,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "‘The last bonanza’: Trump strikes renew dreams of riches in post-Castro Cuba",
+    "url": "https://www.nbcnews.com/business/business-news/trump-cuba-attack-renews-dreams-post-castro-riches-rcna616816",
+    "source": "NBC News"
+   },
+   {
+    "title": "One-Time Donald Trump Aide Floats Wild Theory About His Real Endgame",
+    "url": "https://www.yahoo.com/news/politics/articles/one-time-donald-trump-aide-232325834.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "new year's eve 2027",
+  "traffic": 1000,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "This country at the edge of tomorrow is the first to welcome the New Year",
+    "url": "https://www.cnn.com/travel/kiribati-new-years-day-first-timezone-intl-hnk",
+    "source": "CNN"
+   },
+   {
+    "title": "New Year's Eve countdowns begin as Pacific set to ring in 2027",
+    "url": "https://www.yahoo.com/news/world/articles/years-eve-countdowns-begin-pacific-060334827.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "market",
+  "traffic": 200,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "US enacts first law regulating prediction market bets, banning contracts tied to war, terrorism",
+    "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Trump signs law banning prediction market bets on war and death",
+    "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+    "source": "Axios"
+   }
+  ]
+ },
+ {
+  "title": "ravens vs bengals",
+  "traffic": 100,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "Ravens vs. Bengals: Three must-know storylines for Thursday's Week 17 prime-time game",
+    "url": "https://www.nfl.com/news/ravens-vs-bengals-three-must-know-storylines-for-thursday-s-week-17-prime-time-game",
+    "source": "NFL"
+   },
+   {
+    "title": "Ravens vs. Bengals odds, picks, predictions for ‘Thursday Night Football’",
+    "url": "https://www.nytimes.com/athletic/7898681/2026/12/31/ravens-vs-bengals-odds-picks-predictions-for-thursday-night-football/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "aquaman",
+  "traffic": 100,
+  "started": "2026-12-31T07:20:00Z",
+  "seen": "2026-12-31T08:02:34Z",
+  "news": [
+   {
+    "title": "Alan Ritchson Seemingly Pitches Himself as Thor, Jokes About Chris Hemsworth",
+    "url": "https://people.com/alan-ritchson-pitches-himself-as-thor-posts-chris-hemsworth-12432154",
+    "source": "People"
+   },
+   {
+    "title": "DC vs. Marvel: Alan Ritchson Picks a Side After Aquaman Role & Recent Thor Photo",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/dc-vs-marvel-alan-ritchson-182751250.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
