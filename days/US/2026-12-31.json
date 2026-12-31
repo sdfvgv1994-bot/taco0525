@@ -1553,5 +1553,159 @@
   "started": "2026-12-30T23:20:00Z",
   "seen": "2026-12-31T00:02:26Z",
   "news": []
+ },
+ {
+  "title": "braden pegan",
+  "traffic": 200,
+  "started": "2026-12-31T00:10:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": []
+ },
+ {
+  "title": "byu vs georgia",
+  "traffic": 500,
+  "started": "2026-12-31T00:10:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "Peach Bowl concession specials will include CougarTails and milk",
+    "url": "https://www.espn.com/college-football/story/_/id/50913185/peach-bowl-concession-specials-byu-georgia",
+    "source": "ESPN"
+   },
+   {
+    "title": "Why Georgia Is an Overwhelming Favorite Over BYU",
+    "url": "https://www.cbssports.com/watch/college-football/video/why-georgia-is-an-overwhelming-favorite-over-byu",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "is lebron playing tonight",
+  "traffic": 1000,
+  "started": "2026-12-31T00:10:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+    "url": "https://www.espn.com/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "morgan scalley",
+  "traffic": 200,
+  "started": "2026-12-31T00:10:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "From coach-in-waiting to 13-0: How Morgan Scalley turned Utah's risky succession plan into an immediate home run",
+    "url": "https://sports.yahoo.com/college-football/article/from-coach-in-waiting-to-13-0-how-morgan-scalley-turned-utahs-risky-succession-plan-into-an-immediate-home-run-231759455.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "From coach in waiting to coach of the year, Morgan Scalley's ride at Utah reaches CFP",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/30/morgan-scalley-utah-uncomfortable-cfp-fiesta-bowl-miami/93417172007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "celtics vs bulls",
+  "traffic": 10000,
+  "started": "2026-12-31T00:00:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "Preview: Boston Celtics (24-8) at Chicago Bulls (13-19) Game #33 12/30/26",
+    "url": "https://sports.yahoo.com/nba/articles/preview-boston-celtics-24-8-220000204.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Celtics vs. Bulls Prediction, Odds and Best NBA Prop Bets for Wednesday, Dec. 30",
+    "url": "https://www.si.com/betting/celtics-vs-bulls-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-30-2026",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "steve smith",
+  "traffic": 2000,
+  "started": "2026-12-31T00:00:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "'We'll see if I come back' - Smith debates future",
+    "url": "https://www.bbc.com/sport/cricket/articles/cmdxxq322637o",
+    "source": "BBC"
+   },
+   {
+    "title": "Australia skipper Cummins wants Smith playing tests for another decade",
+    "url": "https://www.reuters.com/sports/cricket/australia-skipper-cummins-wants-smith-playing-tests-another-decade-2026-12-30/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "steve smith sr",
+  "traffic": 2000,
+  "started": "2026-12-31T00:00:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+    "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists",
+    "source": "ESPN"
+   },
+   {
+    "title": "Chris Simms ‘not shocked’ by Eli Manning’s HOF snub, says players think Ben Roethlisberger was better",
+    "url": "https://sports.yahoo.com/nfl/articles/chris-simms-not-shocked-eli-233030288.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "brazos county",
+  "traffic": 200,
+  "started": "2026-12-31T00:00:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+    "url": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "kaleena smith",
+  "traffic": 200,
+  "started": "2026-12-31T00:00:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "No. 1 recruit to announce commitment Wednesday, UCLA named a finalist",
+    "url": "https://uclawire.usatoday.com/story/sports/college/ucla/womens-basketball/2026/12/29/no-1-recruit-to-announce-commitment-wednesday-ucla-named-a-finalist-college-womens-basketball/93413915007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "ncaa football today",
+  "traffic": 2000,
+  "started": "2026-12-30T23:50:00Z",
+  "seen": "2026-12-31T00:32:07Z",
+  "news": [
+   {
+    "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Kentucky-Penn State",
+    "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-kentucky-penn-state-142529736.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "College football bowl game predictions: Odds, spread, picks for Pop-Tarts, Holiday and more",
+    "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+    "source": "CBS Sports"
+   }
+  ]
  }
 ]
