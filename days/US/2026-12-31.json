@@ -4308,9 +4308,9 @@
  },
  {
   "title": "crime",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T14:10:00Z",
-  "seen": "2026-12-31T14:32:05Z",
+  "seen": "2026-12-31T15:02:28Z",
   "news": [
    {
     "title": "America's historic homicide decline could change the fortunes of a generation",
@@ -4326,9 +4326,9 @@
  },
  {
   "title": "bryant wesco",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T14:10:00Z",
-  "seen": "2026-12-31T14:32:05Z",
+  "seen": "2026-12-31T15:02:28Z",
   "news": [
    {
     "title": "Clemson WR Bryant Wesco plans to enter NCAA transfer portal",
@@ -4341,7 +4341,7 @@
   "title": "sovereign trust guernsey pilot payout",
   "traffic": 200,
   "started": "2026-12-31T14:10:00Z",
-  "seen": "2026-12-31T14:32:05Z",
+  "seen": "2026-12-31T15:02:28Z",
   "news": [
    {
     "title": "Ex-pilot calls for apology after $15m judgement",
@@ -4352,13 +4352,18 @@
  },
  {
   "title": "soap opera",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T14:00:00Z",
-  "seen": "2026-12-31T14:32:05Z",
+  "seen": "2026-12-31T15:02:28Z",
   "news": [
    {
     "title": "General Hospital Spoilers Video: Emma Wants to Shut Down Digital Esme",
     "url": "https://www.yahoo.com/entertainment/tv/articles/general-hospital-spoilers-video-emma-120000593.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Kevin and Laura Collins Face Crucial Decision About Their Marriage in New Year on 'General Hospital'",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/kevin-laura-collins-face-crucial-160015837.html",
     "source": "Yahoo"
    }
   ]
@@ -4367,14 +4372,14 @@
   "title": "kelly ripa",
   "traffic": 200,
   "started": "2026-12-31T14:00:00Z",
-  "seen": "2026-12-31T14:32:05Z",
+  "seen": "2026-12-31T15:02:28Z",
   "news": []
  },
  {
   "title": "will compton",
   "traffic": 200,
   "started": "2026-12-31T13:50:00Z",
-  "seen": "2026-12-31T14:32:05Z",
+  "seen": "2026-12-31T15:02:28Z",
   "news": []
  },
  {
@@ -4389,5 +4394,44 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "the town",
+  "traffic": 1000,
+  "started": "2026-12-31T14:40:00Z",
+  "seen": "2026-12-31T15:02:28Z",
+  "news": []
+ },
+ {
+  "title": "cryptocurrency",
+  "traffic": 200,
+  "started": "2026-12-31T14:40:00Z",
+  "seen": "2026-12-31T15:02:28Z",
+  "news": [
+   {
+    "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
+    "url": "https://www.reuters.com/world/asia-pacific/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges-2026-12-31/",
+    "source": "路透"
+   },
+   {
+    "title": "North Korean Accused of Scamming Americans Is Arrested",
+    "url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "hong kong",
+  "traffic": 200,
+  "started": "2026-12-31T14:30:00Z",
+  "seen": "2026-12-31T15:02:28Z",
+  "news": []
+ },
+ {
+  "title": "florence pugh",
+  "traffic": 1000,
+  "started": "2026-12-31T14:20:00Z",
+  "seen": "2026-12-31T15:02:28Z",
+  "news": []
  }
 ]
