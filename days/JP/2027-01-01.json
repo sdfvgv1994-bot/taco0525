@@ -454,9 +454,9 @@
  },
  {
   "title": "ユニクロ新年祭",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T21:50:00Z",
-  "seen": "2026-12-31T22:02:02Z",
+  "seen": "2026-12-31T22:31:52Z",
   "news": [
    {
     "title": "ユニクロ＞元旦に「セオリー」とのコラボダウン発売 2012年のコラボダウンをアップデート（毎日キレイ）",
@@ -472,14 +472,19 @@
     "title": "オリコンニュース：［きょうから］ユニクロ「新年祭」、「ヒートテックインナー」ほか オフ商品続々",
     "url": "https://mainichi.jp/articles/20270101/orc/00m/200/032000c",
     "source": "每日新聞"
+   },
+   {
+    "title": "【きょうから】ユニクロ「新年祭」、「ヒートテックインナー」ほか オフ商品続々（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/e70fab81117d95e132ce81a4e97dc3a9c4ba0bb3",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "太陽",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T21:50:00Z",
-  "seen": "2026-12-31T22:02:02Z",
+  "seen": "2026-12-31T22:31:52Z",
   "news": [
    {
     "title": "ユニクロ×サンリオのベビー向けパジャマが元日発売！ハローキティ＆ミミィや、ポチャッコとシナモロールのペアデザインも",
@@ -495,16 +500,16 @@
  },
  {
   "title": "窃盗",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T21:50:00Z",
-  "seen": "2026-12-31T22:02:02Z",
+  "seen": "2026-12-31T22:31:52Z",
   "news": []
  },
  {
   "title": "賀来賢人",
   "traffic": 100,
   "started": "2026-12-31T21:50:00Z",
-  "seen": "2026-12-31T22:02:02Z",
+  "seen": "2026-12-31T22:31:52Z",
   "news": [
    {
     "title": "榮倉奈々との生活感あふれる自宅が話題・賀来賢人、アクシデントに心配の声「安静にしてください」「お大事に」（ABEMA TIMES）",
@@ -529,5 +534,97 @@
   "started": "2026-12-31T21:10:00Z",
   "seen": "2026-12-31T22:02:02Z",
   "news": []
+ },
+ {
+  "title": "マック",
+  "traffic": 5000,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T22:31:52Z",
+  "news": [
+   {
+    "title": "「超欲しい」『鬼滅』×マックの“激レア姿”グッズにファン歓喜 「当たる気がしない…」と悲鳴も（マグミクス）",
+    "url": "https://news.yahoo.co.jp/articles/9ee2ea46f445aa3195426372d30f9de22403228f",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "望月理恵",
+  "traffic": 200,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T22:31:52Z",
+  "news": [
+   {
+    "title": "“奇跡の54歳”望月理恵 ミニスカゴルフウエアの白コーデ姿でティーショット披露も「やってしもうた」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/5f7cfec53a7b4d6914370ae81aeb8b0f7237f954",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "フリーアナ望月理恵 ゴルフコースでヒツジのコスプレ！？披露も「ひつじ…ではありません」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/kiji/20261231s00041000192000c.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "【記事全文】フリーアナ望月理恵 ゴルフコースでヒツジのコスプレ！？披露も「ひつじ…ではありません」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/articles/20261231s00041000192000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "ナスダック総合指数",
+  "traffic": 200,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T22:31:52Z",
+  "news": [
+   {
+    "title": "米S&P500、26年は6%高どまり NVIDIAは時価総額200兆円消失",
+    "url": "https://www.nikkei.com/article/DGXZQOGN311WL0R31C26A2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "高速道路渋滞情報",
+  "traffic": 100,
+  "started": "2026-12-31T22:20:00Z",
+  "seen": "2026-12-31T22:31:52Z",
+  "news": [
+   {
+    "title": "【年末年始の渋滞予想】「帰りは早めに出たい…」1月2日・3日の上りに渋滞が集中、関越道で最大40kmの予測が出ています（Uターンの上りが混む日と時間帯）（LIMO）",
+    "url": "https://news.yahoo.co.jp/articles/a43d98149073f37e22b4d3fbbd8dbed5f68bc0e8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「年末年始最大の渋滞」ことしは「2日」 例年より早いピーク 通過に「最大3時間」も",
+    "url": "https://news.yahoo.co.jp/articles/078e1ad172daf89fd85b1240e8b541164061011a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "年末の帰省ラッシュ続く 高速道路はきょう下りピーク",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000558854.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "向井慧",
+  "traffic": 200,
+  "started": "2026-12-31T22:00:00Z",
+  "seen": "2026-12-31T22:31:52Z",
+  "news": []
+ },
+ {
+  "title": "捜査",
+  "traffic": 100,
+  "started": "2026-12-31T22:00:00Z",
+  "seen": "2026-12-31T22:31:52Z",
+  "news": [
+   {
+    "title": "正月の縁起物、手に取って確認 島根県津和野町の太皷谷稲成神社（山陰中央新報）",
+    "url": "https://news.yahoo.co.jp/articles/8599bc5002e4ce650cbc9fa6d297d238fb72f9c8",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]
