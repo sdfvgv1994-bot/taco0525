@@ -756,5 +756,163 @@
   "started": "2026-12-31T22:30:00Z",
   "seen": "2026-12-31T23:01:55Z",
   "news": []
+ },
+ {
+  "title": "南海キャンディーズ",
+  "traffic": 10000,
+  "started": "2026-12-31T23:20:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "【紅白】これはすごい！「オードリー紅白ウラトーク」目次が公開（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/11f88eca036eba108c713eb0d02c4d9a0e416cd4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白】これはすごい！「オードリー紅白ウラトーク」目次が公開",
+    "url": "https://www.oricon.co.jp/news/2503692/",
+    "source": "ORICON"
+   },
+   {
+    "title": "オリコンニュース：［紅白］“ウラトーク”若林正恭、キンプリ髙橋海人に「オレだ！」 『だが、情熱はある』の縁",
+    "url": "https://mainichi.jp/articles/20261231/orc/00m/200/161000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "ウォール街",
+  "traffic": 200,
+  "started": "2026-12-31T23:20:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "ウォール街恒例「びっくり予想」 27年はトランプ氏辞任や原油60ドル",
+    "url": "https://www.nikkei.com/article/DGXZQOGN310G00R31C26A2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "自衛隊員",
+  "traffic": 100,
+  "started": "2026-12-31T23:20:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "逮捕の陸自OB 50人をグループ化",
+    "url": "https://news.yahoo.co.jp/pickup/6608400",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「私的訓練」陸自ＯＢが違法発砲か、散弾銃でシカ撃った疑い…現役隊員が私物持参",
+    "url": "https://www.yomiuri.co.jp/national/incident/20261230-GYT1T00290/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "伊藤有希",
+  "traffic": 100,
+  "started": "2026-12-31T23:20:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "ノルディックスキーのＷ杯ジャンプ、今季限り引退の伊藤有希は１０位…日本勢最高は丸山希の９位（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/05481d72725f4ae9123508abf38208a04b825290",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "小林陵、初戦は５位 ジャンプ週間 スキージャンプ・Ｗ杯 ２９日",
+    "url": "https://www.asahi.com/articles/DA3S16618148.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "神戸尊",
+  "traffic": 200,
+  "started": "2026-12-31T23:10:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "キャメロン・ジョンソン",
+  "traffic": 200,
+  "started": "2026-12-31T23:10:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "ジェラードン",
+  "traffic": 500,
+  "started": "2026-12-31T23:10:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "ジェラードン 「プライベートの会話がゼロ」昨年トリオからコンビになった2人の驚きの関係性とは（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/a05ba26cb5cd70802b39131124746db63d10d0e0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "四千頭身には《2人の方が面白い》の声も…ジェラードンとは決定的に違う“トリオ時代の呪縛”",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkangendai/entertainment/nikkangendai-1276090?page=2",
+    "source": "d menu"
+   },
+   {
+    "title": "【元トリオ芸人に明暗】ジェラードンはキングオブコント優勝、元トンツカタン森本はM-1決勝…四千頭身、ジャンポケ、我が家は今どうしてる？",
+    "url": "https://diamond.jp/articles/-/407094?page=3",
+    "source": "Diamond"
+   }
+  ]
+ },
+ {
+  "title": "予防的通行止め",
+  "traffic": 1000,
+  "started": "2026-12-31T23:10:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "強い冬型で荒天予報の山陰 あす元日はＪＲ運休・見合わせ相次ぐ 米子道は通行止めの恐れ、高速バスも米子発着便中心に「ももたろうエクスプレス」「メリーバード号」など全便運休へ（日本海テレビ）",
+    "url": "https://news.yahoo.co.jp/articles/e2d3affcf553889d83caa11804cc19e9593f2c9e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "羽鳥慎一モーニングショー",
+  "traffic": 100,
+  "started": "2026-12-31T23:10:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "年始の新幹線、終着が東京駅ではない「品川行き」運行…Ｕターンラッシュに合わせ",
+    "url": "https://www.yomiuri.co.jp/national/20261230-GYT1T00336/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "年末年始はふるさとで 帰省や旅行でにぎわう、和歌山県紀南（紀伊民報）",
+    "url": "https://news.yahoo.co.jp/articles/464e8834c718e2cd81f4219c4b512548b1c1226b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "お正月は故郷で…空の便も混雑 三が日にかけても利用客多い",
+    "url": "https://abema.tv/video/episode/89-42_s0_p558941",
+    "source": "ABEMA"
+   }
+  ]
+ },
+ {
+  "title": "フリープレイ 1月",
+  "traffic": 5000,
+  "started": "2026-12-31T23:10:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "PS Plus1月フリープレイに『ゴースト・オブ・ヨウテイ』協力マルチ「冥人奇譚」登場、本編なしで遊べる！新作に期待の『Kena: Bridge of Spirits』も（Game Spark）",
+    "url": "https://news.yahoo.co.jp/articles/3c0050f0a53e8d2aca1b31ae54ec63c5d3f05dbf",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]

@@ -1462,5 +1462,158 @@
   "started": "2026-12-31T22:20:00Z",
   "seen": "2026-12-31T23:01:55Z",
   "news": []
+ },
+ {
+  "title": "davido",
+  "traffic": 200,
+  "started": "2026-12-31T23:10:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "avalanche",
+  "traffic": 1000,
+  "started": "2026-12-31T23:00:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+    "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+    "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+    "source": "PBS"
+   },
+   {
+    "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+    "url": "https://www.nbcnews.com/world/asia/60-feared-killed-avalanche-indian-kashmir-official-says-rcna617210",
+    "source": "NBC News"
+   }
+  ]
+ },
+ {
+  "title": "cmc",
+  "traffic": 500,
+  "started": "2026-12-31T23:00:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "Roll The Tape: Why The 49ers' Offense Unravels Without WR Mike Evans",
+    "url": "https://www.foxsports.com/stories/nfl/roll-tape-why-does-49ers-offense-unravel-without-wr-mike-evans",
+    "source": "FOX Sports"
+   },
+   {
+    "title": "Mike Evans, Deebo Samuel did not practice Wednesday",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-did-not-practice-wednesday",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "best movies of 2026",
+  "traffic": 1000,
+  "started": "2026-12-31T23:00:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More",
+    "url": "https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "NPR's film critic Bob Mondello’s favorite movies of 2026",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6030862/nprs-film-critic-bob-mondellos-favorite-movies-of-2026",
+    "source": "NPR"
+   },
+   {
+    "title": "Top 10 Genre Films Of 2026",
+    "url": "https://deadline.com/lists/top-10-genre-films-2026/",
+    "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "kiefer sutherland",
+  "traffic": 500,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "Kiefer Sutherland Charged With Battery & More Over Alleged Uber Driver Assault",
+    "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
+    "source": "Deadline"
+   },
+   {
+    "title": "Kiefer Sutherland Charged With Misdemeanor Assault and Battery for Alleged Uber Incident",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/kiefer-sutherland-charged-misdemeanor-assault-battery-uber-1235685980/",
+    "source": "滾石"
+   }
+  ]
+ },
+ {
+  "title": "wayne gretzky",
+  "traffic": 500,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "Wayne Gretzky and Paul Bissonnette are the NHL’s on-air odd couple that works so well",
+    "url": "https://www.nytimes.com/athletic/7898607/2026/12/31/wayne-gretzky-paul-bissonnette-tnt-sports-nhl-broadcasters/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "playstation plus monthly games",
+  "traffic": 200,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "lisa stone",
+  "traffic": 200,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "WashU Basketball Coach in Life-Threatening Condition After Getting Hit by Car in Las Vegas",
+    "url": "https://people.com/washu-basketball-coach-in-life-threatening-condition-after-getting-hit-by-car-in-las-vegas-12434997",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "countdown to 2027",
+  "traffic": 200,
+  "started": "2026-12-31T22:50:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "Pack Your Lunch, Because Anderson Cooper & Andy Cohen Are Total Snacks In 10th New Year's Anni Pics",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/pack-lunch-because-anderson-cooper-204000502.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "vince young",
+  "traffic": 5000,
+  "started": "2026-12-31T22:40:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "Texas, Wake Forest coaches don't want Rose Bowl postponed: 'We've been waiting long enough'",
+    "url": "https://www.latimes.com/sports/story/2026-12-31/rose-bowl-weather-rain-texas-wake-forest-cfp-sarkisian",
+    "source": "洛杉磯時報"
+   },
+   {
+    "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+    "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
+    "source": "ESPN"
+   }
+  ]
  }
 ]

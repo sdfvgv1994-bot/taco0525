@@ -356,7 +356,7 @@
   "title": "台新銀行",
   "traffic": 200,
   "started": "2026-12-31T22:20:00Z",
-  "seen": "2026-12-31T23:01:55Z",
+  "seen": "2026-12-31T23:32:08Z",
   "news": []
  },
  {
@@ -370,7 +370,7 @@
   "title": "標普500指數",
   "traffic": 100,
   "started": "2026-12-31T22:40:00Z",
-  "seen": "2026-12-31T23:01:55Z",
+  "seen": "2026-12-31T23:32:08Z",
   "news": [
    {
     "title": "美股封關四大指數齊收黑！道瓊崩441點、費半跌1.60%",
@@ -386,6 +386,11 @@
     "title": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌",
     "url": "https://news.cnyes.com/news/id/6710673",
     "source": "鉅亨網"
+   },
+   {
+    "title": "三大利空夾擊！美股封關日全面收黑 國際油價飆漲近7%",
+    "url": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E5%88%A9%E7%A9%BA%E5%A4%BE%E6%93%8A-%E7%BE%8E%E8%82%A1%E5%B0%81%E9%97%9C%E6%97%A5%E5%85%A8%E9%9D%A2%E6%94%B6%E9%BB%91-%E5%9C%8B%E9%9A%9B%E6%B2%B9%E5%83%B9%E9%A3%86%E6%BC%B2%E8%BF%917-222404429.html",
+    "source": "Yahoo股市"
    }
   ]
  },
@@ -393,7 +398,7 @@
   "title": "李多慧",
   "traffic": 2000,
   "started": "2026-12-31T22:30:00Z",
-  "seen": "2026-12-31T23:01:55Z",
+  "seen": "2026-12-31T23:32:08Z",
   "news": [
    {
     "title": "權喜原昔「擊敗李珠珢」私下卻是好友 發文告別味全龍「2大韓援女神」暖回應…富邦球迷嗨了",
@@ -434,5 +439,86 @@
     "source": "自由時報"
    }
   ]
+ },
+ {
+  "title": "台積電",
+  "traffic": 2000,
+  "started": "2026-12-31T23:20:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "謝金河",
+  "traffic": 1000,
+  "started": "2026-12-31T23:20:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "飲食",
+  "traffic": 200,
+  "started": "2026-12-31T23:00:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "公路",
+  "traffic": 200,
+  "started": "2026-12-31T23:00:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "駕駛人注意！休息站再+1落腳這縣市",
+    "url": "https://news.ebc.net.tw/news/living/588525",
+    "source": "東森"
+   },
+   {
+    "title": "「西濱」有新休息站了！拍板彰化鹿港 最快2027年迎客",
+    "url": "https://tw.news.yahoo.com/%E8%A5%BF%E6%BF%B1-%E6%9C%89%E6%96%B0%E4%BC%91%E6%81%AF%E7%AB%99%E4%BA%86-%E6%8B%8D%E6%9D%BF%E5%BD%B0%E5%8C%96%E9%B9%BF%E6%B8%AF-%E6%9C%80%E5%BF%AB2027%E5%B9%B4%E8%BF%8E%E5%AE%A2-094300486.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "「西濱」有新休息站了！拍板彰化鹿港 最快2027年迎客",
+    "url": "https://today.line.me/tw/v3/article/PGYopx8",
+    "source": "LINE TODAY"
+   }
+  ]
+ },
+ {
+  "title": "投資",
+  "traffic": 500,
+  "started": "2026-12-31T23:00:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
+ },
+ {
+  "title": "藝人",
+  "traffic": 2000,
+  "started": "2026-12-31T23:00:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": [
+   {
+    "title": "2027中國跨年卡司出爐！台灣18位藝人到場，陳妍希、動力火車、張鈞甯...央視等5 大平台名單一次看",
+    "url": "https://www.storm.mg/lifestyle/11196422",
+    "source": "風傳媒"
+   },
+   {
+    "title": "近20位台藝人登大陸跨年晚會！蔡琴、徐懷鈺等都在內- 娛樂",
+    "url": "https://www.chinatimes.com/realtimenews/20261231001792-260404",
+    "source": "中時"
+   },
+   {
+    "title": "中國央視跨年陣容出爐！不只張鈞甯、陳妍希 共5台灣藝人都到場",
+    "url": "https://www.nownews.com/news/6905033",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "飛機",
+  "traffic": 100,
+  "started": "2026-12-31T22:40:00Z",
+  "seen": "2026-12-31T23:32:08Z",
+  "news": []
  }
 ]
