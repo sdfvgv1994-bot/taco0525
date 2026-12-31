@@ -4436,9 +4436,9 @@
  },
  {
   "title": "covid news today",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-31T15:10:00Z",
-  "seen": "2026-12-31T15:32:08Z",
+  "seen": "2026-12-31T16:02:19Z",
   "news": [
    {
     "title": "Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks",
@@ -4472,23 +4472,23 @@
  },
  {
   "title": "jay leno",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T15:10:00Z",
-  "seen": "2026-12-31T15:32:08Z",
+  "seen": "2026-12-31T16:02:19Z",
   "news": []
  },
  {
   "title": "al-kholood club - al-hazm",
   "traffic": 200,
   "started": "2026-12-31T15:00:00Z",
-  "seen": "2026-12-31T15:32:08Z",
+  "seen": "2026-12-31T16:02:19Z",
   "news": []
  },
  {
   "title": "doctor doom",
   "traffic": 1000,
   "started": "2026-12-31T14:50:00Z",
-  "seen": "2026-12-31T15:32:08Z",
+  "seen": "2026-12-31T16:02:19Z",
   "news": [
    {
     "title": "Hollywood Minute: ‘Avengers: Doomsday’ directors’ commentary in theaters",
@@ -4501,14 +4501,20 @@
   "title": "miniseries",
   "traffic": 500,
   "started": "2026-12-31T14:50:00Z",
-  "seen": "2026-12-31T15:32:08Z",
-  "news": []
+  "seen": "2026-12-31T16:02:19Z",
+  "news": [
+   {
+    "title": "Netflix's 8-Part Thriller Miniseries Based On A Bestseller Is Impossible To Stop Watching",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/netflixs-8-part-thriller-miniseries-114521594.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "nfl new years eve game",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-31T14:50:00Z",
-  "seen": "2026-12-31T15:32:08Z",
+  "seen": "2026-12-31T16:02:19Z",
   "news": [
    {
     "title": "Bengals can clinch AFC North, snap 3-year playoff drought",
@@ -4526,12 +4532,56 @@
   "title": "gwen campbell",
   "traffic": 200,
   "started": "2026-12-31T14:50:00Z",
-  "seen": "2026-12-31T15:32:08Z",
+  "seen": "2026-12-31T16:02:19Z",
   "news": [
    {
     "title": "Former MLB star Alex Rodriguez's ex-financial advisor died following dispute with JPMorgan: report",
     "url": "https://www.foxnews.com/outkick-sports/former-mlb-star-alex-rodriguez-ex-financial-dies-following-dispute-jpmorgon-report",
     "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "upcoming green card changes 2027",
+  "traffic": 500,
+  "started": "2026-12-31T15:30:00Z",
+  "seen": "2026-12-31T16:02:19Z",
+  "news": [
+   {
+    "title": "Green Card Update: Major Changes Coming in 2027",
+    "url": "https://www.newsweek.com/green-card-update-major-changes-coming-2027-12894458",
+    "source": "Newsweek"
+   }
+  ]
+ },
+ {
+  "title": "collision",
+  "traffic": 2000,
+  "started": "2026-12-31T15:20:00Z",
+  "seen": "2026-12-31T16:02:19Z",
+  "news": [
+   {
+    "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+    "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+    "source": "ESPN"
+   },
+   {
+    "title": "Trump signs US aviation safety bill after fatal air collision",
+    "url": "https://www.reuters.com/legal/government/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "chinese automakers",
+  "traffic": 200,
+  "started": "2026-12-31T15:00:00Z",
+  "seen": "2026-12-31T16:02:19Z",
+  "news": [
+   {
+    "title": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for U.S. automakers",
+    "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers",
+    "source": "PBS"
    }
   ]
  }
