@@ -1358,5 +1358,173 @@
   "started": "2026-12-31T00:30:00Z",
   "seen": "2026-12-31T01:02:50Z",
   "news": []
+ },
+ {
+  "title": "角野隼斗",
+  "traffic": 200,
+  "started": "2026-12-31T01:20:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "東京大学工学部卒業のピアニスト『NHK紅白歌合戦』出演へ 角野隼斗、坂本冬美やKing & Princeと共演",
+    "url": "https://www.sankei.com/article/20261231-5YZERSIDCFN7PMGBV2JEBOBMDM/?outputType=theme_oriconnews",
+    "source": "產經新聞"
+   },
+   {
+    "title": "【紅白リハ】坂本冬美「夜桜お七」で世界的ピアニストとコラボ「素晴らしいピアノに負けない」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/186178a081784cfcb52fd985ecdb36951bc6d85c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白リハ】坂本冬美 角野隼斗氏のピアノ生演奏で歌唱「とにかく音の圧がすごくて」",
+    "url": "https://www.daily.co.jp/gossip/2026/12/30/0021185517.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "さだまさし",
+  "traffic": 500,
+  "started": "2026-12-31T01:10:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "【紅白リハ】さだまさし、かつて大河降板した倉本聰さん代表作の紅白歌唱に「ほくそ笑んでいる」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/be77f53a96b2b9270b73b5b88ef97b8f9b7ee0b9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白リハ】さだまさし、NHKが倉本聰さん企画実施に言及「倉本さんはほくそ笑んでいると思う」「時代が大きく変わった」",
+    "url": "https://www.sankei.com/article/20261229-2L7QEP2K6FK3NN6CYPPG2KR4RQ/?outputType=theme_oriconnews",
+    "source": "產經新聞"
+   },
+   {
+    "title": "さだまさし「北の国から」歌唱への思いを語る「倉本先生のにんまりした顔を思い浮かべながら」（会見レポート）",
+    "url": "https://natalie.mu/music/news/705391",
+    "source": "音樂娜塔莉"
+   }
+  ]
+ },
+ {
+  "title": "金",
+  "traffic": 500,
+  "started": "2026-12-31T01:10:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": []
+ },
+ {
+  "title": "東京2歳優駿牝馬",
+  "traffic": 100,
+  "started": "2026-12-31T01:10:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "＜重賞レース分析＞東京2歳優駿牝馬は、脚質などが明暗を分けるポイントに！",
+    "url": "https://sports.yahoo.co.jp/official/detail/2026123000032-spnaviow",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "【東京2歳優駿牝馬】ゴールドモナコが無敗の2歳女王に輝く",
+    "url": "https://www.sanspo.com/race/article/general/20261231-667XRQLBSRN3NJ5LIAL443DABI/",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "帝京長岡 サッカー",
+  "traffic": 100,
+  "started": "2026-12-31T01:10:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "［高校サッカー］帝京長岡の谷口哲朗総監督が語る！尽きない「チームに貢献したい」思い、エースナンバー14の裏側も…",
+    "url": "https://www.47news.jp/15453316.html",
+    "source": "共同通信"
+   },
+   {
+    "title": "【高校サッカー】2回戦、強豪校続々 J内定6人の流経大柏、前回王者・神村学園など登場 ＜全国高校サッカー選手権大会＞",
+    "url": "https://news.yahoo.co.jp/articles/9d55eb02b9aa23d18465e686c59284499f83be05",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ittf世界ランキング",
+  "traffic": 100,
+  "started": "2026-12-31T01:10:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "【卓球】1位はインハイ女王の日本人選手 2026年に世界ランキングを大幅に上げた女子選手TOP10（Rallys）",
+    "url": "https://news.yahoo.co.jp/articles/7c40311c056d2164e9d734b8ea10d902997832e5",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "徳島 えりか",
+  "traffic": 500,
+  "started": "2026-12-31T01:00:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "年内退社報道の38歳人気アナ、第２子出産を報告「一瞬一瞬を大切にしていきたい」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612310000008.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "今日で退社の日テレ・38歳徳島えりかアナ、第2子長女出産を報告「2人育児は想像以上にバタバタ」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/99bb5eb01c3d430aafced924dd9ef33bd7d04fa4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "日テレ・徳島えりかアナ、第2子となる女児出産を報告「兄同様、髪がふさふさの女の子です」",
+    "url": "https://www.oricon.co.jp/news/2503500/full/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "ノバク・ジョコビッチ",
+  "traffic": 200,
+  "started": "2026-12-31T01:00:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "ジョコビッチ 惜敗で準V、世界27位に屈し9億円獲得ならず＜男子テニス＞（tennis365.net）",
+    "url": "https://news.yahoo.co.jp/articles/c08af73aff3026d1f89d898b113014ec8247a0a0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "全豪オープン連覇に暗雲？アルカラスが右ヒザの不安を告白、新シーズン開幕へ懸念広がる＜SMASH＞",
+    "url": "https://topics.smt.docomo.ne.jp/article/thedigestweb/sports/thedigestweb-124624",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "松屋年末年始",
+  "traffic": 200,
+  "started": "2026-12-31T01:00:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": [
+   {
+    "title": "【松屋・松のや】年末年始に値上げ！12月31日15時より価格変更7％前後、さらに深夜料金も加算（進撃のグルメ） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/d50b20e56f4144bda218572d2e1f2e9b52a5da68",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白リハ】きゃりーぱみゅぱみゅ、母になって初の紅白「いまは無敵モード」 12年ぶり出場でアップデートした姿を",
+    "url": "https://www.oricon.co.jp/news/2503138/photo/3/?anc=270",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "新年",
+  "traffic": 100,
+  "started": "2026-12-31T01:00:00Z",
+  "seen": "2026-12-31T01:32:19Z",
+  "news": []
  }
 ]
