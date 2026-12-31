@@ -5,7 +5,8 @@
     "BTC": {
       "shares": 1,
       "avg_cost": 50978.3915625,
-      "tw": false
+      "tw": false,
+      "peak": 51134.48828125
     }
   },
   "trades": [
