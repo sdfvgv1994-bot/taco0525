@@ -1421,5 +1421,137 @@
     "source": "BBC"
    }
   ]
+ },
+ {
+  "title": "wizards vs raptors",
+  "traffic": 5000,
+  "started": "2026-12-30T23:40:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": [
+   {
+    "title": "Raptors eye second straight home victory against Wizards",
+    "url": "https://sports.yahoo.com/nba/articles/raptors-eye-second-straight-home-150000818.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "oilers vs bruins",
+  "traffic": 1000,
+  "started": "2026-12-30T23:40:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": []
+ },
+ {
+  "title": "jalen duren",
+  "traffic": 200,
+  "started": "2026-12-30T23:40:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": [
+   {
+    "title": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
+    "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans",
+    "source": "ESPN"
+   },
+   {
+    "title": "NOR starts Fears, Green, McGowens, Zion, Jordan",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/nor-starts-fears-green-mcgowens-zion-jordan",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "hyundai kia 80 million settlement",
+  "traffic": 200,
+  "started": "2026-12-30T23:40:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": [
+   {
+    "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+    "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Hyundai, Kia reach $80 million multistate settlement over engine fires",
+    "url": "https://www.reuters.com/legal/litigation/hyundai-kia-reach-80-million-multistate-settlement-over-engine-fires-2026-12-29/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "justin gaethje",
+  "traffic": 200,
+  "started": "2026-12-30T23:40:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": [
+   {
+    "title": "Trevor Wittman to Justin Gaethje on retirement: 'The story is written as good as can be'",
+    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/30/ufc-trevor-wittman-tells-justin-gaethje-to-retire/93423121007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "la habana",
+  "traffic": 200,
+  "started": "2026-12-30T23:30:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": []
+ },
+ {
+  "title": "judge allows trump golf vote",
+  "traffic": 1000,
+  "started": "2026-12-30T23:20:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": [
+   {
+    "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+    "url": "https://apnews.com/article/trump-dc-projects-planning-commission-meeting-8f9d35965a289b3a2301c496a3626b12",
+    "source": "美聯社"
+   },
+   {
+    "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+    "source": "NPR"
+   }
+  ]
+ },
+ {
+  "title": "flooding death valley",
+  "traffic": 1000,
+  "started": "2026-12-30T23:20:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": [
+   {
+    "title": "Death Valley National Park issues ominous winter storm warning",
+    "url": "https://www.yahoo.com/news/weather-news/articles/death-valley-national-park-issues-165117666.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "penn state football coach",
+  "traffic": 2000,
+  "started": "2026-12-30T23:20:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": [
+   {
+    "title": "Indiana Football Loses Buddha Williams to Ohio State: Who Could Replace Him?",
+    "url": "https://www.si.com/college/indiana/football/indiana-football-loses-buddha-williams-to-ohio-state-who-could-replace-him",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "Ohio State defensive line coach Larry Johnson retires",
+    "url": "https://www.espn.com/college-football/story/_/id/50920920/ohio-state-defensive-line-coach-larry-johnson-retires",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "2 world trade center",
+  "traffic": 200,
+  "started": "2026-12-30T23:20:00Z",
+  "seen": "2026-12-31T00:02:26Z",
+  "news": []
  }
 ]
