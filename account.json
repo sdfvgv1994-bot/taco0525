@@ -1,7 +1,13 @@
 {
   "initial": 1000000,
-  "cash": 829361.95,
-  "positions": {},
+  "cash": 778383.56,
+  "positions": {
+    "BTC": {
+      "shares": 1,
+      "avg_cost": 50978.3915625,
+      "tw": false
+    }
+  },
   "trades": [
     {
       "time": "2026-10-19 01:32:27",
@@ -220,6 +226,17 @@
       "cash_flow": 3260.13,
       "reason": "自動：停損",
       "pnl": -319.87
+    },
+    {
+      "time": "2026-12-31 15:15:53",
+      "side": "買進",
+      "code": "BTC",
+      "price": 50905.8516,
+      "shares": 1,
+      "fee": 72.54,
+      "tax": 0.0,
+      "cash_flow": -50978.39,
+      "reason": "自動：SMC 市場結構買進"
     }
   ]
 }
