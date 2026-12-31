@@ -1092,5 +1092,121 @@
   "started": "2026-12-31T20:40:00Z",
   "seen": "2026-12-31T21:31:53Z",
   "news": []
+ },
+ {
+  "title": "abc",
+  "traffic": 500,
+  "started": "2026-12-31T21:40:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": [
+   {
+    "title": "ABC's 'New Year's Rockin' Eve' Casting Notice Offers Couples $400 to Kiss at Midnight",
+    "url": "https://www.tmz.com/2026/12/31/abc-offers-couples-money-to-kiss-at-new-years-eve-show/",
+    "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "muggsy bogues",
+  "traffic": 200,
+  "started": "2026-12-31T21:40:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": []
+ },
+ {
+  "title": "meg ryan",
+  "traffic": 1000,
+  "started": "2026-12-31T21:30:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": [
+   {
+    "title": "The 17 best films to watch on New Year's Eve",
+    "url": "https://www.yahoo.com/entertainment/movies/article/the-17-best-films-to-watch-on-new-years-eve-191020744.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nashville new years eve bash 2027",
+  "traffic": 200,
+  "started": "2026-12-31T21:30:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": [
+   {
+    "title": "How to Watch 'New Year's Eve Live: Nashville's Big Bash' With Ella Langley, Miranda Lambert, More",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-nashville-new-years-eve-2026-2027-1235684268/",
+    "source": "滾石"
+   },
+   {
+    "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/",
+    "source": "好萊塢報導者"
+   }
+  ]
+ },
+ {
+  "title": "lee zeldin",
+  "traffic": 500,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": [
+   {
+    "title": "Trump names Lee Zeldin as new UN ambassador",
+    "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+    "source": "Axios"
+   },
+   {
+    "title": "EPA administrator picks up a second job: acting US ambassador to the UN",
+    "url": "https://www.cnn.com/2026/12/31/politics/lee-zeldin-named-un-ambassador",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "svengoolie",
+  "traffic": 500,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": []
+ },
+ {
+  "title": "lsu football",
+  "traffic": 1000,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": []
+ },
+ {
+  "title": "amare thomas",
+  "traffic": 500,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": [
+   {
+    "title": "Houston WR Amare Thomas plans to enter NCAA transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/houston-wr-amare-thomas-plans-210441797.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bahrain",
+  "traffic": 500,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": [
+   {
+    "title": "F1 Set a Year-End Trigger for Its Bahrain Plan B. Sepang Says There Are No Talks, and Testing Is 55 Days Out",
+    "url": "https://sports.yahoo.com/f1/articles/f1-set-end-trigger-bahrain-143800742.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "new year fireworks near me",
+  "traffic": 500,
+  "started": "2026-12-31T21:20:00Z",
+  "seen": "2026-12-31T22:02:02Z",
+  "news": []
  }
 ]
