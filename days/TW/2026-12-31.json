@@ -1600,14 +1600,14 @@
   "title": "紅白",
   "traffic": 100,
   "started": "2026-12-31T08:30:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": []
  },
  {
   "title": "2027新年快樂",
   "traffic": 200,
   "started": "2026-12-31T08:30:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": [
    {
     "title": "LINE貼圖35組免費下載！跨年貼圖免加好友 早安圖新年快樂不用錢 | 3C車市",
@@ -1666,5 +1666,84 @@
     "source": "聯合新聞網"
    }
   ]
+ },
+ {
+  "title": "元旦升旗",
+  "traffic": 500,
+  "started": "2026-12-31T09:20:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": [
+   {
+    "title": "鄭朝方「洗手乳」紅翻天！就職典禮掀搶領潮 元旦再送2027份",
+    "url": "https://news.tvbs.com.tw/politics/4072550",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "竹北跨年",
+  "traffic": 200,
+  "started": "2026-12-31T09:10:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": [
+   {
+    "title": "新竹跨年2027／王齊麟、南珉貞卡司順序、直播轉播、煙火交通管制",
+    "url": "https://www.nownews.com/news/6904981",
+    "source": "NOWnews"
+   },
+   {
+    "title": "迎戰2027跨年人潮！鄭朝方督軍會場總體檢 舞台前已見追星卡位",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688451",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "00927",
+  "traffic": 100,
+  "started": "2026-12-31T09:10:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": []
+ },
+ {
+  "title": "mbc 歌謠大祭典",
+  "traffic": 100,
+  "started": "2026-12-31T09:10:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": []
+ },
+ {
+  "title": "nhk",
+  "traffic": 100,
+  "started": "2026-12-31T09:10:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": []
+ },
+ {
+  "title": "gucci",
+  "traffic": 100,
+  "started": "2026-12-31T09:10:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": []
+ },
+ {
+  "title": "nhk 紅白",
+  "traffic": 100,
+  "started": "2026-12-31T09:00:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": [
+   {
+    "title": "【紅白リハ】Mrs. GREEN APPLE、2年連続の白組大トリに気合い 大森元貴は3年連続はんてん＆ 二宮和也とのやり取り明かす",
+    "url": "https://japan.storm.mg/articles/1195751",
+    "source": "風傳媒"
+   }
+  ]
+ },
+ {
+  "title": "吳皇昇",
+  "traffic": 100,
+  "started": "2026-12-31T09:00:00Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": []
  }
 ]

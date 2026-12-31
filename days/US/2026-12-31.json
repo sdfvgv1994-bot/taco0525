@@ -3407,7 +3407,7 @@
   "title": "blood donation",
   "traffic": 200,
   "started": "2026-12-31T08:20:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": [
    {
     "title": "Blood donors urgently needed as stocks fall critically low",
@@ -3420,21 +3420,21 @@
   "title": "gael garcia bernal",
   "traffic": 200,
   "started": "2026-12-31T08:10:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": []
  },
  {
   "title": "invincible",
   "traffic": 100,
   "started": "2026-12-31T08:10:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": []
  },
  {
   "title": "the middle",
   "traffic": 100,
   "started": "2026-12-31T08:10:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": [
    {
     "title": "Four QBs, ‘Fire Mike’ chants and Aaron Rodgers’ mistake: Why the Steelers collapse is shocking - The Athletic",
@@ -3470,9 +3470,9 @@
  },
  {
   "title": "kickboxing",
-  "traffic": 200,
+  "traffic": 2000,
   "started": "2026-12-31T08:50:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": [
    {
     "title": "Joe Rogan Told Dana White To Forget Boxing And Pitched A Different Combat Sport Instead",
@@ -3490,21 +3490,27 @@
   "title": "kids soccer",
   "traffic": 200,
   "started": "2026-12-31T08:40:00Z",
-  "seen": "2026-12-31T09:03:13Z",
-  "news": []
+  "seen": "2026-12-31T09:32:30Z",
+  "news": [
+   {
+    "title": "The case for and against starting sports early",
+    "url": "https://ca.news.yahoo.com/case-against-starting-sports-early-100000680.html",
+    "source": "Yahoo"
+   }
+  ]
  },
  {
   "title": "youth soccer",
   "traffic": 200,
   "started": "2026-12-31T08:40:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": []
  },
  {
   "title": "石油",
   "traffic": 100,
   "started": "2026-12-31T08:40:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": [
    {
     "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
@@ -3522,7 +3528,14 @@
   "title": "elon musk net worth",
   "traffic": 100,
   "started": "2026-12-31T08:20:00Z",
-  "seen": "2026-12-31T09:03:13Z",
+  "seen": "2026-12-31T09:32:30Z",
+  "news": []
+ },
+ {
+  "title": "ubisoft",
+  "traffic": 100,
+  "started": "2026-12-31T09:10:00Z",
+  "seen": "2026-12-31T09:32:30Z",
   "news": []
  }
 ]
