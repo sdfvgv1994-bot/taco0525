@@ -460,9 +460,9 @@
  },
  {
   "title": "兩蔣",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T00:20:00Z",
-  "seen": "2026-12-31T00:32:07Z",
+  "seen": "2026-12-31T01:02:50Z",
   "news": [
    {
     "title": "公民提案「兩蔣遺體火化及安葬」連署達標 主管機關須回應",
@@ -483,9 +483,9 @@
  },
  {
   "title": "請告訴我美股連三黑、台指夜盤重挫720點以及台股面臨3萬9千點關卡考驗的最新消息。",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T00:10:00Z",
-  "seen": "2026-12-31T00:32:07Z",
+  "seen": "2026-12-31T01:02:50Z",
   "news": []
  },
  {
@@ -515,7 +515,7 @@
   "title": "六大社福津貼",
   "traffic": 100,
   "started": "2026-12-31T00:10:00Z",
-  "seen": "2026-12-31T00:32:07Z",
+  "seen": "2026-12-31T01:02:50Z",
   "news": []
  },
  {
@@ -546,6 +546,103 @@
   "traffic": 100,
   "started": "2026-12-31T00:00:00Z",
   "seen": "2026-12-31T00:32:07Z",
+  "news": []
+ },
+ {
+  "title": "資安概念股",
+  "traffic": 1000,
+  "started": "2026-12-31T00:50:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": []
+ },
+ {
+  "title": "潘慧如",
+  "traffic": 100,
+  "started": "2026-12-31T00:50:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": [
+   {
+    "title": "潘慧如遭控假救援、盜募資 當場揭283萬真相：沒拿半毛錢",
+    "url": "https://stars.udn.com/star/story/10088/9970717",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "潘慧如救狗遭控「盜募資」！公開283萬金流淚訴：善良不該被傷害",
+    "url": "https://news.nextapple.com/entertainment/20261230/861F559039F7E6A080F24F1A2164A1E0",
+    "source": "壹蘋"
+   },
+   {
+    "title": "遭控暗槓善款、藏病犬！潘慧如揭「283萬明細」證實提告：1塊都沒經手",
+    "url": "https://news.tvbs.com.tw/entertainment/variety/4072736",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "長榮海運年終",
+  "traffic": 1000,
+  "started": "2026-12-31T00:40:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": []
+ },
+ {
+  "title": "韓國股市",
+  "traffic": 1000,
+  "started": "2026-12-31T00:40:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": [
+   {
+    "title": "《日韓股》年終封關休市 全年均漲逾兩成",
+    "url": "https://tw.stock.yahoo.com/news/%E6%97%A5%E9%9F%93%E8%82%A1-%E5%B9%B4%E7%B5%82%E5%B0%81%E9%97%9C%E4%BC%91%E5%B8%82-%E5%85%A8%E5%B9%B4%E5%9D%87%E6%BC%B2%E9%80%BE%E5%85%A9%E6%88%90-221300184.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "AI與晶片股帶動日韓股市封關全年漲逾20%！兩大市場下半年皆自6月歷史高點大幅回吐| 國際中心| 新聞",
+    "url": "https://www.storm.mg/article/11196137",
+    "source": "風傳媒"
+   },
+   {
+    "title": "聯準會會議紀要：許多官員擔心高企的通膨可能變得根深蒂固",
+    "url": "https://news.cnyes.com/news/id/6709723",
+    "source": "鉅亨網"
+   }
+  ]
+ },
+ {
+  "title": "公牛對塞爾提克",
+  "traffic": 200,
+  "started": "2026-12-31T00:30:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": []
+ },
+ {
+  "title": "日本股市",
+  "traffic": 500,
+  "started": "2026-12-31T00:30:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": [
+   {
+    "title": "日經指數歲末收盤首度突破 6 萬點，全年漲幅創高",
+    "url": "https://finance.technews.tw/2026/12/31/nikkei-closes-year-above-60000-record-gains/",
+    "source": "科技新報"
+   },
+   {
+    "title": "《日股早盤》海運、商社揚 日經翻紅漲229點",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3db4f5b2-9afc-47ca-a570-322015e27a27",
+    "source": "MoneyDJ"
+   },
+   {
+    "title": "高市連二年東證所敲鐘日經225年末封關仍創紀錄- 國際",
+    "url": "https://news.cts.com.tw/cts/international/202612/202612303117645.html",
+    "source": "華視"
+   }
+  ]
+ },
+ {
+  "title": "工程師",
+  "traffic": 100,
+  "started": "2026-12-31T00:30:00Z",
+  "seen": "2026-12-31T01:02:50Z",
   "news": []
  }
 ]

@@ -1084,16 +1084,16 @@
  },
  {
   "title": "賀来千香子",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T00:20:00Z",
-  "seen": "2026-12-31T00:32:07Z",
+  "seen": "2026-12-31T01:02:50Z",
   "news": []
  },
  {
   "title": "リブート ドラマ",
   "traffic": 500,
   "started": "2026-12-31T00:20:00Z",
-  "seen": "2026-12-31T00:32:07Z",
+  "seen": "2026-12-31T01:02:50Z",
   "news": [
    {
     "title": "リブート＞鈴木亮平×黒岩勉の傑作サスペンス あす朝から一挙放送（MANTANWEB）",
@@ -1132,9 +1132,9 @@
  },
  {
   "title": "鈴木誠也",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T00:20:00Z",
-  "seen": "2026-12-31T00:32:07Z",
+  "seen": "2026-12-31T01:02:50Z",
   "news": [
    {
     "title": "鈴木誠也が断った37億円…移籍で生じる21億円差 175億円契約も注目の“内訳”（Full-Count）",
@@ -1265,5 +1265,98 @@
     "source": "TBS"
    }
   ]
+ },
+ {
+  "title": "蔵内勇夫事務所",
+  "traffic": 200,
+  "started": "2026-12-31T00:50:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": []
+ },
+ {
+  "title": "povo",
+  "traffic": 200,
+  "started": "2026-12-31T00:50:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": []
+ },
+ {
+  "title": "ドコモsmtbネット銀行",
+  "traffic": 500,
+  "started": "2026-12-31T00:40:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": [
+   {
+    "title": "ネット銀行が相次ぎ普通金利引き上げ「年0.6%」当たり前に ドコモSMTBは元日から、楽天やソニーなど続々（オタク総研）",
+    "url": "https://news.yahoo.co.jp/articles/7dd1d57dab32f630563589bf9a275e8e507d95b9",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ゲンバ",
+  "traffic": 100,
+  "started": "2026-12-31T00:40:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": [
+   {
+    "title": "大晦日3時間SP！2027年運気を上げる開運ゲンバツアー！",
+    "url": "https://www.ntv.co.jp/genba/articles/4524dj9oo8qifzhu98h2.html",
+    "source": "日本電視台"
+   },
+   {
+    "title": "一茂＆濱家が9万9900円分、山内が9900円分の宝くじ購入「ゲンバ」3時間SP（お笑いナタリー）",
+    "url": "https://news.yahoo.co.jp/articles/3354a4559581b1f918f6789a29e8f3e7df995785",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "住宅ローン 変動金利",
+  "traffic": 5000,
+  "started": "2026-12-31T00:30:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": [
+   {
+    "title": "住宅ローン10年固定 3行金利下げ",
+    "url": "https://news.yahoo.co.jp/pickup/6608203",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "マンション購入、初夢かすむ不都合すぎる現実 記者が語る金利と管理",
+    "url": "https://www.nikkei.com/article/DGXZQOUB224KE0S6A221C2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "沢田亜矢子",
+  "traffic": 200,
+  "started": "2026-12-31T00:30:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": [
+   {
+    "title": "77歳沢田亜矢子、現在の年金額を“怒りの公表”「この国、年金だけは安い。怒ってるぞ！」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/6dd53f4e1bca2704c4adf55ff9a199e0b60de77a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "77歳沢田亜矢子 年金額を自ら公表し国に本音「怒ってるぞ」 (2026年12月31日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33191400/",
+    "source": "livedoor"
+   },
+   {
+    "title": "77歳沢田亜矢子、年金受給額を公表「安い！怒ってるぞ！」全盛期は都内に家2軒→現在は貯金取り崩し（写真・画像 1/1）",
+    "url": "https://www.sanspo.com/article/20261229-N2W4MJXCKBE6JOX3ILPBBOC5FE/photo/TQP5A25ALNO2XJBSADBLRFKWDY",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "ラプターズ 対 ウィザーズ",
+  "traffic": 200,
+  "started": "2026-12-31T00:30:00Z",
+  "seen": "2026-12-31T01:02:50Z",
+  "news": []
  }
 ]
