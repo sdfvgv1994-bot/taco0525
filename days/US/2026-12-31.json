@@ -4436,9 +4436,9 @@
  },
  {
   "title": "covid news today",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-31T15:10:00Z",
-  "seen": "2026-12-31T16:02:19Z",
+  "seen": "2026-12-31T16:32:17Z",
   "news": [
    {
     "title": "Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks",
@@ -4472,9 +4472,9 @@
  },
  {
   "title": "jay leno",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T15:10:00Z",
-  "seen": "2026-12-31T16:02:19Z",
+  "seen": "2026-12-31T16:32:17Z",
   "news": []
  },
  {
@@ -4543,13 +4543,18 @@
  },
  {
   "title": "upcoming green card changes 2027",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T15:30:00Z",
-  "seen": "2026-12-31T16:02:19Z",
+  "seen": "2026-12-31T16:32:17Z",
   "news": [
    {
     "title": "Green Card Update: Major Changes Coming in 2027",
     "url": "https://www.newsweek.com/green-card-update-major-changes-coming-2027-12894458",
+    "source": "Newsweek"
+   },
+   {
+    "title": "Green Card Update: Four Major Changes Coming in January",
+    "url": "https://www.newsweek.com/green-card-update-four-major-changes-january-12873658",
     "source": "Newsweek"
    }
   ]
@@ -4558,7 +4563,7 @@
   "title": "collision",
   "traffic": 2000,
   "started": "2026-12-31T15:20:00Z",
-  "seen": "2026-12-31T16:02:19Z",
+  "seen": "2026-12-31T16:32:17Z",
   "news": [
    {
     "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
@@ -4582,6 +4587,37 @@
     "title": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for U.S. automakers",
     "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers",
     "source": "PBS"
+   }
+  ]
+ },
+ {
+  "title": "appetizers for new years eve",
+  "traffic": 200,
+  "started": "2026-12-31T15:50:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "New Years Eve Bites: Whipped Goat Cheese, Stuffed Olives, More",
+    "url": "https://www.today.com/video/how-to-make-goat-cheese-dip-stuffed-olives-parmesan-crackers-276087877973",
+    "source": "TODAY"
+   }
+  ]
+ },
+ {
+  "title": "jj gabriel",
+  "traffic": 500,
+  "started": "2026-12-31T15:40:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "JJ Gabriel deal agreed by Real Madrid and Man United - sources",
+    "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+    "source": "ESPN"
+   },
+   {
+    "title": "JJ Gabriel: Real Madrid ‘Finalize’ First January Transfer With Man Utd for Unexpected Fee",
+    "url": "https://www.si.com/soccer/jj-gabriel-real-madrid-transfer-man-utd-unexpected-fee",
+    "source": "運動畫刊"
    }
   ]
  }

@@ -1,0 +1,73 @@
+[
+ {
+  "title": "2027",
+  "traffic": 2000,
+  "started": "2026-12-31T16:00:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": []
+ },
+ {
+  "title": "跨年倒數計時",
+  "traffic": 200,
+  "started": "2026-12-31T16:00:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "跨年倒數 紐約時報廣場水晶球測試",
+    "url": "https://www.cna.com.tw/video/news/4358125",
+    "source": "中央社"
+   },
+   {
+    "title": "20261231 公視早安新聞 （無網路版權內容除外）完整版｜紐約跨年預估湧入百萬人潮 時報廣場加強維安喜迎新年",
+    "url": "https://news.pts.org.tw/video/24448",
+    "source": "公視"
+   },
+   {
+    "title": "百萬人湧時報廣場迎2027！伊朗戰事陰影籠罩 紐約跨年維安再升級",
+    "url": "https://www.nownews.com/news/6905195",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "元旦快樂",
+  "traffic": 100,
+  "started": "2026-12-31T16:00:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "蔡英文突震撼公開「蔡家全家福」！她驚見「離世的孩子」全入鏡 看哭：小英都放在心上",
+    "url": "https://tw.news.yahoo.com/%E8%94%A1%E8%8B%B1%E6%96%87%E7%AA%81%E9%9C%87%E6%92%BC%E5%85%AC%E9%96%8B-%E8%94%A1%E5%AE%B6%E5%85%A8%E5%AE%B6%E7%A6%8F-%E5%A5%B9%E9%A9%9A%E8%A6%8B-%E9%9B%A2%E4%B8%96%E7%9A%84%E5%AD%A9%E5%AD%90-%E5%85%A8%E5%85%A5%E9%8F%A1-064414930.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "2026/12/31 【早安嘉芬】2026年天氣如雲霄飛車颱風0登陸、水情前緊後穩－民視新聞- 民視新聞網",
+    "url": "https://www.ftvnews.com.tw/video/detail/h8pbecQl4-Q",
+    "source": "民視"
+   }
+  ]
+ },
+ {
+  "title": "最高行政法院",
+  "traffic": 100,
+  "started": "2026-12-31T16:00:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "收受富商宴飲贈禮！最高行政法院前院長退休蒙塵 討獎章、5400元獎金吞敗",
+    "url": "https://udn.com/news/story/7321/9973852",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "捲翁茂鍾案獎章獎金遭撤銷 前最高行院長林奇福更一審逆轉敗訴",
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5689347",
+    "source": "自由時報"
+   },
+   {
+    "title": "涉與富商宴飲收襯衫！前最高行政法院院長丟掉「一等獎章」 大戰司法院吞敗",
+    "url": "https://tw.news.yahoo.com/%E6%B6%89%E8%88%87%E5%AF%8C%E5%95%86%E5%AE%B4%E9%A3%B2%E6%94%B6%E8%A5%AF%E8%A1%AB-%E5%89%8D%E6%9C%80%E9%AB%98%E8%A1%8C%E6%94%BF%E6%B3%95%E9%99%A2%E9%99%A2%E9%95%B7%E4%B8%9F%E6%8E%89-%E7%AD%89%E7%8D%8E%E7%AB%A0-%E5%A4%A7%E6%88%B0%E5%8F%B8%E6%B3%95%E9%99%A2%E5%90%9E%E6%95%97-130223751.html",
+    "source": "Yahoo新聞"
+   }
+  ]
+ }
+]

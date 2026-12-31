@@ -1,0 +1,53 @@
+[
+ {
+  "title": "uber",
+  "traffic": 1000,
+  "started": "2026-12-31T16:10:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "Florida Uber driver Daniel Cantu charges 90-year-old woman $26K for $18 ride home: police",
+    "url": "https://nypost.com/2026/12/31/us-news/florida-uber-driver-daniel-cantu-charges-90-year-old-woman-26k-for-18-ride-home-police/",
+    "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "new year eve events near me",
+  "traffic": 200,
+  "started": "2026-12-31T16:10:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": []
+ },
+ {
+  "title": "january social security payment schedule",
+  "traffic": 500,
+  "started": "2026-12-31T16:00:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "What's changing for retirees in Medicare, Social Security, and more in 2027",
+    "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "stock",
+  "traffic": 500,
+  "started": "2026-12-31T16:00:00Z",
+  "seen": "2026-12-31T16:32:17Z",
+  "news": [
+   {
+    "title": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 6%: Live updates",
+    "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+    "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+    "source": "美聯社"
+   }
+  ]
+ }
+]
