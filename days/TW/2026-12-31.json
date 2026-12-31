@@ -2132,7 +2132,7 @@
   "title": "911",
   "traffic": 500,
   "started": "2026-12-31T11:50:00Z",
-  "seen": "2026-12-31T12:32:26Z",
+  "seen": "2026-12-31T13:02:27Z",
   "news": []
  },
  {
@@ -2157,7 +2157,7 @@
   "title": "tvbs",
   "traffic": 200,
   "started": "2026-12-31T11:50:00Z",
-  "seen": "2026-12-31T12:32:26Z",
+  "seen": "2026-12-31T13:02:27Z",
   "news": [
    {
     "title": "嘉市立委補選藍白合》正妹網紅柯莉絲汀爭白提名 恐強碰黃敏惠",
@@ -2298,6 +2298,127 @@
     "title": "桃園跨年蕭煌奇、楊乃文等11組開唱！八三夭倒數前壓軸，早上8點已現排隊人龍！",
     "url": "https://www.juksy.com/article/162493",
     "source": "JUKSY"
+   }
+  ]
+ },
+ {
+  "title": "小龍女",
+  "traffic": 2000,
+  "started": "2026-12-31T12:50:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": [
+   {
+    "title": "權喜原離隊掀不合疑雲！李多慧打破沉默 李珠珢李雅英留言受矚",
+    "url": "https://tw.news.yahoo.com/%E6%AC%8A%E5%96%9C%E5%8E%9F%E9%9B%A2%E9%9A%8A%E6%8E%80%E4%B8%8D%E5%90%88%E7%96%91%E9%9B%B2-%E6%9D%8E%E5%A4%9A%E6%85%A7%E6%89%93%E7%A0%B4%E6%B2%89%E9%BB%98-%E6%9D%8E%E7%8F%A0%E7%8F%A2%E6%9D%8E%E9%9B%85%E8%8B%B1%E7%95%99%E8%A8%80%E5%8F%97%E7%9F%9A-144104167.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "李多慧不忍了！罕見發長文「沒辦法就這樣讓事情過去」",
+    "url": "https://stars.udn.com/star/story/10089/9971804",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "遭問「有沒有欺負魚丸」？李多慧直接置頂 11萬網留言吃瓜",
+    "url": "https://www.nownews.com/news/6905218",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "雞排",
+  "traffic": 100,
+  "started": "2026-12-31T12:50:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": [
+   {
+    "title": "7000份雞排、3000杯珍奶來了！ 郭哲榮全台22縣市發放 8字口號必喊",
+    "url": "https://tw.stock.yahoo.com/news/7000%E4%BB%BD%E9%9B%9E%E6%8E%92-3000%E6%9D%AF%E7%8F%8D%E5%A5%B6%E4%BE%86%E4%BA%86-%E9%83%AD%E5%93%B2%E6%A6%AE%E5%85%A8%E5%8F%B022%E7%B8%A3%E5%B8%82%E7%99%BC%E6%94%BE-8%E5%AD%97%E5%8F%A3%E8%99%9F%E5%BF%85%E5%96%8A-041500367.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "郭哲榮兌現承諾！1月22日起全台免費發雞排、珍奶領取口號曝光| 台股雜談| 股市",
+    "url": "https://udn.com/news/story/12806/9972826",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "台股跌破3萬8！郭哲榮點名10飆股 預言衝6萬點",
+    "url": "https://fnc.ebc.net.tw/fncnews/headline/225433",
+    "source": "東森"
+   }
+  ]
+ },
+ {
+  "title": "軍公教",
+  "traffic": 1000,
+  "started": "2026-12-31T12:40:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": []
+ },
+ {
+  "title": "國家主席新年賀詞",
+  "traffic": 200,
+  "started": "2026-12-31T12:30:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": []
+ },
+ {
+  "title": "李四川",
+  "traffic": 5000,
+  "started": "2026-12-31T12:30:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": [
+   {
+    "title": "雙北共推399公車月票 中南部聯手爭捷運建設",
+    "url": "https://news.pts.org.tw/article/842587",
+    "source": "公視"
+   },
+   {
+    "title": "瞄準高雄未來十年建設！賴瑞隆行政院會爭取軌道、治水經費加速大南方崛起| 徐炳文",
+    "url": "https://www.storm.mg/article/11196459",
+    "source": "風傳媒"
+   }
+  ]
+ },
+ {
+  "title": "00918 換股",
+  "traffic": 200,
+  "started": "2026-12-31T12:30:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": []
+ },
+ {
+  "title": "桃園跨年卡司順序",
+  "traffic": 2000,
+  "started": "2026-12-31T11:50:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": [
+   {
+    "title": "2027桃園跨年》今晚7點開唱！卡司演出順序、直播、煙火、交通一次看－活動旅遊全攻略",
+    "url": "https://www.businessweekly.com.tw/style/blog/3023881",
+    "source": "商周"
+   },
+   {
+    "title": "桃園跨年蕭煌奇、楊乃文等11組開唱！八三夭倒數前壓軸，早上8點已現排隊人龍！",
+    "url": "https://www.juksy.com/article/162493",
+    "source": "JUKSY"
+   },
+   {
+    "title": "桃園跨年晚會人龍排爆！民眾自備板凳「苦等15小時」搶搖滾區",
+    "url": "https://news.tvbs.com.tw/local/4073318",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "堺雅人",
+  "traffic": 200,
+  "started": "2026-12-31T11:50:00Z",
+  "seen": "2026-12-31T13:02:27Z",
+  "news": [
+   {
+    "title": "【紅白リハ】初日取材会に豪華アーティスト集結 世代超えた名曲と初コラボなど見どころ満載 | 黃信維（コウ・シンイ）",
+    "url": "https://japan.storm.mg/articles/1195350",
+    "source": "風傳媒"
    }
   ]
  }
