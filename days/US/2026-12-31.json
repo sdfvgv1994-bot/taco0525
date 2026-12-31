@@ -2906,7 +2906,7 @@
   "title": "warriors",
   "traffic": 10000,
   "started": "2026-12-31T05:20:00Z",
-  "seen": "2026-12-31T05:33:03Z",
+  "seen": "2026-12-31T06:02:48Z",
   "news": [
    {
     "title": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
@@ -2922,21 +2922,26 @@
     "title": "Reports: Wizards trade Anthony Davis to Warriors",
     "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
     "source": "NBA"
+   },
+   {
+    "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster",
+    "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html",
+    "source": "Yahoo"
    }
   ]
  },
  {
   "title": "跨年夜",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T05:20:00Z",
-  "seen": "2026-12-31T05:33:03Z",
+  "seen": "2026-12-31T06:02:48Z",
   "news": []
  },
  {
   "title": "druski",
   "traffic": 200,
   "started": "2026-12-31T05:20:00Z",
-  "seen": "2026-12-31T05:33:03Z",
+  "seen": "2026-12-31T06:02:48Z",
   "news": [
    {
     "title": "New Year’s Eve in Chicago: Here’s what to expect.",
@@ -3048,6 +3053,85 @@
     "title": "Warriors' Al Horford: Off injury report for Wednesday",
     "url": "https://www.cbssports.com/fantasy/basketball/news/warriors-al-horford-off-injury-report-for-wednesday/",
     "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "tia chan",
+  "traffic": 500,
+  "started": "2026-12-31T05:40:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "The San Jose Sea Lions Have Taken the PWHL by Storm",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/san-jose-sea-lions-taken-200934378.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "alex laferriere",
+  "traffic": 500,
+  "started": "2026-12-31T05:40:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": []
+ },
+ {
+  "title": "countdown nye",
+  "traffic": 200,
+  "started": "2026-12-31T05:40:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": []
+ },
+ {
+  "title": "what day is it",
+  "traffic": 200,
+  "started": "2026-12-31T05:40:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "'Twixmas' phenomenon: Details behind the post-holiday slump",
+    "url": "https://www.foxnews.com/video/6410311311112",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "is today new year's eve",
+  "traffic": 200,
+  "started": "2026-12-31T05:30:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "How to stop New Year’s Eve from being the worst | Dave Schilling",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "kiribati",
+  "traffic": 200,
+  "started": "2026-12-31T05:30:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "This country at the edge of tomorrow is the first to welcome the New Year",
+    "url": "https://www.cnn.com/travel/kiribati-new-years-day-first-timezone-intl-hnk",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "daredevil",
+  "traffic": 200,
+  "started": "2026-12-31T05:30:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
+    "url": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+    "source": "Polygon"
    }
   ]
  }

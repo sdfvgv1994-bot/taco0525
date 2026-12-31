@@ -2635,7 +2635,7 @@
   "title": "埼玉パナソニックワイルドナイツ",
   "traffic": 200,
   "started": "2026-12-31T05:20:00Z",
-  "seen": "2026-12-31T05:33:03Z",
+  "seen": "2026-12-31T06:02:48Z",
   "news": [
    {
     "title": "1月16日(土)埼玉パナソニックワイルドナイツ戦のイベント追加情報を公開！推しゴリ選手権最終投票ブースや新名物の「おみやげバナナ」も登場！",
@@ -2648,7 +2648,7 @@
   "title": "麻生太郎",
   "traffic": 200,
   "started": "2026-12-31T05:20:00Z",
-  "seen": "2026-12-31T05:33:03Z",
+  "seen": "2026-12-31T06:02:48Z",
   "news": [
    {
     "title": "「麻生氏も女性天皇容認だったのに」 男系男子に固執の裏側",
@@ -2669,9 +2669,9 @@
  },
  {
   "title": "佐賀東サッカー",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T05:20:00Z",
-  "seen": "2026-12-31T05:33:03Z",
+  "seen": "2026-12-31T06:02:48Z",
   "news": [
    {
     "title": "兄と同じ“市立長野のキャプテン”務めたDF若林叶海「最高の仲間と最高の指導者とできたことが何よりの財産」（ゲキサカ）",
@@ -2701,7 +2701,7 @@
   "title": "星稜高校サッカー",
   "traffic": 200,
   "started": "2026-12-31T05:20:00Z",
-  "seen": "2026-12-31T05:33:03Z",
+  "seen": "2026-12-31T06:02:48Z",
   "news": [
    {
     "title": "全国準V後の3年間で芸大院進学、JFA Proライセンス取得「アウトプットの質を変えるため」学び続けた近江・前田監督（ゲキサカ）",
@@ -2759,5 +2759,123 @@
   "started": "2026-12-31T05:10:00Z",
   "seen": "2026-12-31T05:33:03Z",
   "news": []
+ },
+ {
+  "title": "松坂大輔",
+  "traffic": 200,
+  "started": "2026-12-31T05:50:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "松坂大輔氏 進まぬ復興…能登地震支援の輪を広げたい（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/6318782abf8fa339c900290242031e4f5bc4ed36",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "松坂大輔氏が能登を訪問「震災から２年以上経ってまだこんな状態なんだと驚きました」",
+    "url": "https://www.nikkansports.com/baseball/news/202612280000750.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "松坂大輔氏 進まぬ復興…能登地震支援の輪を広げたい",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261229-0053?page=2",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "jr北海道運休",
+  "traffic": 200,
+  "started": "2026-12-31T05:50:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "帰省・Uターンは注意「数年に一度の猛吹雪」12月31日～1月3日 札幌圏列車は間引き運転・特急は計画運休 JR北海道",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3190860",
+    "source": "TBS"
+   },
+   {
+    "title": "【大荒れ直撃でJR運休】JR北海道が1月1日の特急36本運休を発表“暴風雪”見込み 札幌圏は『エアポート』含め終日間引き運転 終電も繰り上げ〈北海道〉",
+    "url": "https://news.yahoo.co.jp/articles/53bbcd726d9b4d0b0150a09b885f58cd43cac00c",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "岡山学芸館高校サッカー",
+  "traffic": 200,
+  "started": "2026-12-31T05:40:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "【高校サッカー】優勝経験校がぶつかる注目の一戦、鮮やかなミドルが試合を決める（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/44086eb920865ad03c7a9879b2c46dde805e4e4f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "2大会ぶりの優勝めざした前橋育英が初戦で敗退 全国高校サッカー [群馬県]",
+    "url": "https://www.asahi.com/articles/ASVDY42RZVDYUHNB00FM.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "ヒカキン",
+  "traffic": 200,
+  "started": "2026-12-31T05:40:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "ヒカキン、元日にスペシャルな動画を公開「サムネ見たら皆ビックリするだろうなぁ！」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/df3a4b9e3ce7176d5768a145413ff14f2729809f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ヒカキン、1月1日に“スペシャルな動画”を公開すると宣言「俺にしてくんない？」",
+    "url": "https://mdpr.jp/news/detail/4903345",
+    "source": "Modelpress"
+   }
+  ]
+ },
+ {
+  "title": "山本アーセン",
+  "traffic": 500,
+  "started": "2026-12-31T05:30:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "【超RIZIN.6】平本丈「自分が一方的に殴り勝つ」プロ3年間の成長で打倒ヒロヤに自信【インタビュー】",
+    "url": "https://www.sankei.com/article/20261229-5SJQ72G3LBM4HJ5YVOXFQ7ALDE/?outputType=theme_oriconnews",
+    "source": "產經新聞"
+   },
+   {
+    "title": "【RIZIN】電撃参戦の三井俊希、明かしたDEEPへの思い「みんなで勝ちたい」 ケラモフ撃破でトップ戦線へ「幻想を見せたい」",
+    "url": "https://news.yahoo.co.jp/articles/6e1ca6717c040bb07aa941180d686cbe9d99c10b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【RIZIN】DEEP王者・三井俊希「勝利は佐伯さんにささげる」 急逝の佐伯繁さんも「今はケラモフ食える」と太鼓判押していた",
+    "url": "https://www.sanspo.com/article/20261230-CTZ7MFITH5A7FHUIZL7MI7UK3M/?outputType=theme_fight",
+    "source": "產經體育"
+   }
+  ]
+ },
+ {
+  "title": "最優秀選手",
+  "traffic": 1000,
+  "started": "2026-12-31T05:30:00Z",
+  "seen": "2026-12-31T06:02:48Z",
+  "news": [
+   {
+    "title": "【ボクシング】井上尚弥が年間最優秀選手賞の候補外に…中谷潤人との世紀の一戦を制しても選ばれなかった理由とは",
+    "url": "https://news.yahoo.co.jp/articles/352dbe0127e92a232aed3a435c68aceb3e2b34ee",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "26年ボクシング年間表彰式が27年１月東京ドームホテルで開催 30日から観覧チケット販売",
+    "url": "https://www.nikkansports.com/battle/boxing/photonews/photonews_nsInc_202612290002053-2.html",
+    "source": "日刊體育"
+   }
+  ]
  }
 ]
