@@ -922,23 +922,23 @@
  },
  {
   "title": "何欣纯",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T03:50:00Z",
-  "seen": "2026-12-31T04:02:18Z",
+  "seen": "2026-12-31T04:32:26Z",
   "news": []
  },
  {
   "title": "邁爾斯·布里奇斯",
-  "traffic": 100,
+  "traffic": 500,
   "started": "2026-12-31T03:50:00Z",
-  "seen": "2026-12-31T04:02:18Z",
+  "seen": "2026-12-31T04:32:26Z",
   "news": []
  },
  {
   "title": "anthropic",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T03:40:00Z",
-  "seen": "2026-12-31T04:02:18Z",
+  "seen": "2026-12-31T04:32:26Z",
   "news": []
  },
  {
@@ -992,6 +992,82 @@
   "traffic": 100,
   "started": "2026-12-31T03:20:00Z",
   "seen": "2026-12-31T04:02:18Z",
+  "news": []
+ },
+ {
+  "title": "撤職",
+  "traffic": 200,
+  "started": "2026-12-31T04:20:00Z",
+  "seen": "2026-12-31T04:32:26Z",
+  "news": []
+ },
+ {
+  "title": "李多慧",
+  "traffic": 1000,
+  "started": "2026-12-31T04:10:00Z",
+  "seen": "2026-12-31T04:32:26Z",
+  "news": [
+   {
+    "title": "富邦「韓援六本柱」有譜？權喜原離隊發文 李珠珢、李雅英現身掀暴動",
+    "url": "https://tw.news.yahoo.com/%E5%AF%8C%E9%82%A6-%E9%9F%93%E6%8F%B4%E5%85%AD%E6%9C%AC%E6%9F%B1-%E6%9C%89%E8%AD%9C-%E6%AC%8A%E5%96%9C%E5%8E%9F%E9%9B%A2%E9%9A%8A%E7%99%BC%E6%96%87-%E6%9D%8E%E7%8F%A0%E7%8F%A2-100800059.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "快訊／李多慧長文發聲！通篇未提權喜原 間接否認不實傳聞",
+    "url": "https://sports.ettoday.net/news/3297410",
+    "source": "ETtoday"
+   },
+   {
+    "title": "李多慧不忍了！罕見發長文「沒辦法就這樣讓事情過去」",
+    "url": "https://stars.udn.com/star/story/10089/9971804",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "阿爾佩倫·申京",
+  "traffic": 100,
+  "started": "2026-12-31T04:10:00Z",
+  "seen": "2026-12-31T04:32:26Z",
+  "news": []
+ },
+ {
+  "title": "少將",
+  "traffic": 500,
+  "started": "2026-12-31T04:00:00Z",
+  "seen": "2026-12-31T04:32:26Z",
+  "news": [
+   {
+    "title": "【內幕】陳水扁時代打破軍中倫理 曾有「少將局長」督導「中將院長」罕見布局",
+    "url": "https://www.upmedia.mg/tw/investigation/military/278195",
+    "source": "上報"
+   },
+   {
+    "title": "【內幕】陳水扁時代打破軍中倫理 曾有「少將局長」督導「中將院長」罕見布局",
+    "url": "https://today.line.me/tw/v3/article/eLzgr6n",
+    "source": "LINE TODAY"
+   }
+  ]
+ },
+ {
+  "title": "雅克塞爾·倫德伯格",
+  "traffic": 200,
+  "started": "2026-12-31T04:00:00Z",
+  "seen": "2026-12-31T04:32:26Z",
+  "news": []
+ },
+ {
+  "title": "賽·揚",
+  "traffic": 100,
+  "started": "2026-12-31T04:00:00Z",
+  "seen": "2026-12-31T04:32:26Z",
+  "news": []
+ },
+ {
+  "title": "小賈貝瑞·史密斯",
+  "traffic": 200,
+  "started": "2026-12-31T03:50:00Z",
+  "seen": "2026-12-31T04:32:26Z",
   "news": []
  }
 ]
