@@ -2241,7 +2241,7 @@
   "title": "jon bernthal",
   "traffic": 1000,
   "started": "2026-12-31T02:40:00Z",
-  "seen": "2026-12-31T03:02:45Z",
+  "seen": "2026-12-31T03:29:09Z",
   "news": [
    {
     "title": "Netflix’s Best New Movie Has An Unsurprising 97% Rotten Tomatoes Audience Score",
@@ -2254,7 +2254,7 @@
   "title": "chicago med",
   "traffic": 200,
   "started": "2026-12-31T02:40:00Z",
-  "seen": "2026-12-31T03:02:45Z",
+  "seen": "2026-12-31T03:29:09Z",
   "news": [
    {
     "title": "NBC confirms Chicago Med, Fire and PD schedule plans ahead of their January returns",
@@ -2360,6 +2360,122 @@
     "title": "Titans' Xavier Restrepo: Drops TD pass in Week 16 loss",
     "url": "https://www.cbssports.com/fantasy/football/news/titans-xavier-restrepo-drops-td-pass-in-week-16-loss/",
     "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "baker mayfield",
+  "traffic": 500,
+  "started": "2026-12-31T03:10:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": []
+ },
+ {
+  "title": "punisher",
+  "traffic": 200,
+  "started": "2026-12-31T03:10:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": []
+ },
+ {
+  "title": "lidom",
+  "traffic": 500,
+  "started": "2026-12-31T03:00:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
+    "url": "https://sports.yahoo.com/mlb/articles/boston-red-sox-checking-triston-203958893.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "toronto raptors",
+  "traffic": 500,
+  "started": "2026-12-31T03:00:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "Raptors 113-100 Wizards (Dec 30, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910221",
+    "source": "ESPN"
+   },
+   {
+    "title": "Toronto Raptors vs. Washington Wizards - 1st Quarter Highlights",
+    "url": "https://www.nba.com/watch/video/toronto-raptors-vs-washington-wizards-1st-quarter-highlights-3?plsrc=nba&collection=trae-young",
+    "source": "NBA"
+   },
+   {
+    "title": "Wizards at Raptors Discussion",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-raptors-discussion-233000824.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "raúl castro",
+  "traffic": 200,
+  "started": "2026-12-31T03:00:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "Rubio says US wants Cuban people to elect their leaders, not ‘dominion’ over the island",
+    "url": "https://www.cnn.com/2026/12/29/politics/live-news/us-cuba-strikes-fallout",
+    "source": "CNN"
+   },
+   {
+    "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Rubio Contacted Some in Congress, State Department Says",
+    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/rubio-contacted-more-than-a-dozen-members-of-congress-state-department-says-IgVlwZ4MPqOJiOUBR8lH",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "cher",
+  "traffic": 500,
+  "started": "2026-12-31T02:50:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": []
+ },
+ {
+  "title": "lauri markkanen",
+  "traffic": 200,
+  "started": "2026-12-31T02:50:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
+    "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "alex sarr",
+  "traffic": 200,
+  "started": "2026-12-31T02:50:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "WAS starts Young, Johnson, Dybantsa, Bilal, Sarr",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/was-starts-young-johnson-dybantsa-bilal-sarr",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Wizards' Tre Johnson: Earning first start of season Wednesday",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/wizards-tre-johnson-earning-first-start-of-season-wednesday/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "WAS starts Young, Bub, Dybantsa, Davis, Sarr",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/was-starts-young-bub-dybantsa-davis-sarr",
+    "source": "NBC Sports"
    }
   ]
  }

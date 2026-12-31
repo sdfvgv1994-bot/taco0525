@@ -1816,9 +1816,9 @@
  },
  {
   "title": "ネイサン・チェン",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2026-12-31T02:50:00Z",
-  "seen": "2026-12-31T03:02:45Z",
+  "seen": "2026-12-31T03:29:09Z",
   "news": [
    {
     "title": "突然の“復帰”に世界が興奮「これぞ本当の大ニュース」 フィギュア金メダリストが「氷上に…」（THE ANSWER）",
@@ -1854,7 +1854,7 @@
   "title": "北陸新幹線",
   "traffic": 500,
   "started": "2026-12-31T02:50:00Z",
-  "seen": "2026-12-31T03:02:45Z",
+  "seen": "2026-12-31T03:29:09Z",
   "news": [
    {
     "title": "【速報】北陸新幹線の東京ー金沢で運転取りやめの可能性 1日日中から2日にかけ、強風見込み（京都新聞）",
@@ -1865,14 +1865,19 @@
     "title": "【元日は強風 交通障害に注意】予想最大瞬間風速は沿岸の海上で30メートル （2026年12月30日掲載）｜TVI NEWS NNN",
     "url": "https://news.ntv.co.jp/n/tvi/category/society/tv38f3d6876bec454c9333b7598a93e231",
     "source": "日本電視台"
+   },
+   {
+    "title": "新幹線で運休や遅延の恐れ 元日から大雪・強風予想で（FNNプライムオンライン（フジテレビ系））",
+    "url": "https://news.yahoo.co.jp/articles/78796ea4166bdf1f0ffa814bab25f3a6ed10f061",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
  {
   "title": "尚志高校サッカー",
-  "traffic": 100,
+  "traffic": 500,
   "started": "2026-12-31T02:50:00Z",
-  "seen": "2026-12-31T03:02:45Z",
+  "seen": "2026-12-31T03:29:09Z",
   "news": [
    {
     "title": "カズ 高校時代を振り返り、全国高校サッカー選手権出場の尚志にエール（スポニチアネックス）",
@@ -1882,6 +1887,11 @@
    {
     "title": "【高校サッカー】尚志・若林衣武希、来年からスペイン３部でプレー「選手権に出ただけではなく」",
     "url": "https://www.nikkansports.com/soccer/photonews/photonews_nsInc_202612270001883-2.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【高校サッカー】尚志MF星宗介、選手権は「人生を変える大会」昨年４強敗退の悔しさ晴らす",
+    "url": "https://www.nikkansports.com/soccer/photonews/photonews_nsInc_202612270001813-3.html",
     "source": "日刊體育"
    }
   ]
@@ -1982,5 +1992,135 @@
   "started": "2026-12-31T02:30:00Z",
   "seen": "2026-12-31T03:02:45Z",
   "news": []
+ },
+ {
+  "title": "静岡学園",
+  "traffic": 200,
+  "started": "2026-12-31T03:20:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "【高校サッカー選手権】徳島市立vs静岡学園のスターティングメンバーが発表（高校サッカードットコム）",
+    "url": "https://news.yahoo.co.jp/articles/a86c976f02f18c541181ba1afe817a0bbb02f2ee",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "徳島市立のＧＫ増谷、苦手のＰＫで活躍 高校サッカー",
+    "url": "https://www.jiji.com/jc/article?k=2026122900720&g=spo&p=20261229at48S&rel=pv",
+    "source": "時事通信"
+   },
+   {
+    "title": "【高校サッカー】開始６分で失点した徳島市立が追いついたのは終盤の７６分だった…ＰＫ戦でも劣勢、専大北上を破り２大会連続の初戦突破",
+    "url": "https://www.yomiuri.co.jp/local/kansai/news/20261230-GYO1T00013/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "山本彩",
+  "traffic": 5000,
+  "started": "2026-12-31T03:10:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "元NMB48・山本彩 結婚を発表",
+    "url": "https://news.yahoo.co.jp/pickup/6608283",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "山本彩、結婚を発表「お相手は一般の方」 今後の活動は「これまでと変わらず継続」",
+    "url": "https://topics.smt.docomo.ne.jp/article/oricon/entertainment/oricon-2503525",
+    "source": "d menu"
+   },
+   {
+    "title": "山本彩、結婚を発表「お相手は一般の方」 今後の活動は「これまでと変わらず継続」",
+    "url": "https://www.oricon.co.jp/news/2503525/full/?anc=294",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "選手権",
+  "traffic": 10000,
+  "started": "2026-12-31T03:10:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "【高校サッカー】2回戦、強豪校続々 J内定6人の流経大柏、前回王者・神村学園など登場 ＜全国高校サッカー選手権大会＞",
+    "url": "https://news.yahoo.co.jp/articles/9d55eb02b9aa23d18465e686c59284499f83be05",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "いきなり優勝候補と激突「面白いやん」 26年前の父と重なる姿…託された思い「まずは大金星を」",
+    "url": "https://topics.smt.docomo.ne.jp/article/football_zone/sports/football_zone-692950?page=2",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "茶野篤政",
+  "traffic": 100,
+  "started": "2026-12-31T03:10:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "史上初の育成１年目開幕スタメン飾った27歳外野手が現役引退「野球界を離れて、社会人として」（日刊スポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/b6ab34f07795950d7cf682313a9b0f4d7f422818",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "現ドラ移籍からわずか1年…27歳が引退決断 史上初快挙→新天地で1安打、第2の人生へ",
+    "url": "https://full-count.jp/2026/12/31/post2065712/",
+    "source": "Full-Count"
+   },
+   {
+    "title": "西武 茶野篤政が現役引退 史上初の「育成新人の開幕スタメン」果たすもチャンスつかめず 「今後は野球界を離れて」社会人として第二の人生へ",
+    "url": "https://www.daily.co.jp/baseball/2026/12/31/0021188449.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "スポーツブル",
+  "traffic": 500,
+  "started": "2026-12-31T03:00:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": []
+ },
+ {
+  "title": "ヨドバシ福袋",
+  "traffic": 200,
+  "started": "2026-12-31T03:00:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "Switch2やPS5を初売り！ ヨドバシカメラ、初売り情報を公開（GAME Watch）",
+    "url": "https://news.yahoo.co.jp/articles/4005ac1492e74e82ad174899aa624410c6a0b8b4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ヨドバシカメラ、恒例の「夢のお年玉箱」を1月1日から店頭販売。各種PCやモバイル機器、スイッチ2などのゲーム機、カメラ、家電など",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2168796.html",
+    "source": "Impress Watch"
+   }
+  ]
+ },
+ {
+  "title": "熊沢清治",
+  "traffic": 2000,
+  "started": "2026-12-31T03:00:00Z",
+  "seen": "2026-12-31T03:29:09Z",
+  "news": [
+   {
+    "title": "神奈川・大井町の町長が急逝 冬に増える「大動脈解離」 見逃したくない症状と日頃の対策（大津秀一） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/cf3c3856ce40456ce94be12ecf570bf4414fc308",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "神奈川県大井町長・熊沢清治さん死去 6日初当選、22日に任期開始（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/6fcde785ea93a36f96431fa27c8a8a91cd506465",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]
