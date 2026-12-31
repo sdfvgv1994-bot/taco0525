@@ -26,7 +26,7 @@
   "title": "天海祐希",
   "traffic": 2000,
   "started": "2026-12-31T16:20:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": [
    {
     "title": "天海祐希、7年ぶりの『カイジ』新作に「私の出番は無かったんだなぁと、ちょっと残念(笑)」 歴代キャスト7人からエール",
@@ -49,14 +49,14 @@
   "title": "森保一",
   "traffic": 200,
   "started": "2026-12-31T16:20:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": []
  },
  {
   "title": "絵馬",
   "traffic": 100,
   "started": "2026-12-31T16:20:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": [
    {
     "title": "チョークで干支が描かれた巨大絵馬「気持ちが優しくなってもらえたら」三重・津市の神社（CBCテレビ）",
@@ -85,16 +85,39 @@
  },
  {
   "title": "new year's day",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T16:00:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": []
  },
  {
   "title": "ジョイマン",
   "traffic": 200,
   "started": "2026-12-31T16:00:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": []
+ },
+ {
+  "title": "モデルプレス",
+  "traffic": 200,
+  "started": "2026-12-31T16:30:00Z",
+  "seen": "2026-12-31T17:02:05Z",
+  "news": [
+   {
+    "title": "「2027年ヒット予測エンタメ完全版」俳優・女優・アイドル・アーティスト・モデル・タレント「全39組」の注目株【モデルプレス独自調査】 (2027年1月1日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33196705/",
+    "source": "livedoor"
+   },
+   {
+    "title": "「2027年ヒット予測エンタメ完全版」俳優・女優・アイドル・アーティスト・モデル・タレント「全39組」の注目株【モデルプレス独自調査】",
+    "url": "https://mdpr.jp/news/detail/4902813",
+    "source": "Modelpress"
+   },
+   {
+    "title": "「2027年ヒット予測エンタメ完全版」俳優・女優・アイドル・アーティスト・モデル・タレント「全39組」の注目株【モデルプレス独自調査】",
+    "url": "https://topics.smt.docomo.ne.jp/article/mdpr/entertainment/mdpr-4902813?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch5",
+    "source": "d menu"
+   }
+  ]
  }
 ]

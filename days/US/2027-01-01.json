@@ -1,9 +1,9 @@
 [
  {
   "title": "uber",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2026-12-31T16:10:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": [
    {
     "title": "Florida Uber driver Daniel Cantu charges 90-year-old woman $26K for $18 ride home: police",
@@ -16,19 +16,24 @@
   "title": "new year eve events near me",
   "traffic": 200,
   "started": "2026-12-31T16:10:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": []
  },
  {
   "title": "january social security payment schedule",
   "traffic": 500,
   "started": "2026-12-31T16:00:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": [
    {
     "title": "What's changing for retirees in Medicare, Social Security, and more in 2027",
     "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "The first 2027 Social Security COLA payments start this week. Here's when to expect your increase.",
+    "url": "https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/",
+    "source": "CBS News"
    }
   ]
  },
@@ -36,7 +41,7 @@
   "title": "stock",
   "traffic": 500,
   "started": "2026-12-31T16:00:00Z",
-  "seen": "2026-12-31T16:32:17Z",
+  "seen": "2026-12-31T17:02:05Z",
   "news": [
    {
     "title": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 6%: Live updates",
@@ -47,6 +52,80 @@
     "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
     "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
     "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "kaia gerber quinn hughes relationship",
+  "traffic": 200,
+  "started": "2026-12-31T16:40:00Z",
+  "seen": "2026-12-31T17:02:05Z",
+  "news": [
+   {
+    "title": "Kaia Gerber Is Dating NHL Star Quinn Hughes, His Teammates’ Wives Seemingly Confirm",
+    "url": "https://people.com/kaia-gerber-dating-quinn-hughes-wives-of-nhl-stars-teammates-seemingly-confirm-12386916",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "al-ittihad vs al-taawoun",
+  "traffic": 200,
+  "started": "2026-12-31T16:30:00Z",
+  "seen": "2026-12-31T17:02:05Z",
+  "news": [
+   {
+    "title": "Al-Taawoun FC vs. Al-Wehda FC - Live Score - January 11, 2027",
+    "url": "https://www.foxsports.com/soccer/saudi-king-cup-al-taawoun-fc-vs-al-wehda-fc-jan-11-2027-game-boxscore-1100964",
+    "source": "FOX Sports"
+   }
+  ]
+ },
+ {
+  "title": "marcel reed",
+  "traffic": 200,
+  "started": "2026-12-31T16:30:00Z",
+  "seen": "2026-12-31T17:02:05Z",
+  "news": [
+   {
+    "title": "Texas A&M QB Marcel Reed to transfer after Aggies' lackluster season in 2026",
+    "url": "https://sports.yahoo.com/college-football/breaking-news/article/texas-am-qb-marcel-reed-to-transfer-after-aggies-lackluster-season-in-2026-160924399.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Texas A&M QB Marcel Reed to Enter Transfer Portal After 2026 Disaster",
+    "url": "https://www.si.com/college/tamu/football/texas-am-qb-marcel-reed-expected-to-enter-transfer-portal-after-2026-disaster",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "Marcel Reed Reportedly Entering Transfer Portal, Top Landing Spots for Texas A&M QB",
+    "url": "https://bleacherreport.com/articles/25550874-marcel-reed-reportedly-entering-transfer-portal-top-landing-spots-texas-am-qb",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "cook islands",
+  "traffic": 2000,
+  "started": "2026-12-31T16:20:00Z",
+  "seen": "2026-12-31T17:02:05Z",
+  "news": []
+ },
+ {
+  "title": "housing",
+  "traffic": 200,
+  "started": "2026-12-31T16:20:00Z",
+  "seen": "2026-12-31T17:02:05Z",
+  "news": [
+   {
+    "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+    "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Housing markets poised for big gains in the new year",
+    "url": "https://www.foxnews.com/video/6410316649112",
+    "source": "Fox News"
    }
   ]
  }
