@@ -3579,7 +3579,7 @@
   "title": "saudi pro league",
   "traffic": 100,
   "started": "2026-12-31T10:10:00Z",
-  "seen": "2026-12-31T11:29:30Z",
+  "seen": "2026-12-31T12:02:35Z",
   "news": [
    {
     "title": "Al-Taawoun FC vs. Al-Wehda FC - Live Score - January 11, 2027",
@@ -3629,7 +3629,7 @@
   "title": "beyonce",
   "traffic": 100,
   "started": "2026-12-31T10:50:00Z",
-  "seen": "2026-12-31T11:29:30Z",
+  "seen": "2026-12-31T12:02:35Z",
   "news": [
    {
     "title": "Beyoncé 'Act III' album speculation is growing for 2027: Here's why",
@@ -3642,7 +3642,7 @@
   "title": "california storm flooding",
   "traffic": 2000,
   "started": "2026-12-31T10:40:00Z",
-  "seen": "2026-12-31T11:29:30Z",
+  "seen": "2026-12-31T12:02:35Z",
   "news": [
    {
     "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
@@ -3653,14 +3653,19 @@
     "title": "A guide to preparing for this week’s powerful El Niño storms",
     "url": "https://www.latimes.com/california/story/2026-12-29/guide-to-preparing-for-this-weeks-powerful-el-nino-storms",
     "source": "洛杉磯時報"
+   },
+   {
+    "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
+    "url": "https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html",
+    "source": "CNBC"
    }
   ]
  },
  {
   "title": "frontier airlines",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2026-12-31T10:40:00Z",
-  "seen": "2026-12-31T11:29:30Z",
+  "seen": "2026-12-31T12:02:35Z",
   "news": [
    {
     "title": "Frontier Airlines plane swept in New York after bomb threat and no explosives found",
@@ -3698,7 +3703,7 @@
   "title": "steelers release michael badgley",
   "traffic": 100,
   "started": "2026-12-31T11:10:00Z",
-  "seen": "2026-12-31T11:29:30Z",
+  "seen": "2026-12-31T12:02:35Z",
   "news": []
  },
  {
@@ -3712,7 +3717,7 @@
   "title": "jonesboro mayor donya sartor",
   "traffic": 100,
   "started": "2026-12-31T11:00:00Z",
-  "seen": "2026-12-31T11:29:30Z",
+  "seen": "2026-12-31T12:02:35Z",
   "news": []
  },
  {
@@ -3728,5 +3733,55 @@
   "started": "2026-12-31T10:00:00Z",
   "seen": "2026-12-31T11:29:30Z",
   "news": []
+ },
+ {
+  "title": "blueface",
+  "traffic": 100,
+  "started": "2026-12-31T11:40:00Z",
+  "seen": "2026-12-31T12:02:35Z",
+  "news": []
+ },
+ {
+  "title": "seth rogen wife",
+  "traffic": 2000,
+  "started": "2026-12-31T11:30:00Z",
+  "seen": "2026-12-31T12:02:35Z",
+  "news": [
+   {
+    "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+    "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+    "source": "衛報"
+   },
+   {
+    "title": "Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen",
+    "url": "https://www.nytimes.com/2026/12/30/style/seth-rogen-joyce-carol-oates-the-invite.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Why Seth Rogen’s Mom Is Mad at Joyce Carol Oates",
+    "url": "https://www.vulture.com/article/seth-rogen-mom-joyce-carol-oates-twitter-beef.html",
+    "source": "Vulture"
+   }
+  ]
+ },
+ {
+  "title": "tahiti",
+  "traffic": 100,
+  "started": "2026-12-31T10:50:00Z",
+  "seen": "2026-12-31T12:02:35Z",
+  "news": []
+ },
+ {
+  "title": "kristen bell",
+  "traffic": 100,
+  "started": "2026-12-31T10:50:00Z",
+  "seen": "2026-12-31T12:02:35Z",
+  "news": [
+   {
+    "title": "Kristen Bell & Dax Shepard Get Closer by Sleeping Apart",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/kristen-bell-dax-shepard-closer-073616509.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
