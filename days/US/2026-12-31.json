@@ -3271,14 +3271,14 @@
   "title": "surgeon",
   "traffic": 500,
   "started": "2026-12-31T07:40:00Z",
-  "seen": "2026-12-31T08:02:34Z",
+  "seen": "2026-12-31T08:32:36Z",
   "news": []
  },
  {
   "title": "lake tahoe snow storm",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T07:30:00Z",
-  "seen": "2026-12-31T08:02:34Z",
+  "seen": "2026-12-31T08:32:36Z",
   "news": [
    {
     "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
@@ -3291,7 +3291,7 @@
   "title": "bar",
   "traffic": 200,
   "started": "2026-12-31T07:30:00Z",
-  "seen": "2026-12-31T08:02:34Z",
+  "seen": "2026-12-31T08:32:36Z",
   "news": [
    {
     "title": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
@@ -3304,7 +3304,7 @@
   "title": "alix earle",
   "traffic": 100,
   "started": "2026-12-31T07:30:00Z",
-  "seen": "2026-12-31T08:02:34Z",
+  "seen": "2026-12-31T08:32:36Z",
   "news": [
    {
     "title": "Alix Earle Teases ‘Fully’ Dissolving Her Lip Filler After First Session Left Her Feeling ‘So Good’",
@@ -3400,6 +3400,65 @@
     "title": "DC vs. Marvel: Alan Ritchson Picks a Side After Aquaman Role & Recent Thor Photo",
     "url": "https://www.yahoo.com/entertainment/movies/articles/dc-vs-marvel-alan-ritchson-182751250.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "blood donation",
+  "traffic": 200,
+  "started": "2026-12-31T08:20:00Z",
+  "seen": "2026-12-31T08:32:36Z",
+  "news": [
+   {
+    "title": "Blood donors urgently needed as stocks fall critically low",
+    "url": "https://www.bbc.com/news/articles/c6djjyxm394lo",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "gael garcia bernal",
+  "traffic": 200,
+  "started": "2026-12-31T08:10:00Z",
+  "seen": "2026-12-31T08:32:36Z",
+  "news": []
+ },
+ {
+  "title": "invincible",
+  "traffic": 100,
+  "started": "2026-12-31T08:10:00Z",
+  "seen": "2026-12-31T08:32:36Z",
+  "news": []
+ },
+ {
+  "title": "the middle",
+  "traffic": 100,
+  "started": "2026-12-31T08:10:00Z",
+  "seen": "2026-12-31T08:32:36Z",
+  "news": []
+ },
+ {
+  "title": "austin butler",
+  "traffic": 200,
+  "started": "2026-12-31T08:00:00Z",
+  "seen": "2026-12-31T08:32:36Z",
+  "news": []
+ },
+ {
+  "title": "countdown",
+  "traffic": 100,
+  "started": "2026-12-31T07:50:00Z",
+  "seen": "2026-12-31T08:32:36Z",
+  "news": [
+   {
+    "title": "Ryan Seacrest Shares the Late Dick Clark’s ‘Really Good’ Advice for Hosting New Year’s Rockin’ Eve (Exclusive)",
+    "url": "https://people.com/ryan-seacrest-shares-dick-clark-advice-for-hosting-new-years-rockin-eve-exclusive-12428301",
+    "source": "People"
+   },
+   {
+    "title": "New Year’s Eve 2027: How to Watch the Countdown Celebrations Without Cable",
+    "url": "https://www.cnet.com/tech/services-and-software/new-years-eve-2027-how-to-watch-ball-drop-without-cable/",
+    "source": "CNET"
    }
   ]
  }
