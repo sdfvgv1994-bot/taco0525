@@ -2493,7 +2493,7 @@
   "title": "飲酒運転",
   "traffic": 1000,
   "started": "2026-12-31T04:50:00Z",
-  "seen": "2026-12-31T05:02:40Z",
+  "seen": "2026-12-31T05:33:03Z",
   "news": [
    {
     "title": "「あの日の選択を私は自分で許すことができない」3児亡くした母、20年の苦しみと「道しるべ」【海の中道事故20年・後編】",
@@ -2629,6 +2629,135 @@
   "traffic": 200,
   "started": "2026-12-31T04:40:00Z",
   "seen": "2026-12-31T05:02:40Z",
+  "news": []
+ },
+ {
+  "title": "埼玉パナソニックワイルドナイツ",
+  "traffic": 200,
+  "started": "2026-12-31T05:20:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": [
+   {
+    "title": "1月16日(土)埼玉パナソニックワイルドナイツ戦のイベント追加情報を公開！推しゴリ選手権最終投票ブースや新名物の「おみやげバナナ」も登場！",
+    "url": "https://sports.yahoo.co.jp/official/detail/2026122900021-spnaviow",
+    "source": "スポーツナビ"
+   }
+  ]
+ },
+ {
+  "title": "麻生太郎",
+  "traffic": 200,
+  "started": "2026-12-31T05:20:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": [
+   {
+    "title": "「麻生氏も女性天皇容認だったのに」 男系男子に固執の裏側",
+    "url": "https://mainichi.jp/articles/20261224/k00/00m/010/389000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "皇室典範改正、皇族数確保へ法的基盤整備も残る不透明さ 識者「説明十分とは言い難い」 回顧2026",
+    "url": "https://www.sankei.com/article/20261228-XBZM47FF3FN4JLQWTXCESAWO4E/",
+    "source": "產經新聞"
+   },
+   {
+    "title": "(3ページ目)秋篠宮さま「陛下が話されたことももっともだ、その通りだ」改正典範に初言及 高森明勅氏が説く皇室典範第1条改正という道〈2026年皇室スペシャル〉",
+    "url": "https://dot.asahi.com/articles/-/300648?page=3",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "佐賀東サッカー",
+  "traffic": 200,
+  "started": "2026-12-31T05:20:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": [
+   {
+    "title": "兄と同じ“市立長野のキャプテン”務めたDF若林叶海「最高の仲間と最高の指導者とできたことが何よりの財産」（ゲキサカ）",
+    "url": "https://news.yahoo.co.jp/articles/f560093ceaa6a6fd6a09296954deddc6c649fdf5",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【実際の動画】「後世に語り継がれる」佐賀東・田中颯大主将、母の弁当＆仲間への思い込めた選手宣誓【高校サッカー】",
+    "url": "https://www.chunichi.co.jp/article/1359765",
+    "source": "中日新聞"
+   },
+   {
+    "title": "【全国高校サッカー】佐賀東のＭＦ結城が先制ゴール…「こんないいピッチで決められて幸せ」",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261230-GYS1T00080/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "xrp",
+  "traffic": 200,
+  "started": "2026-12-31T05:20:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": []
+ },
+ {
+  "title": "星稜高校サッカー",
+  "traffic": 200,
+  "started": "2026-12-31T05:20:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": [
+   {
+    "title": "全国準V後の3年間で芸大院進学、JFA Proライセンス取得「アウトプットの質を変えるため」学び続けた近江・前田監督（ゲキサカ）",
+    "url": "https://news.yahoo.co.jp/articles/4077151540aaa706776dff7e76b01653beeda2ff",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【高校サッカー】近江、後半追加タイムに追いつくもＰＫ戦で涙…３大会ぶり出場も初戦突破ならず",
+    "url": "https://www.yomiuri.co.jp/local/kansai/news/20261230-GYO1T00043/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "神村学園",
+  "traffic": 500,
+  "started": "2026-12-31T05:10:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": [
+   {
+    "title": "連覇を狙う神村学園がいよいよ初戦 札幌大谷(北海道)と激突 全国高校サッカー選手権大会",
+    "url": "https://news.ntv.co.jp/n/kyt/category/society/kya81beb08b5c5438ea4918f773b89a349",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "西武台高校サッカー",
+  "traffic": 200,
+  "started": "2026-12-31T05:10:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": []
+ },
+ {
+  "title": "富山第一サッカー",
+  "traffic": 200,
+  "started": "2026-12-31T05:10:00Z",
+  "seen": "2026-12-31T05:33:03Z",
+  "news": [
+   {
+    "title": "富山一MF岩田将英が勝利決定づけるPK弾!! 内容には満足せず「もっともっとできる」（ゲキサカ）",
+    "url": "https://news.yahoo.co.jp/articles/05aee23b7cd867139a772621028e8349c4d57cb2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【高校サッカー】後半、前線３人を一気に交代と勝負に出るも実らず…初芝橋本が初戦敗退",
+    "url": "https://www.yomiuri.co.jp/local/kansai/news/20261230-GYO1T00069/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "x-men",
+  "traffic": 200,
+  "started": "2026-12-31T05:10:00Z",
+  "seen": "2026-12-31T05:33:03Z",
   "news": []
  }
 ]
