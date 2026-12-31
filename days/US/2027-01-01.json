@@ -243,9 +243,9 @@
  },
  {
   "title": "kaitlyn bristowe",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T17:40:00Z",
-  "seen": "2026-12-31T18:02:14Z",
+  "seen": "2026-12-31T18:32:17Z",
   "news": [
    {
     "title": "Kaitlyn Bristowe Gets Candid About Her Feelings of Not Having a Family Yet: ‘I Spend So Much Time in the Shoulds’",
@@ -258,14 +258,14 @@
   "title": "sandra bullock",
   "traffic": 500,
   "started": "2026-12-31T17:40:00Z",
-  "seen": "2026-12-31T18:02:14Z",
+  "seen": "2026-12-31T18:32:17Z",
   "news": []
  },
  {
   "title": "aaron philo",
   "traffic": 200,
   "started": "2026-12-31T17:40:00Z",
-  "seen": "2026-12-31T18:02:14Z",
+  "seen": "2026-12-31T18:32:17Z",
   "news": []
  },
  {
@@ -344,6 +344,89 @@
     "title": "Andy Cohen Gets Engaged to Boyfriend Kevin Sobieski",
     "url": "https://www.tmz.com/2026/12/31/andy-cohen-engaged-to-kevin-sobieski/",
     "source": "TMZ"
+   }
+  ]
+ },
+ {
+  "title": "hurricanes vs red wings",
+  "traffic": 1000,
+  "started": "2026-12-31T18:10:00Z",
+  "seen": "2026-12-31T18:32:17Z",
+  "news": []
+ },
+ {
+  "title": "canadiens vs lightning",
+  "traffic": 500,
+  "started": "2026-12-31T18:10:00Z",
+  "seen": "2026-12-31T18:32:17Z",
+  "news": [
+   {
+    "title": "Game 42 – Canadiens vs. Lightning: Oh, We’re Halfway There",
+    "url": "https://sports.yahoo.com/nhl/articles/game-42-canadiens-vs-lightning-163020630.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "penguins vs senators",
+  "traffic": 500,
+  "started": "2026-12-31T18:10:00Z",
+  "seen": "2026-12-31T18:32:17Z",
+  "news": []
+ },
+ {
+  "title": "capitals vs blue jackets",
+  "traffic": 2000,
+  "started": "2026-12-31T18:10:00Z",
+  "seen": "2026-12-31T18:32:17Z",
+  "news": [
+   {
+    "title": "Capitals vs Blue Jackets Prediction, Pick, NHL Odds for Thursday, December 31",
+    "url": "https://sports.yahoo.com/betting/articles/capitals-vs-blue-jackets-prediction-155523110.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "How to watch Capitals vs. Blue Jackets: TV channel and streaming options for December 31 - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7900519/2026/12/31/capitals-vs-blue-jackets-stream-how-to-watch-dec-31/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "smu vs ucla",
+  "traffic": 10000,
+  "started": "2026-12-31T18:00:00Z",
+  "seen": "2026-12-31T18:32:17Z",
+  "news": [
+   {
+    "title": "SMU Gets Injury Update on Record-Setting QB",
+    "url": "https://sports.yahoo.com/college-football/articles/smu-gets-injury-record-setting-020116156.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "tim walz",
+  "traffic": 200,
+  "started": "2026-12-31T18:00:00Z",
+  "seen": "2026-12-31T18:32:17Z",
+  "news": []
+ },
+ {
+  "title": "nebraska football roster",
+  "traffic": 5000,
+  "started": "2026-12-31T17:50:00Z",
+  "seen": "2026-12-31T18:32:17Z",
+  "news": [
+   {
+    "title": "College basketball rankings: Red-hot Braden Frager on historic scoring streak for Nebraska",
+    "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-and-1-braden-frager-nebraska-basketball/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Frager's Heater Continues as No. 20 Nebrasketball Stomps New Haven",
+    "url": "https://www.si.com/college/nebraska/basketball/frager-s-heater-continues-as-no-20-nebrasketball-stomps-new-haven-2026",
+    "source": "運動畫刊"
    }
   ]
  }

@@ -5893,7 +5893,7 @@
   "title": "鬼滅の刃",
   "traffic": 500,
   "started": "2026-12-31T15:50:00Z",
-  "seen": "2026-12-31T18:02:14Z",
+  "seen": "2026-12-31T18:32:17Z",
   "news": [
    {
     "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか（ITmedia NEWS）",
@@ -5904,6 +5904,11 @@
     "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか：まつもとあつしの「アニメノミライ」（2/2 ページ）",
     "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/2",
     "source": "ITmedia"
+   },
+   {
+    "title": "ファンがAIで作る原作の続き 波紋",
+    "url": "https://news.yahoo.co.jp/pickup/6608170",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -5911,14 +5916,14 @@
   "title": "吉田羊",
   "traffic": 500,
   "started": "2026-12-31T15:50:00Z",
-  "seen": "2026-12-31T18:02:14Z",
+  "seen": "2026-12-31T18:32:17Z",
   "news": []
  },
  {
   "title": "インプレッサ",
   "traffic": 200,
   "started": "2026-12-31T15:50:00Z",
-  "seen": "2026-12-31T18:02:14Z",
+  "seen": "2026-12-31T18:32:17Z",
   "news": [
    {
     "title": "国内向けインプレッサ 生産終了へ",
@@ -5934,6 +5939,16 @@
     "title": "スバルのインプレッサ、国内向け生産と販売終了へ…ＳＵＶ人気で販売低迷",
     "url": "https://www.yomiuri.co.jp/economy/20261231-GYT1T00153/",
     "source": "讀賣新聞"
+   },
+   {
+    "title": "【さよならインプレッサ】スバルの名車が2027年夏頃に生産終了！ 日本にラリーを広め、ランエボと戦った34年に感謝",
+    "url": "https://news.yahoo.co.jp/articles/70d371b8ac9478a4a93d39d69bb7c738f07e50fd?page=3",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "SUBARU「インプレッサ」今夏頃に生産終了 かつての主力車種もSUV人気の中で34年の歴史に幕",
+    "url": "https://www.fnn.jp/articles/-/1180169",
+    "source": "FNN"
    }
   ]
  },
