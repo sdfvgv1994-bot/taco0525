@@ -3738,14 +3738,20 @@
   "title": "blueface",
   "traffic": 100,
   "started": "2026-12-31T11:40:00Z",
-  "seen": "2026-12-31T12:02:35Z",
-  "news": []
+  "seen": "2026-12-31T12:32:26Z",
+  "news": [
+   {
+    "title": "Blueface's Baby Mama Admits to Pooping on His Porch",
+    "url": "https://www.tmz.com/2026/12/28/bluefaces-baby-mama-nevaeh-says-she-pooped-on-his-porch/",
+    "source": "TMZ"
+   }
+  ]
  },
  {
   "title": "seth rogen wife",
   "traffic": 2000,
   "started": "2026-12-31T11:30:00Z",
-  "seen": "2026-12-31T12:02:35Z",
+  "seen": "2026-12-31T12:32:26Z",
   "news": [
    {
     "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
@@ -3783,5 +3789,110 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "lake tahoe weather snow",
+  "traffic": 5000,
+  "started": "2026-12-31T12:10:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": []
+ },
+ {
+  "title": "ethereum price",
+  "traffic": 100,
+  "started": "2026-12-31T12:10:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": []
+ },
+ {
+  "title": "bengals vs ravens",
+  "traffic": 200,
+  "started": "2026-12-31T12:10:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": [
+   {
+    "title": "Bengals can clinch AFC North, snap 3-year playoff drought",
+    "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
+    "source": "ESPN"
+   },
+   {
+    "title": "Is there a Thursday Night Football game tonight on New Year's Eve? NFL Week 17 schedule",
+    "url": "https://www.usatoday.com/story/sports/nfl/bengals/2026/12/31/thursday-night-football-game-tonight-nfl-schedule-new-years-eve/93388780007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Ravens vs. Bengals: Three must-know storylines for Thursday's Week 17 prime-time game",
+    "url": "https://www.nfl.com/news/ravens-vs-bengals-three-must-know-storylines-for-thursday-s-week-17-prime-time-game",
+    "source": "NFL"
+   }
+  ]
+ },
+ {
+  "title": "chris pratt",
+  "traffic": 100,
+  "started": "2026-12-31T12:00:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": [
+   {
+    "title": "Gary Sinise praises Mark Wahlberg, Chris Pratt for being vocal about faith: 'We need God'",
+    "url": "https://www.foxnews.com/video/6410111497112",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "baby pygmy hippo",
+  "traffic": 200,
+  "started": "2026-12-31T12:00:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": [
+   {
+    "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+    "url": "https://www.bbc.com/news/videos/c5zjjde47nwno",
+    "source": "BBC"
+   },
+   {
+    "title": "A Hippopotamus for Christmas! Virginia Zoo Welcomes Baby Hippo",
+    "url": "https://www.today.com/video/a-hippopotamus-for-christmas-virginia-zoo-welcomes-baby-hippo-276080709740",
+    "source": "TODAY"
+   }
+  ]
+ },
+ {
+  "title": "richmond boil water advisory",
+  "traffic": 200,
+  "started": "2026-12-31T11:50:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": []
+ },
+ {
+  "title": "copper price",
+  "traffic": 100,
+  "started": "2026-12-31T11:40:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": [
+   {
+    "title": "Copper Jumps After U.S. Imposes New Tariff",
+    "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50",
+    "source": "華爾街日報"
+   },
+   {
+    "title": "Trump hits refined copper imports with 15% tariff",
+    "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
+    "source": "路透"
+   },
+   {
+    "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
+    "source": "彭博"
+   }
+  ]
+ },
+ {
+  "title": "soulja boy",
+  "traffic": 100,
+  "started": "2026-12-31T11:30:00Z",
+  "seen": "2026-12-31T12:32:26Z",
+  "news": []
  }
 ]
