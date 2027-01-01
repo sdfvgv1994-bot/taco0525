@@ -5225,5 +5225,62 @@
     "source": "衛報"
    }
   ]
+ },
+ {
+  "title": "jensen huang",
+  "traffic": 500,
+  "started": "2027-01-01T15:50:00Z",
+  "seen": "2027-01-01T16:31:57Z",
+  "news": [
+   {
+    "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+    "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Jensen Huang's Affair With Alice Huang Reportedly Helped Open a Pipeline of Chips Worth Billions to Get to China",
+    "url": "https://sg.news.yahoo.com/jensen-huangs-affair-alice-huang-203601847.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jocelyn benson",
+  "traffic": 200,
+  "started": "2027-01-01T15:50:00Z",
+  "seen": "2027-01-01T16:31:57Z",
+  "news": [
+   {
+    "title": "Michigan Gov.-elect Jocelyn Benson to be sworn in",
+    "url": "https://www.cbsnews.com/detroit/video/michigan-gov-elect-jocelyn-benson-to-be-sworn-in/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "al-nassr vs al-hilal",
+  "traffic": 10000,
+  "started": "2027-01-01T15:40:00Z",
+  "seen": "2027-01-01T16:31:57Z",
+  "news": [
+   {
+    "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "ncaa division i women's basketball",
+  "traffic": 200,
+  "started": "2027-01-01T15:40:00Z",
+  "seen": "2027-01-01T16:31:57Z",
+  "news": [
+   {
+    "title": "Top 10 women's college basketball games to watch in January",
+    "url": "https://www.espn.com/womens-college-basketball/story/_/id/50924957/top-games-guide-january-sec-big-ten-acc-big-east-big-12",
+    "source": "ESPN"
+   }
+  ]
  }
 ]

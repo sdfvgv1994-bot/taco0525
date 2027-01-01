@@ -1,0 +1,32 @@
+[
+ {
+  "title": "陳淑樺",
+  "traffic": 100,
+  "started": "2027-01-01T16:10:00Z",
+  "seen": "2027-01-01T16:31:57Z",
+  "news": []
+ },
+ {
+  "title": "台南香格里拉",
+  "traffic": 200,
+  "started": "2027-01-01T16:00:00Z",
+  "seen": "2027-01-01T16:31:57Z",
+  "news": [
+   {
+    "title": "悚！台南五星飯店自助餐廳天降人體 男墜樓爆頭亡",
+    "url": "https://tw.news.yahoo.com/%E6%82%9A-%E5%8F%B0%E5%8D%97%E4%BA%94%E6%98%9F%E9%A3%AF%E5%BA%97%E8%87%AA%E5%8A%A9%E9%A4%90%E5%BB%B3%E5%A4%A9%E9%99%8D%E4%BA%BA%E9%AB%94-%E7%94%B7%E5%A2%9C%E6%A8%93%E7%88%86%E9%A0%AD%E4%BA%A1-104508402.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "台南五星級飯店驚悚意外！1男墜餐廳「頭部重創」當場死亡",
+    "url": "https://news.tvbs.com.tw/local/4074026",
+    "source": "TVBS"
+   },
+   {
+    "title": "台南元旦傍晚驚傳墜樓！男子掉落10樓餐廳平台 當場身亡",
+    "url": "https://www.ettoday.net/news/20270101/3298435.htm",
+    "source": "ETtoday"
+   }
+  ]
+ }
+]
