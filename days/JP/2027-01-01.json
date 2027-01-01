@@ -5129,7 +5129,7 @@
   "title": "ランサムウェア",
   "traffic": 200,
   "started": "2027-01-01T13:40:00Z",
-  "seen": "2027-01-01T14:01:59Z",
+  "seen": "2027-01-01T14:32:18Z",
   "news": []
  },
  {
@@ -5143,7 +5143,7 @@
   "title": "しぶんぎ座流星群",
   "traffic": 200,
   "started": "2027-01-01T13:30:00Z",
-  "seen": "2027-01-01T14:01:59Z",
+  "seen": "2027-01-01T14:32:18Z",
   "news": [
    {
     "title": "しぶんぎ座流星群が4日未明～明け方に見頃 東京・名古屋・大阪など太平洋側は晴れる（日本気象協会tenki.jp）",
@@ -5156,5 +5156,148 @@
     "source": "Weathernews"
    }
   ]
+ },
+ {
+  "title": "餅窒息",
+  "traffic": 10000,
+  "started": "2027-01-01T14:20:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": [
+   {
+    "title": "餅つまらせ7人搬送うち1人重体 都",
+    "url": "https://news.yahoo.co.jp/pickup/6608478",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "水や掃除機は後回し｢餅による窒息｣の応急処置…5分以内が生死の分かれ道､調査で判明\"元気な高齢者\"ほど危ないワケ",
+    "url": "https://toyokeizai.net/articles/-/968112?display=b",
+    "source": "東洋經濟"
+   },
+   {
+    "title": "餅が喉に詰まったら「水で流し込む」は絶対NG！医師が教えるお正月の窒息事故を防ぐ食べ方と詰まったときにまず確認したいこと",
+    "url": "https://www.fnn.jp/articles/-/1177031",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "とろサーモン久保田",
+  "traffic": 200,
+  "started": "2027-01-01T14:20:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": [
+   {
+    "title": "「僕と山里亮太のポスターをお客さんに踏ませてた」 とろサーモン久保田に強い恨み？ 霊媒師の鑑定で衝撃事実が発覚",
+    "url": "https://times.abema.tv/articles/-/10301178",
+    "source": "ABEMA"
+   },
+   {
+    "title": "「僕と山里亮太のポスターをお客さんに踏ませてた」 とろサーモン久保田に強い恨み？ 霊媒師の鑑定で衝撃事実が発覚",
+    "url": "https://news.livedoor.com/article/detail/33195980/",
+    "source": "livedoor"
+   },
+   {
+    "title": "【写真・画像】「僕と山里亮太のポスターをお客さんに踏ませてた」 とろサーモン久保田に強い恨み？ 霊媒師の鑑定で衝撃事実が発覚 1枚目",
+    "url": "https://times.abema.tv/articles/photo/10301178",
+    "source": "ABEMA"
+   }
+  ]
+ },
+ {
+  "title": "トクリュウ",
+  "traffic": 100,
+  "started": "2027-01-01T14:20:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": [
+   {
+    "title": "老夫婦から1千万円強盗》なぜ“普通の高校生”が逮捕されるのか…「ゲームのように、若者を洗脳する」“トクリュウ”凶悪犯罪のカラクリ（文春オンライン",
+    "url": "https://news.yahoo.co.jp/articles/9a4a88bfa82f7784ef0f2367c50204c7dbd0c932?page=3",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「日本の常識は世界の非常識」 相次ぐトクリュウ犯罪、高齢者世帯の安全崩壊…見直すべき防犯の“落とし穴”",
+    "url": "https://topics.smt.docomo.ne.jp/article/encount/nation/encount-1124174?page=4",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "とろサーモン",
+  "traffic": 500,
+  "started": "2027-01-01T14:10:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": [
+   {
+    "title": "とろサ久保田 「M-1」優勝前日にしたこととは「スポーツで一流の方もチャンピオンになる前日にしてた」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/b98cc52533f4d9dc0aa93170b47332eba515c97b",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「やったとおり優勝した」 とろサーモン久保田、M-1決勝の前日に行っていたこと明かす",
+    "url": "https://times.abema.tv/articles/-/10301173",
+    "source": "ABEMA"
+   },
+   {
+    "title": "とろサーモン久保田＆ウエストランド井口、Ｍ－１否定的意見に反論 優勝の豪快キャプテン援護 井口「めちゃくちゃ面白かった」",
+    "url": "https://www.daily.co.jp/gossip/2026/12/27/0021177459.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "エバース",
+  "traffic": 500,
+  "started": "2027-01-01T14:10:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": [
+   {
+    "title": "かが屋加賀、ダウ90000吉原、福留光帆、エバース佐々木が集結「GURU GURU!」新年会（お笑いナタリー）",
+    "url": "https://news.yahoo.co.jp/articles/3a0b5ec672d7955acf696e655302b6eec3ec16e7",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "コンセプトカー",
+  "traffic": 200,
+  "started": "2027-01-01T14:10:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": [
+   {
+    "title": "ダイハツの「小さく、軽く、安く」を目標に作り上げた第2世代の軽自動車向けストロングハイブリッド「e-SMART HYBRID」を解説",
+    "url": "https://car.watch.impress.co.jp/docs/news/2168687.html",
+    "source": "Impress Watch"
+   }
+  ]
+ },
+ {
+  "title": "見取り図",
+  "traffic": 500,
+  "started": "2027-01-01T14:00:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": [
+   {
+    "title": "見取り図リリーの12歳下妻「頬が緩む瞬間が多く」純白ドレス姿公開 大反響「可愛い花嫁さん」「天使」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/253fa7ef6e97db8d73f9c4d0903f0a867ac0e387",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "結婚した芸人のご祝儀に「100万円」出した人物とは？ 見取り図リリーが衝撃告白「言ったらダメかもしれないですけど」",
+    "url": "https://topics.smt.docomo.ne.jp/article/encount/entertainment/encount-1125407",
+    "source": "d menu"
+   },
+   {
+    "title": "５月結婚の見取り図リリー 人気ＭＣからの祝儀が太っ腹すぎた 金額告白にスタジオ騒然→半額お返しが独特",
+    "url": "https://www.daily.co.jp/gossip/2026/12/29/0021184239.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "アップル 初売り 2027",
+  "traffic": 5000,
+  "started": "2027-01-01T13:50:00Z",
+  "seen": "2027-01-01T14:32:18Z",
+  "news": []
  }
 ]
