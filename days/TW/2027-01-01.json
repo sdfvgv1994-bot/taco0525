@@ -444,7 +444,7 @@
   "title": "台積電",
   "traffic": 2000,
   "started": "2026-12-31T23:20:00Z",
-  "seen": "2027-01-01T00:02:35Z",
+  "seen": "2027-01-01T00:31:41Z",
   "news": []
  },
  {
@@ -525,7 +525,7 @@
   "title": "個資外洩",
   "traffic": 200,
   "started": "2026-12-31T23:50:00Z",
-  "seen": "2027-01-01T00:02:35Z",
+  "seen": "2027-01-01T00:31:41Z",
   "news": [
    {
     "title": "內政部開放 MyData 外洩對象免費換身分證字號，須先經數發部系統查證",
@@ -546,16 +546,16 @@
  },
  {
   "title": "元旦前夕",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2026-12-31T23:40:00Z",
-  "seen": "2027-01-01T00:02:35Z",
+  "seen": "2027-01-01T00:31:41Z",
   "news": []
  },
  {
   "title": "星巴克",
   "traffic": 1000,
   "started": "2026-12-31T23:40:00Z",
-  "seen": "2027-01-01T00:02:35Z",
+  "seen": "2027-01-01T00:31:41Z",
   "news": [
    {
     "title": "元旦星巴克雙杯優惠！新年買一送一 85度C、路易莎咖啡第2杯半價",
@@ -573,7 +573,7 @@
   "title": "威力彩",
   "traffic": 100,
   "started": "2026-12-31T23:30:00Z",
-  "seen": "2027-01-01T00:02:35Z",
+  "seen": "2027-01-01T00:31:41Z",
   "news": [
    {
     "title": "跨年夜財神降臨！今彩539頭獎800萬獎落新北 威力彩連續14期槓龜、獎金上看2.7億",
@@ -589,6 +589,84 @@
     "title": "年末中大獎了！「頭獎800萬」獎落2縣市 威力彩飆2.5億",
     "url": "https://news.tvbs.com.tw/life/4073186",
     "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "鵜鶘對湖人",
+  "traffic": 200,
+  "started": "2027-01-01T00:10:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "NBA》Doncic手感持續火燙氣勢如虹 湖人元旦踢館9連敗背靠背鵜鶘",
+    "url": "https://tw.sports.yahoo.com/news/nba-doncic%E6%89%8B%E6%84%9F%E6%8C%81%E7%BA%8C%E7%81%AB%E7%87%99%E6%B0%A3%E5%8B%A2%E5%A6%82%E8%99%B9-%E6%B9%96%E4%BA%BA%E5%85%83%E6%97%A6%E8%B8%A2%E9%A4%A89%E9%80%A3%E6%95%97%E8%83%8C%E9%9D%A0%E8%83%8C%E9%B5%9C%E9%B6%98-092731774.html",
+    "source": "Yahoo運動"
+   },
+   {
+    "title": "分析／唐西奇一復出就爆砍40分！為何防守強權火箭會被打成蜂窩？",
+    "url": "https://www.nownews.com/news/6904863",
+    "source": "NOWnews"
+   },
+   {
+    "title": "單節 31 分、場均 14.1 分：Luka Dončić 的第一節，到底有多無解？",
+    "url": "https://www.sportsv.net/articles/130020",
+    "source": "運動視界"
+   }
+  ]
+ },
+ {
+  "title": "齋藤飛鳥",
+  "traffic": 100,
+  "started": "2027-01-01T00:10:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": []
+ },
+ {
+  "title": "台新新光合併",
+  "traffic": 500,
+  "started": "2027-01-01T00:10:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": []
+ },
+ {
+  "title": "高乘載管制",
+  "traffic": 200,
+  "started": "2027-01-01T00:10:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "郭書瑤穿「深V到肚臍」禮服播報國道疏運 民眾：看1小時不知哪管制",
+    "url": "https://udn.com/news/story/7266/9968814",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "瑤瑤火辣爆乳拍宣導片！網歪樓「看了1小時不知哪裡管制」 高公局：未來會注意",
+    "url": "https://tw.news.yahoo.com/%E7%91%A4%E7%91%A4%E7%81%AB%E8%BE%A3%E7%88%86%E4%B9%B3%E6%8B%8D%E5%AE%A3%E5%B0%8E%E7%89%87-%E7%B6%B2%E6%AD%AA%E6%A8%93-%E7%9C%8B%E4%BA%861%E5%B0%8F%E6%99%82%E4%B8%8D%E7%9F%A5%E5%93%AA%E8%A3%A1%E7%AE%A1%E5%88%B6-%E9%AB%98%E5%85%AC%E5%B1%80-%E6%9C%AA%E4%BE%86%E6%9C%83%E6%B3%A8%E6%84%8F-081800055.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "瑤瑤「超深V」宣導疏運惹議！高公局：未來宣導片納民眾意見",
+    "url": "https://news.tvbs.com.tw/local/4072387",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "箱根驛傳2027",
+  "traffic": 100,
+  "started": "2027-01-01T00:00:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "箱根驛傳懶人包》日本新年必看盛事！1/2開跑 賽制、直播一次看",
+    "url": "https://www.nownews.com/news/6904557",
+    "source": "NOWnews"
+   },
+   {
+    "title": "箱根驛傳2027區間名單公布 早大工藤慎作守山路、青學黑田然列候補 元月2日開跑",
+    "url": "https://news.pchome.com.tw/living/meganews/20261229/index-79855288948388335009.html",
+    "source": "PChome新聞"
    }
   ]
  }

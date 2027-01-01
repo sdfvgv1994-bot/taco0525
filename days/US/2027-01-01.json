@@ -1758,5 +1758,131 @@
     "source": "CBS Sports"
    }
   ]
+ },
+ {
+  "title": "uconn vs butler",
+  "traffic": 500,
+  "started": "2027-01-01T00:10:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": []
+ },
+ {
+  "title": "jets vs flames",
+  "traffic": 200,
+  "started": "2027-01-01T00:10:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "Jets vs Flames Prediction, Pick, NHL Odds Thursday, December 31",
+    "url": "https://sports.yahoo.com/betting/articles/jets-vs-flames-prediction-pick-160329162.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "ray lewis",
+  "traffic": 200,
+  "started": "2027-01-01T00:10:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "Sonny Styles making a strong case for Defensive Rookie of the Year",
+    "url": "https://www.espn.com/video/clip/_/id/50932463/sonny-styles-making-strong-case-defensive-rookie-year",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "lakers vs pelicans",
+  "traffic": 10000,
+  "started": "2027-01-01T00:00:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "Los Angeles Lakers Announce Intriguing Injury Report Before New Orleans Pelicans Game",
+    "url": "https://sports.yahoo.com/nba/articles/los-angeles-lakers-announce-intriguing-224628782.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "heat vs thunder",
+  "traffic": 10000,
+  "started": "2027-01-01T00:00:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "Heat vs. Thunder: Live updates, highlights for Thursday's game",
+    "url": "https://sports.yahoo.com/nba/articles/heat-vs-thunder-live-updates-000033588.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Thunder Must Finish 2026 Strong – Need Plan Before Heat Arrive",
+    "url": "https://sports.yahoo.com/nba/articles/thunder-must-finish-2026-strong-225500955.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "alabama vs south carolina",
+  "traffic": 1000,
+  "started": "2027-01-01T00:00:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": []
+ },
+ {
+  "title": "lsu vs auburn",
+  "traffic": 500,
+  "started": "2027-01-01T00:00:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": []
+ },
+ {
+  "title": "iran",
+  "traffic": 10000,
+  "started": "2026-12-31T23:50:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+    "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+    "source": "CNN"
+   },
+   {
+    "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+    "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+    "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "david muir",
+  "traffic": 500,
+  "started": "2026-12-31T23:50:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": []
+ },
+ {
+  "title": "tristan vukcevic",
+  "traffic": 500,
+  "started": "2026-12-31T23:50:00Z",
+  "seen": "2027-01-01T00:31:41Z",
+  "news": [
+   {
+    "title": "Nikola Jokić heats up late in win over T-Wolves",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/nikola-jokic-heats-up-late-in-win-over-t-wolves",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "LaMelo Ball scores 23 points in loss to Nuggets",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/lamelo-ball-scores-23-points-in-loss-to-nuggets",
+    "source": "NBC Sports"
+   }
+  ]
  }
 ]
