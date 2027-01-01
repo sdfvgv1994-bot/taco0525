@@ -200,5 +200,147 @@
   "started": "2027-01-01T16:20:00Z",
   "seen": "2027-01-01T17:02:27Z",
   "news": []
+ },
+ {
+  "title": "notre dame football roster",
+  "traffic": 1000,
+  "started": "2027-01-01T17:10:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": [
+   {
+    "title": "Notre Dame 83-75 California (Dec 31, 2026) Game Recap",
+    "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401918270",
+    "source": "ESPN"
+   },
+   {
+    "title": "“We're Ready for Next Time”: Hannah Hidalgo Drops Season-High 33 as She Guides Young Notre Dame Past Cal",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/were-ready-next-time-hannah-155341877.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "youtubetv",
+  "traffic": 1000,
+  "started": "2027-01-01T17:10:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": []
+ },
+ {
+  "title": "truck explosion",
+  "traffic": 1000,
+  "started": "2027-01-01T17:10:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": [
+   {
+    "title": "East Village box truck explosion injures 3 on East 10th Street",
+    "url": "https://abc7ny.com/post/east-village-box-truck-explosion-injures-4-10th-street/20218496/",
+    "source": "ABC7 紐約"
+   },
+   {
+    "title": "Truck explodes in NYC, blowing out windows and sending debris flying in terrifying scene",
+    "url": "https://nypost.com/2027/01/01/us-news/box-truck-explodes-in-nyc-at-least-3-injured/",
+    "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "iowa football coach",
+  "traffic": 2000,
+  "started": "2027-01-01T17:10:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": [
+   {
+    "title": "Kirk Ferentz, the last man standing",
+    "url": "https://www.espn.com/college-football/story/_/id/50923028/iowa-ferentz-college-football-playoff",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "sugar bowl",
+  "traffic": 500,
+  "started": "2027-01-01T17:10:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": [
+   {
+    "title": "CFP quarters' big spreads, stylistic showdowns and more. Here's how they play out",
+    "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "iowa football",
+  "traffic": 100000,
+  "started": "2027-01-01T17:00:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": [
+   {
+    "title": "How to Watch Iowa vs. Notre Dame: CFP Cotton Bowl TV Channel, Live Stream, Time",
+    "url": "https://www.foxsports.com/stories/college-football/how-to-watch-iowa-vs-notre-dame-tv-channel-live-stream-time-jan-01-2027",
+    "source": "FOX Sports"
+   },
+   {
+    "title": "Notre Dame vs. Iowa expert predictions: Can Hawkeyes derail Irish’s title-or-bust goal?",
+    "url": "https://www.nytimes.com/athletic/7898494/2027/01/01/notre-dame-iowa-result-score-cotton-bowl/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
+    "url": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "jesse palmer",
+  "traffic": 10000,
+  "started": "2027-01-01T17:00:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": []
+ },
+ {
+  "title": "notre dame football coach",
+  "traffic": 500,
+  "started": "2027-01-01T17:00:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": [
+   {
+    "title": "Western Michigan football coach Brian Kelly set to add former Notre Dame coach to staff",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/mac/2026/12/29/brian-kelly-western-michigan-chansi-stuckey-notre-dame/93415167007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "san diego weather",
+  "traffic": 1000,
+  "started": "2027-01-01T17:00:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": []
+ },
+ {
+  "title": "burnley vs sheffield united",
+  "traffic": 200,
+  "started": "2027-01-01T17:00:00Z",
+  "seen": "2027-01-01T17:32:14Z",
+  "news": [
+   {
+    "title": "Man Utd 2-0 Nottm Forest (Dec 27, 2026) Game Analysis",
+    "url": "https://www.espn.com/soccer/report/_/gameId/401879195",
+    "source": "ESPN"
+   },
+   {
+    "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+    "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+    "source": "衛報"
+   },
+   {
+    "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+    "url": "https://www.bbc.com/sport/football/articles/cwx225xx1xljo",
+    "source": "BBC"
+   }
+  ]
  }
 ]
