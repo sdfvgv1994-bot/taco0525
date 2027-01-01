@@ -1821,7 +1821,7 @@
   "title": "憲兵",
   "traffic": 100,
   "started": "2027-01-01T11:30:00Z",
-  "seen": "2027-01-01T12:32:03Z",
+  "seen": "2027-01-01T13:02:37Z",
   "news": []
  },
  {
@@ -1846,35 +1846,35 @@
   "title": "陳芳語",
   "traffic": 500,
   "started": "2027-01-01T11:00:00Z",
-  "seen": "2027-01-01T12:32:03Z",
+  "seen": "2027-01-01T13:02:37Z",
   "news": []
  },
  {
   "title": "言承旭",
   "traffic": 100,
   "started": "2027-01-01T10:50:00Z",
-  "seen": "2027-01-01T12:32:03Z",
+  "seen": "2027-01-01T13:02:37Z",
   "news": []
  },
  {
   "title": "為什麼輝達去年股價大跌逾27%,而華爾街分析師仍看好今年反彈?",
   "traffic": 200,
   "started": "2027-01-01T12:20:00Z",
-  "seen": "2027-01-01T12:32:03Z",
+  "seen": "2027-01-01T13:02:37Z",
   "news": []
  },
  {
   "title": "海峽兩岸互不隸屬",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-01T12:00:00Z",
-  "seen": "2027-01-01T12:32:03Z",
+  "seen": "2027-01-01T13:02:37Z",
   "news": []
  },
  {
   "title": "水庫",
   "traffic": 200,
   "started": "2027-01-01T12:00:00Z",
-  "seen": "2027-01-01T12:32:03Z",
+  "seen": "2027-01-01T13:02:37Z",
   "news": [
    {
     "title": "賴清德下令研議水庫光電搬家 高雄2水庫恐涉賠償？市府回應了",
@@ -1890,7 +1890,88 @@
     "title": "馬政府仿日推水庫光電今屢遭炒作！賴總統指示遷移、經部研議中",
     "url": "https://ec.ltn.com.tw/article/breakingnews/5689910",
     "source": "自由時報"
+   },
+   {
+    "title": "總統指示遷移水庫光電經部：正研議移至更合適場域| 產經",
+    "url": "https://www.cna.com.tw/news/afe/202701010192.aspx",
+    "source": "中央社"
+   },
+   {
+    "title": "賴清德下令水庫光電搬家 高雄兩案恐涉賠償？市府回應了",
+    "url": "https://www.chinatimes.com/realtimenews/20270101002520-260407",
+    "source": "中時"
    }
   ]
+ },
+ {
+  "title": "勞力士漲價",
+  "traffic": 100,
+  "started": "2027-01-01T12:50:00Z",
+  "seen": "2027-01-01T13:02:37Z",
+  "news": [
+   {
+    "title": "勞力士元旦狂漲15% 「黑水鬼」突破42萬還不是最狠",
+    "url": "https://fashion.ettoday.net/news/3297425",
+    "source": "ETtoday"
+   },
+   {
+    "title": "勞力士2027年漲價了？經典鋼錶漲15％、一夜貴7萬塊，想買Rolex要趁早",
+    "url": "https://woman.tvbs.com.tw/fashion/69449",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "539",
+  "traffic": 5000,
+  "started": "2027-01-01T12:30:00Z",
+  "seen": "2027-01-01T13:02:37Z",
+  "news": [
+   {
+    "title": "大樂透1/1元旦頭獎1億！今彩539號碼、3星彩、4星彩最新獎號一覽",
+    "url": "https://www.nownews.com/news/6905402",
+    "source": "NOWnews"
+   },
+   {
+    "title": "大樂透頭獎保證1億！3生肖財運開外掛 翻身機會來了",
+    "url": "https://tw.news.yahoo.com/%E5%A4%A7%E6%A8%82%E9%80%8F%E9%A0%AD%E7%8D%8E%E4%BF%9D%E8%AD%891%E5%84%84-3%E7%94%9F%E8%82%96%E8%B2%A1%E9%81%8B%E9%96%8B%E5%A4%96%E6%8E%9B-%E7%BF%BB%E8%BA%AB%E6%A9%9F%E6%9C%83%E4%BE%86%E4%BA%86-080820032.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "大樂透最新獎號出爐！連2槓頭獎1億 快來對獎看看",
+    "url": "https://udn.com/news/story/7266/9975358",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "539開獎",
+  "traffic": 5000,
+  "started": "2027-01-01T12:30:00Z",
+  "seen": "2027-01-01T13:02:37Z",
+  "news": [
+   {
+    "title": "跨年夜財神降臨！今彩539頭獎800萬獎落新北 威力彩連續14期槓龜、獎金上看2.7億",
+    "url": "https://tw.stock.yahoo.com/news/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B2%A1%E7%A5%9E%E9%99%8D%E8%87%A8-%E4%BB%8A%E5%BD%A9539%E9%A0%AD%E7%8D%8E800%E8%90%AC%E7%8D%8E%E8%90%BD%E6%96%B0%E5%8C%97-%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%80%A3%E7%BA%8C14%E6%9C%9F%E6%A7%93%E9%BE%9C-%E7%8D%8E%E9%87%91%E4%B8%8A%E7%9C%8B2-7%E5%84%84-154500847.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "年末最後一搏！威力彩獎號出爐 連13槓飆2.5億",
+    "url": "https://udn.com/news/story/7266/9973912",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "年末中大獎了！「頭獎800萬」獎落2縣市 威力彩飆2.5億",
+    "url": "https://news.tvbs.com.tw/life/4073186",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "我們生活在南京",
+  "traffic": 100,
+  "started": "2027-01-01T12:10:00Z",
+  "seen": "2027-01-01T13:02:37Z",
+  "news": []
  }
 ]
