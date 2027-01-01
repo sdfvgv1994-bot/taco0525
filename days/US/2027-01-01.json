@@ -1615,5 +1615,148 @@
     "source": "ESPN"
    }
   ]
+ },
+ {
+  "title": "submarine",
+  "traffic": 200,
+  "started": "2026-12-31T23:40:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "Future USS Arkansas attack submarine delivered to U.S. Navy",
+    "url": "https://www.yahoo.com/news/us/articles/future-uss-arkansas-attack-submarine-164508007.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bobby flay",
+  "traffic": 200,
+  "started": "2026-12-31T23:40:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "Bobby Flay's Preferred Budget-Friendly Cut For Philly Cheesesteak Isn't Ribeye",
+    "url": "https://www.yahoo.com/lifestyle/food-drink/articles/bobby-flays-preferred-budget-friendly-170000586.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "anthony gill",
+  "traffic": 200,
+  "started": "2026-12-31T23:40:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "Waive Candidates Emerge for Wizards after Anthony Davis Trade",
+    "url": "https://sports.yahoo.com/nba/articles/waive-candidates-emerge-wizards-anthony-214158105.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "john roberts",
+  "traffic": 1000,
+  "started": "2026-12-31T23:30:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
+    "url": "https://www.cnn.com/2026/12/31/politics/chief-justice-john-roberts-year-end-report",
+    "source": "CNN"
+   },
+   {
+    "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+    "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
+    "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "new movies to stream",
+  "traffic": 1000,
+  "started": "2026-12-31T23:30:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": []
+ },
+ {
+  "title": "publix hours",
+  "traffic": 1000,
+  "started": "2026-12-31T23:30:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "Are Safeway and Albertsons open on New Year's Day 2027?",
+    "url": "https://finance.yahoo.com/small-business/articles/safeway-albertsons-open-years-day-083100394.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "london new years eve",
+  "traffic": 1000,
+  "started": "2026-12-31T23:30:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "New Year's Eve Fireworks 2026/27 - How to watch on TV and BBC iPlayer",
+    "url": "https://www.bbc.co.uk/mediacentre/articles/2026/new-years-eve-fireworks",
+    "source": "BBC"
+   },
+   {
+    "title": "New Year's Eve road and station closures in London",
+    "url": "https://www.bbc.com/news/articles/cq4ggemnm38no",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "cfb games today",
+  "traffic": 5000,
+  "started": "2026-12-31T23:30:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "College football bowl game predictions: Odds, spread, picks for Pop-Tarts, Holiday and more",
+    "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Bowl game schedule today: Previewing five college football bowls on Dec. 26",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/26/college-football-bowl-games-schedule-today-dec-26/93319728007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "logan cooley",
+  "traffic": 200,
+  "started": "2026-12-31T23:30:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": []
+ },
+ {
+  "title": "christian mccaffrey",
+  "traffic": 10000,
+  "started": "2026-12-31T23:20:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "Rap: McCaffrey (kidney) expected to miss Week 17",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-31/rap-mccaffrey-kidney-expected-to-miss-week-17",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+    "url": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
+    "source": "CBS Sports"
+   }
+  ]
  }
 ]

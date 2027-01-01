@@ -444,28 +444,28 @@
   "title": "台積電",
   "traffic": 2000,
   "started": "2026-12-31T23:20:00Z",
-  "seen": "2026-12-31T23:32:08Z",
+  "seen": "2027-01-01T00:02:35Z",
   "news": []
  },
  {
   "title": "謝金河",
   "traffic": 1000,
   "started": "2026-12-31T23:20:00Z",
-  "seen": "2026-12-31T23:32:08Z",
+  "seen": "2027-01-01T00:02:35Z",
   "news": []
  },
  {
   "title": "飲食",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2026-12-31T23:00:00Z",
-  "seen": "2026-12-31T23:32:08Z",
+  "seen": "2027-01-01T00:02:35Z",
   "news": []
  },
  {
   "title": "公路",
   "traffic": 200,
   "started": "2026-12-31T23:00:00Z",
-  "seen": "2026-12-31T23:32:08Z",
+  "seen": "2027-01-01T00:02:35Z",
   "news": [
    {
     "title": "駕駛人注意！休息站再+1落腳這縣市",
@@ -488,14 +488,14 @@
   "title": "投資",
   "traffic": 500,
   "started": "2026-12-31T23:00:00Z",
-  "seen": "2026-12-31T23:32:08Z",
+  "seen": "2027-01-01T00:02:35Z",
   "news": []
  },
  {
   "title": "藝人",
   "traffic": 2000,
   "started": "2026-12-31T23:00:00Z",
-  "seen": "2026-12-31T23:32:08Z",
+  "seen": "2027-01-01T00:02:35Z",
   "news": [
    {
     "title": "2027中國跨年卡司出爐！台灣18位藝人到場，陳妍希、動力火車、張鈞甯...央視等5 大平台名單一次看",
@@ -520,5 +520,76 @@
   "started": "2026-12-31T22:40:00Z",
   "seen": "2026-12-31T23:32:08Z",
   "news": []
+ },
+ {
+  "title": "個資外洩",
+  "traffic": 200,
+  "started": "2026-12-31T23:50:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "內政部開放 MyData 外洩對象免費換身分證字號，須先經數發部系統查證",
+    "url": "https://www.inside.com.tw/article/43299-moi-mydata-leak-affected-can-change-id-number-free-reissue-household-registry-office",
+    "source": "INSIDE"
+   },
+   {
+    "title": "My Data45萬戶個資外洩！換身分證金融服務大亂？金管會回應",
+    "url": "https://tw.stock.yahoo.com/news/my-data45%E8%90%AC%E6%88%B6%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9%EF%BC%81%E6%8F%9B%E8%BA%AB%E5%88%86%E8%AD%89%E9%87%91%E8%9E%8D%E6%9C%8D%E5%8B%99%E5%A4%A7%E4%BA%82%EF%BC%9F%E9%87%91%E7%AE%A1%E6%9C%83%E5%9B%9E%E6%87%89-083955102.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "李家同／對數位發展部的一些建議| 名家縱論| 評論",
+    "url": "https://udn.com/news/story/123296/9974107",
+    "source": "聯合新聞網"
+   }
+  ]
+ },
+ {
+  "title": "元旦前夕",
+  "traffic": 100,
+  "started": "2026-12-31T23:40:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": []
+ },
+ {
+  "title": "星巴克",
+  "traffic": 1000,
+  "started": "2026-12-31T23:40:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "元旦星巴克雙杯優惠！新年買一送一 85度C、路易莎咖啡第2杯半價",
+    "url": "https://www.nownews.com/news/6905254",
+    "source": "NOWnews"
+   },
+   {
+    "title": "星巴克買一送一喝到2027！跨年元旦咖啡優惠",
+    "url": "https://news.tvbs.com.tw/life/4073190",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "威力彩",
+  "traffic": 100,
+  "started": "2026-12-31T23:30:00Z",
+  "seen": "2027-01-01T00:02:35Z",
+  "news": [
+   {
+    "title": "跨年夜財神降臨！今彩539頭獎800萬獎落新北 威力彩連續14期槓龜、獎金上看2.7億",
+    "url": "https://tw.stock.yahoo.com/news/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B2%A1%E7%A5%9E%E9%99%8D%E8%87%A8-%E4%BB%8A%E5%BD%A9539%E9%A0%AD%E7%8D%8E800%E8%90%AC%E7%8D%8E%E8%90%BD%E6%96%B0%E5%8C%97-%E5%A8%81%E5%8A%9B%E5%BD%A9%E9%80%A3%E7%BA%8C14%E6%9C%9F%E6%A7%93%E9%BE%9C-%E7%8D%8E%E9%87%91%E4%B8%8A%E7%9C%8B2-7%E5%84%84-154500847.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "12/31威力彩跨年開獎！頭獎2.3億、今彩539、3星彩、4星彩獎號曝",
+    "url": "https://www.nownews.com/news/6905214",
+    "source": "NOWnews"
+   },
+   {
+    "title": "年末中大獎了！「頭獎800萬」獎落2縣市 威力彩飆2.5億",
+    "url": "https://news.tvbs.com.tw/life/4073186",
+    "source": "TVBS"
+   }
+  ]
  }
 ]
