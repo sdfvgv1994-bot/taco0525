@@ -2164,5 +2164,116 @@
     "source": "Page Six"
    }
   ]
+ },
+ {
+  "title": "hayden christensen",
+  "traffic": 500,
+  "started": "2027-01-01T01:40:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "‘Star Wars’ boss Dave Filoni responds to criticism that he’s recycling characters",
+    "url": "https://ew.com/star-wars-boss-dave-filoni-responds-to-recycling-characters-claims-12428696",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "cher",
+  "traffic": 1000,
+  "started": "2027-01-01T01:40:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": []
+ },
+ {
+  "title": "julianne hough",
+  "traffic": 500,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "Julianne Hough Shares Behind-the-Scenes Challenges of Hosting 'Dancing With the Stars'",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/julianne-hough-shares-behind-scenes-191753892.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "iihf world juniors 2027",
+  "traffic": 200,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "Canada vs Czechia World Juniors Live Updates, Lineups And Highlights",
+    "url": "https://sports.yahoo.com/college-sports/articles/canada-vs-czechia-world-juniors-220500628.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "north texas vs wichita state",
+  "traffic": 200,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": []
+ },
+ {
+  "title": "harry potter episode 3",
+  "traffic": 200,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+    "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "‘Harry Potter’ Episode 3 Release Time: Here’s When The Next Episode Comes Out On HBO Max",
+    "url": "https://www.forbes.com/sites/erikkain/2026/12/31/harry-potter-episode-3-release-date-time-hbo-max/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "joe burrow",
+  "traffic": 5000,
+  "started": "2027-01-01T01:20:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+    "url": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "jeff traylor",
+  "traffic": 2000,
+  "started": "2027-01-01T01:20:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": []
+ },
+ {
+  "title": "ja'marr chase",
+  "traffic": 2000,
+  "started": "2027-01-01T01:20:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": []
+ },
+ {
+  "title": "nicole kidman",
+  "traffic": 2000,
+  "started": "2027-01-01T01:20:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "Nicole Kidman Is in a ‘Much Happier’ Place and Having Fun Dating After Keith Urban Divorce (Exclusive)",
+    "url": "https://people.com/nicole-kidman-much-happier-after-keith-urban-divorce-exclusive-12406949",
+    "source": "People"
+   }
+  ]
  }
 ]

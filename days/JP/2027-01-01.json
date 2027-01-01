@@ -1490,5 +1490,183 @@
     "source": "Yahoo!ニュース"
    }
   ]
+ },
+ {
+  "title": "ニューヨーク",
+  "traffic": 1000,
+  "started": "2027-01-01T01:50:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "NY株、一時700ドル超安 原油高や金利上昇が重荷（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/be99acedbd91527ec89cb496cb426fd386662569",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "米S&P500、26年は6%高どまり NVIDIAは時価総額200兆円消失",
+    "url": "https://www.nikkei.com/article/DGXZQOGN311WL0R31C26A2000000/",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "道央道通行止め",
+  "traffic": 5000,
+  "started": "2027-01-01T01:50:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "【大雪影響】空の便は北海道発着便中心に元日も欠航続く 最新情報の確認を 1日午前10時時点",
+    "url": "https://news.yahoo.co.jp/articles/22e7217b48f7967b1dafb825f8f63cd5a43803fd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【暴風雪警報】北海道・松前町、福島町、知内町などに発表 09:35時点",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3191671?display=1",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "リーバイス",
+  "traffic": 200,
+  "started": "2027-01-01T01:50:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": []
+ },
+ {
+  "title": "格付け",
+  "traffic": 5000,
+  "started": "2027-01-01T01:50:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "正月恒例『格付けチェック』、87連勝中GACKTのパートナーは？ 13人が初出演【チーム分け・チェック項目】（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/920f072b989abf0f8f3bf1c503b1242c3bf80e88",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "『芸能人格付けチェック』お正月SP、13名が初参戦！“遅咲きの天才シェフ”浜田雅功の料理も",
+    "url": "https://post.tv-asahi.co.jp/post-933440/",
+    "source": "朝日電視台"
+   },
+   {
+    "title": "『格付けチェック』“絶対ありえへん”ツキノワグマ＆ヒグマが登場 選ぶと“一発で消える”",
+    "url": "https://mainichi.jp/articles/20261231/orc/00m/200/039000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "全国高校ラグビー",
+  "traffic": 100,
+  "started": "2027-01-01T01:50:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "【全国高校ラグビー】3回戦 佐賀工 vs. 高鍋 敵陣22ｍ左中間ラックから佐賀工・宮﨑選手が持ち出してそのままトライ。G成功。",
+    "url": "https://sports.yahoo.co.jp/video/player/29391546",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "＜京都成章・中部大春日丘＞京都成章を破り喜ぶ中部大春日丘フィフティーン（撮影・亀井 直樹）",
+    "url": "https://www.sponichi.co.jp/sports/news/2026/12/30/gazo/20261230s10044000227000p.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "郵便値上げ",
+  "traffic": 200,
+  "started": "2027-01-01T01:40:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/a26b4779894468972d27babd924ce26227767b65",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "日本郵便 10月にも値上げ方針 はがき120円・封書140円に (2027年1月1日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33197439/",
+    "source": "livedoor"
+   },
+   {
+    "title": "郵便はがき１２０円 １０月にも 値上げ最大水準",
+    "url": "https://www.yomiuri.co.jp/shimen/20270101-GYT9T00062/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "陸上自衛隊員死亡",
+  "traffic": 2000,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "逮捕の陸自OB 50人をグループ化",
+    "url": "https://news.yahoo.co.jp/pickup/6608400",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "自衛隊員死亡、鞭とスタンガンで自己分析に「気づき与えた」…逮捕前に提出された陳述書入手",
+    "url": "https://www.yomiuri.co.jp/national/incident/20261231-GYT1T00005/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "自衛隊員死亡事件 松本駐屯地の衛生科隊員、容疑者らに病院搬送を勧めていたか（2026年12月30日掲載）",
+    "url": "https://news.ntv.co.jp/category/society/e526fdcc877c47dba62370678327e643",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "天気、風",
+  "traffic": 20000,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "【警報級大雪】3日にかけて強い冬型の気圧配置 北日本から西日本で大荒れや大しけとなる所も【気象庁・全般気象解説情報 雪・雨・風の予想シミュレーション】（あいテレビ）",
+    "url": "https://news.yahoo.co.jp/articles/f32691e1238c34f7fdf75dcde7c080e7e00f783a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "1日以降に日本海側で大雪・猛吹雪の恐れ Uターンラッシュに影響か",
+    "url": "https://www.nikkei.com/article/DGXZQOUD311O50R31C26A2000000/",
+    "source": "日經"
+   },
+   {
+    "title": "今日1日(元日)は大荒れ 日本海側を中心に大雪・猛ふぶきに警戒 平地も積雪が増加(気象予報士 久保 智子)",
+    "url": "https://tenki.jp/forecaster/kubo_tomoko/2027/01/01/41852.html",
+    "source": "tenki.jp"
+   }
+  ]
+ },
+ {
+  "title": "ebidan 新聞",
+  "traffic": 20000,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": [
+   {
+    "title": "『紅白歌合戦』大晦日の祭りを熱くしたEBiDAN、ゆず、吉田拓郎 例年になく緊張感が張り詰めた？（武井保之） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/218b3364b6a6da0d8d8dd4f787d563a95b382cf4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白】EBiDAN、全10組で15年越しの夢舞台 水引背負った新衣装＆個性詰め込んだステージに",
+    "url": "https://www.sankei.com/article/20261231-GWCY7DGGGBPJZJOOAZWZNXSB3U/?outputType=theme_oriconnews",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "ゼロックス",
+  "traffic": 100,
+  "started": "2027-01-01T01:30:00Z",
+  "seen": "2027-01-01T02:01:57Z",
+  "news": []
  }
 ]
