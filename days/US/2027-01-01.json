@@ -3382,5 +3382,116 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "doha qatar",
+  "traffic": 200,
+  "started": "2027-01-01T06:10:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": []
+ },
+ {
+  "title": "dallas raines",
+  "traffic": 2000,
+  "started": "2027-01-01T06:00:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": [
+   {
+    "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
+    "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
+    "source": "洛杉磯時報"
+   }
+  ]
+ },
+ {
+  "title": "charlie kirk",
+  "traffic": 200,
+  "started": "2027-01-01T06:00:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": [
+   {
+    "title": "Heed Charlie Kirk’s warning, GOP: Even a big tent needs four walls",
+    "url": "https://nypost.com/2026/12/28/opinion/heed-charlie-kirks-warning-gop-even-a-big-tent-needs-four-walls/",
+    "source": "紐約郵報"
+   }
+  ]
+ },
+ {
+  "title": "why do people shoot guns on new years",
+  "traffic": 200,
+  "started": "2027-01-01T06:00:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": [
+   {
+    "title": "Toledo residents reminded that celebratory gunfire is illegal and dangerous",
+    "url": "https://www.yahoo.com/news/articles/toledo-residents-reminded-celebratory-gunfire-040859434.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "millie bobby brown",
+  "traffic": 500,
+  "started": "2027-01-01T05:50:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": [
+   {
+    "title": "13 Celebrity Kids Who Became Parents in 2026",
+    "url": "https://people.com/celebrity-kids-who-became-parents-in-2026-12434313",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "mexico city",
+  "traffic": 200,
+  "started": "2027-01-01T05:50:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": []
+ },
+ {
+  "title": "los angeles time",
+  "traffic": 200,
+  "started": "2027-01-01T05:50:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": [
+   {
+    "title": "Here are fun ways to celebrate New Year’s Eve in L.A. without getting drenched",
+    "url": "https://www.latimes.com/entertainment-arts/story/2026-12-31/how-to-celebrate-new-years-eve-in-los-angeles-when-its-raining",
+    "source": "洛杉磯時報"
+   }
+  ]
+ },
+ {
+  "title": "cleetus mcfarland",
+  "traffic": 200,
+  "started": "2027-01-01T05:50:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": []
+ },
+ {
+  "title": "dallas new year's eve 2027",
+  "traffic": 1000,
+  "started": "2027-01-01T05:40:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": []
+ },
+ {
+  "title": "slate",
+  "traffic": 1000,
+  "started": "2027-01-01T05:30:00Z",
+  "seen": "2027-01-01T06:32:00Z",
+  "news": [
+   {
+    "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+    "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+    "source": "衛報"
+   },
+   {
+    "title": "Film Critic Shares Her Most-Anticipated Movie Picks for 2027",
+    "url": "https://www.today.com/video/new-year-movie-watchlist-thomas-crown-affair-narnia-more-276145733528",
+    "source": "TODAY"
+   }
+  ]
  }
 ]
