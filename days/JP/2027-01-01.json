@@ -3206,9 +3206,9 @@
  },
  {
   "title": "a東京対群馬",
-  "traffic": 200,
+  "traffic": 1000,
   "started": "2027-01-01T07:20:00Z",
-  "seen": "2027-01-01T07:31:51Z",
+  "seen": "2027-01-01T08:02:15Z",
   "news": [
    {
     "title": "【B.PREMIER 見どころ｜1/1～1/3】 首位・仙台はホームで2027年初陣…元日決戦のA東京vs群馬も激戦必至",
@@ -3219,9 +3219,9 @@
  },
  {
   "title": "長田庄平",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2027-01-01T07:10:00Z",
-  "seen": "2027-01-01T07:31:51Z",
+  "seen": "2027-01-01T08:02:15Z",
   "news": [
    {
     "title": "チョコプラ長田＆松尾が語る“子育てのあっという間さ”「今のうちにいっぱい抱っこしといたほうがいい」（TOKYO FM＋）",
@@ -3301,6 +3301,143 @@
     "title": "阪神・村上頌樹 妻の写真巡るデマ拡散に法的措置も検討 (2027年1月1日掲載)",
     "url": "https://news.livedoor.com/topics/detail/33200499/",
     "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "坂本花織",
+  "traffic": 1000,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "坂本花織さんアイスダンスに興味津々!? 「激アツ展開来たね」とハイテンション 現役復帰期待した森田真沙也へは素早いツッコミ披露（日テレNEWS NNN）",
+    "url": "https://news.yahoo.co.jp/articles/49e912110e5b0d7401a47302edc308d9d5ddd54d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "全日本翌日…現れた坂本花織の“後継者”に反響「引き継いだのね」「任命されてたっけ」中井らパシャリ",
+    "url": "https://topics.smt.docomo.ne.jp/article/ans/sports/ans-770789",
+    "source": "d menu"
+   },
+   {
+    "title": "全日本フィギュアの入賞者らが氷上で舞う「メダリスト・オン・アイス」 [写真特集1/40]",
+    "url": "https://mainichi.jp/graphs/20261228/mpj/00m/050/109000f/20261228mpj00m050183000p",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "城島健司",
+  "traffic": 200,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "ソフトバンクの城島健司ＣＢＯ、リーグ４連覇「うちしかチャンスない。チャレンジしないといけない」（読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/69ac005c2c0ece255955912534d3f6f062f81354",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【ソフトバンク】城島健司ＣＢＯが見据える「巨人超えＶ１０」メキシコ出身の１５歳・パチェコを獲得「今の小学生、中学生が１０連覇目にうちの戦力として…」",
+    "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20261226-OHT1T51173",
+    "source": "d menu"
+   },
+   {
+    "title": "「うちの組織にいることが一番かわいそう」 城島CBOが語る真意と補強の展望",
+    "url": "https://taka.full-count.jp/2027/01/01/post1327107/",
+    "source": "Full-Count"
+   }
+  ]
+ },
+ {
+  "title": "山本有真",
+  "traffic": 200,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": []
+ },
+ {
+  "title": "瀬古利彦",
+  "traffic": 1000,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "青山学院大・原晋監督、紅白で感動「私も負けないぞ！」大物歌手の熱唱に刺激「最後の箱根駅伝、熱き声かけを」",
+    "url": "https://news.yahoo.co.jp/articles/96031202531b74853fa702cb2aa5efd6eeea874f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【箱根駅伝】青学大「羽ばたけ大作戦」で原晋監督の花道飾る “最初で最後に活躍する”伝統の４年生に期待（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/52e190494163f60687f67add43efc4406d573878",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【箱根駅伝】早大ＯＢ瀬古利彦さんが熱望「広島お好み焼 原ちゃん」祝勝会を青学大・原晋監督が大歓迎「祝勝会でも慰労会でも来てください！」",
+    "url": "https://hochi.news/articles/20261231-OHT1T51098.html",
+    "source": "體育報知"
+   }
+  ]
+ },
+ {
+  "title": "高校サッカー 選手権 チケット",
+  "traffic": 200,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "高校サッカー選手権、フクアリ会場のチケット完売 3回戦屈指の注目カード「青森山田×静岡学園」（FOOTBALL ZONE）",
+    "url": "https://news.yahoo.co.jp/articles/6ed7c8f958a9aa42b1fa5070682af3d7e1766a1a",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "河本準一離婚",
+  "traffic": 200,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "河本準一さん、三度発症した膵炎の怖さを語る【Tarzan】（Tarzan Web）",
+    "url": "https://news.yahoo.co.jp/articles/3cd50cd3842cba080b6a0333b14e82a425ef5759",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "河本準一公式インスタグラム（＠junichi_komoto0407x）から",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/29/gazo/20261229s10041000192000p.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "ios 脆弱性",
+  "traffic": 5000,
+  "started": "2027-01-01T07:20:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": []
+ },
+ {
+  "title": "恒大地産集団",
+  "traffic": 2000,
+  "started": "2027-01-01T07:10:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "破綻した恒大集団の中核子会社破産 負債29兆円、中国本土での住宅開発や不動産販売担う",
+    "url": "https://www.sankei.com/article/20270101-ALFOGLQ2WFL27EL4SMP6X3ZEPY/",
+    "source": "產經新聞"
+   },
+   {
+    "title": "不動産大手の中国恒大集団、中核会社に破産宣告 資産処分へ",
+    "url": "https://www.nikkei.com/article/DGXZQOGM010FM0R00C27A1000000/",
+    "source": "日經"
+   },
+   {
+    "title": "中国恒大集団の中核子会社が破産 住宅開発や不動産販売、広州地裁（共同通信）",
+    "url": "https://news.yahoo.co.jp/articles/4ca9ef2b324e6260aa451505ec39db5b44c77ca9",
+    "source": "Yahoo!ニュース"
    }
   ]
  }

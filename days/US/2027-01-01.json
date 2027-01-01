@@ -3584,7 +3584,7 @@
   "title": "ryan gosling",
   "traffic": 500,
   "started": "2027-01-01T07:10:00Z",
-  "seen": "2027-01-01T07:31:51Z",
+  "seen": "2027-01-01T08:02:15Z",
   "news": [
    {
     "title": "Connor Storrie Is Going Evil Mode in Ryan Gosling’s Ghost Rider",
@@ -3597,14 +3597,14 @@
   "title": "elle fanning",
   "traffic": 200,
   "started": "2027-01-01T07:10:00Z",
-  "seen": "2027-01-01T07:31:51Z",
+  "seen": "2027-01-01T08:02:15Z",
   "news": []
  },
  {
   "title": "star wars starfighter",
   "traffic": 200,
   "started": "2027-01-01T07:00:00Z",
-  "seen": "2027-01-01T07:31:51Z",
+  "seen": "2027-01-01T08:02:15Z",
   "news": [
    {
     "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
@@ -3617,7 +3617,7 @@
   "title": "willem dafoe",
   "traffic": 500,
   "started": "2027-01-01T07:00:00Z",
-  "seen": "2027-01-01T07:31:51Z",
+  "seen": "2027-01-01T08:02:15Z",
   "news": [
    {
     "title": "Conan O’Brien Apologizes to Willem Dafoe for Making Up a Celebrity Feud Between Them During His Live Shows",
@@ -3669,6 +3669,70 @@
   "traffic": 200,
   "started": "2027-01-01T06:40:00Z",
   "seen": "2027-01-01T07:31:51Z",
+  "news": []
+ },
+ {
+  "title": "new home",
+  "traffic": 200,
+  "started": "2027-01-01T07:50:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "Weekly quiz: Which famous location does this puppy call his new home?",
+    "url": "https://www.bbc.com/news/articles/cqlyyw01jx87o",
+    "source": "BBC"
+   },
+   {
+    "title": "Weekly quiz: Which famous location does this puppy call his new home?",
+    "url": "https://ca.news.yahoo.com/weekly-quiz-famous-location-does-170319818.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "west coast new years countdown",
+  "traffic": 200,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": [
+   {
+    "title": "What Are You Doing New Year’s Eve?",
+    "url": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Where to see New Year's Eve fireworks shows in NYC",
+    "url": "https://www.cbsnews.com/newyork/news/new-years-eve-fireworks-nyc-locations-viewing-areas/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "california new years countdown live",
+  "traffic": 200,
+  "started": "2027-01-01T07:40:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": []
+ },
+ {
+  "title": "margot robbie",
+  "traffic": 200,
+  "started": "2027-01-01T07:30:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": []
+ },
+ {
+  "title": "marcin rozalski",
+  "traffic": 100,
+  "started": "2027-01-01T07:30:00Z",
+  "seen": "2027-01-01T08:02:15Z",
+  "news": []
+ },
+ {
+  "title": "blade",
+  "traffic": 100,
+  "started": "2027-01-01T07:20:00Z",
+  "seen": "2027-01-01T08:02:15Z",
   "news": []
  }
 ]
