@@ -342,5 +342,143 @@
     "source": "BBC"
    }
   ]
+ },
+ {
+  "title": "hank brown",
+  "traffic": 2000,
+  "started": "2027-01-01T17:40:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "The long road for Hank Brown and Iowa CFP stardom",
+    "url": "https://www.espn.com/college-football/story/_/id/50923724/cfp-iowa-hank-brown",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "bowling",
+  "traffic": 500,
+  "started": "2027-01-01T17:40:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": []
+ },
+ {
+  "title": "michael reinstein",
+  "traffic": 5000,
+  "started": "2027-01-01T17:40:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "Nicole Kidman and rumored banker boyfriend ring in 2027 together at her luxury Sydney penthouse alongside her two daughters",
+    "url": "https://pagesix.com/2027/01/01/celebrity-news/nicole-kidman-and-rumored-banker-boyfriend-ring-in-2027-together-at-her-luxury-sydney-penthouse-alongside-her-two-daughters/",
+    "source": "Page Six"
+   }
+  ]
+ },
+ {
+  "title": "the rookie 2027 release news",
+  "traffic": 1000,
+  "started": "2027-01-01T17:30:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "'The Rookie North's Jay Ellis Talks Playing Black TV Cop In 2027, More",
+    "url": "https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/",
+    "source": "Deadline"
+   },
+   {
+    "title": "‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)",
+    "url": "https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "leonard moore",
+  "traffic": 200,
+  "started": "2027-01-01T17:30:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "Eagles 3-round mock draft: Taking Colin Simmons and other College Football Playoff prospects",
+    "url": "https://www.nytimes.com/athletic/7897362/2026/12/30/eagles-mock-draft-2027-colin-simmons-college-football-playoff/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "debut movie",
+  "traffic": 200,
+  "started": "2027-01-01T17:30:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "Meet Eldar Isgandarov, the Breakout Star of ‘The Debut' and ‘Club Kid’",
+    "url": "https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "youtube tv",
+  "traffic": 5000,
+  "started": "2027-01-01T17:20:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": []
+ },
+ {
+  "title": "hbo max",
+  "traffic": 5000,
+  "started": "2027-01-01T17:20:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January",
+    "url": "https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/",
+    "source": "CNET"
+   },
+   {
+    "title": "New to HBO Max in January 2027",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/hbo-max-january-2027-015121191.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "when do democrats take over congress",
+  "traffic": 5000,
+  "started": "2027-01-01T17:20:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+    "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Democrats have control of Congress. Here’s what they want to do",
+    "url": "https://www.usatoday.com/story/news/politics/2027/01/01/democrats-congress-100-days-priorities/93423667007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "jonaz walton",
+  "traffic": 500,
+  "started": "2027-01-01T17:20:00Z",
+  "seen": "2027-01-01T18:02:32Z",
+  "news": [
+   {
+    "title": "Marcus Freeman Floated as Candidate to Take Charge of Historic Football Franchise",
+    "url": "https://www.si.com/fannation/college/cfb-hq/news/notre-dame-marcus-freeman-floated-candidate-historic-football-franchise",
+    "source": "運動畫刊"
+   },
+   {
+    "title": "Could Jerry Jones Hire Marcus Freeman As Cowboys Next Coach?",
+    "url": "https://sports.yahoo.com/nfl/articles/could-jerry-jones-hire-marcus-172722688.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
