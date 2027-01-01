@@ -28,7 +28,7 @@
   "title": "時計館の殺人",
   "traffic": 100,
   "started": "2027-01-01T17:10:00Z",
-  "seen": "2027-01-01T20:31:39Z",
+  "seen": "2027-01-01T21:01:52Z",
   "news": []
  },
  {
@@ -75,16 +75,16 @@
  },
  {
   "title": "リーズ u 対 エヴァートン",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2027-01-01T19:30:00Z",
-  "seen": "2027-01-01T20:31:39Z",
+  "seen": "2027-01-01T21:01:52Z",
   "news": []
  },
  {
   "title": "日本郵便",
   "traffic": 10000,
   "started": "2027-01-01T20:20:00Z",
-  "seen": "2027-01-01T20:31:39Z",
+  "seen": "2027-01-01T21:01:52Z",
   "news": [
    {
     "title": "郵便料金、値上げへ はがき１２０円、封書１４０円に：時事ドットコム",
@@ -95,6 +95,16 @@
     "title": "郵便料金 今年10月から値上げへ 郵便はがき85円から120円に（FNNプライムオンライン（フジテレビ系））",
     "url": "https://news.yahoo.co.jp/articles/2e162cdc09a76195c1c5210e578a3beef3d7f9ff",
     "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "郵便料金、値上げへ はがき120円、封書140円に（時事通信）",
+    "url": "https://news.yahoo.co.jp/articles/7a5c3d83b5f748a4788acf42d528e5cc73cf907a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "郵便料金10月値上げへ、はがき120円・封書140円 収支改善目指す",
+    "url": "https://www.nikkei.com/article/DGXZQOUA010DS0R00C27A1000000/",
+    "source": "日經"
    }
   ]
  },
@@ -125,7 +135,7 @@
   "title": "福岡県議会海外視察",
   "traffic": 2000,
   "started": "2027-01-01T20:00:00Z",
-  "seen": "2027-01-01T20:31:39Z",
+  "seen": "2027-01-01T21:01:52Z",
   "news": [
    {
     "title": "福岡県議会 海外視察4件報告漏れ",
@@ -141,6 +151,107 @@
     "title": "【画像まとめ】蔵内前議長が視察先のホテル選定か 百条委では否定 福岡県議会の高額海外視察",
     "url": "https://news.tv-asahi.co.jp/news_society/articles/photos/900207662.html",
     "source": "朝日電視台"
+   },
+   {
+    "title": "福岡県議会の海外視察、第三者委に報告漏れ4件 議決経ずに議長決裁",
+    "url": "https://www.nikkei.com/article/DGXZQOJC010YT0R00C27A1000000/",
+    "source": "日經"
+   },
+   {
+    "title": "福岡県議会の旅行業者選定、蔵内勇夫前議長に意向確認…視察契約は３社に集中",
+    "url": "https://www.yomiuri.co.jp/national/20261230-GYT1T00302/",
+    "source": "讀賣新聞"
+   }
+  ]
+ },
+ {
+  "title": "nhk紅白歌合戦",
+  "traffic": 1000,
+  "started": "2027-01-01T20:50:00Z",
+  "seen": "2027-01-01T21:01:52Z",
+  "news": [
+   {
+    "title": "ＩＬＬＩＴ紅白動画再生数トップ 理由は？年末歌番組で「Ｉｔ'ｓ Ｍｅ」カメラワーク話題に １５０万回再生を突破（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/5054a804f748c962ed3468626647e76f4bedc3e9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "紅白「マジで細すぎるだろ」ＩＬＬＩＴ 神ビジュの凄い姿に騒然「圧倒的」「折れそう」「あまりの細さにビビった」",
+    "url": "https://www.daily.co.jp/gossip/2026/12/31/0021190367.shtml",
+    "source": "Daily Sports"
+   },
+   {
+    "title": "ILLIT、５人揃ってステージ ユナ「紅組行くぞー！」 堺雅人ら振付披露：紅白",
+    "url": "https://mdpr.jp/news/detail/4903986",
+    "source": "Modelpress"
+   }
+  ]
+ },
+ {
+  "title": "大雪情報",
+  "traffic": 2000,
+  "started": "2027-01-01T20:40:00Z",
+  "seen": "2027-01-01T21:01:52Z",
+  "news": [
+   {
+    "title": "日本海側 3日にかけ積雪急増恐れ",
+    "url": "https://news.yahoo.co.jp/pickup/6608476",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【速報】北海道宗谷地方で数年に一度の猛吹雪の恐れ 気象庁",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000559196.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "米子道通行止め",
+  "traffic": 200,
+  "started": "2027-01-01T20:40:00Z",
+  "seen": "2027-01-01T21:01:52Z",
+  "news": []
+ },
+ {
+  "title": "丸亀製麺",
+  "traffic": 200,
+  "started": "2027-01-01T20:30:00Z",
+  "seen": "2027-01-01T21:01:52Z",
+  "news": [
+   {
+    "title": "丸亀製麺、1月1日・2日は一部店舗を除き休業。半額の「釜揚げうどんの日」も1月はお休み",
+    "url": "https://gourmet.watch.impress.co.jp/docs/news/2168834.html",
+    "source": "Impress Watch"
+   }
+  ]
+ },
+ {
+  "title": "田中碧",
+  "traffic": 100,
+  "started": "2027-01-01T20:00:00Z",
+  "seen": "2027-01-01T21:01:52Z",
+  "news": []
+ },
+ {
+  "title": "中村ゆり",
+  "traffic": 200,
+  "started": "2027-01-01T17:50:00Z",
+  "seen": "2027-01-01T21:01:52Z",
+  "news": [
+   {
+    "title": "44歳で死去…中村ゆりさん、生前語った「生死」への思いに再注目…草彅剛との共演写真に「いまだに信じられない」「最後に見たドラマ」惜しむ声（西スポWEB OTTO!）",
+    "url": "https://news.yahoo.co.jp/articles/a3935c51522454d90c31c90a7943b17737bffdcc",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "久米宏さん、美輪明宏さん… 2026年前半に亡くなった方々",
+    "url": "https://mainichi.jp/articles/20261230/k00/00m/040/284000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "加藤一二三さん、張本勲さん、ガッツ石松さん、中村玉緒さん…26年に亡くなられた方々",
+    "url": "https://www.nikkansports.com/entertainment/news/202612280001732.html",
+    "source": "日刊體育"
    }
   ]
  }
