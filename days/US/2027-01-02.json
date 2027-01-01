@@ -347,7 +347,7 @@
   "title": "hank brown",
   "traffic": 2000,
   "started": "2027-01-01T17:40:00Z",
-  "seen": "2027-01-01T18:02:32Z",
+  "seen": "2027-01-01T18:32:40Z",
   "news": [
    {
     "title": "The long road for Hank Brown and Iowa CFP stardom",
@@ -360,14 +360,14 @@
   "title": "bowling",
   "traffic": 500,
   "started": "2027-01-01T17:40:00Z",
-  "seen": "2027-01-01T18:02:32Z",
+  "seen": "2027-01-01T18:32:40Z",
   "news": []
  },
  {
   "title": "michael reinstein",
-  "traffic": 5000,
+  "traffic": 10000,
   "started": "2027-01-01T17:40:00Z",
-  "seen": "2027-01-01T18:02:32Z",
+  "seen": "2027-01-01T18:32:40Z",
   "news": [
    {
     "title": "Nicole Kidman and rumored banker boyfriend ring in 2027 together at her luxury Sydney penthouse alongside her two daughters",
@@ -478,6 +478,122 @@
     "title": "Could Jerry Jones Hire Marcus Freeman As Cowboys Next Coach?",
     "url": "https://sports.yahoo.com/nfl/articles/could-jerry-jones-hire-marcus-172722688.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "panthers vs predators",
+  "traffic": 1000,
+  "started": "2027-01-01T18:10:00Z",
+  "seen": "2027-01-01T18:32:40Z",
+  "news": [
+   {
+    "title": "Panthers vs Predators Prediction, Pick, NHL Odds for Friday, January 1",
+    "url": "https://sports.yahoo.com/betting/articles/panthers-vs-predators-prediction-pick-155330000.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Florida Panthers at Nashville Predators: Game Central, How To Watch, Injury Updates",
+    "url": "https://www.si.com/nhl/predators/onsi/news/florida-panthers-nashville-predators-game-central-how-watch-injury-updates",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "cam buffington",
+  "traffic": 500,
+  "started": "2027-01-01T18:00:00Z",
+  "seen": "2027-01-01T18:32:40Z",
+  "news": [
+   {
+    "title": "Iowa’s CFP Record-Setter Learned From NFL All-Pro",
+    "url": "https://sports.yahoo.com/college-football/articles/iowa-cfp-record-setter-learned-164406097.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "nfl mock draft",
+  "traffic": 1000,
+  "started": "2027-01-01T18:00:00Z",
+  "seen": "2027-01-01T18:32:40Z",
+  "news": [
+   {
+    "title": "2027 NFL Mock Draft: Drew Mestemaker Or Austin Simmons No. 1? 4 QBs Go In Top 10",
+    "url": "https://www.foxsports.com/stories/nfl/2027-nfl-mock-draft-drew-mestemaker-austin-simmons-no-1-4-qbs-go-top-10",
+    "source": "FOX Sports"
+   },
+   {
+    "title": "2027 NFL mock draft roundup as top half of draft order becomes clearer",
+    "url": "https://www.usatoday.com/story/sports/nfl/draft/2026/12/31/2027-nfl-mock-draft-roundup/93410186007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Dolphins Could Strike Gold by Trading No. 1 Pick in 2027 Draft",
+    "url": "https://sports.yahoo.com/nfl/articles/dolphins-could-strike-gold-trading-200048995.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "the take netflix",
+  "traffic": 2000,
+  "started": "2027-01-01T17:50:00Z",
+  "seen": "2027-01-01T18:32:40Z",
+  "news": [
+   {
+    "title": "Netflix Brings In James Bond for New 2027 Heist Thriller Releasing in 3 Weeks",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-brings-james-bond-2027-223012009.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "the take movie",
+  "traffic": 2000,
+  "started": "2027-01-01T17:50:00Z",
+  "seen": "2027-01-01T18:32:40Z",
+  "news": [
+   {
+    "title": "Hollywood Minute: January movies bring action, drama and more",
+    "url": "https://www.cnn.com/2027/01/01/entertainment/video/entertainment-showbiz-hollywood-minute-january-movies-artificial-children-blood-beekeeper-lords-war-tangles-iron-boy-air-bud",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "iowa head coach",
+  "traffic": 500,
+  "started": "2027-01-01T17:40:00Z",
+  "seen": "2027-01-01T18:32:40Z",
+  "news": [
+   {
+    "title": "‘I told our team that' – Iowa head coach Kirk Ferentz shared his honest thoughts on Neyland Stadium after hearing over and over how loud it was going to be",
+    "url": "https://sports.yahoo.com/college-football/articles/told-team-iowa-head-coach-215355542.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "lj phillips jr",
+  "traffic": 2000,
+  "started": "2027-01-01T17:40:00Z",
+  "seen": "2027-01-01T18:32:40Z",
+  "news": [
+   {
+    "title": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+    "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+    "source": "ESPN"
+   },
+   {
+    "title": "Sean McVay takes blame for 'terrible' 4th-down call in loss to Seahawks as Rams near elimination",
+    "url": "https://www.nfl.com/news/sean-mcvay-shoulders-blame-fourth-down-stuff-loss-seahawks-rams-near-elimination",
+    "source": "NFL"
    }
   ]
  }
