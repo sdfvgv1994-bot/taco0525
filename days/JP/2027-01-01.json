@@ -4894,16 +4894,16 @@
  },
  {
   "title": "スター ウォーズ めじ る し",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T12:50:00Z",
-  "seen": "2027-01-01T13:02:37Z",
+  "seen": "2027-01-01T13:32:05Z",
   "news": []
  },
  {
   "title": "ハーランド",
   "traffic": 200,
   "started": "2027-01-01T12:50:00Z",
-  "seen": "2027-01-01T13:02:37Z",
+  "seen": "2027-01-01T13:32:05Z",
   "news": [
    {
     "title": "バルセロナ、ハーランド移籍説得へすでに行動開始？他クラブとの争奪戦も辞さない構えか（GOAL）",
@@ -5002,5 +5002,127 @@
     "source": "Diamond"
    }
   ]
+ },
+ {
+  "title": "ねづっち",
+  "traffic": 500,
+  "started": "2027-01-01T13:20:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": [
+   {
+    "title": "オピ注目：生成AIに連勝中のなぞかけ芸人ねづっちさん 頭の中の秘密は？",
+    "url": "https://mainichi.jp/articles/20261224/k00/00m/200/110000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "又吉直樹｢AI芸人が生まれるかもしれないけれど､視聴者はしんどく感じることもある｣人気芸人･作家が描く｢超AI社会｣",
+    "url": "https://toyokeizai.net/articles/-/968437?display=b",
+    "source": "東洋經濟"
+   }
+  ]
+ },
+ {
+  "title": "セリア 傘",
+  "traffic": 500,
+  "started": "2027-01-01T13:20:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": [
+   {
+    "title": "傘の先が猫の足に！？セリア〈肉球の傘用キャップ〉2個入り110円を使ってみた！足跡がくっきり付く場所も試した〈使用＆実践レポート〉（LIMO）",
+    "url": "https://news.yahoo.co.jp/articles/cf37ce99b06ef271c63da6efe78588d3c55a1627",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "博多華丸大吉",
+  "traffic": 200,
+  "started": "2027-01-01T13:20:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": [
+   {
+    "title": "博多華丸・大吉が明かした役割分担とお互いへの感謝 照れまくる仲良しコンビは大学同級生（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/fbb6506dcb19cfa9a04147254ce7a94c2ed75a88",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白】鈴木奈穂子アナ「私は、出場歌手がセンターにお1人で立って…」（写真・画像 1/1）",
+    "url": "https://www.sanspo.com/article/20261231-7QPODDEFWRBVFD6MR5AEBXUV4Y/photo/AJJWZD2H2BN3NLYLYMZV4DU6S4",
+    "source": "產經體育"
+   },
+   {
+    "title": "博多大吉 年内ラスト「あさイチ」で怒り爆発 カメラ見据え「改めて言っていいですか？クソジジイ！」",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261229-0225",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "g20",
+  "traffic": 200,
+  "started": "2027-01-01T13:10:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": [
+   {
+    "title": "高市早苗首相、習近平氏への接触「勇気振り絞ったわけではない」 G20会議",
+    "url": "https://www.nikkei.com/article/DGXZQOUA010UW0R00C27A1000000/",
+    "source": "日經"
+   },
+   {
+    "title": "GDPが5分の1の日本を中国はどう見ているのか 日中は「アルゼンチンと日本の関係」に【日中関係の現在地】",
+    "url": "https://news.yahoo.co.jp/articles/e95b79b26edd4365211d028deffb82910e1e44d7",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【初回】高市総理訪中「タラップ問題」の真相｜金曜日のニュース解説",
+    "url": "https://news.tv-asahi.co.jp/news_politics/articles/000558773.html",
+    "source": "朝日電視台"
+   }
+  ]
+ },
+ {
+  "title": "ロッチ",
+  "traffic": 200,
+  "started": "2027-01-01T13:10:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": [
+   {
+    "title": "【 ロッチ・コカドケンタロウ 】新年らしく“手作りポチ袋”を披露 かわいいデザインにファンもほっこり",
+    "url": "https://news.yahoo.co.jp/articles/5b50ae92b2d873dc7e7e75ad081b66dc81f431fa",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "画像・写真 | 【声優を目指す世界の才能を応援『第15回 声優魂』受賞者インタビュー】インターナショナルカテゴリー優秀賞は台湾のサイ・フウジュンさん「“言語は文化”という言葉が印象に残っています」 4枚目",
+    "url": "https://www.oricon.co.jp/news/2502474/photo/4/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "optimus gen 3",
+  "traffic": 1000,
+  "started": "2027-01-01T13:10:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": [
+   {
+    "title": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開",
+    "url": "https://news.yahoo.co.jp/pickup/6608490",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "mvp mma",
+  "traffic": 200,
+  "started": "2027-01-01T13:10:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": []
+ },
+ {
+  "title": "さらば青春の光",
+  "traffic": 500,
+  "started": "2027-01-01T13:00:00Z",
+  "seen": "2027-01-01T13:32:05Z",
+  "news": []
  }
 ]
