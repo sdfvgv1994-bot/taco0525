@@ -79,5 +79,126 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "aaron taylor",
+  "traffic": 500,
+  "started": "2027-01-01T16:40:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": [
+   {
+    "title": "Netflix Officially Adds One of the Greatest Spy Trilogies Ever Next Month",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-officially-adds-one-greatest-210312524.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "weather san diego",
+  "traffic": 200,
+  "started": "2027-01-01T16:40:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": []
+ },
+ {
+  "title": "john gibson",
+  "traffic": 200,
+  "started": "2027-01-01T16:40:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": [
+   {
+    "title": "Insider Reveals Which Red Wings Goaltender Is Likely Gone",
+    "url": "https://sports.yahoo.com/nhl/articles/insider-reveals-red-wings-goaltender-161621844.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "hobby lobby",
+  "traffic": 10000,
+  "started": "2027-01-01T16:30:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": [
+   {
+    "title": "Watch: Car leaves path of destruction in Colorado craft store crash",
+    "url": "https://www.bbc.com/news/videos/c8vggpkve47yo",
+    "source": "BBC"
+   },
+   {
+    "title": "Multiple injuries reported after vehicle crashes through Hobby Lobby in Denver metro area",
+    "url": "https://www.cbsnews.com/colorado/news/multiple-injuries-vehicle-crash-wheat-ridge-colorado-hobby-lobby/",
+    "source": "CBS News"
+   }
+  ]
+ },
+ {
+  "title": "winter olympics",
+  "traffic": 1000,
+  "started": "2027-01-01T16:30:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": [
+   {
+    "title": "The best sporting events we watched in 2026, from the Olympics to NBA Finals",
+    "url": "https://www.nytimes.com/athletic/7865994/2026/12/31/best-sports-games-2026-knicks-olympics-world-cup/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
+    "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263",
+    "source": "NBC News"
+   },
+   {
+    "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it",
+    "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "winter olympics 2026",
+  "traffic": 200,
+  "started": "2027-01-01T16:30:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": []
+ },
+ {
+  "title": "coinbase hack 86 million",
+  "traffic": 200,
+  "started": "2027-01-01T16:30:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": [
+   {
+    "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
+    "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "jordan faison",
+  "traffic": 500,
+  "started": "2027-01-01T16:20:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": [
+   {
+    "title": "NFL Draft 2027 Scouting Report for Notre Dame WR Jordan Faison",
+    "url": "https://bleacherreport.com/articles/25531648-nfl-draft-2027-scouting-report-notre-dame-wr-jordan-faison",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "flash flood warning orange county",
+  "traffic": 200,
+  "started": "2027-01-01T16:20:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": []
+ },
+ {
+  "title": "falsificación",
+  "traffic": 200,
+  "started": "2027-01-01T16:20:00Z",
+  "seen": "2027-01-01T17:02:27Z",
+  "news": []
  }
 ]
