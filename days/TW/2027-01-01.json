@@ -765,9 +765,9 @@
  },
  {
   "title": "吳明鴻",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T01:50:00Z",
-  "seen": "2027-01-01T03:31:56Z",
+  "seen": "2027-01-01T04:02:02Z",
   "news": []
  },
  {
@@ -854,9 +854,9 @@
  },
  {
   "title": "元旦新制",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2027-01-01T02:50:00Z",
-  "seen": "2027-01-01T03:31:56Z",
+  "seen": "2027-01-01T04:02:02Z",
   "news": [
    {
     "title": "孩子發燒停課可以請育兒假嗎？育兒假是「假」不是留停 4件事要先知道",
@@ -877,16 +877,16 @@
  },
  {
   "title": "pelicans vs lakers",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-01T02:30:00Z",
-  "seen": "2027-01-01T03:31:56Z",
+  "seen": "2027-01-01T04:02:02Z",
   "news": []
  },
  {
   "title": "侯漢廷",
   "traffic": 1000,
   "started": "2027-01-01T02:30:00Z",
-  "seen": "2027-01-01T03:31:56Z",
+  "seen": "2027-01-01T04:02:02Z",
   "news": [
    {
     "title": "陳水扁爆蔣家陳情兩蔣遷葬「但遭蔣孝嚴喊卡」 蔣萬安17字回應",
@@ -902,14 +902,19 @@
     "title": "每天花16萬養兩蔣遺體！張育萌喊話蔣家「快接回去」：蔣萬安這也要蹭？",
     "url": "https://www.setn.com/news/1964728",
     "source": "三立"
+   },
+   {
+    "title": "桃園慈湖兩蔣遺體火化安葬成案 內政部：將會商國防部",
+    "url": "https://news.pts.org.tw/article/842570",
+    "source": "公視"
    }
   ]
  },
  {
   "title": "金",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T03:20:00Z",
-  "seen": "2027-01-01T03:31:56Z",
+  "seen": "2027-01-01T04:02:02Z",
   "news": [
    {
     "title": "加州淘金熱再起！金價飆漲掀尋寶夢 直播競標、賣含金土壤挖出新商機",
@@ -922,14 +927,57 @@
   "title": "電影",
   "traffic": 200,
   "started": "2027-01-01T03:20:00Z",
-  "seen": "2027-01-01T03:31:56Z",
+  "seen": "2027-01-01T04:02:02Z",
   "news": []
  },
  {
   "title": "元旦優惠",
   "traffic": 1000,
   "started": "2027-01-01T02:00:00Z",
-  "seen": "2027-01-01T03:31:56Z",
+  "seen": "2027-01-01T04:02:02Z",
   "news": []
+ },
+ {
+  "title": "卓榮泰",
+  "traffic": 500,
+  "started": "2027-01-01T03:50:00Z",
+  "seen": "2027-01-01T04:02:02Z",
+  "news": [
+   {
+    "title": "新／賴清德新年談話全文曝光 6大方向「人民生活更幸福」",
+    "url": "https://news.ebc.net.tw/news/politics/588608",
+    "source": "東森"
+   },
+   {
+    "title": "回應川普 賴總統：台灣製造和中國製造不可混為一談",
+    "url": "https://vip.udn.com/vip/story/122468/9974663?from=vipudn_newest_index&paywall=member",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "晶片MIT和中國製造截然不同 賴清德：台灣居全球不可或缺地位",
+    "url": "https://tw.stock.yahoo.com/news/%E6%99%B6%E7%89%87mit%E5%92%8C%E4%B8%AD%E5%9C%8B%E8%A3%BD%E9%80%A0%E6%88%AA%E7%84%B6%E4%B8%8D%E5%90%8C-%E8%B3%B4%E6%B8%85%E5%BE%B7-%E5%8F%B0%E7%81%A3%E5%B1%85%E5%85%A8%E7%90%83%E4%B8%8D%E5%8F%AF%E6%88%96%E7%BC%BA%E5%9C%B0%E4%BD%8D-031110703.html",
+    "source": "Yahoo股市"
+   }
+  ]
+ },
+ {
+  "title": "謝伊·吉爾傑斯-亞歷山大",
+  "traffic": 100,
+  "started": "2027-01-01T03:50:00Z",
+  "seen": "2027-01-01T04:02:02Z",
+  "news": []
+ },
+ {
+  "title": "徐基麟",
+  "traffic": 100,
+  "started": "2027-01-01T03:40:00Z",
+  "seen": "2027-01-01T04:02:02Z",
+  "news": [
+   {
+    "title": "徐基麟遭兄弟開除另有內情？元旦喊「我有上報」 預告揭露更多事",
+    "url": "https://www.nownews.com/news/6905334",
+    "source": "NOWnews"
+   }
+  ]
  }
 ]
