@@ -612,9 +612,9 @@
  },
  {
   "title": "mcu r-rated film avengers doomsday",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2027-01-01T18:40:00Z",
-  "seen": "2027-01-01T19:02:21Z",
+  "seen": "2027-01-01T19:32:21Z",
   "news": [
    {
     "title": "‘Ridiculous’: Avengers: Doomsday Criticism Goes Viral as News Anchor Calls Out Russo Brothers",
@@ -625,9 +625,9 @@
  },
  {
   "title": "generational tobacco ban",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2027-01-01T18:30:00Z",
-  "seen": "2027-01-01T19:02:21Z",
+  "seen": "2027-01-01T19:32:21Z",
   "news": [
    {
     "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
@@ -638,6 +638,16 @@
     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
     "url": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3",
     "source": "美聯社"
+   },
+   {
+    "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+    "url": "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl",
+    "source": "CNN"
+   },
+   {
+    "title": "Video: Britain Implements Cigarette Ban for People Born After 2008",
+    "url": "https://www.nytimes.com/video/world/europe/100000011374982/britain-cigarette-ban.html",
+    "source": "紐約時報"
    }
   ]
  },
@@ -699,6 +709,92 @@
   "traffic": 200,
   "started": "2027-01-01T18:20:00Z",
   "seen": "2027-01-01T19:02:21Z",
+  "news": []
+ },
+ {
+  "title": "bruins vs blackhawks",
+  "traffic": 2000,
+  "started": "2027-01-01T19:10:00Z",
+  "seen": "2027-01-01T19:32:21Z",
+  "news": [
+   {
+    "title": "Public Skate: Bruins vs. Blackhawks",
+    "url": "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-blackhawks-180000394.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "the pitt season 3",
+  "traffic": 500,
+  "started": "2027-01-01T19:10:00Z",
+  "seen": "2027-01-01T19:32:21Z",
+  "news": [
+   {
+    "title": "When does The Pitt season 3 premiere? All about the HBO Max drama’s latest trailer and Dr. Robby’s return",
+    "url": "https://ew.com/the-pitt-season-3-release-date-trailer-cast-12424646",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "iowa vs mi state",
+  "traffic": 1000,
+  "started": "2027-01-01T19:00:00Z",
+  "seen": "2027-01-01T19:32:21Z",
+  "news": [
+   {
+    "title": "Hawkeye Women’s Basketball: Iowa vs Michigan State Fan Discussion",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/hawkeye-women-basketball-iowa-vs-143000460.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jeff bezos ai workweek predictions",
+  "traffic": 500,
+  "started": "2027-01-01T19:00:00Z",
+  "seen": "2027-01-01T19:32:21Z",
+  "news": [
+   {
+    "title": "Jeff Bezos Says His AI Startup Does in 12 Hours What Takes a Team of Engineers 6 to 9 Months",
+    "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-ai-startup-150006752.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "leeds vs everton",
+  "traffic": 2000,
+  "started": "2027-01-01T18:50:00Z",
+  "seen": "2027-01-01T19:32:21Z",
+  "news": [
+   {
+    "title": "Leeds United v Everton: Premier League – live",
+    "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "brendan dassey",
+  "traffic": 1000,
+  "started": "2027-01-01T18:50:00Z",
+  "seen": "2027-01-01T19:32:21Z",
+  "news": []
+ },
+ {
+  "title": "ndsu football",
+  "traffic": 200,
+  "started": "2027-01-01T18:50:00Z",
+  "seen": "2027-01-01T19:32:21Z",
+  "news": []
+ },
+ {
+  "title": "spencer porath",
+  "traffic": 500,
+  "started": "2027-01-01T18:40:00Z",
+  "seen": "2027-01-01T19:32:21Z",
   "news": []
  }
 ]
