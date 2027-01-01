@@ -168,7 +168,7 @@
   "title": "nhk紅白歌合戦",
   "traffic": 1000,
   "started": "2027-01-01T20:50:00Z",
-  "seen": "2027-01-01T21:01:52Z",
+  "seen": "2027-01-01T21:32:04Z",
   "news": [
    {
     "title": "ＩＬＬＩＴ紅白動画再生数トップ 理由は？年末歌番組で「Ｉｔ'ｓ Ｍｅ」カメラワーク話題に １５０万回再生を突破（スポーツ報知）",
@@ -191,7 +191,7 @@
   "title": "大雪情報",
   "traffic": 2000,
   "started": "2027-01-01T20:40:00Z",
-  "seen": "2027-01-01T21:01:52Z",
+  "seen": "2027-01-01T21:32:04Z",
   "news": [
    {
     "title": "日本海側 3日にかけ積雪急増恐れ",
@@ -202,6 +202,11 @@
     "title": "【速報】北海道宗谷地方で数年に一度の猛吹雪の恐れ 気象庁",
     "url": "https://news.tv-asahi.co.jp/news_society/articles/000559196.html",
     "source": "朝日電視台"
+   },
+   {
+    "title": "日本海側は広く雪が降り、山沿いを中心に大雪となるおそれ 新春寒波の影響きょうも続く（TBS NEWS DIG Powered by JNN）",
+    "url": "https://news.yahoo.co.jp/articles/fbbe8eb853c6b4d1cdd1465e97e3cb7d52504fbe",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -209,14 +214,14 @@
   "title": "米子道通行止め",
   "traffic": 200,
   "started": "2027-01-01T20:40:00Z",
-  "seen": "2027-01-01T21:01:52Z",
+  "seen": "2027-01-01T21:32:04Z",
   "news": []
  },
  {
   "title": "丸亀製麺",
   "traffic": 200,
   "started": "2027-01-01T20:30:00Z",
-  "seen": "2027-01-01T21:01:52Z",
+  "seen": "2027-01-01T21:32:04Z",
   "news": [
    {
     "title": "丸亀製麺、1月1日・2日は一部店舗を除き休業。半額の「釜揚げうどんの日」も1月はお休み",
@@ -252,6 +257,108 @@
     "title": "加藤一二三さん、張本勲さん、ガッツ石松さん、中村玉緒さん…26年に亡くなられた方々",
     "url": "https://www.nikkansports.com/entertainment/news/202612280001732.html",
     "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "道路交通情報",
+  "traffic": 200,
+  "started": "2027-01-01T21:20:00Z",
+  "seen": "2027-01-01T21:32:04Z",
+  "news": [
+   {
+    "title": "【大雪】神戸淡路鳴門道・阪和道・関空自動車道で通行止め（２６日午後６時半時点）",
+    "url": "https://news.yahoo.co.jp/articles/dead003aea0bec8b540df5c1e81bff7e04ed271e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "イッサム・ジェバリ",
+  "traffic": 200,
+  "started": "2027-01-01T21:10:00Z",
+  "seen": "2027-01-01T21:32:04Z",
+  "news": [
+   {
+    "title": "G大阪FWイッサム・ジェバリが28年夏まで契約延長 母国チュニジアから関心も契約全うする覚悟（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/3c03fbe2e7e4446b90ead483a9d05f1693441a72",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "＜天皇杯 柏・G大阪＞前半、ゴールを決め喜ぶG大阪・ジェバリ（撮影・西海健太郎）",
+    "url": "https://www.sponichi.co.jp/soccer/news/2026/12/27/gazo/20261227s10002011184000p.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "東海北陸自動車道",
+  "traffic": 200,
+  "started": "2027-01-01T20:50:00Z",
+  "seen": "2027-01-01T21:32:04Z",
+  "news": [
+   {
+    "title": "東海地方 寒気の影響で雪の降るところも 高速道路で”予防的通行止め”の可能性（メ〜テレ（名古屋テレビ））",
+    "url": "https://news.yahoo.co.jp/articles/db072d491d5c43737278d966f58233e91a07834c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "東海北陸道と東海環状道で予防的通行止めの可能性 1日午後6時〜2日午前0時開始 強い冬型で大雪見込み NEXCO中日本",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3192229",
+    "source": "TBS"
+   }
+  ]
+ },
+ {
+  "title": "坂倉将吾",
+  "traffic": 100,
+  "started": "2027-01-01T20:50:00Z",
+  "seen": "2027-01-01T21:32:04Z",
+  "news": [
+   {
+    "title": "広島から“ダブル獲り”で立場一変 ドラ1コンビに試練…ロッテに起きるサバイバル（Full-Count）",
+    "url": "https://news.yahoo.co.jp/articles/79f87620c2cea6d22d9835535655fa7cb019eb72",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【ロッテ】寺地隆成が坂倉将吾に弟子入り「すでにめちゃくちゃ質問しました」サブロー監督も期待",
+    "url": "https://www.nikkansports.com/baseball/news/202612300000854.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "ロッテ・寺地「映像を見ると類似」ＦＡ加入の坂倉へ弟子入り志願 サブロー監督「参考にしてみろ」と助言 合同自主トレへ",
+    "url": "https://www.daily.co.jp/baseball/2026/12/31/0021187827.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "大空港",
+  "traffic": 100,
+  "started": "2027-01-01T20:30:00Z",
+  "seen": "2027-01-01T21:32:04Z",
+  "news": []
+ },
+ {
+  "title": "第 77 回 nhk 紅白歌合戦",
+  "traffic": 100,
+  "started": "2027-01-01T20:30:00Z",
+  "seen": "2027-01-01T21:32:04Z",
+  "news": [
+   {
+    "title": "ネット二度見【紅白】実力派シンガー 歌唱４時間後に別人のような姿で現る「何者？」「驚愕する」「ビビった」「目立つ位置に」「Ayumu Imazuがこんな…」（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/d1203e566ba1f122d9d26b37117f039952f63b09",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "オリコンニュース：［紅白］Aぇ! group、初出場でアドリブさく裂 出場歌手と“シェーポーズ”も",
+    "url": "https://mainichi.jp/articles/20261231/orc/00m/200/120000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "トップバッターのAぇ！groupが「シェー！」 堺雅人さんはぶりっ子風ポーズ 紅白歌合戦速報②",
+    "url": "https://www.sankei.com/article/20261231-EVWKJSHVDJIYJMPMOPOBLD2YFY/",
+    "source": "產經新聞"
    }
   ]
  }
