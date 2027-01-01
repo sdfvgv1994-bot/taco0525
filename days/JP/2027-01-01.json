@@ -1673,12 +1673,17 @@
   "title": "三浦春馬",
   "traffic": 1000,
   "started": "2027-01-01T02:20:00Z",
-  "seen": "2027-01-01T02:32:03Z",
+  "seen": "2027-01-01T03:02:19Z",
   "news": [
    {
     "title": "三浦春馬の主演映画「天外者」地上波初放送、元日にテレビ神奈川とテレビ大阪で",
     "url": "https://natalie.mu/eiga/news/705304",
     "source": "音樂娜塔莉"
+   },
+   {
+    "title": "「三浦春馬くんがまたTVで…」衝撃の急逝から7年〝凛々しい紳士〟姿に再脚光！地上波初放送に「嬉しくて震える」「最後の主演映画だよね」「いまだに信じられない」",
+    "url": "http://www.excite.co.jp/news/article/nsp_1511468045401342760/",
+    "source": "Excite"
    }
   ]
  },
@@ -1686,7 +1691,7 @@
   "title": "坂元達裕",
   "traffic": 500,
   "started": "2027-01-01T02:20:00Z",
-  "seen": "2027-01-01T02:32:03Z",
+  "seen": "2027-01-01T03:02:19Z",
   "news": [
    {
     "title": "坂元達裕が年越し直前にコベントリーとの契約延長を発表「このクラブは僕にとってすべて」（ゲキサカ）",
@@ -1702,6 +1707,11 @@
     "title": "日本代表MF坂元達裕、コヴェントリーとの新契約締結が発表「僕にとってすべてと言えるほど大切な存在」",
     "url": "https://www.soccer-king.jp/news/world/eng/20270101/2246663.html",
     "source": "Soccer King"
+   },
+   {
+    "title": "元日に舞い込んだ「嬉しいニュース」 クラブが公式発表…30歳日本代表が「勝ち取った」（FOOTBALL ZONE）",
+    "url": "https://news.yahoo.co.jp/articles/1702c5a10e26e391d4f07204eac857d319670f52",
+    "source": "Yahoo!ニュース"
    }
   ]
  },
@@ -1709,7 +1719,7 @@
   "title": "ダチョウ倶楽部",
   "traffic": 200,
   "started": "2027-01-01T02:20:00Z",
-  "seen": "2027-01-01T02:32:03Z",
+  "seen": "2027-01-01T03:02:19Z",
   "news": [
    {
     "title": "麒麟・川島「１０年はずっと…」絶賛の後輩「芸人の流れを超えた」「良い意味で吉本の匂いがしない」（デイリースポーツ）",
@@ -1727,7 +1737,7 @@
   "title": "テスラ",
   "traffic": 200,
   "started": "2027-01-01T02:20:00Z",
-  "seen": "2027-01-01T02:32:03Z",
+  "seen": "2027-01-01T03:02:19Z",
   "news": []
  },
  {
@@ -1813,6 +1823,103 @@
     "title": "「バチバチのゴリゴリ」 シード破った中部大春日丘の重量モール",
     "url": "https://mainichi.jp/articles/20261230/k00/00m/050/231000c",
     "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "上田と女が吠える夜占い",
+  "traffic": 2000,
+  "started": "2027-01-01T02:50:00Z",
+  "seen": "2027-01-01T03:02:19Z",
+  "news": [
+   {
+    "title": "1月1日(金)「上田と女が吠える夜」笑う女には福来る！2027年新春！最強開運3時間SP",
+    "url": "https://www.ntv.co.jp/hoeruyoru/articles/2636kvon0ua2x7qijyec.html",
+    "source": "日本電視台"
+   },
+   {
+    "title": "『上田と女が吠える夜 新春！最強開運SP』日本全国の最強パワースポットを紹介 干支×星座144パターンの運勢ランキングも",
+    "url": "https://news.yahoo.co.jp/articles/37b01ace841375f6a4e6f1a1e084ea6e020b1921",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "井戸田潤",
+  "traffic": 200,
+  "started": "2027-01-01T02:50:00Z",
+  "seen": "2027-01-01T03:02:19Z",
+  "news": [
+   {
+    "title": "スピードワゴン・井戸田潤、“呪いのハーレー”に続き、新たな呪いが発動「イジっちゃダメですよ」急きょ番組が終了",
+    "url": "https://news.yahoo.co.jp/articles/d21efb893b3e06f607217ec69a5121fb411bcfd4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "スピードワゴン・井戸田潤、“呪いのハーレー”に続き、新たな呪いが発動「イジっちゃダメですよ」急きょ番組が終了",
+    "url": "https://thetv.jp/news/detail/1473012/19803789/",
+    "source": "WEB The Television"
+   }
+  ]
+ },
+ {
+  "title": "澤穂希",
+  "traffic": 200,
+  "started": "2027-01-01T02:50:00Z",
+  "seen": "2027-01-01T03:02:19Z",
+  "news": [
+   {
+    "title": "４８歳・白石美帆 澤穂希さんら豪華アスリートとの集合ショット披露！淡いブルーの衣装姿も「素敵ですね」（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/df8506441fb9fef0912418965c1b218be3099c4a",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "４８歳・白石美帆 澤穂希さんら豪華アスリートとの集合ショット披露！淡いブルーの衣装姿も「素敵ですね」",
+    "url": "https://www.yomiuri.co.jp/culture/hochi/20261229064-OHT1T51170/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "なでしこレジェンドが中井卓大らと「サッカー談義」 豪華集結で「感慨深いものがあります」（FOOTBALL ZONE）",
+    "url": "https://news.yahoo.co.jp/articles/36051f6db5bc60bbe2a3a62aa197cc710a15935e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "テンバガー",
+  "traffic": 200,
+  "started": "2027-01-01T02:50:00Z",
+  "seen": "2027-01-01T03:02:19Z",
+  "news": [
+   {
+    "title": "暴れ馬相場乗りこなし、キオクシア株で利益47億円 新春10億り人調査①",
+    "url": "https://www.nikkei.com/prime/veritas/article/DGXZQOUB093G10Z01C26A2000000",
+    "source": "日經"
+   },
+   {
+    "title": "テンバガーも27年有望株も「あの銘柄」 135人の初夢 新春10億り人調査②",
+    "url": "https://www.nikkei.com/prime/veritas/article/DGXZQOUB093G40Z01C26A2000000",
+    "source": "日經"
+   }
+  ]
+ },
+ {
+  "title": "水晶玉子 2027",
+  "traffic": 500,
+  "started": "2027-01-01T02:40:00Z",
+  "seen": "2027-01-01T03:02:19Z",
+  "news": []
+ },
+ {
+  "title": "ウルトラクイズ",
+  "traffic": 1000,
+  "started": "2027-01-01T02:40:00Z",
+  "seen": "2027-01-01T03:02:19Z",
+  "news": [
+   {
+    "title": "元日テレビ戦争＞視聴率20％の『芸能人格付け』に他局が総攻撃！ 『ウルトラクイズ』『ミリオネア』をぶつける民放各局の本気度（集英社オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/db6f1aa009d04ae943c75b6aa6132f903a92b360",
+    "source": "Yahoo!ニュース"
    }
   ]
  }
