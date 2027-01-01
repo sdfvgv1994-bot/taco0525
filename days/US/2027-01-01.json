@@ -3387,14 +3387,14 @@
   "title": "doha qatar",
   "traffic": 200,
   "started": "2027-01-01T06:10:00Z",
-  "seen": "2027-01-01T06:32:00Z",
+  "seen": "2027-01-01T07:00:53Z",
   "news": []
  },
  {
   "title": "dallas raines",
   "traffic": 2000,
   "started": "2027-01-01T06:00:00Z",
-  "seen": "2027-01-01T06:32:00Z",
+  "seen": "2027-01-01T07:00:53Z",
   "news": [
    {
     "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
@@ -3407,7 +3407,7 @@
   "title": "charlie kirk",
   "traffic": 200,
   "started": "2027-01-01T06:00:00Z",
-  "seen": "2027-01-01T06:32:00Z",
+  "seen": "2027-01-01T07:00:53Z",
   "news": [
    {
     "title": "Heed Charlie Kirk’s warning, GOP: Even a big tent needs four walls",
@@ -3420,7 +3420,7 @@
   "title": "why do people shoot guns on new years",
   "traffic": 200,
   "started": "2027-01-01T06:00:00Z",
-  "seen": "2027-01-01T06:32:00Z",
+  "seen": "2027-01-01T07:00:53Z",
   "news": [
    {
     "title": "Toledo residents reminded that celebratory gunfire is illegal and dangerous",
@@ -3491,6 +3491,92 @@
     "title": "Film Critic Shares Her Most-Anticipated Movie Picks for 2027",
     "url": "https://www.today.com/video/new-year-movie-watchlist-thomas-crown-affair-narnia-more-276145733528",
     "source": "TODAY"
+   }
+  ]
+ },
+ {
+  "title": "stranger things",
+  "traffic": 500,
+  "started": "2027-01-01T06:40:00Z",
+  "seen": "2027-01-01T07:00:53Z",
+  "news": []
+ },
+ {
+  "title": "dog daycare",
+  "traffic": 200,
+  "started": "2027-01-01T06:30:00Z",
+  "seen": "2027-01-01T07:00:53Z",
+  "news": [
+   {
+    "title": "Video Shows Dogs Escaping From Kennel Before 2 Were Killed by Cars",
+    "url": "https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Grief-stricken owners mourn dog killed after escaping Brooklyn doggy daycare",
+    "url": "https://abc7ny.com/story/missing-dog-found-williamsburg-brooklyn-pawffice-daycare-loses-6/20204596/",
+    "source": "ABC7 紐約"
+   },
+   {
+    "title": "Owner Recounts the Harrowing Moments She Learned Dog Escaped Brooklyn Daycare After 2 Other Dogs Died (Exclusive)",
+    "url": "https://people.com/owner-recounts-harrowing-moments-she-learned-dog-escaped-brooklyn-daycare-after-2-other-dogs-died-exclusive-12429109",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "ethiopia",
+  "traffic": 200,
+  "started": "2027-01-01T06:30:00Z",
+  "seen": "2027-01-01T07:00:53Z",
+  "news": [
+   {
+    "title": "Sudan denies Ethiopian charge of killing civilians by shelling border town",
+    "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/",
+    "source": "路透"
+   },
+   {
+    "title": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border",
+    "url": "https://apnews.com/article/sudan-ethiopia-border-fighting-rsf-civil-war-refugees-un-regional-conflict-ab66da704291e699f00a6cb680a9f368",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "miles teller",
+  "traffic": 200,
+  "started": "2027-01-01T06:20:00Z",
+  "seen": "2027-01-01T07:00:53Z",
+  "news": []
+ },
+ {
+  "title": "new years countdown central time",
+  "traffic": 2000,
+  "started": "2027-01-01T05:50:00Z",
+  "seen": "2027-01-01T07:00:53Z",
+  "news": [
+   {
+    "title": "Where to Watch ‘Dick Clark’s New Year’s Rockin’ Eve’ 2027 With Ryan Seacrest Online",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-dick-clarks-new-years-rockin-eve-2027-streaming-free-1236786959/",
+    "source": "好萊塢報導者"
+   },
+   {
+    "title": "ABC, Disney+ anger viewers of ‘Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest’",
+    "url": "https://www.yahoo.com/entertainment/tv/articles/abc-disney-anger-viewers-dick-053236042.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "chicago nye countdown",
+  "traffic": 2000,
+  "started": "2027-01-01T05:50:00Z",
+  "seen": "2027-01-01T07:00:53Z",
+  "news": [
+   {
+    "title": "ABC7 Chicago Presents: The Dance 2027",
+    "url": "https://www.yahoo.com/news/videos/abc7-chicago-presents-dance-2027-031921623.html",
+    "source": "Yahoo"
    }
   ]
  }
