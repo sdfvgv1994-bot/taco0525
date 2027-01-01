@@ -483,9 +483,9 @@
  },
  {
   "title": "panthers vs predators",
-  "traffic": 1000,
+  "traffic": 5000,
   "started": "2027-01-01T18:10:00Z",
-  "seen": "2027-01-01T18:32:40Z",
+  "seen": "2027-01-01T19:02:21Z",
   "news": [
    {
     "title": "Panthers vs Predators Prediction, Pick, NHL Odds for Friday, January 1",
@@ -596,5 +596,109 @@
     "source": "NFL"
    }
   ]
+ },
+ {
+  "title": "al-nassr vs al hilal sfc standings",
+  "traffic": 2000,
+  "started": "2027-01-01T18:40:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": [
+   {
+    "title": "The RSL returns: What to look out for as league bounds back with a bang",
+    "url": "https://sports.yahoo.com/soccer/articles/rsl-returns-look-league-bounds-161700276.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "mcu r-rated film avengers doomsday",
+  "traffic": 500,
+  "started": "2027-01-01T18:40:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": [
+   {
+    "title": "‘Ridiculous’: Avengers: Doomsday Criticism Goes Viral as News Anchor Calls Out Russo Brothers",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/ridiculous-avengers-doomsday-criticism-goes-214731824.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "generational tobacco ban",
+  "traffic": 1000,
+  "started": "2027-01-01T18:30:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": [
+   {
+    "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+    "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+    "url": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "jensen huang nvidia stock donation",
+  "traffic": 2000,
+  "started": "2027-01-01T18:30:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": []
+ },
+ {
+  "title": "gary patterson",
+  "traffic": 200,
+  "started": "2027-01-01T18:30:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": [
+   {
+    "title": "USC needs a new defensive boss once again after abrupt departure",
+    "url": "https://sports.yahoo.com/college-football/articles/usc-needs-defensive-boss-once-180454757.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "victor evans iii",
+  "traffic": 200,
+  "started": "2027-01-01T18:30:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": [
+   {
+    "title": "Nebraska CB Victor Evans III Plans to Enter Transfer Portal",
+    "url": "https://www.si.com/college/nebraska/football/nebraska-cb-victor-evans-iii-plans-to-enter-transfer-portal-2027",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "tony diaz",
+  "traffic": 500,
+  "started": "2027-01-01T18:20:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": []
+ },
+ {
+  "title": "tony diaz iowa",
+  "traffic": 200,
+  "started": "2027-01-01T18:20:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": [
+   {
+    "title": "Iowa Football Transfer Portal Target Already Has Strong Hawkeye Ties",
+    "url": "https://sports.yahoo.com/college-football/articles/iowa-football-transfer-portal-target-122002607.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "adria arjona",
+  "traffic": 200,
+  "started": "2027-01-01T18:20:00Z",
+  "seen": "2027-01-01T19:02:21Z",
+  "news": []
  }
 ]
