@@ -919,7 +919,7 @@
   "title": "金",
   "traffic": 1000,
   "started": "2027-01-01T03:20:00Z",
-  "seen": "2027-01-01T04:31:53Z",
+  "seen": "2027-01-01T05:02:23Z",
   "news": [
    {
     "title": "加州淘金熱再起！金價飆漲掀尋寶夢 直播競標、賣含金土壤挖出新商機",
@@ -951,7 +951,7 @@
   "title": "卓榮泰",
   "traffic": 500,
   "started": "2027-01-01T03:50:00Z",
-  "seen": "2027-01-01T04:31:53Z",
+  "seen": "2027-01-01T05:02:23Z",
   "news": [
    {
     "title": "新／賴清德新年談話全文曝光 6大方向「人民生活更幸福」",
@@ -972,6 +972,11 @@
     "title": "總統：願對等尊嚴與中國交流 追求民主不應被視為挑釁",
     "url": "https://money.udn.com/money/story/7307/9974415",
     "source": "聯合新聞網"
+   },
+   {
+    "title": "農曆年後換閣揆？賴清德直球回應：目前沒考量內閣改組",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689545",
+    "source": "自由時報"
    }
   ]
  },
@@ -979,14 +984,14 @@
   "title": "謝伊·吉爾傑斯-亞歷山大",
   "traffic": 100,
   "started": "2027-01-01T03:50:00Z",
-  "seen": "2027-01-01T04:31:53Z",
+  "seen": "2027-01-01T05:02:23Z",
   "news": []
  },
  {
   "title": "徐基麟",
-  "traffic": 100,
+  "traffic": 500,
   "started": "2027-01-01T03:40:00Z",
-  "seen": "2027-01-01T04:31:53Z",
+  "seen": "2027-01-01T05:02:23Z",
   "news": [
    {
     "title": "徐基麟遭兄弟開除另有內情？元旦喊「我有上報」 預告揭露更多事",
@@ -1002,14 +1007,24 @@
     "title": "棒球／這哪招？前兄弟投手徐基麟48字震撼發聲：事情該浮上檯面了",
     "url": "https://sport.ftvnews.com.tw/news/detail/2027101W0216",
     "source": "民視"
+   },
+   {
+    "title": "中職》酒駕遭兄弟開除後首度發聲！徐基麟：所有事情將浮上檯面...",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5689695",
+    "source": "自由時報"
+   },
+   {
+    "title": "這哪招？前兄弟投手徐基麟48字震撼發聲：事情該浮上檯面了",
+    "url": "https://today.line.me/tw/v3/article/gzWvO2a",
+    "source": "LINE TODAY"
    }
   ]
  },
  {
   "title": "陈素月",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2027-01-01T04:10:00Z",
-  "seen": "2027-01-01T04:31:53Z",
+  "seen": "2027-01-01T05:02:23Z",
   "news": []
  },
  {
@@ -1023,14 +1038,14 @@
   "title": "nhk紅白歌唱大賽",
   "traffic": 10000,
   "started": "2027-01-01T04:00:00Z",
-  "seen": "2027-01-01T04:31:53Z",
+  "seen": "2027-01-01T05:02:23Z",
   "news": []
  },
  {
   "title": "午餐",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T03:30:00Z",
-  "seen": "2027-01-01T04:31:53Z",
+  "seen": "2027-01-01T05:02:23Z",
   "news": [
    {
     "title": "彰化高中營養午餐驚現「休蛋焗咧」！大票學生看傻眼校方揭烹飪發想- 生活",
@@ -1046,6 +1061,59 @@
     "title": "營養午餐菜單現「起司焗蛋」 學生期待開箱傻眼了",
     "url": "https://www.setn.com/news/1964212",
     "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "德文·布克",
+  "traffic": 100,
+  "started": "2027-01-01T04:40:00Z",
+  "seen": "2027-01-01T05:02:23Z",
+  "news": []
+ },
+ {
+  "title": "文化幣怎麼領2027",
+  "traffic": 100,
+  "started": "2027-01-01T04:00:00Z",
+  "seen": "2027-01-01T05:02:23Z",
+  "news": [
+   {
+    "title": "整理包／青少年文化幣今天上午8時開領 12大QA一次看",
+    "url": "https://udn.com/news/story/6885/9974348",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "政府元旦發大紅包！1/1今起全台「每人領最高2400元」符合資格秒進帳， 領取時間方式一文看",
+    "url": "https://www.storm.mg/lifestyle/11196011",
+    "source": "風傳媒"
+   },
+   {
+    "title": "元旦發錢了！符合資格領1200、6.6萬人「領雙倍」 加碼優惠一次看| 生活",
+    "url": "https://www.setn.com/news/1965001",
+    "source": "三立"
+   }
+  ]
+ },
+ {
+  "title": "蔣陵",
+  "traffic": 500,
+  "started": "2027-01-01T03:30:00Z",
+  "seen": "2027-01-01T05:02:23Z",
+  "news": [
+   {
+    "title": "提案建請「兩蔣遺體火化安葬」跨門檻！蔣萬安回應了",
+    "url": "https://tw.news.yahoo.com/%E6%8F%90%E6%A1%88%E5%BB%BA%E8%AB%8B-%E5%85%A9%E8%94%A3%E9%81%BA%E9%AB%94%E7%81%AB%E5%8C%96%E5%AE%89%E8%91%AC-%E8%B7%A8%E9%96%80%E6%AA%BB-%E8%94%A3%E8%90%AC%E5%AE%89%E5%9B%9E%E6%87%89%E4%BA%86-045442027.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "陳水扁揭蔣孝嚴當年反對兩蔣遷葬五指山？蔣萬安說話了",
+    "url": "https://udn.com/news/story/6656/9974407",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "兩蔣陵墓預定地「水滿棺」！蔭屍未腐 命理師警告：後代易出問題",
+    "url": "https://news.tvbs.com.tw/politics/4073781",
+    "source": "TVBS"
    }
   ]
  }
