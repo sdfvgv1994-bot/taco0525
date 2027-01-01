@@ -1226,5 +1226,172 @@
   "started": "2027-01-01T21:00:00Z",
   "seen": "2027-01-01T21:32:04Z",
   "news": []
+ },
+ {
+  "title": "kevin knight",
+  "traffic": 200,
+  "started": "2027-01-01T21:40:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": []
+ },
+ {
+  "title": "carson wentz giants",
+  "traffic": 200,
+  "started": "2027-01-01T21:40:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": [
+   {
+    "title": "Sources: Giants claim Carson Wentz off waivers from Vikings",
+    "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+    "source": "ESPN"
+   },
+   {
+    "title": "NFL news roundup: Vikings waive veteran QB Carson Wentz; Lions RB Jahmyr Gibbs (ankle) DNP",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-31",
+    "source": "NFL"
+   },
+   {
+    "title": "Giants add Carson Wentz off waivers",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-add-carson-wentz-off-waivers",
+    "source": "NBC Sports"
+   }
+  ]
+ },
+ {
+  "title": "mike dunleavy",
+  "traffic": 200,
+  "started": "2027-01-01T21:40:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": [
+   {
+    "title": "Warriors GM says Kristaps Porziņģis left team ‘high and dry’ with a ‘lowbrow move’",
+    "url": "https://www.nytimes.com/athletic/7902680/2027/01/01/warriors-gm-porzingis-comments-contract-health-nba/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Warriors' Dunleavy Slams Kristaps Porzingis for 'Low-Brow Move' After Not Showing Up to Camp",
+    "url": "https://bleacherreport.com/articles/25551863-warriors-dunleavy-slams-kristaps-porzingis-low-brow-move-after-not-showing-camp",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Warriors GM accuses Kristaps Porzingis of abandoning team",
+    "url": "https://sports.yahoo.com/nba/articles/warriors-gm-accuses-kristaps-porzingis-205529109.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "mike bobo",
+  "traffic": 5000,
+  "started": "2027-01-01T21:30:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": [
+   {
+    "title": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+    "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+    "source": "ESPN"
+   },
+   {
+    "title": "Sean McVay takes blame for 'terrible' 4th-down call in loss to Seahawks as Rams near elimination",
+    "url": "https://www.nfl.com/news/sean-mcvay-shoulders-blame-fourth-down-stuff-loss-seahawks-rams-near-elimination",
+    "source": "NFL"
+   }
+  ]
+ },
+ {
+  "title": "byu football roster",
+  "traffic": 1000,
+  "started": "2027-01-01T21:30:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": [
+   {
+    "title": "BYU vs. Georgia score, live updates: College Football Playoff Peach Bowl predictions, odds and latest - The Athletic",
+    "url": "https://www.nytimes.com/athletic/live-blogs/byu-vs-georgia-live-updates-score-college-football-playoff-peach-bowl-result/HHUzGDJ5Orgz/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "jack smith",
+  "traffic": 200,
+  "started": "2027-01-01T21:30:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": []
+ },
+ {
+  "title": "commanders vs jaguars",
+  "traffic": 200,
+  "started": "2027-01-01T21:30:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": [
+   {
+    "title": "Source - WR Jennings to make Commanders debut vs. Jaguars",
+    "url": "https://www.espn.com/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars",
+    "source": "ESPN"
+   },
+   {
+    "title": "Commanders will elevate WR Jauan Jennings for Saturday’s game",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-elevate-wr-jauan-jennings-for-saturdays-game",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Ex-49ers WR Gets Green Light to Play for Commanders in Week 17",
+    "url": "https://sports.yahoo.com/nfl/articles/ex-49ers-wr-gets-green-210410240.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "drew bobo",
+  "traffic": 200,
+  "started": "2027-01-01T21:30:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": []
+ },
+ {
+  "title": "byu coach",
+  "traffic": 1000,
+  "started": "2027-01-01T21:20:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": [
+   {
+    "title": "The coaching ties run deep between rivals Utah and BYU",
+    "url": "https://www.espn.com/college-football/story/_/id/50873080/playoff-utah-byu-quarterfinals-coaching-ties",
+    "source": "ESPN"
+   },
+   {
+    "title": "The College Football Playoff Team Backed by Private Equity",
+    "url": "https://www.wsj.com/sports/football/utah-utes-playoff-private-equity-6e65aec0",
+    "source": "華爾街日報"
+   },
+   {
+    "title": "CFP Quarterfinals and Mid-Postseason Live Winners and Losers: Welcome to the Utah Century",
+    "url": "https://www.si.com/college-football/cfp-quarterfinals-mid-postseason-live-winners-and-losers-welcome-to-utah-century",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "jemele hill",
+  "traffic": 500,
+  "started": "2027-01-01T21:20:00Z",
+  "seen": "2027-01-01T22:02:18Z",
+  "news": [
+   {
+    "title": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a 'coach killer'",
+    "url": "https://www.foxnews.com/outkick-sports/jemele-hill-fox-news-17-minute-video-asking-caitlin-clark-coach-killer",
+    "source": "Fox News"
+   },
+   {
+    "title": "“Impossible to Win”: Ex-ESPN Host Urges Fever to Hire Phil Jackson-Like Personality to Handle Caitlin Clark Spotlight",
+    "url": "https://sports.yahoo.com/wnba/articles/impossible-win-ex-espn-host-200329359.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
