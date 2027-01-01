@@ -1,16 +1,16 @@
 {
  "daily_tries": {
   "count": 1,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "first_collect": "2026-12-26T05:02:41Z",
  "last_by_country": {
-  "JP": "2027-01-01T23:02:17Z",
-  "TW": "2027-01-01T23:02:17Z",
-  "US": "2027-01-01T23:02:17Z"
+  "JP": "2027-01-01T23:31:48Z",
+  "TW": "2027-01-01T23:31:48Z",
+  "US": "2027-01-01T23:31:48Z"
  },
- "last_collect": "2027-01-01T23:02:17Z",
- "last_daily": "2027-01-01",
+ "last_collect": "2027-01-01T23:31:48Z",
+ "last_daily": "2027-01-02",
  "last_weekly": "2026-12-27",
  "shown": [
   {
@@ -1044,6 +1044,170 @@
     }
    ],
    "title": "韓國股市"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "【有馬記念・馬体重速報】クロワデュノール、ダノンデサイルはともに6kg増…レガレイラは4kg減（競馬のおはなし）",
+     "url": "https://news.yahoo.co.jp/articles/b1b9e45b7f005e4aa4a09c1e0d796e4ceeb13e94"
+    },
+    {
+     "title": "【有馬記念】レガレイラ 有終の美飾るか 木村師「無心で馬を見ながら、丁寧にやっていきたい」（デイリースポーツ）",
+     "url": "https://news.yahoo.co.jp/articles/7410a66b0c129cbce0e5f80fe031b13e9c5004e6"
+    },
+    {
+     "title": "福島：あす有馬記念 レガレイラ有終Vへ…ノーザンファーム天栄の育成者「無事にゴールを」：地域ニュース",
+     "url": "https://www.yomiuri.co.jp/local/fukushima/news/20261225-GYTNT00237/"
+    }
+   ],
+   "title": "有馬記念"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "ケイ体調不良時のNHKの態度に事務所が立腹、絶頂期辞退で人気急落…「紅白歌合戦の舞台裏」（FRIDAY）",
+     "url": "https://news.yahoo.co.jp/articles/2170b9ec613687708625530f1ef67805fb2a3f9f"
+    },
+    {
+     "title": "《26年ぶり紅白出場》『UFO』155万枚をピークに階段を転がり落ちるように…「77年紅白のピンク・レディー」が“哀しいほどまぶしかった”理由 | 紅白歌合戦の「いま」と「むかし」",
+     "url": "https://bunshun.jp/articles/-/94950"
+    }
+   ],
+   "title": "ピンクレディー"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "東山紀之 芸能復帰は「何も考えておりません」から３か月…ＳＴＡＲＴＯ社とエージェント契約締結（東スポWEB）",
+     "url": "https://news.yahoo.co.jp/articles/3ed19bb88459e42758ab4a996e7899133735b662"
+    },
+    {
+     "title": "【ライブレポート】STARTO『カウコン2026-2027』に総勢131名が登場！全81曲を披露＆サプライズも続々（THE FIRST TIMES）",
+     "url": "https://news.yahoo.co.jp/articles/26788baf14ec748636f29f3e1d9c196133c240c5"
+    },
+    {
+     "title": "東山紀之氏＆国分太一が〝ダブル復帰〟 東山氏は3年ぶり、国分は1年半ぶりに芸能活動を再開",
+     "url": "https://www.sanspo.com/article/20270101-GHAMO2BBAFO7NKYNFKV7RX656Y/"
+    }
+   ],
+   "title": "東京ドーム"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "EBiDANメンバー「紅白」で“親子集結” 実父との2ショット＆裏エピソードに「感動が増す」「エモすぎ」の声（モデルプレス）",
+     "url": "https://news.yahoo.co.jp/articles/af9b4863fa436c5f56b7d966f97b0f92916737b2"
+    },
+    {
+     "title": "【紅白】EBiDAN、全10組で15年越しの夢舞台 水引背負った新衣装＆個性詰め込んだステージに",
+     "url": "https://www.sankei.com/article/20261231-GWCY7DGGGBPJZJOOAZWZNXSB3U/?outputType=theme_oriconnews"
+    },
+    {
+     "title": "『紅白歌合戦』大晦日の祭りを熱くしたEBiDAN、ゆず、吉田拓郎 例年になく緊張感が張り詰めた？（武井保之） - エキスパート",
+     "url": "https://news.yahoo.co.jp/expert/articles/218b3364b6a6da0d8d8dd4f787d563a95b382cf4"
+    }
+   ],
+   "title": "ebidan 紅白"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "神すぎる！「正解は一年後」ＲＧ えげつない結婚的中 ２月に予想してた超大物カップルの名前 まだ交際すら不明 衝撃走る「ＲＧエグい」「あるある当たらないのにｗ」「これはすげえ」（デイリースポーツ）",
+     "url": "https://news.yahoo.co.jp/articles/58177ce6574b4abd4c046b6ed47fa2b34256f6b2"
+    },
+    {
+     "title": "関連写真 | 【正解は一年後】ダルマチャンスの設置場所を発表 まさかの「名探偵津田」とリンク？",
+     "url": "https://www.oricon.co.jp/news/2503510/embed/photo/?anc=148"
+    }
+   ],
+   "title": "おぎやはぎ 小木"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "How to Watch Iowa vs. Notre Dame: CFP Cotton Bowl TV Channel, Live Stream, Time",
+     "url": "https://www.foxsports.com/stories/college-football/how-to-watch-iowa-vs-notre-dame-tv-channel-live-stream-time-jan-01-2027"
+    },
+    {
+     "title": "Notre Dame vs. Iowa expert predictions: Can Hawkeyes derail Irish’s title-or-bust goal?",
+     "url": "https://www.nytimes.com/athletic/7898494/2027/01/01/notre-dame-iowa-result-score-cotton-bowl/"
+    },
+    {
+     "title": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
+     "url": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa"
+    }
+   ],
+   "title": "iowa football"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
+     "url": "https://www.cbssports.com/betting/news/auburn-louisville-odds-prediction-time-2026-gator-bowl-picks-best-bets/"
+    },
+    {
+     "title": "Gator Bowl Open Thread: Louisville vs. Auburn",
+     "url": "https://sports.yahoo.com/college-football/articles/gator-bowl-open-thread-louisville-162000971.html"
+    }
+   ],
+   "title": "louisville vs auburn"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "Alicia Keys to Return as Host of the 2027 Grammys",
+     "url": "https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483/"
+    },
+    {
+     "title": "Alicia Keys to Host 2027 Grammys",
+     "url": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/"
+    },
+    {
+     "title": "Alicia Keys will host February's Grammy Awards",
+     "url": "https://www.yahoo.com/entertainment/music/articles/alicia-keys-host-februarys-grammy-052000663.html"
+    }
+   ],
+   "title": "alicia keys"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/"
+    },
+    {
+     "title": "‘Star Trek’ and Disney Actress Eve Brenner Dies at 101 After Nearly Eight Decades in Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/star-trek-disney-actress-eve-154556432.html"
+    },
+    {
+     "title": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
+     "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/"
+    }
+   ],
+   "title": "hollywood legend dies"
+  },
+  {
+   "day": "2027-01-02",
+   "news": [
+    {
+     "title": "Old Farmer’s Almanac Predicts January Weather Across US",
+     "url": "https://www.newsweek.com/old-farmers-almanac-predicts-january-weather-across-us-12875371"
+    },
+    {
+     "title": "Old Farmer’s Almanac predicts bitter snowstorm for January — and forecasters agree",
+     "url": "https://nypost.com/2026/12/27/us-news/old-farmers-almanac-predicts-bitter-snowstorm-for-january-and-forecasters-agree/"
+    }
+   ],
+   "title": "farmers' almanac"
   }
  ],
  "weekday_sent_at": "2026-12-31T23:32:08Z",

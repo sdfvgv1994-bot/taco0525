@@ -1652,5 +1652,125 @@
   "started": "2027-01-01T22:20:00Z",
   "seen": "2027-01-01T23:02:17Z",
   "news": []
+ },
+ {
+  "title": "united states customs and border protection",
+  "traffic": 500,
+  "started": "2027-01-01T23:10:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": [
+   {
+    "title": "Trump's immigration crackdown goes beyond the border as legal victories could cement policy legacy",
+    "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
+    "source": "Fox News"
+   },
+   {
+    "title": "U.S. Immigration Flow Expected To Dip Further Into Negative",
+    "url": "https://www.forbes.com/sites/katharinabuchholz/2026/12/28/us-immigration-flow-expected-to-dip-further-into-negative/",
+    "source": "富比士"
+   }
+  ]
+ },
+ {
+  "title": "al jazeera",
+  "traffic": 500,
+  "started": "2027-01-01T23:10:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": [
+   {
+    "title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+    "url": "https://www.reuters.com/world/middle-east/al-jazeera-says-its-cameraman-killed-drone-attack-hotel-eastern-sudan-2026-12-31/",
+    "source": "路透"
+   },
+   {
+    "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+    "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+    "url": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "aljazeera",
+  "traffic": 200,
+  "started": "2027-01-01T23:10:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": [
+   {
+    "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+    "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "url": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "alex gallant",
+  "traffic": 200,
+  "started": "2027-01-01T23:10:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": []
+ },
+ {
+  "title": "ahsoka",
+  "traffic": 2000,
+  "started": "2027-01-01T23:00:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": []
+ },
+ {
+  "title": "ynet",
+  "traffic": 500,
+  "started": "2027-01-01T23:00:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": []
+ },
+ {
+  "title": "brandon sklenar",
+  "traffic": 500,
+  "started": "2027-01-01T23:00:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": [
+   {
+    "title": "New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song",
+    "url": "https://www.foxnews.com/outkick-culture/new-music-zach-bryan-appears-imminent-singer-shares-mysterious-teaser-upcoming-song",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "daniel craig",
+  "traffic": 2000,
+  "started": "2027-01-01T23:00:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": []
+ },
+ {
+  "title": "megan bayne",
+  "traffic": 200,
+  "started": "2027-01-01T23:00:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": []
+ },
+ {
+  "title": "chiefs chargers week 17 broadcast",
+  "traffic": 200,
+  "started": "2027-01-01T23:00:00Z",
+  "seen": "2027-01-01T23:31:48Z",
+  "news": [
+   {
+    "title": "NFL Saturday Week 17 preview: Chiefs try to keep slim AFC West title hopes alive vs. Chargers",
+    "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-17-preview-chiefs-try-to-keep-slim-afc-west-title-hopes-alive-vs-chargers-174451350.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]
