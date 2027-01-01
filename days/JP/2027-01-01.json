@@ -1069,9 +1069,9 @@
  },
  {
   "title": "トルコ",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T00:20:00Z",
-  "seen": "2027-01-01T00:31:41Z",
+  "seen": "2027-01-01T01:02:21Z",
   "news": [
    {
     "title": "トルコ 高速道路からバスが転落 23人死亡 路面が「ブラックアイスバーン」状態か",
@@ -1214,5 +1214,161 @@
   "started": "2027-01-01T00:10:00Z",
   "seen": "2027-01-01T00:31:41Z",
   "news": []
+ },
+ {
+  "title": "エハラマサヒロ",
+  "traffic": 200,
+  "started": "2027-01-01T00:50:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "エハラマサヒロ、チケット150枚しか売れなかった舞台の“大逆転”を報告「最終公演は超満員で」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/81d4950f69eb868595c0f5828263d1b928b5e2ea",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "エハラマサヒロ、チケット150枚しか売れなかった舞台の“大逆転”を報告「最終公演は超満員で」",
+    "url": "https://news.livedoor.com/article/detail/33190217/",
+    "source": "livedoor"
+   },
+   {
+    "title": "【中学受験】直前期、親は勉強より「戦略」？エハラマサヒロさん夫妻に聞く、伴走の心得｜STORY（magacol）",
+    "url": "https://news.yahoo.co.jp/articles/7d839e92607a8d806370bd6658374f606a34f4a8",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "gate",
+  "traffic": 200,
+  "started": "2027-01-01T00:50:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": []
+ },
+ {
+  "title": "キャンメイク 福袋",
+  "traffic": 100,
+  "started": "2027-01-01T00:50:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "【画像】プチプラ系レビュワーゆか キャンメイク福袋2027の中身を解説",
+    "url": "https://news.livedoor.com/article/image_detail/33189067/?img_id=58611653",
+    "source": "livedoor"
+   },
+   {
+    "title": "総額3619円相当のコスメが1650円に！プチプラコスメレビュワーゆかがキャンメイクのラッキーパック2027の優秀アイテムを解説",
+    "url": "https://news.livedoor.com/article/detail/33189067/",
+    "source": "livedoor"
+   }
+  ]
+ },
+ {
+  "title": "アンミカ",
+  "traffic": 200,
+  "started": "2027-01-01T00:40:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "「南極から、幸せのおすそ分け」バカンス中のアンミカ 妊娠中のアザラシや激近ペンギン…貴重写真を連続投稿（スポーツ報知）",
+    "url": "https://news.yahoo.co.jp/articles/96efa4b6baf11f1c6485178c866c806abc83c604",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「糸一本落としてはならないので、消毒も徹底」アンミカのバカンス先にフォロワーびっくり「凄すぎます」「未知の世界」",
+    "url": "https://topics.smt.docomo.ne.jp/article/hochi/entertainment/hochi-20261229-OHT1T51093",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "瀬戸大橋線",
+  "traffic": 100,
+  "started": "2027-01-01T00:40:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "【中四国 今後の雪と雨は？】広島・岡山・山口・島根・鳥取・香川・愛媛・徳島・高知 1月5日（火）にかけて3時間ごとの雪と雨のシミュレーション",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3191403",
+    "source": "TBS"
+   },
+   {
+    "title": "大洲市や松山市で15m/s以上の強風を観測 正月三が日の愛媛県内は強い風と積雪に注意を（南海放送）",
+    "url": "https://news.yahoo.co.jp/articles/f5454ca1e4679028caf09a9f9346f2c06368682c",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "お正月は冬型の気圧配置強まる…元日は暴風と警報級高波の可能性 2日午後と3日は中予・南予の平地でも積雪の見込み【愛媛】",
+    "url": "https://news.ntv.co.jp/category/society/rbf3740225d941446aabdac30157a6cb8c",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "apple 初売り",
+  "traffic": 500,
+  "started": "2027-01-01T00:30:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "初売りiPhoneの限定おまけ「AirTag」は、歴代レアデザインだった（カーミー） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/7c2bd56aaad5103343198f03cdfcea11d386766d",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "桐谷広人",
+  "traffic": 5000,
+  "started": "2027-01-01T00:30:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "“桐谷さん”、喜寿を迎えても大忙し がん治療を続ける桐谷広人さんの年末に密着（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/6fb6cea56ca438e350356ca99a04f7b0291323d9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "『銀河特急ミルキー☆サブウェイ』初の舞台化 2027年3月から東京で上演",
+    "url": "https://www.oricon.co.jp/news/2502547/",
+    "source": "ORICON"
+   }
+  ]
+ },
+ {
+  "title": "playstation 5",
+  "traffic": 200,
+  "started": "2027-01-01T00:30:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "いま最も安くグラセフ6を遊ぶ方法。PlayStation Portalは、ただ1点を除いて最高だ（ギズモード・ジャパン）",
+    "url": "https://news.yahoo.co.jp/articles/6d61e9e768c3e7de4368c36280605f689bc53786?page=2",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "角田晃広",
+  "traffic": 2000,
+  "started": "2027-01-01T00:30:00Z",
+  "seen": "2027-01-01T01:02:21Z",
+  "news": [
+   {
+    "title": "ウ・ヨンウ日本版の『南田南弁護士』最終回でサプライズ 「隠し玉」日本オリジナルキャラが活躍【ネタバレあり】",
+    "url": "https://www.oricon.co.jp/news/2503555/full/",
+    "source": "ORICON"
+   },
+   {
+    "title": "芦田愛菜&角田晃広、自然な笑顔が素敵な“親子”ショットに「2人の雰囲気 言葉の掛け合いが大好きでした」＜南田南弁護士は天才肌＞（WEBザテレビジョン）",
+    "url": "https://news.yahoo.co.jp/articles/5117638cd339d31cbf670ef91b0c2965eb699235",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "『南田南弁護士』高橋文哉「メロい」演技に自ら言及 最終回後に感謝のメッセージ",
+    "url": "https://mainichi.jp/articles/20261231/orc/00m/200/053000c",
+    "source": "每日新聞"
+   }
+  ]
  }
 ]
