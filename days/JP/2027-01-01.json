@@ -1219,7 +1219,7 @@
   "title": "エハラマサヒロ",
   "traffic": 200,
   "started": "2027-01-01T00:50:00Z",
-  "seen": "2027-01-01T01:02:21Z",
+  "seen": "2027-01-01T01:31:50Z",
   "news": [
    {
     "title": "エハラマサヒロ、チケット150枚しか売れなかった舞台の“大逆転”を報告「最終公演は超満員で」（スポニチアネックス）",
@@ -1242,14 +1242,14 @@
   "title": "gate",
   "traffic": 200,
   "started": "2027-01-01T00:50:00Z",
-  "seen": "2027-01-01T01:02:21Z",
+  "seen": "2027-01-01T01:31:50Z",
   "news": []
  },
  {
   "title": "キャンメイク 福袋",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-01T00:50:00Z",
-  "seen": "2027-01-01T01:02:21Z",
+  "seen": "2027-01-01T01:31:50Z",
   "news": [
    {
     "title": "【画像】プチプラ系レビュワーゆか キャンメイク福袋2027の中身を解説",
@@ -1368,6 +1368,126 @@
     "title": "『南田南弁護士』高橋文哉「メロい」演技に自ら言及 最終回後に感謝のメッセージ",
     "url": "https://mainichi.jp/articles/20261231/orc/00m/200/053000c",
     "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "竹崎由佳",
+  "traffic": 1000,
+  "started": "2027-01-01T01:10:00Z",
+  "seen": "2027-01-01T01:31:50Z",
+  "news": []
+ },
+ {
+  "title": "倉科 カナ",
+  "traffic": 1000,
+  "started": "2027-01-01T01:10:00Z",
+  "seen": "2027-01-01T01:31:50Z",
+  "news": [
+   {
+    "title": "倉科カナ、元旦に「ご報告」今後について発表 エージェント契約に移行「個人の事務所として」（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/5f1626b6376d50c54b2b427b7d56a377e0a22cec",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "倉科カナ、個人事務所設立を報告「意思と責任を持って」「挑戦に向き合ってまいります」 所属事務所とはエージェント契約へ移行",
+    "url": "https://topics.smt.docomo.ne.jp/article/hochi/entertainment/hochi-20270101-OHT1T51039",
+    "source": "d menu"
+   },
+   {
+    "title": "倉科カナ所属SMAとエージェント契約に「今後は個人の事務所として、自分自身の意思と責任を」",
+    "url": "https://www.nikkansports.com/entertainment/news/202701010000310.html",
+    "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "花園",
+  "traffic": 200,
+  "started": "2027-01-01T01:10:00Z",
+  "seen": "2027-01-01T01:31:50Z",
+  "news": [
+   {
+    "title": "3回戦 桐蔭学園(神奈川) vs. 常翔学園(大阪第１) - 全国高校ラグビー大会 - ライブ配信",
+    "url": "https://sports.yahoo.co.jp/livestream/mbs/hsrugby/26hsrugby302",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "最強の兄たちは「目標でライバル」 常翔学園主力2人が追う背中",
+    "url": "https://mainichi.jp/articles/20261230/k00/00m/050/146000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "箱根駅伝 コース",
+  "traffic": 100,
+  "started": "2027-01-01T01:10:00Z",
+  "seen": "2027-01-01T01:31:50Z",
+  "news": [
+   {
+    "title": "クマ出没まで想定…箱根駅伝を守る神奈川県警の覚悟「絶対に失敗は許されない」 2日間延べ2600人を投入（THE ANSWER）",
+    "url": "https://news.yahoo.co.jp/articles/cf0f53bafd09071d0bcb6bf3ae06786c0b64fe23",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "たすきの受け渡しができる制限距離は？箱根駅伝で今大会からたすきに表示できるものとは？",
+    "url": "https://www.yomiuri.co.jp/hakone-ekiden/news/20261118-GYT1T00189/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "【箱根駅伝】事件簿 テレビ中継オートバイとあわや接触「どけ」と叫んだ城西大の斎藤将也／５区",
+    "url": "https://news.infoseek.co.jp/article/nikkansports_202612290001357/",
+    "source": "Infoseek"
+   }
+  ]
+ },
+ {
+  "title": "ビットコイン",
+  "traffic": 1000,
+  "started": "2027-01-01T01:00:00Z",
+  "seen": "2027-01-01T01:31:50Z",
+  "news": [
+   {
+    "title": "ビットコインは2027年にどこまで回復するのか──3つの価格シナリオと5つのオンチェーン指標から読み解く【エックスウィン】",
+    "url": "https://news.yahoo.co.jp/articles/f8f26d0f7d7369e19e0d681b05b7fad61fdc3de8",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "溝端淳平",
+  "traffic": 200,
+  "started": "2027-01-01T01:00:00Z",
+  "seen": "2027-01-01T01:31:50Z",
+  "news": [
+   {
+    "title": "溝端淳平がパパに！「命の尊さを改めて感じています」デビュー20周年に第1子誕生（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/a7b84bfb17efa30db695444f8c42c46e18498f67",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "俳優・溝端淳平パパに 第1子誕生",
+    "url": "https://news.yahoo.co.jp/pickup/6608407",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "神野大地",
+  "traffic": 200,
+  "started": "2027-01-01T01:00:00Z",
+  "seen": "2027-01-01T01:31:50Z",
+  "news": [
+   {
+    "title": "箱根駅伝5区の「山の神」柏原竜二はいかにして誕生した？ 背景にあった福島県独自の陸上文化",
+    "url": "https://topics.smt.docomo.ne.jp/article/allaboutnews/sports/allaboutnews-171770",
+    "source": "d menu"
+   },
+   {
+    "title": "柏原竜二氏と神野大地氏の2人を早くからスカウトしていた意外な大学名「熱心に誘っていただいた」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/bc87ac4793d347bcf770499721ff8f415ea9d311",
+    "source": "Yahoo!ニュース"
    }
   ]
  }
