@@ -3067,7 +3067,7 @@
   "title": "eテレ",
   "traffic": 500,
   "started": "2027-01-01T06:50:00Z",
-  "seen": "2027-01-01T07:00:53Z",
+  "seen": "2027-01-01T07:31:51Z",
   "news": [
    {
     "title": "大晦日にふさわしく…感涙の名作『ロボット・ドリームズ』が地上波初放送。2026年の今こその意味も（斉藤博昭） - エキスパート",
@@ -3090,7 +3090,7 @@
   "title": "取引",
   "traffic": 200,
   "started": "2027-01-01T06:50:00Z",
-  "seen": "2027-01-01T07:00:53Z",
+  "seen": "2027-01-01T07:31:51Z",
   "news": []
  },
  {
@@ -3104,21 +3104,21 @@
   "title": "dozen",
   "traffic": 1000,
   "started": "2027-01-01T06:40:00Z",
-  "seen": "2027-01-01T07:00:53Z",
+  "seen": "2027-01-01T07:31:51Z",
   "news": []
  },
  {
   "title": "nhk受信料",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2027-01-01T06:40:00Z",
-  "seen": "2027-01-01T07:00:53Z",
+  "seen": "2027-01-01T07:31:51Z",
   "news": []
  },
  {
   "title": "安住紳一郎",
   "traffic": 500,
   "started": "2027-01-01T06:40:00Z",
-  "seen": "2027-01-01T07:00:53Z",
+  "seen": "2027-01-01T07:31:51Z",
   "news": [
    {
     "title": "「現在、ヘリコプターで富士山の方に向かっています」…「ＴＨＥ ＴＩＭＥ，」安住紳一郎アナ、ヘリコプターから「新年」あいさつ「令和９年もどうぞよろしくお願いいたします」",
@@ -3201,6 +3201,106 @@
     "title": "1月1日放送『上沼×サンドの最幸運グランプリ2027』より（C）ytv",
     "url": "https://www.sankei.com/article/20270101-5RKM7O73LVL7FCITUTIXRCSUIE/photo/NKMPUKJPBZI7JHOJ5E6TEVQRIY/",
     "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "a東京対群馬",
+  "traffic": 200,
+  "started": "2027-01-01T07:20:00Z",
+  "seen": "2027-01-01T07:31:51Z",
+  "news": [
+   {
+    "title": "【B.PREMIER 見どころ｜1/1～1/3】 首位・仙台はホームで2027年初陣…元日決戦のA東京vs群馬も激戦必至",
+    "url": "https://sports.yahoo.co.jp/official/detail/2026123100036-spnaviow",
+    "source": "スポーツナビ"
+   }
+  ]
+ },
+ {
+  "title": "長田庄平",
+  "traffic": 500,
+  "started": "2027-01-01T07:10:00Z",
+  "seen": "2027-01-01T07:31:51Z",
+  "news": [
+   {
+    "title": "チョコプラ長田＆松尾が語る“子育てのあっという間さ”「今のうちにいっぱい抱っこしといたほうがいい」（TOKYO FM＋）",
+    "url": "https://news.yahoo.co.jp/articles/4058f266ae160062af9f035d3b4bde1b29a44587",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "チョコプラ長田＆松尾が語る“子育てのあっという間さ”「今のうちにいっぱい抱っこしといたほうがいい」",
+    "url": "https://news.livedoor.com/article/detail/33189722/",
+    "source": "livedoor"
+   },
+   {
+    "title": "チョコプラの2026年 家族重大ニュースは！？『日本住宅ローン GO!GO!家族 年末スペシャル2026』",
+    "url": "https://www.jiji.com/jc/article?k=000004023.000004829&g=prt",
+    "source": "時事通信"
+   }
+  ]
+ },
+ {
+  "title": "坂本花織",
+  "traffic": 500,
+  "started": "2027-01-01T07:10:00Z",
+  "seen": "2027-01-01T07:31:51Z",
+  "news": [
+   {
+    "title": "坂本花織さんアイスダンスに興味津々!? 「激アツ展開来たね」とハイテンション 現役復帰期待した森田真沙也へは素早いツッコミ披露（日テレNEWS NNN）",
+    "url": "https://news.yahoo.co.jp/articles/49e912110e5b0d7401a47302edc308d9d5ddd54d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "全日本翌日…現れた坂本花織の“後継者”に反響「引き継いだのね」「任命されてたっけ」中井らパシャリ",
+    "url": "https://topics.smt.docomo.ne.jp/article/ans/sports/ans-770789",
+    "source": "d menu"
+   },
+   {
+    "title": "全日本フィギュアの入賞者らが氷上で舞う「メダリスト・オン・アイス」 [写真特集1/40]",
+    "url": "https://mainichi.jp/graphs/20261228/mpj/00m/050/109000f/20261228mpj00m050183000p",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "チョコプラ長田",
+  "traffic": 1000,
+  "started": "2027-01-01T07:00:00Z",
+  "seen": "2027-01-01T07:31:51Z",
+  "news": [
+   {
+    "title": "チョコプラ長田が京都で“爆買い恩返し”、相方・松尾がサイコロで目標金額を決定（お笑いナタリー）",
+    "url": "https://news.yahoo.co.jp/articles/39eae4534041fe1b307c8ef7377f4cc2c00f2abc",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ハライチ澤部MC「爆買い☆スター恩返し」メイン画像",
+    "url": "https://natalie.mu/owarai/gallery/news/705534/1676946",
+    "source": "音樂娜塔莉"
+   },
+   {
+    "title": "チョコプラ長田が京都で“爆買い恩返し”、相方・松尾がサイコロで目標金額を決定",
+    "url": "https://natalie.mu/owarai/news/705534",
+    "source": "音樂娜塔莉"
+   }
+  ]
+ },
+ {
+  "title": "村上頌樹",
+  "traffic": 500,
+  "started": "2027-01-01T07:00:00Z",
+  "seen": "2027-01-01T07:31:51Z",
+  "news": [
+   {
+    "title": "阪神・村上頌樹が警告「法的措置も検討」 妻に関する誤情報が拡散「全く関係のない別の方です」（THE ANSWER）",
+    "url": "https://news.yahoo.co.jp/articles/99ca87e9404d8be14f963fb82be3e75b089802f2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "阪神・村上頌樹 妻の写真巡るデマ拡散に法的措置も検討 (2027年1月1日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33200499/",
+    "source": "livedoor"
    }
   ]
  }
