@@ -83,7 +83,7 @@
   "title": "巫師對馬刺",
   "traffic": 1000,
   "started": "2027-01-01T21:50:00Z",
-  "seen": "2027-01-01T23:31:48Z",
+  "seen": "2027-01-02T00:01:50Z",
   "news": [
    {
     "title": "當160遇上224！史上最矮傳奇球星和文班亞馬相見歡！差64公分",
@@ -116,7 +116,7 @@
   "title": "5000 成長津貼",
   "traffic": 1000,
   "started": "2027-01-01T21:50:00Z",
-  "seen": "2027-01-01T23:31:48Z",
+  "seen": "2027-01-02T00:01:50Z",
   "news": [
    {
     "title": "0至18歲成長津貼專戶可保管至28歲 8大QA一次看| 生活",
@@ -178,9 +178,9 @@
  },
  {
   "title": "spacex",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-01T22:30:00Z",
-  "seen": "2027-01-01T23:31:48Z",
+  "seen": "2027-01-02T00:01:50Z",
   "news": []
  },
  {
@@ -194,21 +194,21 @@
   "title": "投資",
   "traffic": 500,
   "started": "2027-01-01T23:20:00Z",
-  "seen": "2027-01-01T23:31:48Z",
+  "seen": "2027-01-02T00:01:50Z",
   "news": []
  },
  {
   "title": "暫停交易",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T23:20:00Z",
-  "seen": "2027-01-01T23:31:48Z",
+  "seen": "2027-01-02T00:01:50Z",
   "news": []
  },
  {
   "title": "0056 配息",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T23:00:00Z",
-  "seen": "2027-01-01T23:31:48Z",
+  "seen": "2027-01-02T00:01:50Z",
   "news": [
    {
     "title": "國家隊年末掃貨！「這檔高股息」年化配息率15%、獲青睞加碼4.3萬張豪砸38億搶進00406A逾63萬張",
@@ -224,6 +224,77 @@
     "title": "主力狂掃00631L逾200萬張！超馬芭樂喊台股衝6萬點 2027年首選「波段神卡」、00919存股王牌：配息一路到Q3",
     "url": "https://wantrich.chinatimes.com/news/20270101900067-420401",
     "source": "中時"
+   }
+  ]
+ },
+ {
+  "title": "水冷",
+  "traffic": 100,
+  "started": "2027-01-01T23:50:00Z",
+  "seen": "2027-01-02T00:01:50Z",
+  "news": [
+   {
+    "title": "九州風神 LT360 VISION ARGB 大螢幕水冷散熱器",
+    "url": "https://m.eprice.com.tw/tech/talk/1184/5736918/1",
+    "source": "ePrice"
+   },
+   {
+    "title": "明年ASIC營收貢獻有望超越GPU！「散熱大廠」11月營收年增71.32%創歷史新高VR200水冷產品拚放量",
+    "url": "https://tw.stock.yahoo.com/news/%E6%98%8E%E5%B9%B4asic%E7%87%9F%E6%94%B6%E8%B2%A2%E7%8D%BB%E6%9C%89%E6%9C%9B%E8%B6%85%E8%B6%8Agpu-%E6%95%A3%E7%86%B1%E5%A4%A7%E5%BB%A0-11%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E71-32-%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-232000822.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "鑽石導熱是銅5倍！它搶進AI散熱商機",
+    "url": "https://www.mirrormedia.mg/external/setn_1964507",
+    "source": "鏡週刊"
+   }
+  ]
+ },
+ {
+  "title": "莒光乡",
+  "traffic": 100,
+  "started": "2027-01-01T23:50:00Z",
+  "seen": "2027-01-02T00:01:50Z",
+  "news": []
+ },
+ {
+  "title": "請告訴我今天清晨台灣東部海域規模4.9地震的最新細節與各地震度",
+  "traffic": 2000,
+  "started": "2027-01-01T23:30:00Z",
+  "seen": "2027-01-02T00:01:50Z",
+  "news": [
+   {
+    "title": "清晨4時49分台灣東部海域規模4.9地震 最大震度花蓮、雲林2級",
+    "url": "https://udn.com/news/story/7266/9975616",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "台灣東部海域清晨規模4.9地震！最大震度2級 13縣市有感",
+    "url": "https://news.tvbs.com.tw/life/4074080",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "伊朗",
+  "traffic": 200,
+  "started": "2027-01-01T23:00:00Z",
+  "seen": "2027-01-02T00:01:50Z",
+  "news": [
+   {
+    "title": "美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
+    "url": "https://udn.com/news/story/124061/9975668",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "伊朗首都等多地傳爆炸！美伊緊張局勢再升高",
+    "url": "https://tw.news.yahoo.com/%E4%BC%8A%E6%9C%97%E9%A6%96%E9%83%BD%E7%AD%89%E5%A4%9A%E5%9C%B0%E5%82%B3%E7%88%86%E7%82%B8-%E7%BE%8E%E4%BC%8A%E7%B7%8A%E5%BC%B5%E5%B1%80%E5%8B%A2%E5%86%8D%E5%8D%87%E9%AB%98-231719488.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "美若重啟攻伊 彭博：可能加劇白宮內部矛盾、緊張",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5689982",
+    "source": "自由時報"
    }
   ]
  }
