@@ -2581,7 +2581,7 @@
   "title": "santi aldama",
   "traffic": 200,
   "started": "2027-01-02T02:40:00Z",
-  "seen": "2027-01-02T03:01:51Z",
+  "seen": "2027-01-02T03:31:47Z",
   "news": [
    {
     "title": "Aldama's rise has 'been brewing' and bubbled over in past two games",
@@ -2594,7 +2594,7 @@
   "title": "mark ruffalo",
   "traffic": 200,
   "started": "2027-01-02T02:40:00Z",
-  "seen": "2027-01-02T03:01:51Z",
+  "seen": "2027-01-02T03:31:47Z",
   "news": [
    {
     "title": "'Avengers' Superhero Star Spotted at Beloved Texas Diner",
@@ -2607,7 +2607,7 @@
   "title": "punisher",
   "traffic": 1000,
   "started": "2027-01-02T02:40:00Z",
-  "seen": "2027-01-02T03:01:51Z",
+  "seen": "2027-01-02T03:31:47Z",
   "news": [
    {
     "title": "Punisher's New Rambo Redesign Is Flawless With Frank Castle's Best Marvel Art In Years",
@@ -2701,6 +2701,122 @@
    {
     "title": "Rockets bring in New Year versus Mavericks",
     "url": "https://sports.yahoo.com/nba/articles/rockets-bring-versus-mavericks-230000365.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "shia labeouf",
+  "traffic": 500,
+  "started": "2027-01-02T03:10:00Z",
+  "seen": "2027-01-02T03:31:47Z",
+  "news": [
+   {
+    "title": "Emily Blunt explains why Steven Spielberg’s unusual director’s chair doesn’t have his name on it",
+    "url": "https://ew.com/emily-blunt-says-steven-spielberg-director-chair-says-dad-on-it-12429190",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Emily Blunt Reveals the Word on Steven Spielberg’s Chair That Shia LaBeouf Mentioned in 2008",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emily-blunt-reveals-word-steven-173027673.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "keyonte george",
+  "traffic": 500,
+  "started": "2027-01-02T03:00:00Z",
+  "seen": "2027-01-02T03:31:47Z",
+  "news": [
+   {
+    "title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
+    "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
+    "source": "ESPN"
+   },
+   {
+    "title": "Knicks head coach Mike Brown ejected, held back after blown 20-point lead in win over Jazz",
+    "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-head-coach-mike-brown-ejected-held-back-after-blown-20-point-lead-in-win-over-jazz-045819365.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bahrain",
+  "traffic": 200,
+  "started": "2027-01-02T03:00:00Z",
+  "seen": "2027-01-02T03:31:47Z",
+  "news": [
+   {
+    "title": "Bahrain Warns of Potential Incoming Threat",
+    "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/bahrain-warns-of-potential-incoming-threat-pQYjvIR8ICJyd0c0n0HU",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "charlotte flair",
+  "traffic": 500,
+  "started": "2027-01-02T02:50:00Z",
+  "seen": "2027-01-02T03:31:47Z",
+  "news": [
+   {
+    "title": "Damian Priest Retains WWE US Title In New Year's Day Defense",
+    "url": "https://sports.yahoo.com/wrestling/articles/damian-priest-retains-wwe-us-013625752.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "WWE SmackDown Winners, Live Grades, Reaction and Highlights From 2027 Debut",
+    "url": "https://bleacherreport.com/articles/25551814-wwe-smackdown-winners-live-grades-reaction-and-highlights-2027-debut",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "wall street journal cuba",
+  "traffic": 5000,
+  "started": "2027-01-02T02:50:00Z",
+  "seen": "2027-01-02T03:31:47Z",
+  "news": [
+   {
+    "title": "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands",
+    "url": "https://www.wsj.com/politics/national-security/u-s-prepares-for-possible-second-round-of-cuba-strikes-renews-sweeping-demands-2532e965",
+    "source": "華爾街日報"
+   },
+   {
+    "title": "Commercial Flights Were Near Havana When U.S. Attacked Cuba, Data Shows",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "lauri markkanen",
+  "traffic": 200,
+  "started": "2027-01-02T02:50:00Z",
+  "seen": "2027-01-02T03:31:47Z",
+  "news": [
+   {
+    "title": "Jazz F Lauri Markkanen Has Entered the Top 5 in Made 3-Pointers in Franchise History",
+    "url": "https://sports.yahoo.com/nba/articles/jazz-f-lauri-markkanen-entered-130032264.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Highlights: Lauri Markkanen 24 pts | 8 reb | 1 ast | 2 stl",
+    "url": "https://www.nba.com/jazz/videos/highlights-lauri-markkanen-24-pts-8-reb-1-ast-2-stl",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "seven movie",
+  "traffic": 200,
+  "started": "2027-01-02T02:50:00Z",
+  "seen": "2027-01-02T03:31:47Z",
+  "news": [
+   {
+    "title": "Leonardo DiCaprio’s ‘Se7en’ Rival Leaves Apple TV as a Streaming Hit",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/leonardo-dicaprio-se7en-rival-leaves-120019893.html",
     "source": "Yahoo"
    }
   ]
