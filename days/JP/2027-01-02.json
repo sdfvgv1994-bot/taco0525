@@ -3100,9 +3100,9 @@
  },
  {
   "title": "芸能事務所",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2027-01-02T07:40:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": [
    {
     "title": "神田愛花がセント・フォース退社を発表、NHK退局後に12年７月から所属",
@@ -3125,7 +3125,7 @@
   "title": "タンカー",
   "traffic": 500,
   "started": "2027-01-02T07:40:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": [
    {
     "title": "イラン革命防衛隊、ペルシャ湾・オマーン湾での石油タンカー接岸を禁止",
@@ -3141,6 +3141,16 @@
     "title": "イラン、石油タンカーの「接岸禁止」 ペルシャ湾など攻撃警告",
     "url": "https://mainichi.jp/articles/20270102/k00/00m/030/077000c",
     "source": "每日新聞"
+   },
+   {
+    "title": "イラン側 タンカー接岸巡り警告",
+    "url": "https://news.yahoo.co.jp/pickup/6608562",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "アメリカの再攻撃にイラン側「復讐を果たす」 ペルシャ湾などタンカー接岸禁止に【ロンドン中継】（2027年1月2日掲載）",
+    "url": "https://news.ntv.co.jp/category/international/6aa1b5ee8e034c55934109a66585aa65",
+    "source": "日本電視台"
    }
   ]
  },
@@ -3203,6 +3213,159 @@
     "title": "iOS 27搭載機狙う攻撃キット発見",
     "url": "https://news.yahoo.co.jp/pickup/6608536",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "堺雅人",
+  "traffic": 1000,
+  "started": "2027-01-02T08:20:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "「こりゃ堺雅人もあんな顔しますわ笑」『紅白』初出場アイドルの衣装が話題「リボンデカッ！」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/e4f07706743adc1f2ec76749fe4b23a9f2176a46",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【紅白】CUTIE STREET、紅組トップバッターで堺雅人とポーズ「100億万点です」",
+    "url": "https://www.nikkansports.com/entertainment/news/202612310001948.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "ＣＵＴＩＥ ＳＴＲＥＥＴ 巨大リボン衣装で紅白彩る 堺雅人もノリノリ「かわいい」ポーズ 出来栄えは「１００億万点」",
+    "url": "https://www.daily.co.jp/gossip/2026/12/31/0021190041.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "土屋太鳳",
+  "traffic": 200,
+  "started": "2027-01-02T08:20:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "坂本九さんの妻・柏木由紀子、映画『SUKIYAKI 上を向いて歩こう』で“自分の役”演じた土屋太鳳との対面かなう 2ショットに反響「雰囲気が似てる」（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/c24ed86d4c2cc315a8d2464aab6581e72c50592f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "柏木由紀の公式インスタグラム（＠yukikashiwagi_official）から",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2027/01/01/gazo/20270101s10041000082000p.html",
+    "source": "體育日本"
+   },
+   {
+    "title": "(画像2/5) 柏木由紀子、娘2人と79歳の誕生日祝う親子3ショット公開「優雅な空間で絵になる」「親子3人とも美しすぎる」",
+    "url": "https://mdpr.jp/photo/detail/20865146",
+    "source": "Modelpress"
+   }
+  ]
+ },
+ {
+  "title": "木梨憲武",
+  "traffic": 2000,
+  "started": "2027-01-02T08:10:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "『紅白歌合戦』Ado、豪華衣装に反響「こんなの着てたんか」「北斗の拳」「デスノートのリュークみたい」",
+    "url": "https://www.oricon.co.jp/news/2503782/photo/1/",
+    "source": "ORICON"
+   },
+   {
+    "title": "【紅白】高田みづえ、42年ぶり8回目の出演で「私はピアノ」を涙ながらに熱唱",
+    "url": "https://www.chunichi.co.jp/article/1360539",
+    "source": "中日新聞"
+   },
+   {
+    "title": "「大きな体をした男性が、こんなにも恥ずかしがるのか」たった1度のデート、2億円披露宴、明石家さんまとの騒動…高田みづえ、69歳で亡くなった若嶋津との“愛の物語”（文春オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/542715364e93e96eb46353fadcc20a2a8984b2f3",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "ブリスベン",
+  "traffic": 200,
+  "started": "2027-01-02T08:10:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "テニス - ブリスベン国際",
+    "url": "https://sports.yahoo.co.jp/tennis/tournament/2027/43123/women_doubles/schedule",
+    "source": "スポーツナビ"
+   },
+   {
+    "title": "大坂なおみ 開幕戦の組合せ決定（tennis365.net）",
+    "url": "https://topics.smt.docomo.ne.jp/article/tennis365/sports/tennis365-202701_159874",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "比亜迪",
+  "traffic": 1000,
+  "started": "2027-01-02T08:10:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": []
+ },
+ {
+  "title": "wweスマックダウン",
+  "traffic": 200,
+  "started": "2027-01-02T08:10:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "【ＷＷＥ】ＮＡＲＡＫＵが電撃のスマックダウン初登場！中邑真輔＆ＫＹＯＫＩの危機に毒霧噴射（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/b6f922dfd45a39a3b98d63ac6312841c682f9b2e",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【ＷＷＥ】ＮＡＲＡＫＵが電撃のスマックダウン初登場！中邑真輔＆ＫＹＯＫＩの危機に毒霧噴射",
+    "url": "https://www.tokyo-sports.co.jp/articles/-/415161",
+    "source": "東京體育"
+   }
+  ]
+ },
+ {
+  "title": "片山さつき",
+  "traffic": 500,
+  "started": "2027-01-02T08:10:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "石原伸晃＞岸田文雄元首相を自宅に招いて“忘年会” 妻・里紗さんの手料理、お宝も公開（MANTANWEB）",
+    "url": "https://news.yahoo.co.jp/articles/4a723eaa18caf62c815e664f8426392d7bef3606",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "杉村太蔵氏が大物大臣に「20年前はこの世のものとは思えないほど性格悪いなと」直撃取材で吐露",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261231-202612310000991?page=2",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "小田ときと",
+  "traffic": 10000,
+  "started": "2027-01-02T07:50:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "岡田准一「V6以来ですよ」メンバーモノマネに反響「今でも鮮明に覚えてる」「何回見ても笑う」（モデルプレス）",
+    "url": "https://news.yahoo.co.jp/articles/5990b70640342b5750e96597d1be8e60653585e9",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "仲野太賀 子役時代に共演した岡田准一の〝イケメン行動〟告白「忘れられなかった…」（東スポWEB）",
+    "url": "https://news.yahoo.co.jp/articles/b0b8fdd4b823fd7c85d2bd233385a0a4a78b873d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ダイアン津田篤宏、さんまと念願のサシトーク実現「歴史に残る偉業を成し遂げました」",
+    "url": "https://www.nikkansports.com/entertainment/news/202701010000487.html",
+    "source": "日刊體育"
    }
   ]
  }

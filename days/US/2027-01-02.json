@@ -3368,7 +3368,7 @@
   "title": "joseph baena",
   "traffic": 200,
   "started": "2027-01-02T06:40:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": [
    {
     "title": "Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold",
@@ -3386,7 +3386,7 @@
   "title": "cuban drones",
   "traffic": 5000,
   "started": "2027-01-02T06:30:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": [
    {
     "title": "Inside the Cuban military drone facility hit by US airstrikes",
@@ -3409,7 +3409,7 @@
   "title": "mortgage loan rates today",
   "traffic": 2000,
   "started": "2027-01-02T06:30:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": []
  },
  {
@@ -3430,7 +3430,7 @@
   "title": "gofundme",
   "traffic": 100,
   "started": "2027-01-02T07:40:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": [
    {
     "title": "A GoFundMe to go to Disney World, Venmo requests for wedding guests: We're in the GOTPit (get other people to pay for it) era",
@@ -3443,14 +3443,20 @@
   "title": "doomsday leaked in hd",
   "traffic": 100,
   "started": "2027-01-02T07:30:00Z",
-  "seen": "2027-01-02T08:02:13Z",
-  "news": []
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "Opinion | Why ‘Avengers: Doomsday’ Is So Boring",
+    "url": "https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html",
+    "source": "紐約時報"
+   }
+  ]
  },
  {
   "title": "cairns taipans",
   "traffic": 200,
   "started": "2027-01-02T07:20:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": [
    {
     "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
@@ -3468,14 +3474,60 @@
   "title": "lil durk",
   "traffic": 200,
   "started": "2027-01-02T07:20:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": []
  },
  {
   "title": "maria timofeeva",
   "traffic": 100,
   "started": "2027-01-02T07:20:00Z",
-  "seen": "2027-01-02T08:02:13Z",
+  "seen": "2027-01-02T08:32:08Z",
   "news": []
+ },
+ {
+  "title": "floyd mayweather",
+  "traffic": 500,
+  "started": "2027-01-02T08:10:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+    "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight",
+    "source": "ESPN"
+   },
+   {
+    "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+    "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/",
+    "source": "富比士"
+   },
+   {
+    "title": "Why Floyd Mayweather Jr. can't win with boxing exhibition Saturday",
+    "url": "https://www.usatoday.com/story/sports/boxing/2027/01/01/floyd-mayweather-matty-floyd-fight-boxing-legacy/93420393007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "tobacco",
+  "traffic": 5000,
+  "started": "2027-01-02T08:00:00Z",
+  "seen": "2027-01-02T08:32:08Z",
+  "news": [
+   {
+    "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+    "url": "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl",
+    "source": "CNN"
+   },
+   {
+    "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/",
+    "source": "路透"
+   },
+   {
+    "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+    "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+    "source": "紐約時報"
+   }
+  ]
  }
 ]
