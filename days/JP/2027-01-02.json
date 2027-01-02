@@ -2539,7 +2539,7 @@
   "title": "アダム・バック",
   "traffic": 100,
   "started": "2027-01-02T05:50:00Z",
-  "seen": "2027-01-02T06:02:18Z",
+  "seen": "2027-01-02T06:31:39Z",
   "news": []
  },
  {
@@ -2655,5 +2655,156 @@
   "started": "2027-01-02T05:20:00Z",
   "seen": "2027-01-02T06:02:18Z",
   "news": []
+ },
+ {
+  "title": "岩田絵里奈",
+  "traffic": 200,
+  "started": "2027-01-02T06:20:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "「なんでアナウンサーなのにドラマ出てるの？」白無垢姿の元日テレ岩田絵里奈に「華やかすぎる」「フリーって大変だね」反響続々",
+    "url": "https://news.yahoo.co.jp/articles/584ccf86b4d8c3b70c713a587fabb66edfbc584e",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "伊藤龍之介",
+  "traffic": 500,
+  "started": "2027-01-02T06:10:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "「僕らだけで決断していいことじゃない」現役大学生で日本代表、伊藤龍之介が向き合う“二つのチーム”＜RS of the Year 2026＞",
+    "url": "https://news.yahoo.co.jp/articles/15df7eb4981342025bd9468938b977d1b1706353",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「W杯で日本が大会の顔に」ラグビー日本代表・ジョーンズHC",
+    "url": "https://mainichi.jp/articles/20261230/k00/00m/050/325000c",
+    "source": "每日新聞"
+   },
+   {
+    "title": "「１０番」の覚悟 神戸ＳＯ・李承信、明大ＳＯ・伊藤龍之介 ラグビーＷ杯イヤー、キックオフ",
+    "url": "https://www.asahi.com/sp/articles/photo/AS20270101000139.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "奈良岡功大",
+  "traffic": 200,
+  "started": "2027-01-02T06:10:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "【バドミントン】奈良岡功大 結婚を発表「笑顔の絶えない素敵な家庭を」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/0fb02ea862662eadcc37eaa624ec660a3ef885b8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【バドミントン】奈良岡功大 結婚を発表「笑顔の絶えない素敵な家庭を」 (2027年1月2日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33205857/",
+    "source": "livedoor"
+   },
+   {
+    "title": "【バドミントン】奈良岡功大 結婚を発表「笑顔の絶えない素敵な家庭を」",
+    "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20270102-0115",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "パクボヨン 熱愛",
+  "traffic": 200,
+  "started": "2027-01-02T06:10:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "パク・ボヨン＆コンミョン、熱愛認める 2027年初のスターカップル誕生（Kstyle）",
+    "url": "https://news.yahoo.co.jp/articles/6618210de2714b4666eb6fd19e1315dde037c3e9",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "東北道渋滞",
+  "traffic": 100,
+  "started": "2027-01-02T06:10:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "帰省先で過ごした正月「帰りたくない…」別れ惜しむ姿もUターンラッシュで福岡空港が混雑（KBC九州朝日放送）",
+    "url": "https://news.yahoo.co.jp/articles/bc584fd968d74d4ed866113533d0664ff5787521",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "さんまのまんま",
+  "traffic": 2000,
+  "started": "2027-01-02T06:00:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "さんまと口論 女優が飲んでたワインを顔面にバシャッ…戦慄のスタジオで衝撃展開「さんまのまんま」過去の名場面を陣内智則が振り返る（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/967ce1840ce0ef0e0ac5c28e7c54d2f740d0b022",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "明石家さんま「さんまのまんま」で女優にワインをかけられイラッ→とっさの機転で笑いに",
+    "url": "https://www.nikkansports.com/entertainment/news/202612310001483.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【記事全文】さんま 「ホンマでっか」収録に遅刻したワケ 蛍原徹が衝撃「そんなこといまだにあるんですか!?」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/30/articles/20261230s00041000350000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "島根スサノオマジック",
+  "traffic": 200,
+  "started": "2027-01-02T06:00:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "島根がジョーダン・ヒースとの契約解除…同日にマカドゥのインジュアリーリスト抹消を報告（バスケットボールキング）",
+    "url": "https://news.yahoo.co.jp/articles/daa8bc3d29b4fc97f96945877ec18963f715ede1",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【Bプレミア】島根スサノオマジック ジョーダン・ヒースが退団 平均ブロック数は今季リーグトップ",
+    "url": "https://www.fnn.jp/articles/-/1181265",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "ジェットブルー航空",
+  "traffic": 200,
+  "started": "2027-01-02T06:00:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": []
+ },
+ {
+  "title": "鹿島学園 サッカー メンバー",
+  "traffic": 200,
+  "started": "2027-01-02T06:00:00Z",
+  "seen": "2027-01-02T06:31:39Z",
+  "news": [
+   {
+    "title": "米子北vs鹿島学園のスターティングメンバーが発表（高校サッカードットコム）",
+    "url": "https://topics.smt.docomo.ne.jp/article/kokosoccer/sports/kokosoccer-news-57866?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch15",
+    "source": "d menu"
+   },
+   {
+    "title": "最も高いのは？ 第105回全国高校サッカー選手権、出場校の偏差値ランキング4位。県内私立トップの偏差値67！ 3年ぶりの全国出場（フットボールチャンネル）",
+    "url": "https://news.yahoo.co.jp/articles/8405b76a90abf1e33516eb2c7b21073d0414f9e0",
+    "source": "Yahoo!ニュース"
+   }
+  ]
  }
 ]
