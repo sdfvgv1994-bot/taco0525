@@ -3340,7 +3340,7 @@
   "title": "iphone 20",
   "traffic": 500,
   "started": "2027-01-02T06:10:00Z",
-  "seen": "2027-01-02T07:31:55Z",
+  "seen": "2027-01-02T08:02:13Z",
   "news": []
  },
  {
@@ -3366,9 +3366,9 @@
  },
  {
   "title": "joseph baena",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-02T06:40:00Z",
-  "seen": "2027-01-02T07:31:55Z",
+  "seen": "2027-01-02T08:02:13Z",
   "news": [
    {
     "title": "Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold",
@@ -3386,7 +3386,7 @@
   "title": "cuban drones",
   "traffic": 5000,
   "started": "2027-01-02T06:30:00Z",
-  "seen": "2027-01-02T07:31:55Z",
+  "seen": "2027-01-02T08:02:13Z",
   "news": [
    {
     "title": "Inside the Cuban military drone facility hit by US airstrikes",
@@ -3407,16 +3407,16 @@
  },
  {
   "title": "mortgage loan rates today",
-  "traffic": 500,
+  "traffic": 2000,
   "started": "2027-01-02T06:30:00Z",
-  "seen": "2027-01-02T07:31:55Z",
+  "seen": "2027-01-02T08:02:13Z",
   "news": []
  },
  {
   "title": "how many episodes in season 3 of p valley",
   "traffic": 10000,
   "started": "2027-01-02T06:20:00Z",
-  "seen": "2027-01-02T07:31:55Z",
+  "seen": "2027-01-02T08:02:13Z",
   "news": []
  },
  {
@@ -3424,6 +3424,58 @@
   "traffic": 2000,
   "started": "2027-01-02T07:00:00Z",
   "seen": "2027-01-02T07:31:55Z",
+  "news": []
+ },
+ {
+  "title": "gofundme",
+  "traffic": 100,
+  "started": "2027-01-02T07:40:00Z",
+  "seen": "2027-01-02T08:02:13Z",
+  "news": [
+   {
+    "title": "A GoFundMe to go to Disney World, Venmo requests for wedding guests: We're in the GOTPit (get other people to pay for it) era",
+    "url": "https://www.yahoo.com/lifestyle/article/a-gofundme-to-go-to-disney-world-venmo-requests-for-wedding-guests-were-in-the-gotpit-get-other-people-to-pay-for-it-era-221506201.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "doomsday leaked in hd",
+  "traffic": 100,
+  "started": "2027-01-02T07:30:00Z",
+  "seen": "2027-01-02T08:02:13Z",
+  "news": []
+ },
+ {
+  "title": "cairns taipans",
+  "traffic": 200,
+  "started": "2027-01-02T07:20:00Z",
+  "seen": "2027-01-02T08:02:13Z",
+  "news": [
+   {
+    "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+    "url": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo",
+    "source": "BBC"
+   },
+   {
+    "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+    "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "lil durk",
+  "traffic": 200,
+  "started": "2027-01-02T07:20:00Z",
+  "seen": "2027-01-02T08:02:13Z",
+  "news": []
+ },
+ {
+  "title": "maria timofeeva",
+  "traffic": 100,
+  "started": "2027-01-02T07:20:00Z",
+  "seen": "2027-01-02T08:02:13Z",
   "news": []
  }
 ]
