@@ -3802,7 +3802,7 @@
   "title": "ap",
   "traffic": 100,
   "started": "2027-01-02T11:20:00Z",
-  "seen": "2027-01-02T11:32:05Z",
+  "seen": "2027-01-02T12:01:52Z",
   "news": [
    {
     "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
@@ -3813,6 +3813,11 @@
     "title": "Mike Waltz Pushes Back on Iran Question ahead of First Day at White House",
     "url": "https://www.newsweek.com/mike-waltz-pushes-back-on-iran-question-ahead-of-first-day-at-white-house-12911039",
     "source": "Newsweek"
+   },
+   {
+    "title": "Democratic ‘blue tsunami’ sends ‘unvetted’ lawmakers to Congress next week — including one who had to Google his salary",
+    "url": "https://nypost.com/2026/12/27/us-news/democratic-blue-tsunami-sends-unvetted-lawmakers-to-congress-next-week-including-one-who-had-to-google-his-salary/",
+    "source": "紐約郵報"
    }
   ]
  },
@@ -3820,7 +3825,7 @@
   "title": "xbox games",
   "traffic": 200,
   "started": "2027-01-02T11:10:00Z",
-  "seen": "2027-01-02T11:32:05Z",
+  "seen": "2027-01-02T12:01:52Z",
   "news": [
    {
     "title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
@@ -3831,10 +3836,16 @@
  },
  {
   "title": "reuters",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-02T11:10:00Z",
-  "seen": "2027-01-02T11:32:05Z",
-  "news": []
+  "seen": "2027-01-02T12:01:52Z",
+  "news": [
+   {
+    "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
+    "url": "https://apnews.com/article/netherlands-fireworks-ban-new-year-2c926c1f5ce75e47b445e3892659d885",
+    "source": "美聯社"
+   }
+  ]
  },
  {
   "title": "collision",
@@ -3894,6 +3905,105 @@
     "title": "Items belonging to Upstate serial killer Todd Kohlhepp up for auction",
     "url": "https://www.yahoo.com/news/videos/items-belonging-upstate-serial-killer-233817588.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "brow",
+  "traffic": 10000,
+  "started": "2027-01-02T11:40:00Z",
+  "seen": "2027-01-02T12:01:52Z",
+  "news": [
+   {
+    "title": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
+    "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
+    "source": "ESPN"
+   },
+   {
+    "title": "Warriors GM Dunleavy rips Kristaps Porziņģis for ‘lowbrow move,’ Porziņģis fires back",
+    "url": "https://www.nbcsports.com/nba/news/warriors-gm-dunleavy-rips-kristaps-porzingis-for-lowbrow-move-porzingis-fires-back",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Warriors' Dunleavy Slams Kristaps Porzingis for 'Low-Brow Move,' NBA Vet Responds to Viral Video",
+    "url": "https://bleacherreport.com/articles/25551863-warriors-dunleavy-slams-kristaps-porzingis-low-brow-move-nba-vet-responds-viral-video",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "brighton vs man utd",
+  "traffic": 2000,
+  "started": "2027-01-02T11:40:00Z",
+  "seen": "2027-01-02T12:01:52Z",
+  "news": [
+   {
+    "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t",
+    "source": "BBC"
+   },
+   {
+    "title": "Brighton vs. Man Utd—Preview, Predictions: Red Devils Resurgence Tested by High-Flying Seagulls",
+    "url": "https://www.si.com/soccer/brighton-vs-man-utd-preview-predictions-1-2-27",
+    "source": "運動畫刊"
+   }
+  ]
+ },
+ {
+  "title": "cagliari - genoa",
+  "traffic": 200,
+  "started": "2027-01-02T11:40:00Z",
+  "seen": "2027-01-02T12:01:52Z",
+  "news": []
+ },
+ {
+  "title": "cagliari vs genoa",
+  "traffic": 200,
+  "started": "2027-01-02T11:20:00Z",
+  "seen": "2027-01-02T12:01:52Z",
+  "news": [
+   {
+    "title": "Cagliari vs Genoa: Italian Serie A stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/c6vgg10w5wnwt",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "pittsburgh",
+  "traffic": 2000,
+  "started": "2027-01-02T11:20:00Z",
+  "seen": "2027-01-02T12:01:52Z",
+  "news": []
+ },
+ {
+  "title": "bbc news",
+  "traffic": 1000,
+  "started": "2027-01-02T11:10:00Z",
+  "seen": "2027-01-02T12:01:52Z",
+  "news": [
+   {
+    "title": "David Miliband: 2027 'shaping up to be year of living dangerously'",
+    "url": "https://www.bbc.com/news/articles/cr8661pglw9go",
+    "source": "BBC"
+   },
+   {
+    "title": "Benitez appointed new Ipswich boss",
+    "url": "https://www.bbc.com/sport/football/articles/c9m22yp3gm28o",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "ben shelton",
+  "traffic": 200,
+  "started": "2027-01-02T11:00:00Z",
+  "seen": "2027-01-02T12:01:52Z",
+  "news": [
+   {
+    "title": "Coco Gauff And Ben Shelton Lead Team USA’s Bid For Third United Cup",
+    "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/",
+    "source": "富比士"
    }
   ]
  }
