@@ -229,9 +229,9 @@
  },
  {
   "title": "水冷",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-01T23:50:00Z",
-  "seen": "2027-01-02T01:01:59Z",
+  "seen": "2027-01-02T01:31:56Z",
   "news": [
    {
     "title": "九州風神 LT360 VISION ARGB 大螢幕水冷散熱器",
@@ -315,9 +315,9 @@
  },
  {
   "title": "公鹿對 76人",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T00:20:00Z",
-  "seen": "2027-01-02T01:01:59Z",
+  "seen": "2027-01-02T01:31:56Z",
   "news": [
    {
     "title": "NBA 1/2賽程》連假必看詹皇復出秀！76人客場vs公鹿期盼中止連敗",
@@ -328,9 +328,9 @@
  },
  {
   "title": "暫停交易",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2027-01-02T00:00:00Z",
-  "seen": "2027-01-02T01:01:59Z",
+  "seen": "2027-01-02T01:31:56Z",
   "news": []
  },
  {
@@ -381,9 +381,9 @@
  },
  {
   "title": "火箭對獨行俠",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T00:50:00Z",
-  "seen": "2027-01-02T01:01:59Z",
+  "seen": "2027-01-02T01:31:56Z",
   "news": [
    {
     "title": "NBA運彩分析》1/2 獨行俠傷兵滿營 火箭能否強勢終結3連敗？",
@@ -401,21 +401,74 @@
   "title": "活塞對魔術",
   "traffic": 200,
   "started": "2027-01-02T00:50:00Z",
-  "seen": "2027-01-02T01:01:59Z",
+  "seen": "2027-01-02T01:31:56Z",
   "news": []
  },
  {
   "title": "ja'kobi gillespie",
   "traffic": 100,
   "started": "2027-01-02T00:50:00Z",
-  "seen": "2027-01-02T01:01:59Z",
+  "seen": "2027-01-02T01:31:56Z",
   "news": []
  },
  {
   "title": "暴龍對快艇",
   "traffic": 200,
   "started": "2027-01-02T00:30:00Z",
-  "seen": "2027-01-02T01:01:59Z",
+  "seen": "2027-01-02T01:31:56Z",
+  "news": []
+ },
+ {
+  "title": "高盛",
+  "traffic": 200,
+  "started": "2027-01-02T01:10:00Z",
+  "seen": "2027-01-02T01:31:56Z",
+  "news": [
+   {
+    "title": "高盛喊台積電5000元！科技股估值殺至近10年低點 4大外資揭2027年AI布局、3大商機浮現",
+    "url": "https://tw.stock.yahoo.com/news/%E9%AB%98%E7%9B%9B%E5%96%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB5000%E5%85%83-%E7%A7%91%E6%8A%80%E8%82%A1%E4%BC%B0%E5%80%BC%E6%AE%BA%E8%87%B3%E8%BF%9110%E5%B9%B4%E4%BD%8E%E9%BB%9E-4%E5%A4%A7%E5%A4%96%E8%B3%87%E6%8F%AD2027%E5%B9%B4ai%E5%B8%83%E5%B1%80-3%E5%A4%A7%E5%95%86%E6%A9%9F%E6%B5%AE%E7%8F%BE-231500206.html",
+    "source": "Yahoo股市"
+   },
+   {
+    "title": "看好台積電營收續揚！ 陳重銘揭「3大利多」：有望年增38%",
+    "url": "https://fnc.ebc.net.tw/fncnews/headline/225662",
+    "source": "東森"
+   },
+   {
+    "title": "「買台積電較辛苦一點」！分析師曝最快獲利時間 短期恐難賺錢",
+    "url": "https://finance.ettoday.net/news/3295280",
+    "source": "ETtoday"
+   }
+  ]
+ },
+ {
+  "title": "家家",
+  "traffic": 100,
+  "started": "2027-01-02T00:00:00Z",
+  "seen": "2027-01-02T01:31:56Z",
+  "news": [
+   {
+    "title": "才離開相信音樂！家家暴瘦一圈變這樣 網驚：認不出來",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5689443",
+    "source": "自由時報"
+   },
+   {
+    "title": "差點認不出是家家！離開相信音樂後首度曬近照精緻V字臉被指神似關穎、溫嵐| 時尚名人",
+    "url": "https://style.udn.com/style/story/8065/9974601?from=udn-fashioniconnews_ch2002",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "家家離開相信音樂後明顯瘦了！麋先生聖皓暖喊「我們都在」！",
+    "url": "https://www.juksy.com/article/162629",
+    "source": "JUKSY"
+   }
+  ]
+ },
+ {
+  "title": "加密貨幣",
+  "traffic": 100,
+  "started": "2027-01-01T23:50:00Z",
+  "seen": "2027-01-02T01:31:56Z",
   "news": []
  }
 ]
