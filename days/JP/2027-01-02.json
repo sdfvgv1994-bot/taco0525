@@ -4620,9 +4620,9 @@
  },
  {
   "title": "西村優菜",
-  "traffic": 1000,
+  "traffic": 2000,
   "started": "2027-01-02T12:50:00Z",
-  "seen": "2027-01-02T13:02:01Z",
+  "seen": "2027-01-02T13:31:48Z",
   "news": [
    {
     "title": "西村優菜は晴れ着、佐久間朱莉は初詣で大吉 女子プロたちが年末年始のごあいさつ（ゴルフ総合サイト ALBA Net）",
@@ -4762,6 +4762,136 @@
     "title": "【紅白】杏里、30年ぶりのステージに「とても懐かしい。うれしい。来年も戻ってきます」",
     "url": "https://www.nikkansports.com/entertainment/news/202612310002262.html",
     "source": "日刊體育"
+   }
+  ]
+ },
+ {
+  "title": "追突",
+  "traffic": 200,
+  "started": "2027-01-02T13:20:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": [
+   {
+    "title": "バイクを86歳男性が運転する車が次々とはねる 1人死亡1人大けが 東京・足立区",
+    "url": "https://news.tv-asahi.co.jp/news_society/articles/000559124.html",
+    "source": "朝日電視台"
+   },
+   {
+    "title": "GS待ち車列に車が追突 2人死傷",
+    "url": "https://news.yahoo.co.jp/pickup/6608394",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ガソリンスタンド待ちの車列に軽ワゴン追突、2人死傷 東京・足立区 [東京都]",
+    "url": "https://www.asahi.com/articles/ASVD0532FVD0UEFT00LM.html",
+    "source": "朝日新聞"
+   }
+  ]
+ },
+ {
+  "title": "女子プロゴルファー",
+  "traffic": 200,
+  "started": "2027-01-02T13:20:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": []
+ },
+ {
+  "title": "atm",
+  "traffic": 500,
+  "started": "2027-01-02T13:20:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": [
+   {
+    "title": "能代市でコンビニＡＴＭを奪い逃走 男を窃盗の疑いで逮捕（秋田朝日放送）",
+    "url": "https://news.yahoo.co.jp/articles/39797ad8e15ad338b9edab1e08237a2d56425414",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "1月3日",
+  "traffic": 100,
+  "started": "2027-01-02T13:20:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": []
+ },
+ {
+  "title": "岩隈久志",
+  "traffic": 100,
+  "started": "2027-01-02T13:20:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": [
+   {
+    "title": "岩隈久志氏、長女の結婚を報告「見守っていきたい」 妻まどかさんも「幸せな家庭を築いてほしい」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/d6baa9eac1c15bff44e681cfe9b55ac9e163776f",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "岩隈久志氏の妻・まどかさん 夫＆1男3女との晴れ着姿の幸せ家族ショット「よろしくお願いいたします」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2027/01/01/kiji/20270101s00041000119000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "飯田将成",
+  "traffic": 500,
+  "started": "2027-01-02T13:10:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": [
+   {
+    "title": "年商40億円のBDファイター、有馬記念で“爆勝ち”「家ぐらい買えますね」 飯田将成も衝撃「やばい」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/3d3d53bd45842e6fd6ec72b27cc0e44e7f4f96a9",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "備蓄",
+  "traffic": 200,
+  "started": "2027-01-02T13:10:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": [
+   {
+    "title": "「国家の命運をかけた戦いになる」500mlペットボトル168本、アルファ米84袋…4人家族の場合125キロの備蓄が必要に 防災庁が水や食料など“1週間分”の備蓄を発足初日に緊急要請【2026年の注目記事】（静岡放送（SBS））",
+    "url": "https://news.yahoo.co.jp/articles/9e4b2bbcb2504ec5bd9b0a6752391286cafeeae4",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "災害時こそ「いつもの味」を 沖縄で必要な食の備蓄は",
+    "url": "https://www.fnn.jp/articles/-/1180607",
+    "source": "FNN"
+   }
+  ]
+ },
+ {
+  "title": "女子プロゴルフ",
+  "traffic": 500,
+  "started": "2027-01-02T13:00:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": [
+   {
+    "title": "スカートの下を履き忘れ…「失敗でした」 人気女子ゴルファーがまさかの告白「えっ、どこで…」“怪我の功名”も（THE ANSWER）",
+    "url": "https://news.yahoo.co.jp/articles/d4dc1304aa212f5c0417e3e224d533fe3ed2d0e7",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "佐々木主浩",
+  "traffic": 200,
+  "started": "2027-01-02T13:00:00Z",
+  "seen": "2027-01-02T13:31:48Z",
+  "news": [
+   {
+    "title": "山本昌氏が挙げた日本を代表する投手に推したい選手は？（ベースボールキング）",
+    "url": "https://news.yahoo.co.jp/articles/f28c629900f99fe6b9d9331e2b338c9d9c14f980",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "山本昌氏が挙げた日本を代表する投手に推したい選手は？",
+    "url": "https://news.livedoor.com/article/detail/33204458/",
+    "source": "livedoor"
    }
   ]
  }
