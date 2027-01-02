@@ -2823,14 +2823,24 @@
  },
  {
   "title": "paul george",
-  "traffic": 500,
+  "traffic": 1000,
   "started": "2027-01-02T03:40:00Z",
-  "seen": "2027-01-02T04:02:19Z",
+  "seen": "2027-01-02T04:32:15Z",
   "news": [
    {
     "title": "Paul George scores the first bucket of the game",
     "url": "https://www.nba.com/watch/video/paul-george-scores-the-first-bucket-of-the-game-17?plsrc=nba&collection=paul-george",
     "source": "NBA"
+   },
+   {
+    "title": "Did the Boston Celtics rob the 76ers again with the Jaylen Brown - Paul George trade?",
+    "url": "https://celticswire.usatoday.com/story/sports/nba/celtics/2026/12/31/did-the-celtics-rob-the-76ers-again-with-the-brown-george-trade/93443806007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+    "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
+    "source": "CBS Sports"
    }
   ]
  },
@@ -2838,7 +2848,7 @@
   "title": "megan fox",
   "traffic": 2000,
   "started": "2027-01-02T03:40:00Z",
-  "seen": "2027-01-02T04:02:19Z",
+  "seen": "2027-01-02T04:32:15Z",
   "news": [
    {
     "title": "Sharna Burgess Posts Rare Pics of Brian Austin Green, Megan Fox's Kids",
@@ -2965,6 +2975,108 @@
     "title": "After 18 Years, Spider-Man: Brand New Day Finally Perfects The Entire Point Of The MCU",
     "url": "https://www.yahoo.com/entertainment/movies/articles/18-years-spider-man-brand-120021432.html",
     "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "celtics",
+  "traffic": 10000,
+  "started": "2027-01-02T04:10:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": [
+   {
+    "title": "Utah Jazz vs. Boston Celtics - 1st Quarter Highlights",
+    "url": "https://www.nba.com/watch/video/utah-jazz-vs-boston-celtics-1st-quarter-highlights-2?plsrc=nba&collection=paul-george",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "mike pompeo",
+  "traffic": 200,
+  "started": "2027-01-02T04:00:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": [
+   {
+    "title": "Pompeo defends Trump bypassing Congress ahead of Cuba strikes",
+    "url": "https://www.yahoo.com/news/videos/pompeo-defends-trump-bypassing-congress-163558324.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "stranger things",
+  "traffic": 1000,
+  "started": "2027-01-02T04:00:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": []
+ },
+ {
+  "title": "nicholas hoult",
+  "traffic": 200,
+  "started": "2027-01-02T04:00:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": [
+   {
+    "title": "Nicholas Hoult’s sons get a sweet surprise from the Los Angeles Lakers in rare photos",
+    "url": "https://ew.com/nicholas-hoult-sons-get-los-angeles-lakers-surprise-rare-photos-12434807",
+    "source": "Entertainment Weekly"
+   },
+   {
+    "title": "Nicholas Hoult’s 2 Sons Surprised by Los Angeles Lakers’ Luka Dončić Before Recent Home Game in Rare Photo",
+    "url": "https://people.com/nicholas-hoult-sons-surprised-by-luka-doncic-rare-photo-12434340",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "elle fanning",
+  "traffic": 1000,
+  "started": "2027-01-02T03:50:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": [
+   {
+    "title": "Elle Fanning's 2026 Recap Is All About Her and Dakota's Sisterly Bond",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/elle-fannings-2026-recap-her-190610323.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "baron corbin",
+  "traffic": 1000,
+  "started": "2027-01-02T03:50:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": [
+   {
+    "title": "Charlotte Flair Wins WWE US Title, Watch Match from Huge Surprise on SmackDown",
+    "url": "https://bleacherreport.com/articles/25551995-charlotte-flair-wins-wwe-us-title-watch-match-huge-surprise-smackdown",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Damian Priest Retains WWE US Title In New Year's Day Defense",
+    "url": "https://sports.yahoo.com/wrestling/articles/damian-priest-retains-wwe-us-013625752.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "the town",
+  "traffic": 200,
+  "started": "2027-01-02T03:50:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": []
+ },
+ {
+  "title": "zaccharie risacher",
+  "traffic": 200,
+  "started": "2027-01-02T03:50:00Z",
+  "seen": "2027-01-02T04:32:15Z",
+  "news": [
+   {
+    "title": "Mavericks, Hawks both in a better place after ‘cyborg’ Zaccharie Risacher trade - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7900699/2027/01/01/zaccharie-risacher-mavericks-hawks-trade-nba/",
+    "source": "紐約時報"
    }
   ]
  }
