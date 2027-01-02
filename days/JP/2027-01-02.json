@@ -2809,9 +2809,9 @@
  },
  {
   "title": "仲野太賀",
-  "traffic": 2000,
+  "traffic": 5000,
   "started": "2027-01-02T06:50:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": [
    {
     "title": "“689トリオ”の公式だけでしか見られない対談も！「SUKIYAKI 上を向いて歩こう」スペシャルパフォーマンス＆楽曲配信",
@@ -2834,7 +2834,7 @@
   "title": "藤田敦史",
   "traffic": 2000,
   "started": "2027-01-02T06:50:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": [
    {
     "title": "【箱根駅伝】駒澤大が9年ぶりシード落ちの危機 往路で5分53秒差 往路シード圏外から復路で挽回は過去8大会続く",
@@ -2850,14 +2850,24 @@
     "title": "駒大、序盤苦戦…ルーキー鈴木大翔が2人抜きも、3区終え14位 2021、23年総合V、19年から9年連続シードの名門が…【箱根駅伝】",
     "url": "https://www.chunichi.co.jp/article/1360817",
     "source": "中日新聞"
+   },
+   {
+    "title": "シード落ち危機、名門・駒大に何があったのか？ 直前にエース格ら数人が…藤田監督「諦めたら終わり」 10位と5分54秒差で復路へ（THE ANSWER）",
+    "url": "https://news.yahoo.co.jp/articles/79363d838864102504b1294d6307c45a17952edd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【箱根駅伝】誤算の駒大、３０年ぶり復路一斉スタートに 発熱で往路見送ったエース・桑田駿介を復路で起用へ…９年ぶりシード落ち危機、往路１４位",
+    "url": "https://hochi.news/articles/20270102-OHT1T51200.html",
+    "source": "體育報知"
    }
   ]
  },
  {
   "title": "カイル・タッカー",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T06:50:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": [
    {
     "title": "ド軍との390億円契約…たった1年で「すでに大きな間違い」 米誌酷評「最悪のシーズン」（Full-Count）",
@@ -2868,13 +2878,18 @@
  },
  {
   "title": "馬",
-  "traffic": 200,
+  "traffic": 2000,
   "started": "2027-01-02T06:50:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": [
    {
     "title": "【JRA】規制薬物投与馬の出走取消許可 出馬投票締切後、管理調教師が気付く（中日スポーツ）",
     "url": "https://news.yahoo.co.jp/articles/0494965992685bdc31dafeb327353f3d6ee561a2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "オニャンコポン除外、昨年覇者カラマティアノスなど18頭が出走へ／日刊スポーツ賞中山金杯",
+    "url": "https://news.yahoo.co.jp/articles/1df8d4bb311410df46c0448a7a2cbb06da228ce3",
     "source": "Yahoo!ニュース"
    }
   ]
@@ -2957,6 +2972,129 @@
     "title": "イラン側 タンカー接岸巡り警告",
     "url": "https://news.yahoo.co.jp/pickup/6608562",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "それスノ",
+  "traffic": 200,
+  "started": "2027-01-02T07:20:00Z",
+  "seen": "2027-01-02T07:31:55Z",
+  "news": [
+   {
+    "title": "Snow Man佐久間大介、今夜放送『それスノ』特番欠席もアピール「メンバーがめっちゃ頑張ってます!!!!!!!!」（オリコン）",
+    "url": "https://news.yahoo.co.jp/articles/153a5ab7005ff8272f6bc1110972678338b9aec2",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "［それスノ］“約1年ぶりの参戦”目黒蓮、宮舘涼太とペアで強敵相手に大奮闘 新春フレンドパークで“パジェロ”復活",
+    "url": "https://mainichi.jp/articles/20270102/orc/00m/200/040000c",
+    "source": "每日新聞"
+   }
+  ]
+ },
+ {
+  "title": "木梨憲武のスポーツking",
+  "traffic": 200,
+  "started": "2027-01-02T07:20:00Z",
+  "seen": "2027-01-02T07:31:55Z",
+  "news": [
+   {
+    "title": "『紅白歌合戦』Ado、豪華衣装に反響「こんなの着てたんか」「北斗の拳」「デスノートのリュークみたい」",
+    "url": "https://www.oricon.co.jp/news/2503782/photo/1/",
+    "source": "ORICON"
+   },
+   {
+    "title": "【紅白】藤井 風の“兄”が出演していた 本人は反響に驚き…ネット「似てると思ったら」「カッコ良かったです！」（ENCOUNT）",
+    "url": "https://news.yahoo.co.jp/articles/8398c1ecabc6dd26f23140f363d1cd1621348de0",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "30年ぶりの杏里さんがシティポップ熱唱 42年ぶりの高田みづえさんは天国の夫に歌声 紅白歌合戦速報⑧",
+    "url": "https://www.sankei.com/article/20261231-UDAOODAOKROUBPFX3NJA5TPCA4/",
+    "source": "產經新聞"
+   }
+  ]
+ },
+ {
+  "title": "レバンガ北海道",
+  "traffic": 500,
+  "started": "2027-01-02T07:10:00Z",
+  "seen": "2027-01-02T07:31:55Z",
+  "news": [
+   {
+    "title": "【B.PREMIER：レバンガ北海道対宇都宮ブレックス】好調な富永を擁する北海道を宇都宮がディフェンスでどうスローダウンさせるか（J SPORTS）",
+    "url": "https://news.yahoo.co.jp/articles/5268f265c86e1917e57fc01c70a0db24906433f5",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "佐藤浩市",
+  "traffic": 10000,
+  "started": "2027-01-02T07:00:00Z",
+  "seen": "2027-01-02T07:31:55Z",
+  "news": [
+   {
+    "title": "「ツーショット最高です」「栗須さんと山王社長」ロイヤルファミリー主演俳優の投稿にファン歓喜",
+    "url": "https://www.nikkansports.com/keiba/news/202612310000346.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "妻夫木聡が佐藤浩市と肩を組んで恍惚とした顔を見せる忘年会カラオケショット披露！「ファンファーレ歌ってるのかな」「ロイヤルファミリー最高」「続編が見たい」（THE FIRST TIMES）",
+    "url": "https://news.yahoo.co.jp/articles/41ab3fa7f3fb6a23deb36bf63689ecf50d8d71a7",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "妻夫木聡、超大物俳優との忘年会で満面の笑み！肩を組んでカラオケを楽しむ姿に「このツーショット最高」「素敵な関係」",
+    "url": "https://topics.smt.docomo.ne.jp/article/dailynewsonline/entertainment/dailynewsonline-3131297",
+    "source": "d menu"
+   }
+  ]
+ },
+ {
+  "title": "さんま",
+  "traffic": 10000,
+  "started": "2027-01-02T07:00:00Z",
+  "seen": "2027-01-02T07:31:55Z",
+  "news": [
+   {
+    "title": "さんまと口論 女優が飲んでたワインを顔面にバシャッ…戦慄のスタジオで衝撃展開「さんまのまんま」過去の名場面を陣内智則が振り返る（デイリースポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/967ce1840ce0ef0e0ac5c28e7c54d2f740d0b022",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "明石家さんま「さんまのまんま」で女優にワインをかけられイラッ→とっさの機転で笑いに",
+    "url": "https://www.nikkansports.com/entertainment/news/202612310001483.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【記事全文】さんま 「ホンマでっか」収録に遅刻したワケ 蛍原徹が衝撃「そんなこといまだにあるんですか!?」",
+    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/30/articles/20261230s00041000350000c.html",
+    "source": "體育日本"
+   }
+  ]
+ },
+ {
+  "title": "奈良岡功大結婚",
+  "traffic": 500,
+  "started": "2027-01-02T06:50:00Z",
+  "seen": "2027-01-02T07:31:55Z",
+  "news": [
+   {
+    "title": "【バドミントン】エース奈良岡功大が結婚 妻の手を握る写真公開「笑顔の絶えない素敵な家庭を」",
+    "url": "https://www.nikkansports.com/sports/photonews/photonews_nsInc_202701020000921-0.html",
+    "source": "日刊體育"
+   },
+   {
+    "title": "【バドミントン】奈良岡功大 結婚を発表「笑顔の絶えない素敵な家庭を」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/0fb02ea862662eadcc37eaa624ec660a3ef885b8",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "【バドミントン】エース奈良岡功大が結婚 妻の手を握る写真公開「笑顔の絶えない素敵な家庭を」",
+    "url": "https://topics.smt.docomo.ne.jp/article/nikkansports/sports/f-sp-tp0-270102-202701020000921",
+    "source": "d menu"
    }
   ]
  }

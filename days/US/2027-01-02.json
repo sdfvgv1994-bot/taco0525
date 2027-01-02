@@ -3302,14 +3302,14 @@
   "title": "hayden christensen",
   "traffic": 2000,
   "started": "2027-01-02T05:30:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": []
  },
  {
   "title": "superbad",
   "traffic": 1000,
   "started": "2027-01-02T05:30:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": [
    {
     "title": "Hilary Duff Reveals the Most ‘Emotional’ Part of Her Year Ahead of New Year’s Rockin’ Eve Performance (Exclusive)",
@@ -3338,9 +3338,9 @@
  },
  {
   "title": "iphone 20",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T06:10:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": []
  },
  {
@@ -3354,21 +3354,21 @@
   "title": "rosario dawson",
   "traffic": 2000,
   "started": "2027-01-02T05:30:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": []
  },
  {
   "title": "in a world full of zombies i'm the only one who doesn't get attacked",
   "traffic": 1000,
   "started": "2027-01-02T05:20:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": []
  },
  {
   "title": "joseph baena",
   "traffic": 100,
   "started": "2027-01-02T06:40:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": [
    {
     "title": "Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold",
@@ -3386,7 +3386,7 @@
   "title": "cuban drones",
   "traffic": 5000,
   "started": "2027-01-02T06:30:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": [
    {
     "title": "Inside the Cuban military drone facility hit by US airstrikes",
@@ -3407,16 +3407,23 @@
  },
  {
   "title": "mortgage loan rates today",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T06:30:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": []
  },
  {
   "title": "how many episodes in season 3 of p valley",
   "traffic": 10000,
   "started": "2027-01-02T06:20:00Z",
-  "seen": "2027-01-02T07:02:16Z",
+  "seen": "2027-01-02T07:31:55Z",
+  "news": []
+ },
+ {
+  "title": "insurance",
+  "traffic": 2000,
+  "started": "2027-01-02T07:00:00Z",
+  "seen": "2027-01-02T07:31:55Z",
   "news": []
  }
 ]
