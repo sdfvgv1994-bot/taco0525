@@ -2576,5 +2576,133 @@
     "source": "Yahoo"
    }
   ]
+ },
+ {
+  "title": "santi aldama",
+  "traffic": 200,
+  "started": "2027-01-02T02:40:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "Aldama's rise has 'been brewing' and bubbled over in past two games",
+    "url": "https://www.nba.com/mavs/news/aldamas-rise-has-been-brewing-and-bubbled-over-in-past-two-games",
+    "source": "NBA"
+   }
+  ]
+ },
+ {
+  "title": "mark ruffalo",
+  "traffic": 200,
+  "started": "2027-01-02T02:40:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "'Avengers' Superhero Star Spotted at Beloved Texas Diner",
+    "url": "https://www.yahoo.com/news/videos/avengers-superhero-star-spotted-beloved-042209794.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "punisher",
+  "traffic": 1000,
+  "started": "2027-01-02T02:40:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "Punisher's New Rambo Redesign Is Flawless With Frank Castle's Best Marvel Art In Years",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/punishers-rambo-redesign-flawless-frank-172421025.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "television show",
+  "traffic": 2000,
+  "started": "2027-01-02T02:30:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "A new 'Baywatch,' Season 3 of 'The Pitt' and more TV coming in January",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6095106/tv-2027-the-pitt-baywatch-neuromancer",
+    "source": "NPR"
+   },
+   {
+    "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+    "url": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
+    "source": "Deadline"
+   }
+  ]
+ },
+ {
+  "title": "u.s. cuba",
+  "traffic": 5000,
+  "started": "2027-01-02T02:30:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "Inside the Cuban military drone facility hit by US airstrikes",
+    "url": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam",
+    "source": "CNN"
+   },
+   {
+    "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+    "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+    "source": "路透"
+   }
+  ]
+ },
+ {
+  "title": "charlize theron",
+  "traffic": 500,
+  "started": "2027-01-02T02:30:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": []
+ },
+ {
+  "title": "collin murray boyles",
+  "traffic": 500,
+  "started": "2027-01-02T02:20:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "Raptors' Collin Murray-Boyles: Exits to locker room Friday",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/raptors-collin-murray-boyles-exits-to-locker-room-friday/",
+    "source": "CBS Sports"
+   }
+  ]
+ },
+ {
+  "title": "bradley cooper",
+  "traffic": 1000,
+  "started": "2027-01-02T02:20:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": []
+ },
+ {
+  "title": "c-130",
+  "traffic": 200,
+  "started": "2027-01-02T02:20:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "US Air Force seeks new crashworthy seat kits for C-130J Super Hercules fleet",
+    "url": "https://www.yahoo.com/news/us/articles/us-air-force-seeks-crashworthy-045639389.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "rockets",
+  "traffic": 5000,
+  "started": "2027-01-02T02:00:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "Rockets bring in New Year versus Mavericks",
+    "url": "https://sports.yahoo.com/nba/articles/rockets-bring-versus-mavericks-230000365.html",
+    "source": "Yahoo"
+   }
+  ]
  }
 ]

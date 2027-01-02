@@ -478,9 +478,9 @@
  },
  {
   "title": "台南",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-02T01:50:00Z",
-  "seen": "2027-01-02T02:28:38Z",
+  "seen": "2027-01-02T03:01:51Z",
   "news": [
    {
     "title": "台南帥警爆紅！網友神出哥哥也是高顏值男神",
@@ -491,6 +491,21 @@
     "title": "台南跨年最吸睛！190帥警爆紅 一票網友歪樓「不小心多等紅燈」",
     "url": "https://news.ltn.com.tw/news/society/breakingnews/5689477",
     "source": "自由時報"
+   },
+   {
+    "title": "台南市場驚見「川流貪食蛇」！何時合體陳亭妃拜票？王義川幽默回應",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%A0%B4%E9%A9%9A%E8%A6%8B-%E5%B7%9D%E6%B5%81%E8%B2%AA%E9%A3%9F%E8%9B%87-%E4%BD%95%E6%99%82%E5%90%88%E9%AB%94%E9%99%B3%E4%BA%AD%E5%A6%83%E6%8B%9C%E7%A5%A8-%E7%8E%8B%E7%BE%A9%E5%B7%9D%E5%B9%BD%E9%BB%98%E5%9B%9E%E6%87%89-020736895.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "（影）王義川忙到沒空上政論節目 點名沈伯洋：真的很辛酸欸",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5689958",
+    "source": "自由時報"
+   },
+   {
+    "title": "李中岑聲明不選立委 國民黨蔡宗豪願挑戰王義川：收到兵單就出戰",
+    "url": "https://udn.com/news/story/6656/9975337",
+    "source": "聯合新聞網"
    }
   ]
  },
@@ -498,7 +513,7 @@
   "title": "傅子純",
   "traffic": 100,
   "started": "2027-01-02T01:40:00Z",
-  "seen": "2027-01-02T02:28:38Z",
+  "seen": "2027-01-02T03:01:51Z",
   "news": []
  },
  {
@@ -528,7 +543,7 @@
   "title": "章孝嚴",
   "traffic": 500,
   "started": "2027-01-02T01:30:00Z",
-  "seen": "2027-01-02T02:28:38Z",
+  "seen": "2027-01-02T03:01:51Z",
   "news": [
    {
     "title": "兩蔣移靈尊重家族？她揪「這段往事」酸爆蔣萬安：再等22年嗎？",
@@ -566,9 +581,110 @@
  },
  {
   "title": "爵士對塞爾提克",
+  "traffic": 500,
+  "started": "2027-01-02T02:00:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": []
+ },
+ {
+  "title": "顏婉儒",
+  "traffic": 100,
+  "started": "2027-01-02T02:50:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "73歲蘇治芬再披戰袍、盼一年後交棒！張景森：值得民進黨後輩學習",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690049",
+    "source": "自由時報"
+   },
+   {
+    "title": "雲林山線立委補選藍營誰出戰 李明哲表態了",
+    "url": "https://today.line.me/tw/v3/article/3NX7NRB",
+    "source": "LINE TODAY"
+   },
+   {
+    "title": "藍營誰戰蘇治芬？前議員愛女顏婉儒獲黨徵詢 父證實：1/2回國",
+    "url": "https://www.nownews.com/news/6905007",
+    "source": "NOWnews"
+   }
+  ]
+ },
+ {
+  "title": "黃敏惠",
+  "traffic": 100,
+  "started": "2027-01-02T02:30:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "藍營立委補選陣容公布 嘉市黃敏惠、彰化魏平政 台中禮讓白營吳皇昇",
+    "url": "https://udn.com/news/story/125103/9975716",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "藍白又分裂了！國民黨8立委補選人選出爐",
+    "url": "https://tw.news.yahoo.com/%E8%97%8D%E7%99%BD%E5%8F%88%E5%88%86%E8%A3%82%E4%BA%86-%E5%9C%8B%E6%B0%91%E9%BB%A88%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8%E4%BA%BA%E9%81%B8%E5%87%BA%E7%88%90-005947558.html",
+    "source": "Yahoo新聞"
+   },
+   {
+    "title": "昨晚才預告「重大宣布」林家興今：挺吳皇昇推「藍白合典範」選立委",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690104",
+    "source": "自由時報"
+   }
+  ]
+ },
+ {
+  "title": "吳品叡",
+  "traffic": 100,
+  "started": "2027-01-02T02:10:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": []
+ },
+ {
+  "title": "樸寶英",
   "traffic": 200,
   "started": "2027-01-02T02:00:00Z",
-  "seen": "2027-01-02T02:28:38Z",
+  "seen": "2027-01-02T03:01:51Z",
   "news": []
+ },
+ {
+  "title": "孔明",
+  "traffic": 5000,
+  "started": "2027-01-02T01:30:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "D社元旦情侶遲到1天終於來了！朴寶英、孔明談姐弟戀 約會全被拍",
+    "url": "https://www.nownews.com/news/6905495",
+    "source": "NOWnews"
+   },
+   {
+    "title": "快訊／D社出手！今年首對明星情侶誕生 朴寶英秘戀孔明約會全被拍",
+    "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4074109",
+    "source": "TVBS"
+   }
+  ]
+ },
+ {
+  "title": "玻璃",
+  "traffic": 200,
+  "started": "2027-01-02T01:20:00Z",
+  "seen": "2027-01-02T03:01:51Z",
+  "news": [
+   {
+    "title": "張凌赫摘面紗封神！溫柔獻唱「玻璃」收視飆破2.95% 網暈：帥到想按暫停",
+    "url": "https://stars.udn.com/star/story/10089/9975139",
+    "source": "聯合新聞網"
+   },
+   {
+    "title": "張凌赫跨年演出「這裝扮」超帥奪收視冠軍 《蘭香如故》譚松韻合唱劉學義洩「熱戀鐵證」掀暴動",
+    "url": "https://www.upmedia.mg/tw/popularity/chinese-dramas/278339",
+    "source": "上報"
+   },
+   {
+    "title": "曾沛慈昨晚登湖南衛視跨年開唱！張凌赫29歲生日趕彩排，《蘭香如故》CP同台！",
+    "url": "https://www.juksy.com/article/162846",
+    "source": "JUKSY"
+   }
+  ]
  }
 ]
