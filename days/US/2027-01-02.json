@@ -3933,9 +3933,9 @@
  },
  {
   "title": "brighton vs man utd",
-  "traffic": 2000,
+  "traffic": 10000,
   "started": "2027-01-02T11:40:00Z",
-  "seen": "2027-01-02T12:01:52Z",
+  "seen": "2027-01-02T12:32:00Z",
   "news": [
    {
     "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
@@ -3946,6 +3946,16 @@
     "title": "Brighton vs. Man Utd—Preview, Predictions: Red Devils Resurgence Tested by High-Flying Seagulls",
     "url": "https://www.si.com/soccer/brighton-vs-man-utd-preview-predictions-1-2-27",
     "source": "運動畫刊"
+   },
+   {
+    "title": "Brighton vs Man United LIVE: Premier League score, updates and commentary",
+    "url": "https://www.espn.com/football/story/_/id/50943851/brighton-hove-albion-manchester-united-live-premier-league-updates",
+    "source": "ESPN"
+   },
+   {
+    "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+    "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+    "source": "衛報"
    }
   ]
  },
@@ -4006,5 +4016,118 @@
     "source": "富比士"
    }
   ]
+ },
+ {
+  "title": "rayo vallecano - atlético madrid",
+  "traffic": 1000,
+  "started": "2027-01-02T12:10:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": [
+   {
+    "title": "How to watch Atletico Madrid vs. Rayo Vallecano in the U.S.: TV channel and streaming options for January 2",
+    "url": "https://www.nytimes.com/athletic/7903239/2027/01/02/atletico-madrid-vs-rayo-vallecano-stream-how-to-watch-la-liga-jan-2/",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Atlético Madrid name squad for city derby at Rayo Vallecano",
+    "url": "https://sports.yahoo.com/soccer/articles/atl-tico-madrid-name-squad-201431721.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "snow",
+  "traffic": 10000,
+  "started": "2027-01-02T12:10:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": [
+   {
+    "title": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard",
+    "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+    "source": "CBS News"
+   },
+   {
+    "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+    "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "raul cimas",
+  "traffic": 200,
+  "started": "2027-01-02T12:10:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": []
+ },
+ {
+  "title": "mark harmon",
+  "traffic": 100,
+  "started": "2027-01-02T12:00:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": []
+ },
+ {
+  "title": "travel warning",
+  "traffic": 100,
+  "started": "2027-01-02T12:00:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": [
+   {
+    "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
+    "url": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "galaxy s27 ultra leaked cost",
+  "traffic": 100,
+  "started": "2027-01-02T12:00:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": []
+ },
+ {
+  "title": "weight loss",
+  "traffic": 100,
+  "started": "2027-01-02T12:00:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": [
+   {
+    "title": "I’m a weight loss doctor. Here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+    "url": "https://www.cnn.com/2027/01/01/health/weight-loss-myths-wellness",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "rafa benitez",
+  "traffic": 200,
+  "started": "2027-01-02T11:50:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": [
+   {
+    "title": "Benitez appointed as Ipswich boss",
+    "url": "https://www.bbc.com/sport/football/articles/c9m22yp3gm28o",
+    "source": "BBC"
+   },
+   {
+    "title": "Ipswich Town appoint Rafael Benitez as new manager",
+    "url": "https://www.espn.com/football/story/_/id/50944002/ipswich-town-appoint-rafael-benitez-new-manager",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+    "url": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "fencing",
+  "traffic": 100,
+  "started": "2027-01-02T11:50:00Z",
+  "seen": "2027-01-02T12:32:00Z",
+  "news": []
  }
 ]
