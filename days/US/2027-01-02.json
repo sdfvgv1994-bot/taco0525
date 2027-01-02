@@ -3430,7 +3430,7 @@
   "title": "gofundme",
   "traffic": 100,
   "started": "2027-01-02T07:40:00Z",
-  "seen": "2027-01-02T09:02:39Z",
+  "seen": "2027-01-02T09:31:52Z",
   "news": [
    {
     "title": "A GoFundMe to go to Disney World, Venmo requests for wedding guests: We're in the GOTPit (get other people to pay for it) era",
@@ -3511,7 +3511,7 @@
   "title": "tobacco",
   "traffic": 5000,
   "started": "2027-01-02T08:00:00Z",
-  "seen": "2027-01-02T09:02:39Z",
+  "seen": "2027-01-02T09:31:52Z",
   "news": [
    {
     "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
@@ -3539,14 +3539,14 @@
   "title": "paul giamatti",
   "traffic": 100,
   "started": "2027-01-02T08:50:00Z",
-  "seen": "2027-01-02T09:02:39Z",
+  "seen": "2027-01-02T09:31:52Z",
   "news": []
  },
  {
   "title": "karbala",
   "traffic": 200,
   "started": "2027-01-02T08:40:00Z",
-  "seen": "2027-01-02T09:02:39Z",
+  "seen": "2027-01-02T09:31:52Z",
   "news": [
    {
     "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
@@ -3587,12 +3587,80 @@
   "title": "marlon",
   "traffic": 100,
   "started": "2027-01-02T08:30:00Z",
-  "seen": "2027-01-02T09:02:39Z",
+  "seen": "2027-01-02T09:31:52Z",
   "news": [
    {
     "title": "From Marlon Brando to Cliff Booth, Casa Vega Remains Hollywood’s Favorite Hideaway",
     "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/casa-vega-marlon-brando-cliff-booth-70th-anniversary-1236787358/",
     "source": "好萊塢報導者"
+   }
+  ]
+ },
+ {
+  "title": "newark liberty international airport",
+  "traffic": 100,
+  "started": "2027-01-02T09:10:00Z",
+  "seen": "2027-01-02T09:31:52Z",
+  "news": []
+ },
+ {
+  "title": "jiri lehecka",
+  "traffic": 100,
+  "started": "2027-01-02T09:00:00Z",
+  "seen": "2027-01-02T09:31:52Z",
+  "news": []
+ },
+ {
+  "title": "justin bieber",
+  "traffic": 200,
+  "started": "2027-01-02T09:00:00Z",
+  "seen": "2027-01-02T09:31:52Z",
+  "news": [
+   {
+    "title": "Justin Bieber Shoves Photographer in New Year's Eve Video",
+    "url": "https://www.tmz.com/2027/01/01/justin-bieber-pushes-photographer-on-new-years-eve/",
+    "source": "TMZ"
+   },
+   {
+    "title": "Justin Bieber shoves photographer during New Year’s Eve confrontation after dinner with wife Hailey",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-bieber-shoves-photographer-during-214228258.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "blade",
+  "traffic": 100,
+  "started": "2027-01-02T09:00:00Z",
+  "seen": "2027-01-02T09:31:52Z",
+  "news": [
+   {
+    "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+    "url": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+    "source": "Polygon"
+   }
+  ]
+ },
+ {
+  "title": "mayweather fight",
+  "traffic": 500,
+  "started": "2027-01-02T08:50:00Z",
+  "seen": "2027-01-02T09:31:52Z",
+  "news": [
+   {
+    "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+    "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight",
+    "source": "ESPN"
+   },
+   {
+    "title": "Floyd Mayweather vs. Matty Floyd live results, round-by-round updates, ring walks for today's fight",
+    "url": "https://sports.yahoo.com/boxing/live/floyd-mayweather-vs-matty-floyd-live-results-round-by-round-updates-ring-walks-for-todays-fight-090000224.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+    "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/",
+    "source": "富比士"
    }
   ]
  }
