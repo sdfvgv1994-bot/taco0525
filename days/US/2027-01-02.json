@@ -1915,5 +1915,146 @@
     "source": "CNN"
    }
   ]
+ },
+ {
+  "title": "gang of eight",
+  "traffic": 500,
+  "started": "2027-01-02T00:10:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": [
+   {
+    "title": "Rubio suggests democracy is the endgame goal in Cuba",
+    "url": "https://www.cnn.com/2026/12/29/politics/video/rubio-suggests-democracy-is-the-endgame-goal-in-cuba-digvid",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "oil prices today",
+  "traffic": 500,
+  "started": "2027-01-02T00:10:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": [
+   {
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "url": "https://www.bbc.com/news/articles/cv4gg681zw37o",
+    "source": "BBC"
+   },
+   {
+    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+    "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+    "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+    "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "battlestate games spt legal action",
+  "traffic": 200,
+  "started": "2027-01-02T00:10:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": []
+ },
+ {
+  "title": "76ers vs bucks",
+  "traffic": 10000,
+  "started": "2027-01-02T00:00:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": [
+   {
+    "title": "Warriors 106-105 Rockets (Dec 30, 2026) Final Score",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors",
+    "source": "ESPN"
+   },
+   {
+    "title": "Thunder 116-104 Bucks (Dec 29, 2026) Final Score",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910216/bucks-thunder",
+    "source": "ESPN"
+   },
+   {
+    "title": "Hawks 112-111 Bulls (Dec 29, 2026) Final Score",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910211/bulls-hawks",
+    "source": "ESPN"
+   }
+  ]
+ },
+ {
+  "title": "cuba strikes",
+  "traffic": 2000,
+  "started": "2027-01-02T00:00:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": [
+   {
+    "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+    "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+    "source": "衛報"
+   },
+   {
+    "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+    "url": "https://apnews.com/article/cuba-us-strikes-shipyard-c92542bfcca78420620fc92a6e3bb33a",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "ohio state buckeyes football",
+  "traffic": 1000,
+  "started": "2027-01-02T00:00:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": []
+ },
+ {
+  "title": "truth social",
+  "traffic": 500,
+  "started": "2027-01-02T00:00:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": [
+   {
+    "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
+    "url": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/",
+    "source": "TIME"
+   },
+   {
+    "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
+    "url": "https://www.cnn.com/2026/12/29/politics/trump-truth-social-likely-unconstitutional",
+    "source": "CNN"
+   }
+  ]
+ },
+ {
+  "title": "tom brady fernando mendoza card",
+  "traffic": 500,
+  "started": "2027-01-02T00:00:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": [
+   {
+    "title": "Tom Brady pledges to make ultra rare Fernando Mendoza card the most valuable of all-time",
+    "url": "https://www.foxnews.com/outkick-sports/tom-brady-pledges-make-ultra-rare-fernando-mendoza-card-most-valuable-all-time",
+    "source": "Fox News"
+   },
+   {
+    "title": "Tom Brady Posts Photo of 1-of-1 Fernando Mendoza Card After Purchase, Hypes Raiders QB",
+    "url": "https://bleacherreport.com/articles/25551917-tom-brady-posts-photo-1-1-fernando-mendoza-card-after-purchase-hypes-raiders-qb",
+    "source": "Bleacher Report"
+   }
+  ]
+ },
+ {
+  "title": "kristen welker",
+  "traffic": 200,
+  "started": "2027-01-02T00:00:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": []
+ },
+ {
+  "title": "notre dame coach faith conversion",
+  "traffic": 10000,
+  "started": "2027-01-01T23:50:00Z",
+  "seen": "2027-01-02T00:32:02Z",
+  "news": []
  }
 ]
