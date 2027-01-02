@@ -3598,9 +3598,9 @@
  },
  {
   "title": "newark liberty international airport",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-02T09:10:00Z",
-  "seen": "2027-01-02T10:32:03Z",
+  "seen": "2027-01-02T11:01:48Z",
   "news": []
  },
  {
@@ -3666,9 +3666,9 @@
  },
  {
   "title": "us embassy",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T09:40:00Z",
-  "seen": "2027-01-02T10:32:03Z",
+  "seen": "2027-01-02T11:01:48Z",
   "news": [
    {
     "title": "U.S. Embassy in Riyadh Is Hit",
@@ -3691,21 +3691,106 @@
   "title": "石油",
   "traffic": 100,
   "started": "2027-01-02T09:30:00Z",
-  "seen": "2027-01-02T10:32:03Z",
+  "seen": "2027-01-02T11:01:48Z",
   "news": []
  },
  {
   "title": "coco gauff",
   "traffic": 200,
   "started": "2027-01-02T09:20:00Z",
-  "seen": "2027-01-02T10:32:03Z",
-  "news": []
+  "seen": "2027-01-02T11:01:48Z",
+  "news": [
+   {
+    "title": "Coco Gauff And Ben Shelton Lead Team USA’s Bid For Third United Cup",
+    "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/",
+    "source": "富比士"
+   }
+  ]
  },
  {
   "title": "bobby fischer",
   "traffic": 100,
   "started": "2027-01-02T09:20:00Z",
-  "seen": "2027-01-02T10:32:03Z",
+  "seen": "2027-01-02T11:01:48Z",
   "news": []
+ },
+ {
+  "title": "sydney fc",
+  "traffic": 100,
+  "started": "2027-01-02T10:30:00Z",
+  "seen": "2027-01-02T11:01:48Z",
+  "news": [
+   {
+    "title": "Sydney vs Brisbane Roar: A-League Men stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cwe88vy523ydt",
+    "source": "BBC"
+   }
+  ]
+ },
+ {
+  "title": "la habana",
+  "traffic": 100,
+  "started": "2027-01-02T10:20:00Z",
+  "seen": "2027-01-02T11:01:48Z",
+  "news": []
+ },
+ {
+  "title": "ai chat",
+  "traffic": 500,
+  "started": "2027-01-02T10:20:00Z",
+  "seen": "2027-01-02T11:01:48Z",
+  "news": [
+   {
+    "title": "AI Companies Face Backlash Over Mishandling of User Data",
+    "url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356",
+    "source": "華爾街日報"
+   },
+   {
+    "title": "Anthropic's privacy problem just hit Wall Street",
+    "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Anthropic's data scandal grows as more tracking tools surface",
+    "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+    "source": "Axios"
+   }
+  ]
+ },
+ {
+  "title": "michelle randolph",
+  "traffic": 100,
+  "started": "2027-01-02T10:00:00Z",
+  "seen": "2027-01-02T11:01:48Z",
+  "news": [
+   {
+    "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
+    "url": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
+    "source": "Fox News"
+   }
+  ]
+ },
+ {
+  "title": "chuck schumer",
+  "traffic": 5000,
+  "started": "2027-01-02T09:50:00Z",
+  "seen": "2027-01-02T11:01:48Z",
+  "news": [
+   {
+    "title": "Massive Strikes and an Unclear End Game",
+    "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+    "source": "紐約時報"
+   },
+   {
+    "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days",
+    "url": "https://www.cnn.com/2027/01/01/politics/democrats-congress-iran-war-trump",
+    "source": "CNN"
+   },
+   {
+    "title": "The road back to war: Inside Trump's decision to strike Iran again",
+    "url": "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war",
+    "source": "Axios"
+   }
+  ]
  }
 ]
