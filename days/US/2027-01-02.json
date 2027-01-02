@@ -3423,14 +3423,14 @@
   "title": "insurance",
   "traffic": 2000,
   "started": "2027-01-02T07:00:00Z",
-  "seen": "2027-01-02T07:31:55Z",
+  "seen": "2027-01-02T09:02:39Z",
   "news": []
  },
  {
   "title": "gofundme",
   "traffic": 100,
   "started": "2027-01-02T07:40:00Z",
-  "seen": "2027-01-02T08:32:08Z",
+  "seen": "2027-01-02T09:02:39Z",
   "news": [
    {
     "title": "A GoFundMe to go to Disney World, Venmo requests for wedding guests: We're in the GOTPit (get other people to pay for it) era",
@@ -3456,7 +3456,7 @@
   "title": "cairns taipans",
   "traffic": 200,
   "started": "2027-01-02T07:20:00Z",
-  "seen": "2027-01-02T08:32:08Z",
+  "seen": "2027-01-02T09:02:39Z",
   "news": [
    {
     "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
@@ -3474,14 +3474,14 @@
   "title": "lil durk",
   "traffic": 200,
   "started": "2027-01-02T07:20:00Z",
-  "seen": "2027-01-02T08:32:08Z",
+  "seen": "2027-01-02T09:02:39Z",
   "news": []
  },
  {
   "title": "maria timofeeva",
   "traffic": 100,
   "started": "2027-01-02T07:20:00Z",
-  "seen": "2027-01-02T08:32:08Z",
+  "seen": "2027-01-02T09:02:39Z",
   "news": []
  },
  {
@@ -3511,7 +3511,7 @@
   "title": "tobacco",
   "traffic": 5000,
   "started": "2027-01-02T08:00:00Z",
-  "seen": "2027-01-02T08:32:08Z",
+  "seen": "2027-01-02T09:02:39Z",
   "news": [
    {
     "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
@@ -3527,6 +3527,72 @@
     "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
     "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
     "source": "紐約時報"
+   },
+   {
+    "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+    "url": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3",
+    "source": "美聯社"
+   }
+  ]
+ },
+ {
+  "title": "paul giamatti",
+  "traffic": 100,
+  "started": "2027-01-02T08:50:00Z",
+  "seen": "2027-01-02T09:02:39Z",
+  "news": []
+ },
+ {
+  "title": "karbala",
+  "traffic": 200,
+  "started": "2027-01-02T08:40:00Z",
+  "seen": "2027-01-02T09:02:39Z",
+  "news": [
+   {
+    "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+    "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/",
+    "source": "路透"
+   },
+   {
+    "title": "Iraq Says Attacks Hit Baghdad, Three Other Provinces",
+    "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-says-attacks-hit-baghdad-three-other-provinces-1OKNSs4UNmnt1s5ZiXUe",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "floyd mayweather fight",
+  "traffic": 500,
+  "started": "2027-01-02T08:40:00Z",
+  "seen": "2027-01-02T09:02:39Z",
+  "news": [
+   {
+    "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+    "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight",
+    "source": "ESPN"
+   },
+   {
+    "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+    "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/",
+    "source": "富比士"
+   },
+   {
+    "title": "Why Floyd Mayweather Jr. can't win with boxing exhibition Saturday",
+    "url": "https://www.usatoday.com/story/sports/boxing/2027/01/01/floyd-mayweather-matty-floyd-fight-boxing-legacy/93420393007/",
+    "source": "USA Today"
+   }
+  ]
+ },
+ {
+  "title": "marlon",
+  "traffic": 100,
+  "started": "2027-01-02T08:30:00Z",
+  "seen": "2027-01-02T09:02:39Z",
+  "news": [
+   {
+    "title": "From Marlon Brando to Cliff Booth, Casa Vega Remains Hollywood’s Favorite Hideaway",
+    "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/casa-vega-marlon-brando-cliff-booth-70th-anniversary-1236787358/",
+    "source": "好萊塢報導者"
    }
   ]
  }
