@@ -3539,14 +3539,14 @@
   "title": "paul giamatti",
   "traffic": 200,
   "started": "2027-01-02T08:50:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": []
  },
  {
   "title": "karbala",
   "traffic": 500,
   "started": "2027-01-02T08:40:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": [
    {
     "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
@@ -3600,21 +3600,21 @@
   "title": "newark liberty international airport",
   "traffic": 100,
   "started": "2027-01-02T09:10:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": []
  },
  {
   "title": "jiri lehecka",
-  "traffic": 100,
+  "traffic": 200,
   "started": "2027-01-02T09:00:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": []
  },
  {
   "title": "justin bieber",
   "traffic": 200,
   "started": "2027-01-02T09:00:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": [
    {
     "title": "Justin Bieber Shoves Photographer in New Year's Eve Video",
@@ -3632,7 +3632,7 @@
   "title": "blade",
   "traffic": 100,
   "started": "2027-01-02T09:00:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": [
    {
     "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
@@ -3668,7 +3668,7 @@
   "title": "us embassy",
   "traffic": 200,
   "started": "2027-01-02T09:40:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": [
    {
     "title": "U.S. Embassy in Riyadh Is Hit",
@@ -3679,6 +3679,11 @@
     "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
     "url": "https://www.reuters.com/world/middle-east/us-embassy-riyadh-is-hit-no-casualties-wsj-reports-2027-01-02/",
     "source": "路透"
+   },
+   {
+    "title": "US Embassy in Saudi Arabia Targeted After Attacks on Iran",
+    "url": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
+    "source": "彭博"
    }
   ]
  },
@@ -3686,21 +3691,21 @@
   "title": "石油",
   "traffic": 100,
   "started": "2027-01-02T09:30:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": []
  },
  {
   "title": "coco gauff",
   "traffic": 200,
   "started": "2027-01-02T09:20:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": []
  },
  {
   "title": "bobby fischer",
   "traffic": 100,
   "started": "2027-01-02T09:20:00Z",
-  "seen": "2027-01-02T10:02:06Z",
+  "seen": "2027-01-02T10:32:03Z",
   "news": []
  }
 ]
