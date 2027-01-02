@@ -3218,14 +3218,14 @@
   "title": "fundraiser",
   "traffic": 1000,
   "started": "2027-01-02T05:10:00Z",
-  "seen": "2027-01-02T05:32:05Z",
+  "seen": "2027-01-02T06:02:18Z",
   "news": []
  },
  {
   "title": "heath ledger",
   "traffic": 500,
   "started": "2027-01-02T05:10:00Z",
-  "seen": "2027-01-02T05:32:05Z",
+  "seen": "2027-01-02T06:02:18Z",
   "news": [
    {
     "title": "Heath Ledger Signed His Will at 24 and Left Everything to His Parents and Sisters. His Daughter Was Born Two Years Later, and He Never Changed It",
@@ -3236,16 +3236,16 @@
  },
  {
   "title": "phoenix weather",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T05:10:00Z",
-  "seen": "2027-01-02T05:32:05Z",
+  "seen": "2027-01-02T06:02:18Z",
   "news": []
  },
  {
   "title": "holger rune",
   "traffic": 200,
   "started": "2027-01-02T05:00:00Z",
-  "seen": "2027-01-02T05:32:05Z",
+  "seen": "2027-01-02T06:02:18Z",
   "news": [
    {
     "title": "Holger Rune Leaves Nike for Fila: Inside the $35M Deal",
@@ -3258,7 +3258,7 @@
   "title": "jumanji cast",
   "traffic": 200,
   "started": "2027-01-02T05:00:00Z",
-  "seen": "2027-01-02T05:32:05Z",
+  "seen": "2027-01-02T06:02:18Z",
   "news": [
    {
     "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
@@ -3271,11 +3271,16 @@
   "title": "derrick white",
   "traffic": 200,
   "started": "2027-01-02T05:00:00Z",
-  "seen": "2027-01-02T05:32:05Z",
+  "seen": "2027-01-02T06:02:18Z",
   "news": [
    {
     "title": "Derrick White on what it was like for the Boston Celtics to play in the NBA Cup",
     "url": "https://sports.yahoo.com/nba/articles/derrick-white-boston-celtics-play-211058713.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Celtics Guard Derrick White Pledged $2 Million to Colorado Basketball and Took on New Advisory Role",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/celtics-guard-derrick-white-pledged-160000087.html",
     "source": "Yahoo"
    }
   ]
@@ -3284,11 +3289,49 @@
   "title": "jimmy fallon",
   "traffic": 200,
   "started": "2027-01-02T04:50:00Z",
-  "seen": "2027-01-02T05:32:05Z",
+  "seen": "2027-01-02T06:02:18Z",
   "news": [
    {
     "title": "Ryan Gosling Brought His Dog, George, with Him to Movie Sets for Years. The Pup’s Mohawk Even Stole the Show on Jimmy Fallon",
     "url": "https://people.com/ryan-gosling-s-late-dog-george-sported-a-show-stealing-mohawk-on-jimmy-fallon-in-2011-12427667",
+    "source": "People"
+   }
+  ]
+ },
+ {
+  "title": "hayden christensen",
+  "traffic": 2000,
+  "started": "2027-01-02T05:30:00Z",
+  "seen": "2027-01-02T06:02:18Z",
+  "news": []
+ },
+ {
+  "title": "superbad",
+  "traffic": 1000,
+  "started": "2027-01-02T05:30:00Z",
+  "seen": "2027-01-02T06:02:18Z",
+  "news": [
+   {
+    "title": "Hilary Duff Reveals the Most ‘Emotional’ Part of Her Year Ahead of New Year’s Rockin’ Eve Performance (Exclusive)",
+    "url": "https://people.com/hilary-duff-reveals-most-emotional-part-of-her-year-ahead-of-new-years-rockin-eve-performance-exclusive-12391124",
+    "source": "People"
+   },
+   {
+    "title": "Hilary Duff is joined by none other than McLovin from ‘Superbad’ for New Year’s Eve performance",
+    "url": "https://ew.com/hilary-duff-joined-by-superbad-star-mclovin-for-new-years-performance-12438275",
+    "source": "Entertainment Weekly"
+   }
+  ]
+ },
+ {
+  "title": "chris evans",
+  "traffic": 1000,
+  "started": "2027-01-02T05:20:00Z",
+  "seen": "2027-01-02T06:02:18Z",
+  "news": [
+   {
+    "title": "Chris Evans Shares the Biggest Way the Holidays Have Changed Since Welcoming Daughter Alma (Exclusive)",
+    "url": "https://people.com/chris-evans-holidays-changed-since-welcoming-daughter-alma-exclusive-12427372",
     "source": "People"
    }
   ]
