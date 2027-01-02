@@ -3089,12 +3089,22 @@
   "title": "justin timberlake",
   "traffic": 2000,
   "started": "2027-01-02T04:40:00Z",
-  "seen": "2027-01-02T05:02:44Z",
+  "seen": "2027-01-02T05:32:05Z",
   "news": [
    {
     "title": "Robbie Williams Wants to Match the Justin Timberlake Album That ‘Bombed.’ It Charted 39 Spots Above His U.S. Best",
     "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/robbie-williams-wants-match-justin-000056100.html",
     "source": "Yahoo"
+   },
+   {
+    "title": "Jessica Biel Reportedly ‘Encouraging’ Justin Timberlake to Contact Britney Spears After Report He Hasn’t ‘Reached Out’ to Say ‘Sorry’",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/jessica-biel-reportedly-encouraging-justin-183854638.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Britney Spears wishes fans ‘happy holidays’ as she remembers ‘being young, dumb, and in love’ on Christmas",
+    "url": "https://ew.com/britney-spears-remembers-being-young-dumb-in-love-holiday-message-12415066",
+    "source": "Entertainment Weekly"
    }
   ]
  },
@@ -3102,14 +3112,14 @@
   "title": "landman season 3",
   "traffic": 2000,
   "started": "2027-01-02T04:40:00Z",
-  "seen": "2027-01-02T05:02:44Z",
+  "seen": "2027-01-02T05:32:05Z",
   "news": []
  },
  {
   "title": "綾瀬はるか",
   "traffic": 200,
   "started": "2027-01-02T04:40:00Z",
-  "seen": "2027-01-02T05:02:44Z",
+  "seen": "2027-01-02T05:32:05Z",
   "news": []
  },
  {
@@ -3201,6 +3211,85 @@
     "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
     "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
     "source": "衛報"
+   }
+  ]
+ },
+ {
+  "title": "fundraiser",
+  "traffic": 1000,
+  "started": "2027-01-02T05:10:00Z",
+  "seen": "2027-01-02T05:32:05Z",
+  "news": []
+ },
+ {
+  "title": "heath ledger",
+  "traffic": 500,
+  "started": "2027-01-02T05:10:00Z",
+  "seen": "2027-01-02T05:32:05Z",
+  "news": [
+   {
+    "title": "Heath Ledger Signed His Will at 24 and Left Everything to His Parents and Sisters. His Daughter Was Born Two Years Later, and He Never Changed It",
+    "url": "https://finance.yahoo.com/small-business/articles/heath-ledger-signed-24-left-102812649.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "phoenix weather",
+  "traffic": 200,
+  "started": "2027-01-02T05:10:00Z",
+  "seen": "2027-01-02T05:32:05Z",
+  "news": []
+ },
+ {
+  "title": "holger rune",
+  "traffic": 200,
+  "started": "2027-01-02T05:00:00Z",
+  "seen": "2027-01-02T05:32:05Z",
+  "news": [
+   {
+    "title": "Holger Rune Leaves Nike for Fila: Inside the $35M Deal",
+    "url": "https://sports.yahoo.com/tennis/articles/holger-rune-leaves-nike-fila-221853298.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jumanji cast",
+  "traffic": 200,
+  "started": "2027-01-02T05:00:00Z",
+  "seen": "2027-01-02T05:32:05Z",
+  "news": [
+   {
+    "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+    "source": "好萊塢報導者"
+   }
+  ]
+ },
+ {
+  "title": "derrick white",
+  "traffic": 200,
+  "started": "2027-01-02T05:00:00Z",
+  "seen": "2027-01-02T05:32:05Z",
+  "news": [
+   {
+    "title": "Derrick White on what it was like for the Boston Celtics to play in the NBA Cup",
+    "url": "https://sports.yahoo.com/nba/articles/derrick-white-boston-celtics-play-211058713.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "jimmy fallon",
+  "traffic": 200,
+  "started": "2027-01-02T04:50:00Z",
+  "seen": "2027-01-02T05:32:05Z",
+  "news": [
+   {
+    "title": "Ryan Gosling Brought His Dog, George, with Him to Movie Sets for Years. The Pup’s Mohawk Even Stole the Show on Jimmy Fallon",
+    "url": "https://people.com/ryan-gosling-s-late-dog-george-sported-a-show-stealing-mohawk-on-jimmy-fallon-in-2011-12427667",
+    "source": "People"
    }
   ]
  }
