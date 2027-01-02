@@ -2030,9 +2030,9 @@
  },
  {
   "title": "木村拓哉",
-  "traffic": 200,
+  "traffic": 500,
   "started": "2027-01-02T04:20:00Z",
-  "seen": "2027-01-02T04:32:15Z",
+  "seen": "2027-01-02T05:02:44Z",
   "news": [
    {
     "title": "木村拓哉、初めての〝職人体験〟その所作に絶賛の声「なにやってもすげー」「これがカリスマなんだろうな」",
@@ -2043,6 +2043,11 @@
     "title": "木村拓哉、初めての握りを「素晴らしい」と絶賛されるも講師の一貫に「悔しいな。こんなに違うんだな」",
     "url": "https://mdpr.jp/news/detail/4902509",
     "source": "Modelpress"
+   },
+   {
+    "title": "木村拓哉YouTubeが3周年「900万超え」のお化けコンテンツに！ 視聴者に刺さる唯一無二の“キムタクらしさ”",
+    "url": "https://news.livedoor.com/topics/detail/33199055/",
+    "source": "livedoor"
    }
   ]
  },
@@ -2192,6 +2197,172 @@
     "title": "980万円のトヨタ「GRMNカローラ」登場の陰で総額400万円台後半へ！ 受注停止の「GRカローラ」前期中古が買い得な理由",
     "url": "https://news.yahoo.co.jp/articles/919837ab85dfc14b22b7e45377dcc7fa57ee569c",
     "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "エクスプロイトキット",
+  "traffic": 10000,
+  "started": "2027-01-02T04:50:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "iOS 27搭載iPhoneを狙う攻撃キット「d0wnp0ur」発見 サイト訪問者で実験（CNET Japan）",
+    "url": "https://news.yahoo.co.jp/articles/dee2b3155cd65481b9f0e84e63dbcd83518864bb",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "箱根駅伝予選会 2026",
+  "traffic": 1000,
+  "started": "2027-01-02T04:50:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "関東学生連合・小川博之監督「オープン参加でも、本気で戦うことで見えるものがある」…自信を持って走りに集中",
+    "url": "https://www.yomiuri.co.jp/hakone-ekiden/news/20261231-GYT1T00099/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "関東学連で挑む箱根路…単身ケニア渡航の慶応大・成沢翔英と、元球児で一橋大初の有川紘樹の歩み",
+    "url": "https://www.tokyo-np.co.jp/article/536116",
+    "source": "東京新聞"
+   },
+   {
+    "title": "今年の「箱根駅伝」で関東学生連合チームがとんでもなく期待されているわけ #エキスパートトピ（堀井憲一郎） - エキスパート",
+    "url": "https://news.yahoo.co.jp/expert/articles/87e4df26c607ef1e94df391d3c650ebb215c6536",
+    "source": "Yahoo!ニュース"
+   }
+  ]
+ },
+ {
+  "title": "徳光和夫",
+  "traffic": 200,
+  "started": "2027-01-02T04:50:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "徳光和夫 裏番組の総合司会外れるも紅白歌合戦は見られず 紅白の変容に「昔のザ・ベストテン風に」（スポニチアネックス）",
+    "url": "https://news.yahoo.co.jp/articles/c1cd59559abefba63149b55d9fc70bab8a4a592d",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "「こんなに大みそかが楽しい」…テレ東系「年忘れにっぽんの歌」大改革「秘話」…徳光和夫さん「ラジオ生放送」で絶賛「演出グループに若い女性のディレクターが」",
+    "url": "https://www.yomiuri.co.jp/culture/hochi/20270102064-OHT1T51032/",
+    "source": "讀賣新聞"
+   },
+   {
+    "title": "「やっぱりこの3人並んだ写真がDAISUKI‼」ヒデちゃん、直ちゃん、あっこちゃんのスリーショットにファン感動「この時代に観れるなんて」",
+    "url": "https://www.chunichi.co.jp/article/1360786",
+    "source": "中日新聞"
+   }
+  ]
+ },
+ {
+  "title": "ロシアの経済",
+  "traffic": 200,
+  "started": "2027-01-02T04:50:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": []
+ },
+ {
+  "title": "箱根駅伝棄権",
+  "traffic": 2000,
+  "started": "2027-01-02T04:40:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "【箱根駅伝事件簿】史上最短の棄権 2区で大エースが涙、監督の制止振り切るも…歴史に残るドラマ（THE ANSWER）",
+    "url": "https://news.yahoo.co.jp/articles/78655bca32d4812b7d075ad863b7457498ed29cc",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "ドコモ、「第103回箱根駅伝」で通信対策強化 5G設備を増強、d払いでの応援施策も",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+    "source": "Impress Watch"
+   }
+  ]
+ },
+ {
+  "title": "八戸市鳥インフルエンザ",
+  "traffic": 1000,
+  "started": "2027-01-02T04:40:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "【速報・更新あり】高病原性鳥インフルエンザの発生疑い 元日に約４２万羽の飼育農場から連絡 県職員を派遣へ 青森県八戸市",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3192500",
+    "source": "TBS"
+   },
+   {
+    "title": "八戸市の養鶏場で高病原性鳥インフルエンザの疑い 採卵用のニワトリ約42万2000羽を飼育",
+    "url": "https://news.ntv.co.jp/n/rab/category/society/ra83ac746e02164deda9c0f8730e7e849d",
+    "source": "日本電視台"
+   }
+  ]
+ },
+ {
+  "title": "賽銭",
+  "traffic": 200,
+  "started": "2027-01-02T04:40:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "お年玉もキャッシュレス時代 PayPay送金2.5倍に（朝日新聞）",
+    "url": "https://news.yahoo.co.jp/articles/b88ba1431dec0094e759e0b111acd425bc86ccbd",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "お年玉もキャッシュレスで送金？デジタル時代でも手渡しにこだわる訳",
+    "url": "https://www.asahi.com/articles/ASVDS2W44VDSULFA00NM.html",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "新年に欠かせないお金のやり取りは「PayPay」で お賽銭やお年玉での活用広まる",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2163818.html",
+    "source": "Impress Watch"
+   }
+  ]
+ },
+ {
+  "title": "芸能人結婚",
+  "traffic": 500,
+  "started": "2027-01-02T04:30:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "だからか！ 芸能人の元日結婚発表、なぜか今年激減の理由 昨年は長澤まさみらがラッシュも 「今年の本番は１月２日か」",
+    "url": "https://news.yahoo.co.jp/articles/d12bca3c674d6218d1b8c31f64720e0870505822",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "元日の芸能人の結婚発表、2027年は少なめ？「本番は2日」指摘する声も (2027年1月1日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33199275/",
+    "source": "livedoor"
+   },
+   {
+    "title": "だからか！ 芸能人の元日結婚発表、なぜか今年激減の理由 昨年は長澤まさみらがラッシュも 「今年の本番は１月２日か」",
+    "url": "https://www.daily.co.jp/gossip/2027/01/01/0021191305.shtml",
+    "source": "Daily Sports"
+   }
+  ]
+ },
+ {
+  "title": "早稲田工藤進路",
+  "traffic": 200,
+  "started": "2027-01-02T04:30:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "“山の名探偵”早大・工藤慎作、衝撃の“真実”「自分はホントは…」実況アナが伝える X大盛り上がり「がんばれー！解決してくれー！」",
+    "url": "https://www.asahi.com/and/entertainment/17175918",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "箱根駅伝「山の名探偵」工藤慎作が小学生時の写真を公開、千葉ロッテのユニホーム姿も",
+    "url": "https://www.nikkansports.com/sports/athletics/news/202612280000470.html",
+    "source": "日刊體育"
    }
   ]
  }

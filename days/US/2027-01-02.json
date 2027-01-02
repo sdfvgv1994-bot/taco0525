@@ -2982,11 +2982,16 @@
   "title": "celtics",
   "traffic": 10000,
   "started": "2027-01-02T04:10:00Z",
-  "seen": "2027-01-02T04:32:15Z",
+  "seen": "2027-01-02T05:02:44Z",
   "news": [
    {
     "title": "Utah Jazz vs. Boston Celtics - 1st Quarter Highlights",
     "url": "https://www.nba.com/watch/video/utah-jazz-vs-boston-celtics-1st-quarter-highlights-2?plsrc=nba&collection=paul-george",
+    "source": "NBA"
+   },
+   {
+    "title": "Paul George with 15 Points vs. Utah Jazz",
+    "url": "https://www.nba.com/watch/video/paul-george-with-15-points-vs-utah-jazz?plsrc=nba&collection=paul-george",
     "source": "NBA"
    }
   ]
@@ -3077,6 +3082,125 @@
     "title": "Mavericks, Hawks both in a better place after ‘cyborg’ Zaccharie Risacher trade - The Athletic",
     "url": "https://www.nytimes.com/athletic/7900699/2027/01/01/zaccharie-risacher-mavericks-hawks-trade-nba/",
     "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "justin timberlake",
+  "traffic": 2000,
+  "started": "2027-01-02T04:40:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "Robbie Williams Wants to Match the Justin Timberlake Album That ‘Bombed.’ It Charted 39 Spots Above His U.S. Best",
+    "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/robbie-williams-wants-match-justin-000056100.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "landman season 3",
+  "traffic": 2000,
+  "started": "2027-01-02T04:40:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": []
+ },
+ {
+  "title": "綾瀬はるか",
+  "traffic": 200,
+  "started": "2027-01-02T04:40:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": []
+ },
+ {
+  "title": "payton pritchard",
+  "traffic": 500,
+  "started": "2027-01-02T04:30:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "Celtics 134-120 Cavaliers (Dec 28, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910208",
+    "source": "ESPN"
+   },
+   {
+    "title": "NBA season live updates: Anthony Davis traded to Warriors in season's first blockbuster - The Athletic",
+    "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-games-schedule-scores-live-updates-2026/DF56Fwa9zsmf/",
+    "source": "紐約時報"
+   }
+  ]
+ },
+ {
+  "title": "newsmax",
+  "traffic": 500,
+  "started": "2027-01-02T04:30:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": []
+ },
+ {
+  "title": "ana gabriela amato cause of death",
+  "traffic": 500,
+  "started": "2027-01-02T04:30:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "Al Qadsiah announces death of Ana Gabriela, wife of striker Julián Quiñones",
+    "url": "https://sports.yahoo.com/soccer/article/al-qadsiah-announces-death-of-ana-gabriela-wife-of-striker-julian-quinones-133155897.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Ana Gabriela Amato, wife of Mexican soccer star Julián Quiñones, dies",
+    "url": "https://abc7ny.com/post/ana-gabriela-amato-wife-mexican-soccer-star-julin-quiones-dies/20203203/",
+    "source": "ABC7 紐約"
+   }
+  ]
+ },
+ {
+  "title": "qatar",
+  "traffic": 200,
+  "started": "2027-01-02T04:30:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "Qatar Says It Intercepted Aerial Attacks",
+    "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-it-intercepted-aerial-attacks-36tfABKqcqhBsPl7bRaQ",
+    "source": "華爾街日報"
+   }
+  ]
+ },
+ {
+  "title": "mike lawler",
+  "traffic": 500,
+  "started": "2027-01-02T04:20:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "Kaitlan Collins Reveals Intelligence Insiders’ Verdict on Trump",
+    "url": "https://www.yahoo.com/news/politics/articles/kaitlan-collins-reveals-intelligence-insiders-093334732.html",
+    "source": "Yahoo"
+   }
+  ]
+ },
+ {
+  "title": "bears vs lions",
+  "traffic": 200,
+  "started": "2027-01-02T04:20:00Z",
+  "seen": "2027-01-02T05:02:44Z",
+  "news": [
+   {
+    "title": "'Doesn't get any better than this:' Bears-Lions roundtable: Key matchup, best bet, health checks",
+    "url": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
+    "source": "ESPN"
+   },
+   {
+    "title": "Football 301 on NFC North showdown: Here's what will ultimately decide Lions-Bears",
+    "url": "https://sports.yahoo.com/nfl/article/football-301-on-nfc-north-showdown-heres-what-will-ultimately-decide-lions-bears-231437692.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+    "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+    "source": "衛報"
    }
   ]
  }
